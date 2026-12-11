@@ -17,7 +17,10 @@ tar -C "$APP" --exclude=./node_modules --exclude=./android --exclude=./assets \
 mkdir -p .github/workflows && cp ios/github/ios-testflight.yml .github/workflows/
 # www/ vai junto (no thelema-brasil ela é gerada e fica fora do git)
 sed -i '/^www\/$/d' .gitignore
+git config user.name >/dev/null || git config user.name "$(git -C "$APP" config user.name)"
+git config user.email >/dev/null || git config user.email "$(git -C "$APP" config user.email)"
 git add -A
-git commit -qm "$MSG" || { echo "nada mudou"; exit 0; }
+if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+git commit -qm "$MSG"
 git push -q origin HEAD:main
 echo "enviado: $(git rev-parse --short HEAD)"

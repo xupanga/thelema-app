@@ -29,10 +29,16 @@
 	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Para fotografar a sua tiragem de tarô e marcar as cartas. A foto fica no aparelho.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>O Thelema Wiki usa a sua localização só para calcular os horários do nascer e do pôr do sol das adorações do Liber Resh. A localização fica no aparelho e não é enviada a ninguém.</string>
+	<string>Sua localização é usada só no aparelho para calcular os horários do Sol nas adorações do Liber Resh e a direção dos rituais. Ela não é enviada a ninguém.</string>
 	<key>NSMotionUsageDescription</key>
-	<string>O Thelema Wiki usa os sensores de movimento para a bússola que mostra a direção do sol nas adorações do Liber Resh e nos rituais.</string>
+	<string>A bússola mostra para onde virar nas adorações do Liber Resh e nos rituais. Os dados ficam no aparelho.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Para salvar a imagem da tiragem ou do sigilo nas suas fotos.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Para escolher a foto de uma tiragem de tarô. A foto fica no aparelho.</string>
 	<key>NSUserNotificationsUsageDescription</key>
 	<string>O Thelema Wiki avisa na hora das quatro adorações do Liber Resh, se você ligar o alarme.</string>
 	<key>UIApplicationSceneManifest</key>
