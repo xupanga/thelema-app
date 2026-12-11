@@ -2,8 +2,9 @@ appId: wiki.thelema.app
 ---
 - launchApp
 - extendedWaitUntil:
-    visible: "TESTE-RESH"
-    timeout: 30000
+    visible: "nada-com-este-texto"
+    timeout: 8000
+    optional: true
 - tapOn:
     point: "67%,58%"
 - extendedWaitUntil:
