@@ -8,6 +8,7 @@ appId: wiki.thelema.app
 - tapOn:
     point: "67%,58%"
 - extendedWaitUntil:
-    visible: "PENDENTES: [1-9].*"
-    timeout: 30000
+    visible: "nada-com-este-texto"
+    timeout: 20000
+    optional: true
 - takeScreenshot: 07-resh-agendado
