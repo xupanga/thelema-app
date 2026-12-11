@@ -21,18 +21,14 @@ class ThelemaViewController: CAPBridgeViewController {
 
     override open func capacitorDidLoad() {
         bridge?.registerPluginInstance(AppNativoPlugin())
+        // Roda antes da primeira página (o Capacitor carrega a página depois de capacitorDidLoad).
+        let script = WKUserScript(source: ThelemaViewController.geoJS, injectionTime: .atDocumentStart, forMainFrameOnly: false)
+        webView?.configuration.userContentController.addUserScript(script)
     }
 
     // A localização do WKWebView faz o iOS perguntar de novo ("localhost deseja usar a sua localização").
     // As páginas chamam navigator.geolocation; aqui ele passa a usar o plugin Geolocation do Capacitor,
     // que usa só a permissão do app (texto NSLocationWhenInUseUsageDescription do Info.plist).
-    override open func webViewConfiguration(for instanceConfiguration: InstanceConfiguration) -> WKWebViewConfiguration {
-        let config = super.webViewConfiguration(for: instanceConfiguration)
-        let script = WKUserScript(source: ThelemaViewController.geoJS, injectionTime: .atDocumentStart, forMainFrameOnly: false)
-        config.userContentController.addUserScript(script)
-        return config
-    }
-
     static let geoJS = """
     (function () {
       var geo = navigator.geolocation; if (!geo) return;
