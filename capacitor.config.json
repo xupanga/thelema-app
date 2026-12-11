@@ -14,7 +14,9 @@
     "contentInset": "automatic"
   },
   "plugins": {
-    "CapacitorHttp": { "enabled": true },
+    "CapacitorHttp": {
+      "enabled": true
+    },
     "SplashScreen": {
       "launchShowDuration": 900,
       "launchAutoHide": true,
@@ -24,6 +26,9 @@
     "LocalNotifications": {
       "smallIcon": "ic_stat_resh",
       "iconColor": "#B8913A"
+    },
+    "SystemBars": {
+      "style": "DARK"
     }
   }
 }

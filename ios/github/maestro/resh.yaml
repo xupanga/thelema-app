@@ -1,0 +1,32 @@
+appId: wiki.thelema.app
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "thelema.wiki"
+    timeout: 30000
+- tapOn: "Ferramentas"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Liber Resh"
+    timeout: 15000
+- tapOn: "Liber Resh"
+- waitForAnimationToEnd
+- takeScreenshot: 03-resh
+- scrollUntilVisible:
+    element: "Ligue o alarme do Resh"
+    timeout: 15000
+- tapOn: "Ligue o alarme do Resh"
+- waitForAnimationToEnd
+- takeScreenshot: 04-alarme-pedido
+- runFlow:
+    when:
+      visible: "Permitir"
+    commands:
+      - tapOn: "Permitir"
+- runFlow:
+    when:
+      visible: "Allow"
+    commands:
+      - tapOn: "Allow"
+- waitForAnimationToEnd
+- takeScreenshot: 05-alarme-ligado

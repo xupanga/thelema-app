@@ -219,7 +219,12 @@
         });
       }
     }
-    return LN.getPending().then(function (r) {
+    // sem a permissão de "alarmes e lembretes" o Android avisa com alguns minutos de folga; o painel oferece a permissão
+    var exato = ANDROID && LN.checkExactNotificationSetting ? LN.checkExactNotificationSetting().then(function (x) { return x.exact_alarm === 'granted'; }, function () { return false; }) : Promise.resolve(true);
+    return exato.then(function (ok) {
+      lista.forEach(function (n) { n.isExactNotification = ok; });
+      return LN.getPending();
+    }).then(function (r) {
       var velhos = (r.notifications || []).filter(function (n) { return n.id >= ID0 && n.id < ID0 + 1000; }).map(function (n) { return { id: n.id }; });
       return velhos.length ? LN.cancel({ notifications: velhos }) : null;
     }).then(function () {

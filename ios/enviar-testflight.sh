@@ -14,7 +14,7 @@ git rm -rq --ignore-unmatch . >/dev/null 2>&1 || true
 find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 tar -C "$APP" --exclude=./node_modules --exclude=./android --exclude=./assets \
     --exclude=./ios/App/App/public --exclude=./ios/App/CapApp-SPM/symlinks -cf - . | tar -xf -
-mkdir -p .github/workflows && cp ios/github/ios-testflight.yml .github/workflows/
+mkdir -p .github/workflows && cp ios/github/*.yml .github/workflows/
 # www/ vai junto (no thelema-brasil ela é gerada e fica fora do git)
 sed -i '/^www\/$/d' .gitignore
 git config user.name >/dev/null || git config user.name "$(git -C "$APP" config user.name)"

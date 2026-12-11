@@ -1,5 +1,6 @@
 import SwiftUI
 import Capacitor
+import QuickLook
 
 public struct CapacitorView: UIViewControllerRepresentable {
     public func makeUIViewController(context: Context) -> CAPBridgeViewController {
@@ -15,6 +16,10 @@ public struct CapacitorView: UIViewControllerRepresentable {
 class ThelemaViewController: CAPBridgeViewController {
     override open func router() -> Router {
         return AtualizaRouter()
+    }
+
+    override open func capacitorDidLoad() {
+        bridge?.registerPluginInstance(AppNativoPlugin())
     }
 }
 
@@ -43,5 +48,36 @@ struct AtualizaRouter: Router {
             }
         }
         return basePath + caminho
+    }
+}
+
+/// Abre um arquivo guardado no app (os livros baixados) no leitor do iPhone (Quick Look).
+/// Mesmo contrato do Android: AppNativo.abrir({ caminho: <file:// ou caminho>, tipo }).
+@objc(AppNativoPlugin)
+public class AppNativoPlugin: CAPPlugin, CAPBridgedPlugin, QLPreviewControllerDataSource {
+    public let identifier = "AppNativoPlugin"
+    public let jsName = "AppNativo"
+    public let pluginMethods: [CAPPluginMethod] = [
+        CAPPluginMethod(name: "abrir", returnType: CAPPluginReturnPromise)
+    ]
+    private var arquivo: URL?
+
+    @objc func abrir(_ call: CAPPluginCall) {
+        guard let caminho = call.getString("caminho") else { call.reject("sem caminho"); return }
+        let url = caminho.hasPrefix("file:") ? URL(string: caminho) : URL(fileURLWithPath: caminho)
+        guard let url = url, FileManager.default.fileExists(atPath: url.path) else { call.reject("arquivo não existe"); return }
+        arquivo = url
+        DispatchQueue.main.async {
+            let leitor = QLPreviewController()
+            leitor.dataSource = self
+            self.bridge?.viewController?.present(leitor, animated: true)
+            call.resolve()
+        }
+    }
+
+    public func numberOfPreviewItems(in controller: QLPreviewController) -> Int { arquivo == nil ? 0 : 1 }
+
+    public func previewController(_ controller: QLPreviewController, previewItemAt index: Int) -> QLPreviewItem {
+        return arquivo! as NSURL
     }
 }
