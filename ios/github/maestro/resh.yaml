@@ -17,6 +17,11 @@ appId: wiki.thelema.app
     timeout: 15000
 - tapOn: "Ligue o alarme do Resh"
 - waitForAnimationToEnd
+- scrollUntilVisible:
+    element: ".*Ligar o alarme do Resh.*"
+    timeout: 15000
+- tapOn: ".*Ligar o alarme do Resh.*"
+- waitForAnimationToEnd
 - takeScreenshot: 04-alarme-pedido
 - runFlow:
     when:
@@ -28,5 +33,7 @@ appId: wiki.thelema.app
       visible: "Allow"
     commands:
       - tapOn: "Allow"
-- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: ".*Alarme ligado.*"
+    timeout: 15000
 - takeScreenshot: 05-alarme-ligado
