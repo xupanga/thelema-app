@@ -213,8 +213,10 @@
     });
   }
   function reagendaResh() {
-    var p = ler('thelema.resh.alarme'), ultima = ler('thelema.resh.agendado') || 0;
-    if (!p || !p.app || Date.now() - ultima < 6 * 3600000) return Promise.resolve();
+    // uma vez cada vez que o app abre ou volta (não a cada página): refaz os avisos com a data de hoje
+    var p = ler('thelema.resh.alarme');
+    if (!p || !p.app || sessionStorage.getItem('thelema.resh.feito')) return Promise.resolve();
+    sessionStorage.setItem('thelema.resh.feito', '1');
     var pronto = window.ReshAlarme ? Promise.resolve() :
       (window.ThelemaCalc ? Promise.resolve() : carrega('assets/thelema-calc.js')).then(function () { return carrega('assets/resh-alarme.js'); });
     return pronto.then(function () { return window.ReshAlarme && window.ReshAlarme.agendaApp && window.ReshAlarme.agendaApp(); }).catch(function () {});
@@ -230,6 +232,6 @@
   });
 
   function aoAbrir() { reagendaResh(); setTimeout(function () { atualiza(); }, 2500); }
-  App.addListener('resume', aoAbrir);
+  App.addListener('resume', function () { sessionStorage.removeItem('thelema.resh.feito'); aoAbrir(); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', aoAbrir); else aoAbrir();
 })();
