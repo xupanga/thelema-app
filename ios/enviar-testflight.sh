@@ -12,7 +12,7 @@ if [ ! -d "$DEST/.git" ]; then git clone https://github.com/xupanga/thelema-app.
 cd "$DEST"
 git rm -rq --ignore-unmatch . >/dev/null 2>&1 || true
 find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-tar -C "$APP" --exclude=./node_modules --exclude=./android --exclude=./assets \
+tar -C "$APP" --exclude=./node_modules --exclude=./android --exclude=./assets --exclude=./loja \
     --exclude=./ios/App/App/public --exclude=./ios/App/CapApp-SPM/symlinks -cf - . | tar -xf -
 mkdir -p .github/workflows && cp ios/github/*.yml .github/workflows/
 # www/ vai junto (no thelema-brasil ela é gerada e fica fora do git)
