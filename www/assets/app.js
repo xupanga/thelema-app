@@ -11,8 +11,12 @@
   if (!C || !C.isNativePlatform || !C.isNativePlatform() || window.__thelemaApp) return;
   window.__thelemaApp = true;
   document.documentElement.classList.add('e-app');
+  // doações ficam só no site (no app os links somem; no iPhone a página nem abre)
+  if (/^\/doar(\.html)?$/.test(location.pathname)) { location.replace('/index.html'); return; }
 
-  var SITES = ['https://thelema.wiki', 'https://thelema-wiki.pages.dev'];
+  // os arquivos vêm do endereço do Cloudflare Pages: o domínio thelema.wiki esconde e-mails dentro do HTML,
+  // e aí o arquivo não bate com o manifesto. Para abrir no navegador, vale o endereço bonito.
+  var SITES = ['https://thelema-wiki.pages.dev', 'https://thelema.wiki'], NAVEGADOR = 'https://thelema.wiki';
   var P = function (n) { return C.Plugins[n] || C.registerPlugin(n); };
   var FS = P('Filesystem'), FT = P('FileTransfer'), Browser = P('Browser'), App = P('App'), Nativo = P('AppNativo');
   var DATA = 'DATA', UTF8 = 'utf8';
@@ -27,7 +31,8 @@
     '.app-aviso{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;background:#14110a;color:#f3e6c4;border:1px solid #b8913a;border-radius:12px;padding:12px 14px;font:15px/1.4 system-ui,sans-serif;box-shadow:0 6px 24px #000a}' +
     '.app-aviso button{font:inherit;margin:10px 8px 0 0;padding:9px 14px;border-radius:9px;border:1px solid #b8913a;background:#b8913a;color:#14110a;font-weight:600}' +
     '.app-aviso button.sec{background:transparent;color:#f3e6c4}' +
-    '.app-aviso p{margin:0}';
+    '.app-aviso p{margin:0}' +
+    '.e-app [data-doar]{display:none!important}';
   (document.head || document.documentElement).appendChild(estilo);
   var avisoEl = null;
   function aviso(html, botoes, fica) {
@@ -87,7 +92,7 @@
     var ultima = ler('thelema.app.verificado') || 0;
     if (!forcar && agora - ultima < 30 * 60000) return Promise.resolve('cedo');
     grava('thelema.app.trava', agora);
-    var base, estado, remoto, mudou = 0;
+    var base, estado, remoto, mudou = 0, falhas = 0;
     return fetch('app-manifesto.json', { cache: 'no-store' }).then(function (r) { return r.json(); })
       .then(function (b) { base = b; return lerData(ESTADO); })
       .then(function (e) {
@@ -134,10 +139,12 @@
               .then(function () { estado.arquivos[k] = novo; mudou++; })
               .catch(function (e) { apaga(tmp); throw e; });
           }
-          return passo.then(function () { return i % 15 ? null : gravaData(ESTADO, estado); }).then(proximo);
+          // um arquivo que falhar não segura os outros: fica para a próxima vez
+          return passo.catch(function () { falhas++; })
+            .then(function () { return i % 15 ? null : gravaData(ESTADO, estado); }).then(proximo);
         }
         return proximo().then(function () {
-          estado.versao = remoto.versao;
+          if (!falhas) estado.versao = remoto.versao;
           return gravaData(ESTADO, estado);
         });
       })
@@ -156,7 +163,8 @@
   window.ThelemaApp = { atualiza: atualiza };
 
   /* ---------- livros em PDF e links que só existem no site ---------- */
-  var SO_ONLINE = /^\/(livros|espelhos|api)\//;
+  // livros, espelhos e doações ficam no site; o app abre no navegador
+  var SO_ONLINE = /^\/((livros|espelhos|api)\/|doar\.html)/;
   function nomeArquivo(p) { return decodeURIComponent(p.split('/').pop()); }
   function guardadoEm(p) { return 'livros-baixados/' + decodeURIComponent(p.replace(/^\/livros\//, '')); }
   function existe(caminho) { return FS.stat({ path: caminho, directory: DATA }).then(function () { return true; }, function () { return false; }); }
@@ -164,7 +172,7 @@
     return FS.getUri({ path: caminho, directory: DATA }).then(function (u) { return Nativo.abrir({ caminho: u.uri, tipo: 'application/pdf' }); })
       .catch(function () { aviso('Não achei um leitor de PDF neste aparelho. Instale um (por exemplo, o Google Drive ou o Adobe Acrobat) e tente de novo.'); });
   }
-  function abreNoSite(caminho) { Browser.open({ url: siteBom + caminho, toolbarColor: '#0b0a08' }); }
+  function abreNoSite(caminho) { Browser.open({ url: NAVEGADOR + caminho, toolbarColor: '#0b0a08' }); }
   function baixa(caminho) {
     var dest = guardadoEm(caminho), tmp = dest + '.baixando';
     aviso('Baixando “' + esc(nomeArquivo(caminho)) + '”… Pode continuar lendo.', null, true);
@@ -191,6 +199,7 @@
     if (u.origin === location.origin) {
       if (!SO_ONLINE.test(u.pathname)) return;
       e.preventDefault();
+      if (/^\/doar/.test(u.pathname) && C.getPlatform() === 'ios') return;   // App Store (regra 3.1.1): sem doação no iPhone
       if (/^\/livros\/.+\.pdf$/i.test(u.pathname)) menuPdf(u.pathname);
       else abreNoSite(u.pathname + u.search + u.hash);
     } else if (/^https?:$/.test(u.protocol)) {
@@ -199,12 +208,8 @@
     }
   }, true);
 
-  // chamadas de API das páginas (/api/...) vão para o site
-  var fetchOriginal = window.fetch;
-  window.fetch = function (rec, op) {
-    if (typeof rec === 'string' && /^\/?api\//.test(rec)) rec = siteBom + '/' + rec.replace(/^\//, '');
-    return fetchOriginal.call(this, rec, op);
-  };
+  // as chamadas /api/... das páginas (envio de artigo, doações, reconhecer cartas) não saem do app:
+  // esses recursos ficam no site, no navegador. Assim o app não manda dados de ninguém.
 
   /* ---------- Liber Resh: avisos agendados ---------- */
   function carrega(src) {
@@ -230,6 +235,17 @@
     if (avisoEl) { fechaAviso(); return; }
     if (ev.canGoBack) history.back(); else App.exitApp();
   });
+
+  // o envio de artigos é feito pelo site, no navegador (o app não manda dados pessoais)
+  function formSoNoSite() {
+    var f = document.getElementById('form-artigo');
+    if (!f) return;
+    var d = document.createElement('div');
+    d.innerHTML = '<p>Para mandar o seu artigo, use o site no navegador. O texto vai direto para a revisão.</p>' +
+      '<p><a class="botao" href="https://thelema.wiki/artigos.html#escreva">Abrir o envio no site</a></p>';
+    f.replaceWith(d);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', formSoNoSite); else formSoNoSite();
 
   function aoAbrir() { reagendaResh(); setTimeout(function () { atualiza(); }, 2500); }
   App.addListener('resume', function () { sessionStorage.removeItem('thelema.resh.feito'); aoAbrir(); });

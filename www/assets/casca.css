@@ -227,3 +227,6 @@ a.ext-seta::after { content: "\2197" / ""; display: inline-block; margin-left: .
   .ferr-texto > span { font-size: .88rem; }
 }
 @media (prefers-reduced-motion: reduce) { .ferr-cartao { transition: none; } .ferr-cartao:hover, .ferr-cartao:active { transform: none; } }
+
+/* Doar: o link fica escondido até /api/doar/cripto mostrar pelo menos uma moeda (assets/casca.js) */
+[data-doar][hidden] { display: none !important; }

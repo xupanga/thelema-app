@@ -1,13 +1,10 @@
 # Monta o app Thelema Wiki para iPhone num Mac do GitHub e envia ao TestFlight.
-# Rodar: aba Actions > "iOS TestFlight" > Run workflow, ou empurrar para o ramo main.
+# Rodar: aba Actions > "iOS TestFlight" > Run workflow (só manual: testar antes no "iOS Simulador").
 # Segredos do repositório: APP_STORE_CONNECT_PRIVATE_KEY (chave .p8 da API) e CERTIFICATE_PRIVATE_KEY (chave RSA do certificado).
 # A pasta www/ já vem pronta (montada a partir do site antes do push).
 name: iOS TestFlight
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths-ignore: ['.github/**', 'ios/github/**']
 concurrency:
   group: ios-testflight
   cancel-in-progress: false
@@ -48,7 +45,7 @@ jobs:
         run: |
           # número do GitHub (sempre sobe) + 10; nunca abaixo do último da Apple (a Apple demora a processar)
           LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 0)
-          N=$((GITHUB_RUN_NUMBER + 10)); [ "$N" -le "$LATEST" ] && N=$((LATEST + 1))
+          N=$((GITHUB_RUN_NUMBER + 100)); [ "$N" -le "$LATEST" ] && N=$((LATEST + 1))
           echo "build $N"; cd ios/App && agvtool new-version -all $N
       - name: Compilar ipa
         run: xcode-project build-ipa --project ios/App/App.xcodeproj --scheme App

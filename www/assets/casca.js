@@ -323,3 +323,23 @@
     e.preventDefault(); abre();
   });
 })();
+
+/* Doar: o link do topo, da gaveta e do rodapé só aparece se /api/doar/cripto tiver pelo menos uma moeda com endereço.
+   Pergunta uma vez por sessão (sessionStorage). Sem resposta, com erro ou sem moeda, o link continua escondido. */
+(function () {
+  var links = document.querySelectorAll('[data-doar]');
+  if (!links.length) return;
+  function mostra(sim) { if (sim) for (var i = 0; i < links.length; i++) links[i].hidden = false; }
+  var chave = 'thelema.doar', guardado = null;
+  try { guardado = sessionStorage.getItem(chave); } catch (e) {}
+  if (guardado === '1' || guardado === '0') { mostra(guardado === '1'); return; }
+  if (!window.fetch) return;
+  fetch('/api/doar/cripto', { headers: { Accept: 'application/json' } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) {
+      var sim = !!(j && j.moedas && j.moedas.length);
+      try { sessionStorage.setItem(chave, sim ? '1' : '0'); } catch (e) {}
+      mostra(sim);
+    })
+    .catch(function () {});
+})();

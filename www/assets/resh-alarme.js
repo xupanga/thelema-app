@@ -321,6 +321,7 @@
       var ligado = !!pref().app;
       bt.textContent = ligado ? '🔔 Alarme ligado: desligar' : '🔕 Ligar o alarme do Resh';
       bt.setAttribute('aria-pressed', ligado ? 'true' : 'false');
+      bt.classList.toggle('resh-bt-forte', !ligado);   // ligado: botão claro, como o dos avisos do navegador
       if (!ligado) exato.hidden = true;
     }
     function salva() {
