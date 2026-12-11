@@ -1,0 +1,25 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<body style="background:#123;color:#fff;font:22px sans-serif;padding:70px 18px">
+<h1 style="font-size:26px">TESTE-RESH</h1><pre id="s" style="white-space:pre-wrap;font-size:18px">começando…</pre>
+<script src="/assets/thelema-calc.js"></script>
+<script src="/assets/resh-alarme.js"></script>
+<script>
+(function () {
+  var s = document.getElementById('s'), out = function (t) { s.textContent += '\n' + t; };
+  var LN = window.Capacitor && Capacitor.Plugins.LocalNotifications;
+  if (!LN) { out('ERRO: sem Capacitor'); return; }
+  localStorage.setItem('thelema.resh.alarme', JSON.stringify({ app: true, quais: { Ra: true, Ahathoor: true, Tum: true, Khephra: true }, antes: 10 }));
+  LN.requestPermissions().then(function (r) {
+    out('permissão: ' + r.display);
+    return window.ReshAlarme.agendaApp();
+  }).then(function (x) {
+    out('agendaApp: ' + JSON.stringify(x));
+    return LN.getPending();
+  }).then(function (r) {
+    var n = r.notifications || [];
+    out('PENDENTES: ' + n.length);
+    if (n[0]) out('primeiro: ' + n[0].title + ' — ' + n[0].body);
+    return LN.schedule({ notifications: [{ id: 3000, title: 'Teste Thelema Wiki', body: 'Aviso local em 5 s', schedule: { at: new Date(Date.now() + 5000) } }] });
+  }).then(function () { out('teste de 5 s agendado'); }).catch(function (e) { out('ERRO: ' + (e && e.message || e)); });
+})();
+</script></body></html>

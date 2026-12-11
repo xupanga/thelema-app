@@ -1,0 +1,9 @@
+appId: wiki.thelema.app
+---
+- launchApp:
+    permissions:
+      notifications: allow
+- extendedWaitUntil:
+    visible: "PENDENTES: [1-9].*"
+    timeout: 30000
+- takeScreenshot: 07-resh-agendado
