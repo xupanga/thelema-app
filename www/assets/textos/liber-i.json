@@ -1,0 +1,224 @@
+{
+ "id": "liber-i",
+ "numero": "I",
+ "titulo": "Liber B vel Magi",
+ "titulo_pt": "O Livro do Mago",
+ "classe": "A",
+ "ano": "1911",
+ "resumo_pt": "Texto curto sobre o grau de Magus da A∴A∴, descrito como aquele cuja maldição é falar a Verdade de modo que ela se torne ilusão. Recebido por Crowley e publicado em The Equinox (vol. I, n.º 7) em 1912.",
+ "idiomas": {
+  "en": {
+   "rotulo": "English (original)",
+   "fonte": {
+    "titulo": "O.T.O. U.S. Grand Lodge, Libri of Aleister Crowley",
+    "url": "https://lib.oto-usa.org/libri/liber0001.html"
+   },
+   "capitulos": [
+    {
+     "titulo": "",
+     "versos": [
+      {
+       "n": "00",
+       "t": "One is the Magus; twain His forces; four His weapons. These are the Seven Spirits of Unrighteousness; seven vultures of evil. Thus is the art and craft of the Magus but glamour. How shall He destroy Himself?"
+      },
+      {
+       "n": "0",
+       "t": "Yet the Magus hath power upon the Mother both directly and through Love. And the Magus is Love, and bindeth together That and This in his conjuration."
+      },
+      {
+       "n": "1",
+       "t": "In the beginning doth the Magus speak Truth, and send forth Illusion and Falsehood to enslave the soul. Yet therein is the Mystery of Redemption."
+      },
+      {
+       "n": "2",
+       "t": "By His Wisdom made He the Worlds; the Word that is God is none other than He."
+      },
+      {
+       "n": "3",
+       "t": "How then shall He end His speech with Silence? For He is Speech."
+      },
+      {
+       "n": "4",
+       "t": "He is the first and the last. How shall He cease to number Himself?"
+      },
+      {
+       "n": "5",
+       "t": "By a Magus is this writing made known through the mind of a Magister. The one uttereth clearly, and the other understandeth; yet the Word is falsehood, and the Understanding darkness. And this saying is Of All Truth."
+      },
+      {
+       "n": "6",
+       "t": "Nevertheless it is written; for there be times of darkness, and this as a lamp therein."
+      },
+      {
+       "n": "7",
+       "t": "With the Wand createth He."
+      },
+      {
+       "n": "8",
+       "t": "With the Cup preserveth He."
+      },
+      {
+       "n": "9",
+       "t": "With the Dagger destroyeth He."
+      },
+      {
+       "n": "10",
+       "t": "With the Coin redeemeth He."
+      },
+      {
+       "n": "11",
+       "t": "His weapons fulfil the wheel; and on What Axle that turneth is not known unto Him."
+      },
+      {
+       "n": "12",
+       "t": "From all these actions must He cease before the curse of His Grade is uplifted from Him. Before He attain to That which existeth without Form."
+      },
+      {
+       "n": "13",
+       "t": "And if at this time He be manifested upon earth as a Man, and therefore is this present writing, let this be His method, that the curse of His grade, and the burden of His attainment, be uplifted from Him."
+      },
+      {
+       "n": "14",
+       "t": "Let Him beware of abstinence from action. For the curse of His grade is that He must speak Truth, that the Falsehood thereof may enslave the souls of men. Let him then utter that without Fear, that the Law may be fulfilled. And according to His Original Nature will that law be shapen, so that one may declare gentleness and quietness, being an Hindu; and another fierceness and servility, being a Jew; and yet another ardour and manliness, being an Arab. Yet this matter toucheth the mystery of Incarnation, and is not here to be declared."
+      },
+      {
+       "n": "15",
+       "t": "Now the grade of a Magister teacheth the Mystery of Sorrow, and the grade of a Magus the Mystery of Change, and the grade of Ipsissimus the Mystery of Selflessness, which is called also the Mystery of Pan."
+      },
+      {
+       "n": "16",
+       "t": "Let the Magus then contemplate each in turn, raising it to the ultimate power of Infinity. Wherein Sorrow is Joy, and Change is Stability, and Selflessness is Self. For the interplay of the parts hath no action upon the whole. And this contemplation shall be performed not by simple meditation— how much less then by reason? but by the method which shall have been given unto Him in His Initiation to the Grade."
+      },
+      {
+       "n": "17",
+       "t": "Following which method, it shall be easy for Him to combine that trinity from its elements, and further to combine Sat-Chit-Ananda, and Light, Love, Life, three by three into nine that are one, in which meditation success shall be That which was first adumbrated to Him in the grade of Practicus (which reflecteth Mercury into the lowest world) in Liber XXVII, “Here is Nothing under its three Forms.”"
+      },
+      {
+       "n": "18",
+       "t": "And this is the Opening of the Grade of Ipsissimus, and by the Buddhists it is called the trance Nerodha-Samapatti."
+      },
+      {
+       "n": "19",
+       "t": "And woe, woe, woe, yea woe, and again woe, woe, woe unto seven times be His that preacheth not His law to men!"
+      },
+      {
+       "n": "20",
+       "t": "And woe also be unto Him that refuseth the curse of the grade of a Magus, and the burden of the Attainment thereof."
+      },
+      {
+       "n": "21",
+       "t": "And in the word CHAOS let the Book be sealed; yea, let the Book be sealed."
+      }
+     ]
+    }
+   ],
+   "conferido_com": {
+    "titulo": "Wikisource (en), \"Liber B vel Magi\"",
+    "url": "https://en.wikisource.org/wiki/Liber_B_vel_Magi"
+   }
+  },
+  "pt": {
+   "rotulo": "Português (tradução do site)",
+   "tradutor": "Tradução de trabalho do site thelema.wiki (2026), feita a partir do inglês",
+   "capitulos": [
+    {
+     "titulo": "",
+     "versos": [
+      {
+       "n": "00",
+       "t": "Um é o Mago; duas as Suas forças; quatro as Suas armas. Estes são os Sete Espíritos da Iniquidade; sete abutres do mal. Assim, a arte e o ofício do Mago não são senão encantamento ilusório. Como destruirá Ele a Si mesmo?"
+      },
+      {
+       "n": "0",
+       "t": "Contudo o Mago tem poder sobre a Mãe, tanto diretamente quanto pelo Amor. E o Mago é Amor, e une Aquilo e Isto em sua conjuração."
+      },
+      {
+       "n": "1",
+       "t": "No princípio o Mago fala a Verdade, e envia a Ilusão e a Falsidade para escravizar a alma. Contudo nisto está o Mistério da Redenção."
+      },
+      {
+       "n": "2",
+       "t": "Por Sua Sabedoria fez Ele os Mundos; a Palavra que é Deus não é outra senão Ele."
+      },
+      {
+       "n": "3",
+       "t": "Como então terminará Ele a Sua fala com o Silêncio? Pois Ele é a Fala."
+      },
+      {
+       "n": "4",
+       "t": "Ele é o primeiro e o último. Como cessará Ele de numerar a Si mesmo?"
+      },
+      {
+       "n": "5",
+       "t": "Por um Mago esta escrita é dada a conhecer através da mente de um Magister. Um profere claramente, e o outro compreende; contudo a Palavra é falsidade, e a Compreensão, trevas. E este dito é De Toda a Verdade."
+      },
+      {
+       "n": "6",
+       "t": "Ainda assim está escrito; pois há tempos de trevas, e isto é como uma lâmpada neles."
+      },
+      {
+       "n": "7",
+       "t": "Com a Varinha cria Ele."
+      },
+      {
+       "n": "8",
+       "t": "Com a Taça preserva Ele."
+      },
+      {
+       "n": "9",
+       "t": "Com a Adaga destrói Ele."
+      },
+      {
+       "n": "10",
+       "t": "Com a Moeda redime Ele."
+      },
+      {
+       "n": "11",
+       "t": "Suas armas completam a roda; e sobre Que Eixo ela gira não Lhe é conhecido."
+      },
+      {
+       "n": "12",
+       "t": "De todas estas ações deve Ele cessar antes que a maldição do Seu Grau seja dEle retirada. Antes que Ele alcance Aquilo que existe sem Forma."
+      },
+      {
+       "n": "13",
+       "t": "E se neste tempo Ele estiver manifestado sobre a terra como um Homem, e por isso existe a presente escrita, que seja este o Seu método, para que a maldição do Seu grau, e o fardo da Sua realização, sejam dEle retirados."
+      },
+      {
+       "n": "14",
+       "t": "Que Ele se guarde da abstenção de ação. Pois a maldição do Seu grau é que Ele deve falar a Verdade, para que a sua Falsidade escravize as almas dos homens. Que ele, pois, a profira sem Medo, para que a Lei se cumpra. E segundo a Sua Natureza Original essa lei será moldada, de modo que um pode proclamar mansidão e quietude, sendo um Hindu; e outro ferocidade e servilismo, sendo um Judeu; e ainda outro ardor e virilidade, sendo um Árabe. Contudo este assunto toca o mistério da Encarnação, e não deve ser declarado aqui."
+      },
+      {
+       "n": "15",
+       "t": "Ora, o grau de um Magister ensina o Mistério da Tristeza, e o grau de um Mago o Mistério da Mudança, e o grau de Ipsissimus o Mistério da Ausência de Si, que também é chamado o Mistério de Pan."
+      },
+      {
+       "n": "16",
+       "t": "Que o Mago então contemple cada um por sua vez, elevando-o à potência última do Infinito. Em que a Tristeza é Alegria, e a Mudança é Estabilidade, e a Ausência de Si é o Si. Pois o jogo mútuo das partes não tem ação sobre o todo. E esta contemplação será realizada não por simples meditação — quanto menos então pela razão? mas pelo método que Lhe terá sido dado em Sua Iniciação ao Grau."
+      },
+      {
+       "n": "17",
+       "t": "Seguindo esse método, ser-Lhe-á fácil combinar aquela trindade a partir de seus elementos, e ainda combinar Sat-Chit-Ananda, e Luz, Amor, Vida, três a três em nove que são um, e nessa meditação o êxito será Aquilo que primeiro Lhe foi esboçado no grau de Practicus (que reflete Mercúrio no mundo mais baixo) no Liber XXVII, “Aqui está o Nada sob as suas três Formas.”"
+      },
+      {
+       "n": "18",
+       "t": "E esta é a Abertura do Grau de Ipsissimus, e pelos Budistas é chamada o transe Nerodha-Samapatti."
+      },
+      {
+       "n": "19",
+       "t": "E ai, ai, ai, sim ai, e outra vez ai, ai, ai, até sete vezes, daquele que não prega a Sua lei aos homens!"
+      },
+      {
+       "n": "20",
+       "t": "E ai também daquele que recusa a maldição do grau de um Mago, e o fardo da Realização dele."
+      },
+      {
+       "n": "21",
+       "t": "E na palavra CHAOS seja o Livro selado; sim, seja o Livro selado."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

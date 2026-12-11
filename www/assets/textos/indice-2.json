@@ -1,0 +1,67 @@
+[
+ {
+  "id": "liber-lxv",
+  "numero": "LXV",
+  "titulo": "Liber Cordis Cincti Serpente vel LXV",
+  "titulo_pt": "O Livro do Coração Cingido pela Serpente",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Livro sagrado de Thelema em cinco capítulos de 65 versículos, publicado em ΘΕΛΗΜΑ (1909). Apresenta, em linguagem poética e erótico-mística, o diálogo entre o Adepto V.V.V.V.V. e Adonai, seu Sagrado Anjo Guardião, figurados como o Coração e a Serpente que o cinge.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-vii",
+  "numero": "VII",
+  "titulo": "Liber Liberi vel Lapidis Lazuli, Adumbratio Kabbalae Aegyptiorum sub figurâ VII",
+  "titulo_pt": "O Livro do Lápis-Lazúli (Liber Liberi vel Lapidis Lazuli)",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Livro sagrado de Thelema composto de um prólogo e sete capítulos, publicado em ΘΕΛΗΜΑ (1909). Apresenta-se como as “Palavras de Nascimento” de um Mestre do Templo: hinos extáticos dirigidos a Deus, frequentemente invocado como Pan.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-ccxxxi",
+  "numero": "CCXXXI",
+  "titulo": "Liber Arcanorum τῶν ATU τοῦ TAHUTI quas vidit Asar in Amennti sub figurâ CCXXXI; Liber Carcerorum τῶν Qliphoth cum suis Geniis",
+  "titulo_pt": "O Livro dos Arcanos dos Atu de Tahuti",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Livro sagrado de Thelema publicado em The Equinox I:7 (1912). Em 22 versículos (0 a 21) descreve a sequência dos Atu (trunfos) do Tarô; acompanham-no a tabela dos Gênios das 22 escamas da Serpente e das Qliphoth e uma nota de 1899 sobre o R.O.T.A.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-cd",
+  "numero": "CD",
+  "titulo": "Liber Tau vel Kabbalae Trium Literarum sub figurâ CD",
+  "titulo_pt": "O Livro de Tau, ou da Cabala das Três Letras",
+  "classe": "A",
+  "ano": "1912",
+  "resumo_pt": "Livro sagrado de Thelema publicado em The Equinox I:7 (1912), cujo original é uma única prancha: as letras hebraicas dispostas em três fileiras de sete dentro da letra Tau, com uma legenda para cada coluna. O ano indicado é o da publicação.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-cdlxxiv",
+  "numero": "CDLXXIV",
+  "titulo": "Liber Os Abysmi vel Daath sub figurâ CDLXXIV",
+  "titulo_pt": "A Boca do Abismo, ou Daath",
+  "classe": "B",
+  "ano": "1912",
+  "resumo_pt": "Instrução da A∴A∴ publicada em The Equinox I:7 (1912), onde aparece como “Publicação em Classe B” (não Classe A). Prescreve ao Adepto Isento o estudo exaustivo da filosofia e da lógica até o colapso da razão, como preparação para o Ordálio do Abismo. O ano indicado é o da publicação.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ }
+]

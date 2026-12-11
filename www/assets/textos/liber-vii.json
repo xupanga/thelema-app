@@ -1,0 +1,3270 @@
+{
+ "id": "liber-vii",
+ "numero": "VII",
+ "titulo": "Liber Liberi vel Lapidis Lazuli, Adumbratio Kabbalae Aegyptiorum sub figurâ VII",
+ "titulo_pt": "O Livro do Lápis-Lazúli (Liber Liberi vel Lapidis Lazuli)",
+ "classe": "A",
+ "ano": "1907",
+ "resumo_pt": "Livro sagrado de Thelema composto de um prólogo e sete capítulos, publicado em ΘΕΛΗΜΑ (1909). Apresenta-se como as “Palavras de Nascimento” de um Mestre do Templo: hinos extáticos dirigidos a Deus, frequentemente invocado como Pan.",
+ "idiomas": {
+  "en": {
+   "rotulo": "English (original)",
+   "fonte": {
+    "titulo": "Hermetic Library — Liber VII (texto da edição eletrônica da O.T.O., a partir de ΘΕΛΗΜΑ, 1909)",
+    "url": "https://hermetic.com/crowley/libers/lib7"
+   },
+   "conferido_com": {
+    "titulo": "Wikisource — Liber Liberi vel Lapidis Lazuli (ΘΕΛΗΜΑ, 1909)",
+    "url": "https://en.wikisource.org/wiki/Liber_Liberi_vel_Lapidis_Lazuli"
+   },
+   "capitulos": [
+    {
+     "titulo": "Prologue of the Unborn",
+     "versos": [
+      {
+       "n": "",
+       "t": "Being the Voluntary Emancipation of a certain Exempt Adept from his Adeptship. These are the Birth-Words of a Master of the Temple."
+      },
+      {
+       "n": "1",
+       "t": "Into my loneliness comes —"
+      },
+      {
+       "n": "2",
+       "t": "The sound of a flute in dim groves that haunt the uttermost hills."
+      },
+      {
+       "n": "3",
+       "t": "Even from the brave river they reach to the edge of the wilderness."
+      },
+      {
+       "n": "4",
+       "t": "And I behold Pan."
+      },
+      {
+       "n": "5",
+       "t": "The snows are eternal above, above —"
+      },
+      {
+       "n": "6",
+       "t": "And their perfume smokes upward into the nostrils of the stars."
+      },
+      {
+       "n": "7",
+       "t": "But what have I to do with these?"
+      },
+      {
+       "n": "8",
+       "t": "To me only the distant flute, the abiding vision of Pan."
+      },
+      {
+       "n": "9",
+       "t": "On all sides Pan to the eye, to the ear;"
+      },
+      {
+       "n": "10",
+       "t": "The perfume of Pan pervading, the taste of him utterly filling my mouth, so that the tongue breaks forth into a weird and monstrous speech."
+      },
+      {
+       "n": "11",
+       "t": "The embrace of him intense on every centre of pain and pleasure."
+      },
+      {
+       "n": "12",
+       "t": "The sixth interior sense aflame with the inmost self of Him,"
+      },
+      {
+       "n": "13",
+       "t": "Myself flung down the precipice of being"
+      },
+      {
+       "n": "14",
+       "t": "Even to the abyss, annihilation."
+      },
+      {
+       "n": "15",
+       "t": "An end to loneliness, as to all."
+      },
+      {
+       "n": "16",
+       "t": "Pan! Pan! Io Pan! Io Pan!"
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter I",
+     "versos": [
+      {
+       "n": "1",
+       "t": "My God, how I love Thee!"
+      },
+      {
+       "n": "2",
+       "t": "With the vehement appetite of a beast I hunt Thee through the Universe."
+      },
+      {
+       "n": "3",
+       "t": "Thou art standing as it were upon a pinnacle at the edge of some fortified city. I am a white bird, and perch upon Thee."
+      },
+      {
+       "n": "4",
+       "t": "Thou art My Lover: I see Thee as a nymph with her white limbs stretched by the spring."
+      },
+      {
+       "n": "5",
+       "t": "She lies upon the moss; there is none other but she:"
+      },
+      {
+       "n": "6",
+       "t": "Art Thou not Pan?"
+      },
+      {
+       "n": "7",
+       "t": "I am He. Speak not, O my God! Let the work be accomplished in silence."
+      },
+      {
+       "n": "8",
+       "t": "Let my cry of pain be crystallized into a little white fawn to run away into the forest!"
+      },
+      {
+       "n": "9",
+       "t": "Thou art a centaur, O my God, from the violet-blossoms that crown Thee to the hoofs of the horse."
+      },
+      {
+       "n": "10",
+       "t": "Thou art harder than tempered steel; there is no diamond beside Thee."
+      },
+      {
+       "n": "11",
+       "t": "Did I not yield this body and soul?"
+      },
+      {
+       "n": "12",
+       "t": "I woo thee with a dagger drawn across my throat."
+      },
+      {
+       "n": "13",
+       "t": "Let the spout of blood quench Thy blood-thirst, O my God!"
+      },
+      {
+       "n": "14",
+       "t": "Thou art a little white rabbit in the burrow Night."
+      },
+      {
+       "n": "15",
+       "t": "I am greater than the fox and the hole."
+      },
+      {
+       "n": "16",
+       "t": "Give me Thy kisses, O Lord God!"
+      },
+      {
+       "n": "17",
+       "t": "The lightning came and licked up the little flock of sheep."
+      },
+      {
+       "n": "18",
+       "t": "There is a tongue and a flame; I see that trident walking over the sea."
+      },
+      {
+       "n": "19",
+       "t": "A phœnix hath it for its head; below are two prongs. They spear the wicked."
+      },
+      {
+       "n": "20",
+       "t": "I will spear Thee, O Thou little grey god, unless Thou beware!"
+      },
+      {
+       "n": "21",
+       "t": "From the grey to the gold; from the gold to that which is beyond the gold of Ophir."
+      },
+      {
+       "n": "22",
+       "t": "My God! but I love Thee!"
+      },
+      {
+       "n": "23",
+       "t": "Why hast Thou whispered so ambiguous things? Wast Thou afraid, O goat-hoofed One, O horned One, O pillar of lightning?"
+      },
+      {
+       "n": "24",
+       "t": "From the lightning fall pearls; from the pearls black specks of nothing."
+      },
+      {
+       "n": "25",
+       "t": "I based all on one, one on naught."
+      },
+      {
+       "n": "26",
+       "t": "Afloat in the æther, O my God, my God!"
+      },
+      {
+       "n": "27",
+       "t": "O Thou great hooded sun of glory, cut off these eyelids!"
+      },
+      {
+       "n": "28",
+       "t": "Nature shall die out; she hideth me, closing mine eyelids with fear, she hideth me from My destruction, O Thou open eye."
+      },
+      {
+       "n": "29",
+       "t": "O ever-weeping One!"
+      },
+      {
+       "n": "30",
+       "t": "Not Isis my mother, nor Osiris my self; but the incestuous Horus given over to Typhon, so may I be!"
+      },
+      {
+       "n": "31",
+       "t": "There thought; and thought is evil."
+      },
+      {
+       "n": "32",
+       "t": "Pan! Pan! Io Pan! it is enough."
+      },
+      {
+       "n": "33",
+       "t": "Fall not into death, O my soul! Think that death is the bed into which you are falling!"
+      },
+      {
+       "n": "34",
+       "t": "O how I love Thee, O my God! Especially is there a vehement parallel light from infinity, vilely diffracted in the haze of this mind."
+      },
+      {
+       "n": "35",
+       "t": "I love Thee. I love Thee. I love Thee."
+      },
+      {
+       "n": "36",
+       "t": "Thou art a beautiful thing whiter than a woman in the column of this vibration."
+      },
+      {
+       "n": "37",
+       "t": "I shoot up vertically like an arrow, and become that Above."
+      },
+      {
+       "n": "38",
+       "t": "But it is death, and the flame of the pyre."
+      },
+      {
+       "n": "39",
+       "t": "Ascend in the flame of the pyre, O my soul! Thy God is like the cold emptiness of the utmost heaven, into which thou radiatest thy little light."
+      },
+      {
+       "n": "40",
+       "t": "When Thou shall know me, O empty God, my flame shall utterly expire in Thy great N. O. X."
+      },
+      {
+       "n": "41",
+       "t": "What shalt Thou be, my God, when I have ceased to love Thee?"
+      },
+      {
+       "n": "42",
+       "t": "A worm, a nothing, a niddering knave!"
+      },
+      {
+       "n": "43",
+       "t": "But Oh! I love Thee."
+      },
+      {
+       "n": "44",
+       "t": "I have thrown a million flowers from the basket of the Beyond at Thy feet, I have anointed Thee and Thy Staff with oil and blood and kisses."
+      },
+      {
+       "n": "45",
+       "t": "I have kindled Thy marble into life — ay! into death."
+      },
+      {
+       "n": "46",
+       "t": "I have been smitten with the reek of Thy mouth, that drinketh never wine but life."
+      },
+      {
+       "n": "47",
+       "t": "How the dew of the Universe whitens the lips!"
+      },
+      {
+       "n": "48",
+       "t": "Ah! trickling flow of the stars of the mother Supernal, begone!"
+      },
+      {
+       "n": "49",
+       "t": "I Am She that should come, the Virgin of all men."
+      },
+      {
+       "n": "50",
+       "t": "I am a boy before Thee, O Thou satyr God."
+      },
+      {
+       "n": "51",
+       "t": "Thou wilt inflict the punishment of pleasure — Now! Now! Now!"
+      },
+      {
+       "n": "52",
+       "t": "Io Pan! Io Pan! I love Thee. I love Thee."
+      },
+      {
+       "n": "53",
+       "t": "O my God, spare me!"
+      },
+      {
+       "n": "54",
+       "t": "Now! It is done! Death."
+      },
+      {
+       "n": "55",
+       "t": "I cried aloud the word — and it was a mighty spell to bind the Invisible, an enchantment to unbind the bound; yea, to unbind the bound."
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter II",
+     "versos": [
+      {
+       "n": "1",
+       "t": "O my God! use Thou me again, alway. For ever! For ever!"
+      },
+      {
+       "n": "2",
+       "t": "That which came fire from Thee cometh water from me; let therefore Thy Spirit lay hold on me, so that my right hand loose the lightning."
+      },
+      {
+       "n": "3",
+       "t": "Travelling through space, I saw the onrush of two galaxies, butting each other and goring like bulls upon earth. I was afraid."
+      },
+      {
+       "n": "4",
+       "t": "Thus they ceased fight, and turned upon me, and I was sorely crushed and torn."
+      },
+      {
+       "n": "5",
+       "t": "I had rather have been trampled by the World-Elephant."
+      },
+      {
+       "n": "6",
+       "t": "O my God! Thou art my little pet tortoise!"
+      },
+      {
+       "n": "7",
+       "t": "Yet Thou sustainest the World-Elephant."
+      },
+      {
+       "n": "8",
+       "t": "I creep under Thy carapace, like a lover into the bed of his beautiful; I creep in, and sit in Thine heart, as cubby and cosy as may be."
+      },
+      {
+       "n": "9",
+       "t": "Thou shelterest me, that I hear not the trumpeting of that World-Elephant."
+      },
+      {
+       "n": "10",
+       "t": "Thou art not worth an obol in the agora; yet Thou art not to be bought at the ransom of the whole Universe."
+      },
+      {
+       "n": "11",
+       "t": "Thou art like a beautiful Nubian slave leaning her naked purple against the green pillars of marble that are above the bath."
+      },
+      {
+       "n": "12",
+       "t": "Wine jets from her black nipples."
+      },
+      {
+       "n": "13",
+       "t": "I drank wine awhile agone in the house of Pertinax. The cup-boy favoured me, and gave me of the right sweet Chian."
+      },
+      {
+       "n": "14",
+       "t": "There was a Doric boy, skilled in feats of strength, an athlete. The full moon fled away angrily down the wrack. Ah! but we laughed."
+      },
+      {
+       "n": "15",
+       "t": "I was pernicious drunk, O my God! Yet Pertinax brought me to the bridal."
+      },
+      {
+       "n": "16",
+       "t": "I had a crown of thorns for all my dower."
+      },
+      {
+       "n": "17",
+       "t": "Thou art like a goat’s horn from Astor, O Thou God of mine, gnarl’d and crook’d and devilish strong."
+      },
+      {
+       "n": "18",
+       "t": "Colder than all the ice of all the glaciers of the Naked Mountain was the wine it poured for me."
+      },
+      {
+       "n": "19",
+       "t": "A wild country and a waning moon. Clouds scudding over the sky. A circuit of pines, and of tall yews beyond. Thou in the midst!"
+      },
+      {
+       "n": "20",
+       "t": "O all ye toads and cats, rejoice! Ye slimy things, come hither!"
+      },
+      {
+       "n": "21",
+       "t": "Dance, dance to the Lord our God!"
+      },
+      {
+       "n": "22",
+       "t": "He is he! He is he! He is he!"
+      },
+      {
+       "n": "23",
+       "t": "Why should I go on?"
+      },
+      {
+       "n": "24",
+       "t": "Why? Why? comes the sudden cackle of a million imps of hell."
+      },
+      {
+       "n": "25",
+       "t": "And the laughter runs."
+      },
+      {
+       "n": "26",
+       "t": "But sickens not the Universe; but shakes not the stars."
+      },
+      {
+       "n": "27",
+       "t": "God! how I love Thee!"
+      },
+      {
+       "n": "28",
+       "t": "I am walking in an asylum; all the men and women about me are insane."
+      },
+      {
+       "n": "29",
+       "t": "Oh madness! madness! madness! desirable art thou!"
+      },
+      {
+       "n": "30",
+       "t": "But I love Thee, O God!"
+      },
+      {
+       "n": "31",
+       "t": "These men and women rave and howl; they froth out folly."
+      },
+      {
+       "n": "32",
+       "t": "I begin to be afraid. I have no check; I am alone. Alone. Alone."
+      },
+      {
+       "n": "33",
+       "t": "Think, O God, how I am happy in Thy love."
+      },
+      {
+       "n": "34",
+       "t": "O marble Pan! O false leering face! I love Thy dark kisses, bloody and stinking! O marble Pan! Thy kisses are like sunlight on the blue Ægean; their blood is the blood of the sunset over Athens; their stink is like a garden of Roses of Macedonia."
+      },
+      {
+       "n": "35",
+       "t": "I dreamt of sunset and roses and vines; Thou wast there, O my God, Thou didst habit Thyself as an Athenian courtesan, and I loved Thee."
+      },
+      {
+       "n": "36",
+       "t": "Thou art no dream, O Thou too beautiful alike for sleep and waking!"
+      },
+      {
+       "n": "37",
+       "t": "I disperse the insane folk of the earth; I walk alone with my little puppets in the garden."
+      },
+      {
+       "n": "38",
+       "t": "I am Gargantuan great; yon galaxy is but the smoke-ring of mine incense."
+      },
+      {
+       "n": "39",
+       "t": "Burn Thou strange herbs, O God!"
+      },
+      {
+       "n": "40",
+       "t": "Brew me a magic liquor, boys, with your glances!"
+      },
+      {
+       "n": "41",
+       "t": "The very soul is drunken."
+      },
+      {
+       "n": "42",
+       "t": "Thou art drunken, O my God, upon my kisses."
+      },
+      {
+       "n": "43",
+       "t": "The Universe reels; Thou hast looked upon it."
+      },
+      {
+       "n": "44",
+       "t": "Twice, and all is done."
+      },
+      {
+       "n": "45",
+       "t": "Come, O my God, and let us embrace!"
+      },
+      {
+       "n": "46",
+       "t": "Lazily, hungrily, ardently, patiently; so will I work."
+      },
+      {
+       "n": "47",
+       "t": "There shall be an End."
+      },
+      {
+       "n": "48",
+       "t": "O God! O God!"
+      },
+      {
+       "n": "49",
+       "t": "I am a fool to love Thee; Thou art cruel, Thou withholdest Thyself."
+      },
+      {
+       "n": "50",
+       "t": "Come to me now! I love Thee! I love Thee!"
+      },
+      {
+       "n": "51",
+       "t": "O my darling, my darling — Kiss me! Kiss me! Ah! but again."
+      },
+      {
+       "n": "52",
+       "t": "Sleep, take me! Death, take me! This life is too full; it pains, it slays, it suffices."
+      },
+      {
+       "n": "53",
+       "t": "Let me go back into the world; yea, back into the world."
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter III",
+     "versos": [
+      {
+       "n": "1",
+       "t": "I was the priest of Ammon-Ra in the temple of Ammon-Ra at Thebai."
+      },
+      {
+       "n": "2",
+       "t": "But Bacchus came singing with his troops of vine-clad girls, of girls in dark mantles; and Bacchus in the midst like a fawn!"
+      },
+      {
+       "n": "3",
+       "t": "God! how I ran out in my rage and scattered the chorus!"
+      },
+      {
+       "n": "4",
+       "t": "But in my temple stood Bacchus as the priest of Ammon-Ra."
+      },
+      {
+       "n": "5",
+       "t": "Therefore I went wildly with the girls into Abyssinia; and there we abode and rejoiced."
+      },
+      {
+       "n": "6",
+       "t": "Exceedingly; yea, in good sooth!"
+      },
+      {
+       "n": "7",
+       "t": "I will eat the ripe and the unripe fruit for the glory of Bacchus."
+      },
+      {
+       "n": "8",
+       "t": "Terraces of ilex, and tiers of onyx and opal and sardonyx leading up to the cool green porch of malachite."
+      },
+      {
+       "n": "9",
+       "t": "Within is a crystal shell, shaped like an oyster — O glory of Priapus! O beatitude of the Great Goddess!"
+      },
+      {
+       "n": "10",
+       "t": "Therein is a pearl."
+      },
+      {
+       "n": "11",
+       "t": "O Pearl! thou hast come from the majesty of dread Ammon-Ra."
+      },
+      {
+       "n": "12",
+       "t": "Then I the priest beheld a steady glitter in the heart of the pearl."
+      },
+      {
+       "n": "13",
+       "t": "So bright we could not look! But behold! a blood-red rose upon a rood of glowing gold!"
+      },
+      {
+       "n": "14",
+       "t": "So I adored the God. Bacchus! thou art the lover of my God!"
+      },
+      {
+       "n": "15",
+       "t": "I who was priest of Ammon-Ra, who saw the Nile flow by for many moons, for many, many moons, am the young fawn of the grey land."
+      },
+      {
+       "n": "16",
+       "t": "I will set up my dance in your conventicles, and my secret loves shall be sweet among you."
+      },
+      {
+       "n": "17",
+       "t": "Thou shalt have a lover among the lords of the grey land."
+      },
+      {
+       "n": "18",
+       "t": "This shall he bring unto thee, without which all is in vain; a man’s life spilt for thy love upon My Altars."
+      },
+      {
+       "n": "19",
+       "t": "Amen."
+      },
+      {
+       "n": "20",
+       "t": "Let it be soon, O God, my God! I ache for Thee, I wander very lonely among the mad folk, in the grey land of desolation."
+      },
+      {
+       "n": "21",
+       "t": "Thou shalt set up the abominable lonely Thing of wickedness. Oh joy! to lay that corner-stone!"
+      },
+      {
+       "n": "22",
+       "t": "It shall stand erect upon the high mountain; only my God shall commune with it."
+      },
+      {
+       "n": "23",
+       "t": "I will build it of a single ruby; it shall be seen from afar off."
+      },
+      {
+       "n": "24",
+       "t": "Come! let us irritate the vessels of the earth: they shall distil strange wine."
+      },
+      {
+       "n": "25",
+       "t": "It grows under my hand: it shall cover the whole heaven."
+      },
+      {
+       "n": "26",
+       "t": "Thou art behind me: I scream with a mad joy."
+      },
+      {
+       "n": "27",
+       "t": "Then said Ithuriel the strong; let Us also worship this invisible marvel!"
+      },
+      {
+       "n": "28",
+       "t": "So did they, and the archangels swept over the heaven."
+      },
+      {
+       "n": "29",
+       "t": "Strange and mystic, like a yellow priest invoking mighty flights of great grey birds from the North, so do I stand and invoke Thee!"
+      },
+      {
+       "n": "30",
+       "t": "Let them obscure not the sun with their wings and their clamour!"
+      },
+      {
+       "n": "31",
+       "t": "Take away form and its following!"
+      },
+      {
+       "n": "32",
+       "t": "I am still."
+      },
+      {
+       "n": "33",
+       "t": "Thou art like an osprey among the rice, I am the great red pelican in the sunset waters."
+      },
+      {
+       "n": "34",
+       "t": "I am like a black eunuch; and Thou art the scimitar. I smite off the head of the light one, the breaker of bread and salt."
+      },
+      {
+       "n": "35",
+       "t": "Yea! I smite — and the blood makes as it were a sunset on the lapis lazuli of the King’s Bedchamber."
+      },
+      {
+       "n": "36",
+       "t": "I smite! The whole world is broken up into a mighty wind, and a voice cries aloud in a tongue that men cannot speak."
+      },
+      {
+       "n": "37",
+       "t": "I know that awful sound of primal joy; let us follow on the wings of the gale even unto the holy house of Hathor; let us offer the five jewels of the cow upon her altar!"
+      },
+      {
+       "n": "38",
+       "t": "Again the inhuman voice!"
+      },
+      {
+       "n": "39",
+       "t": "I rear my Titan bulk into the teeth of the gale, and I smite and prevail, and swing me out over the sea."
+      },
+      {
+       "n": "40",
+       "t": "There is a strange pale God, a god of pain and deadly wickedness."
+      },
+      {
+       "n": "41",
+       "t": "My own soul bites into itself, like a scorpion ringed with fire."
+      },
+      {
+       "n": "42",
+       "t": "That pallid God with face averted, that God of subtlety and laughter, that young Doric God, him will I serve."
+      },
+      {
+       "n": "43",
+       "t": "For the end thereof is torment unspeakable."
+      },
+      {
+       "n": "44",
+       "t": "Better the loneliness of the great grey sea!"
+      },
+      {
+       "n": "45",
+       "t": "But ill befall the folk of the grey land, my God!"
+      },
+      {
+       "n": "46",
+       "t": "Let me smother them with my roses!"
+      },
+      {
+       "n": "47",
+       "t": "Oh Thou delicious God, smile sinister!"
+      },
+      {
+       "n": "48",
+       "t": "I pluck Thee, O my God, like a purple plum upon a sunny tree. How Thou dost melt in my mouth, Thou consecrated sugar of the Stars!"
+      },
+      {
+       "n": "49",
+       "t": "The world is all grey before mine eyes; it is like an old worn wine-skin."
+      },
+      {
+       "n": "50",
+       "t": "All the wine of it is on these lips."
+      },
+      {
+       "n": "51",
+       "t": "Thou hast begotten me upon a marble Statue, O my God!"
+      },
+      {
+       "n": "52",
+       "t": "The body is icy cold with the coldness of a million moons; it is harder than the adamant of eternity. How shall I come forth into the light?"
+      },
+      {
+       "n": "53",
+       "t": "Thou art He, O God! O my darling! my child! my plaything! Thou art like a cluster of maidens, like a multitude of swans upon the lake."
+      },
+      {
+       "n": "54",
+       "t": "I feel the essence of softness."
+      },
+      {
+       "n": "55",
+       "t": "I am hard and strong and male; but come Thou! I shall be soft and weak and feminine."
+      },
+      {
+       "n": "56",
+       "t": "Thou shalt crush me in the wine-press of Thy love. My blood shall stain Thy fiery feet with litanies of Love in Anguish."
+      },
+      {
+       "n": "57",
+       "t": "There shall be a new flower in the fields, a new vintage in the vineyards."
+      },
+      {
+       "n": "58",
+       "t": "The bees shall gather a new honey; the poets shall sing a new song."
+      },
+      {
+       "n": "59",
+       "t": "I shall gain the Pain of the Goat for my prize; and the God that sitteth upon the shoulders of Time shall drowse."
+      },
+      {
+       "n": "60",
+       "t": "Then shall all this which is written be accomplished: yea, it shall be accomplished."
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter IV",
+     "versos": [
+      {
+       "n": "1",
+       "t": "I am like a maiden bathing in a clear pool of fresh water."
+      },
+      {
+       "n": "2",
+       "t": "O my God! I see Thee dark and desirable, rising through the water as a golden smoke."
+      },
+      {
+       "n": "3",
+       "t": "Thou art altogether golden, the hair and the eyebrows and the brilliant face; even into the finger-tips and toe-tips Thou art one rosy dream of gold."
+      },
+      {
+       "n": "4",
+       "t": "Deep into Thine eyes that are golden my soul leaps, like an archangel menacing the sun."
+      },
+      {
+       "n": "5",
+       "t": "My sword passes through and through Thee; crystalline moons ooze out of Thy beautiful body that is hidden behind the ovals of Thine eyes."
+      },
+      {
+       "n": "6",
+       "t": "Deeper, ever deeper. I fall, even as the whole Universe falls down the abyss of Years."
+      },
+      {
+       "n": "7",
+       "t": "For Eternity calls; the Overworld calls; the world of the Word is awaiting us."
+      },
+      {
+       "n": "8",
+       "t": "Be done with speech, O God! Fasten the fangs of the hound Eternity in this my throat!"
+      },
+      {
+       "n": "9",
+       "t": "I am like a wounded bird flapping in circles."
+      },
+      {
+       "n": "10",
+       "t": "Who knows where I shall fall?"
+      },
+      {
+       "n": "11",
+       "t": "O blesséd One! O God! O my devourer!"
+      },
+      {
+       "n": "12",
+       "t": "Let me fall, fall down, fall away, afar, alone!"
+      },
+      {
+       "n": "13",
+       "t": "Let me fall!"
+      },
+      {
+       "n": "14",
+       "t": "Nor is there any rest, Sweet Heart, save in the cradle of royal Bacchus, the thigh of the most Holy One."
+      },
+      {
+       "n": "15",
+       "t": "There rest, under the canopy of night."
+      },
+      {
+       "n": "16",
+       "t": "Uranus chid Eros; Marsyas chid Olympas; I chid my beautiful lover with his sunray mane; shall I not sing?"
+      },
+      {
+       "n": "17",
+       "t": "Shall not mine incantations bring around me the wonderful company of the wood-gods, their bodies glistening with the ointment of moonlight and honey and myrrh?"
+      },
+      {
+       "n": "18",
+       "t": "Worshipful are ye, O my lovers; let us forward to the dimmest hollow!"
+      },
+      {
+       "n": "19",
+       "t": "There we will feast upon mandrake and upon moly!"
+      },
+      {
+       "n": "20",
+       "t": "There the lovely One shall spread us His holy banquet. In the brown cakes of corn we shall taste the food of the world, and be strong."
+      },
+      {
+       "n": "21",
+       "t": "In the ruddy and awful cup of death we shall drink the blood of the world, and be drunken!"
+      },
+      {
+       "n": "22",
+       "t": "Ohe! the song to Iao, the song to Iao!"
+      },
+      {
+       "n": "23",
+       "t": "Come, let us sing to thee, Iacchus invisible, Iacchus triumphant, Iacchus indicible!"
+      },
+      {
+       "n": "24",
+       "t": "Iacchus, O Iacchus, O Iacchus, be near us!"
+      },
+      {
+       "n": "25",
+       "t": "Then was the countenance of all time darkened, and the true light shone forth."
+      },
+      {
+       "n": "26",
+       "t": "There was also a certain cry in an unknown tongue, whose stridency troubled the still waters of my soul, so that my mind and my body were healed of their disease, self-knowledge."
+      },
+      {
+       "n": "27",
+       "t": "Yea, an angel troubled the waters."
+      },
+      {
+       "n": "28",
+       "t": "This was the cry of Him: IIIOOShBTh-IO-IIIIAMAMThIBI-II."
+      },
+      {
+       "n": "29",
+       "t": "Nor did I sing this for a thousand times a night for a thousand nights before Thou camest, O my flaming God, and pierced me with Thy spear. Thy scarlet robe unfolded the whole heavens, so that the Gods said: All is burning: it is the end."
+      },
+      {
+       "n": "30",
+       "t": "Also Thou didst set Thy lips to the wound and suck out a million eggs. And Thy mother sat upon them, and lo! stars and stars and ultimate Things whereof stars are the atoms."
+      },
+      {
+       "n": "31",
+       "t": "Then I perceived Thee, O my God, sitting like a white cat upon the trellis-work of the arbour; and the hum of the spinning worlds was but Thy pleasure."
+      },
+      {
+       "n": "32",
+       "t": "O white cat, the sparks fly from Thy fur! Thou dost crackle with splitting the worlds."
+      },
+      {
+       "n": "33",
+       "t": "I have seen more of Thee in the white cat than I saw in the Vision of Æons."
+      },
+      {
+       "n": "34",
+       "t": "In the boat of Ra did I travel, but I never found upon the visible Universe any being like unto Thee!"
+      },
+      {
+       "n": "35",
+       "t": "Thou wast like a winged white horse, and I raced Thee through eternity against the Lord of the Gods."
+      },
+      {
+       "n": "36",
+       "t": "So still we race!"
+      },
+      {
+       "n": "37",
+       "t": "Thou wast like a flake of snow falling in the pine-clad woods."
+      },
+      {
+       "n": "38",
+       "t": "In a moment Thou wast lost in a wilderness of the like and the unlike."
+      },
+      {
+       "n": "39",
+       "t": "But I beheld the beautiful God at the back of the blizzard — and Thou wast He!"
+      },
+      {
+       "n": "40",
+       "t": "Also I read in a great Book."
+      },
+      {
+       "n": "41",
+       "t": "On ancient skin was written in letters of gold: Verbum fit Verbum."
+      },
+      {
+       "n": "42",
+       "t": "Also Vitriol and the hierophant’s name V.V.V.V.V."
+      },
+      {
+       "n": "43",
+       "t": "All this wheeled in fire, in star-fire, rare and far and utterly lonely — even as Thou and I, O desolate soul my God!"
+      },
+      {
+       "n": "44",
+       "t": "Yea, and the writing [a sigil appears here in the original] It is well. This is the voice which shook the earth."
+      },
+      {
+       "n": "45",
+       "t": "Eight times he cried aloud, and by eight and by eight shall I count Thy favours, Oh Thou Elevenfold God 418!"
+      },
+      {
+       "n": "46",
+       "t": "Yea, and by many more; by the ten in the twenty-two directions; even as the perpendicular of the Pyramid — so shall Thy favours be."
+      },
+      {
+       "n": "47",
+       "t": "If I number them, they are One."
+      },
+      {
+       "n": "48",
+       "t": "Excellent is Thy love, Oh Lord! Thou art revealed by the darkness, and he who gropeth in the horror of the groves shall haply catch Thee, even as a snake that seizeth on a little singing-bird."
+      },
+      {
+       "n": "49",
+       "t": "I have caught Thee, O my soft thrush; I am like a hawk of mother-of-emerald; I catch Thee by instinct, though my eyes fail from Thy glory."
+      },
+      {
+       "n": "50",
+       "t": "Yet they are but foolish folk yonder. I see them on the yellow sand, all clad in Tyrian purple."
+      },
+      {
+       "n": "51",
+       "t": "They draw their shining God unto the land in nets; they build a fire to the Lord of Fire, and cry unhallowed words, even the dreadful curse Amri maratza, maratza, atman deona lastadza maratza maritza — marán!"
+      },
+      {
+       "n": "52",
+       "t": "Then do they cook the shining god, and gulp him whole."
+      },
+      {
+       "n": "53",
+       "t": "These are evil folk, O beautiful boy! let us pass on to the Otherworld."
+      },
+      {
+       "n": "54",
+       "t": "Let us make ourselves into a pleasant bait, into a seductive shape!"
+      },
+      {
+       "n": "55",
+       "t": "I will be like a splendid naked woman with ivory breasts and golden nipples; my whole body shall be like the milk of the stars. I will be lustrous and Greek, a courtesan of Delos, of the unstable Isle."
+      },
+      {
+       "n": "56",
+       "t": "Thou shalt be like a little red worm on a hook."
+      },
+      {
+       "n": "57",
+       "t": "But thou and I will catch our fish alike."
+      },
+      {
+       "n": "58",
+       "t": "Then wilt thou be a shining fish with golden back and silver belly: I will be like a violent beautiful man, stronger than two score bulls, a man of the West bearing a great sack of precious jewels upon a staff that is greater than the axis of the all."
+      },
+      {
+       "n": "59",
+       "t": "And the fish shall be sacrificed to Thee and the strong man crucified for Me, and Thou and I will kiss, and atone for the wrong of the Beginning; yea, for the wrong of the beginning."
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter V",
+     "versos": [
+      {
+       "n": "1",
+       "t": "O my beautiful God! I swim in Thy heart like a trout in the mountain torrent."
+      },
+      {
+       "n": "2",
+       "t": "I leap from pool to pool in my joy; I am goodly with brown and gold and silver."
+      },
+      {
+       "n": "3",
+       "t": "Why, I am lovelier than the russet autumn woods at the first snowfall."
+      },
+      {
+       "n": "4",
+       "t": "And the crystal cave of my thought is lovelier than I."
+      },
+      {
+       "n": "5",
+       "t": "Only one fish-hook can draw me out; it is a woman kneeling by the bank of the stream. It is she that pours the bright dew over herself, and into the sand so that the river gushes forth."
+      },
+      {
+       "n": "6",
+       "t": "There is a bird on yonder myrtle; only the song of that bird can draw me out of the pool of Thy heart, O my God!"
+      },
+      {
+       "n": "7",
+       "t": "Who is this Neapolitan boy that laughs in his happiness? His lover is the mighty crater of the Mountain of Fire. I saw his charred limbs borne down the slopes in a stealthy tongue of liquid stone."
+      },
+      {
+       "n": "8",
+       "t": "And Oh! the chirp of the cicada!"
+      },
+      {
+       "n": "9",
+       "t": "I remember the days when I was cacique in Mexico."
+      },
+      {
+       "n": "10",
+       "t": "O my God, wast Thou then as now my beautiful lover?"
+      },
+      {
+       "n": "11",
+       "t": "Was my boyhood then as now Thy toy, Thy joy?"
+      },
+      {
+       "n": "12",
+       "t": "Verily, I remember those iron days."
+      },
+      {
+       "n": "13",
+       "t": "I remember how we drenched the bitter lakes with our torrent of gold; how we sank the treasurable image in the crater of Citlaltepetl."
+      },
+      {
+       "n": "14",
+       "t": "How the good flame lifted us even unto the lowlands, setting us down in the impenetrable forest."
+      },
+      {
+       "n": "15",
+       "t": "Yea, Thou wast a strange scarlet bird with a bill of gold. I was Thy mate in the forests of the lowland; and ever we heard from afar the shrill chant of mutilated priests and the insane clamour of the Sacrifice of Maidens."
+      },
+      {
+       "n": "16",
+       "t": "There was a weird winged God that told us of his wisdom."
+      },
+      {
+       "n": "17",
+       "t": "We attained to be starry grains of gold dust in the sands of a slow river."
+      },
+      {
+       "n": "18",
+       "t": "Yea, and that river was the river of space and time also."
+      },
+      {
+       "n": "19",
+       "t": "We parted thence; ever to the smaller, ever to the greater, until now, O sweet God, we are ourselves, the same."
+      },
+      {
+       "n": "20",
+       "t": "O God of mine, Thou art like a little white goat with lightning in his horns!"
+      },
+      {
+       "n": "21",
+       "t": "I love Thee, I love Thee."
+      },
+      {
+       "n": "22",
+       "t": "Every breath, every word, every thought, every deed is an act of love with Thee."
+      },
+      {
+       "n": "23",
+       "t": "The beat of my heart is the pendulum of love."
+      },
+      {
+       "n": "24",
+       "t": "The songs of me are the soft sighs:"
+      },
+      {
+       "n": "25",
+       "t": "The thoughts of me are very rapture:"
+      },
+      {
+       "n": "26",
+       "t": "And my deeds are the myriads of Thy children, the stars and the atoms."
+      },
+      {
+       "n": "27",
+       "t": "Let there be nothing!"
+      },
+      {
+       "n": "28",
+       "t": "Let all things drop into this ocean of love!"
+      },
+      {
+       "n": "29",
+       "t": "Be this devotion a potent spell to exorcise the demons of the Five!"
+      },
+      {
+       "n": "30",
+       "t": "Ah God, all is gone! Thou dost consummate Thy rapture. Falútli! Falútli!"
+      },
+      {
+       "n": "31",
+       "t": "There is a solemnity of the silence. There is no more voice at all."
+      },
+      {
+       "n": "32",
+       "t": "So shall it be unto the end. We who were dust shall never fall away into the dust."
+      },
+      {
+       "n": "33",
+       "t": "So shall it be."
+      },
+      {
+       "n": "34",
+       "t": "Then, O my God, the breath of the Garden of Spices. All these have a savour averse."
+      },
+      {
+       "n": "35",
+       "t": "The cone is cut with an infinite ray; the curve of hyperbolic life springs into being."
+      },
+      {
+       "n": "36",
+       "t": "Farther and farther we float; yet we are still. It is the chain of systems that is falling away from us."
+      },
+      {
+       "n": "37",
+       "t": "First falls the silly world; the world of the old grey land."
+      },
+      {
+       "n": "38",
+       "t": "Falls it unthinkably far, with its sorrowful bearded face presiding over it; it fades to silence and woe."
+      },
+      {
+       "n": "39",
+       "t": "We to silence and bliss, and the face is the laughing face of Eros."
+      },
+      {
+       "n": "40",
+       "t": "Smiling we greet him with the secret signs."
+      },
+      {
+       "n": "41",
+       "t": "He leads us into the Inverted Palace."
+      },
+      {
+       "n": "42",
+       "t": "There is the Heart of Blood, a pyramid reaching its apex down beyond the Wrong of the Beginning."
+      },
+      {
+       "n": "43",
+       "t": "Bury me unto Thy Glory, O beloved, O princely lover of this harlot maiden, within the Secretest Chamber of the Palace!"
+      },
+      {
+       "n": "44",
+       "t": "It is done quickly; yea, the seal is set upon the vault."
+      },
+      {
+       "n": "45",
+       "t": "There is one that shall avail to open it."
+      },
+      {
+       "n": "46",
+       "t": "Nor by memory, nor by imagination, nor by prayer, nor by fasting, nor by scourging, nor by drugs, nor by ritual, nor by meditation; only by passive love shall he avail."
+      },
+      {
+       "n": "47",
+       "t": "He shall await the sword of the Beloved and bare his throat for the stroke."
+      },
+      {
+       "n": "48",
+       "t": "Then shall his blood leap out and write me runes in the sky; yea, write me runes in the sky."
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter VI",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Thou wast a priestess, O my God, among the Druids; and we knew the powers of the oak."
+      },
+      {
+       "n": "2",
+       "t": "We made us a temple of stones in the shape of the Universe, even as thou didst wear openly and I concealed."
+      },
+      {
+       "n": "3",
+       "t": "There we performed many wonderful things by midnight."
+      },
+      {
+       "n": "4",
+       "t": "By the waning moon did we work."
+      },
+      {
+       "n": "5",
+       "t": "Over the plain came the atrocious cry of wolves."
+      },
+      {
+       "n": "6",
+       "t": "We answered; we hunted with the pack."
+      },
+      {
+       "n": "7",
+       "t": "We came even unto the new Chapel and Thou didst bear away the Holy Graal beneath Thy Druid vestments."
+      },
+      {
+       "n": "8",
+       "t": "Secretly and by stealth did we drink of the informing sacrament."
+      },
+      {
+       "n": "9",
+       "t": "Then a terrible disease seized upon the folk of the grey land; and we rejoiced."
+      },
+      {
+       "n": "10",
+       "t": "O my God, disguise Thy glory!"
+      },
+      {
+       "n": "11",
+       "t": "Come as a thief, and let us steal away the Sacraments!"
+      },
+      {
+       "n": "12",
+       "t": "In our groves, in our cloistral cells, in our honeycomb of happiness, let us drink, let us drink!"
+      },
+      {
+       "n": "13",
+       "t": "It is the wine that tinges everything with the true tincture of infallible gold."
+      },
+      {
+       "n": "14",
+       "t": "There are deep secrets in these songs. It is not enough to hear the bird; to enjoy song he must be the bird."
+      },
+      {
+       "n": "15",
+       "t": "I am the bird, and Thou art my song, O my glorious galloping God!"
+      },
+      {
+       "n": "16",
+       "t": "Thou reinest in the stars; thou drivest the constellations seven abreast through the circus of Nothingness."
+      },
+      {
+       "n": "17",
+       "t": "Thou Gladiator God!"
+      },
+      {
+       "n": "18",
+       "t": "I play upon mine harp; Thou fightest the beasts and the flames."
+      },
+      {
+       "n": "19",
+       "t": "Thou takest Thy joy in the music, and I in the fighting."
+      },
+      {
+       "n": "20",
+       "t": "Thou and I are beloved of the Emperor."
+      },
+      {
+       "n": "21",
+       "t": "See! he has summoned us to the Imperial dais. The night falls; it is a great orgy of worship and bliss."
+      },
+      {
+       "n": "22",
+       "t": "The night falls like a spangled cloak from the shoulders of a prince upon a slave."
+      },
+      {
+       "n": "23",
+       "t": "He rises a free man!"
+      },
+      {
+       "n": "24",
+       "t": "Cast thou, O prophet, the cloak upon these slaves!"
+      },
+      {
+       "n": "25",
+       "t": "A great night, and scarce fires therein; but freedom for the slave that its glory shall encompass."
+      },
+      {
+       "n": "26",
+       "t": "So also I went down into the great sad city."
+      },
+      {
+       "n": "27",
+       "t": "There dead Messalina bartered her crown for poison from the dead Locusta; there stood Caligula, and smote the seas of forgetfulness."
+      },
+      {
+       "n": "28",
+       "t": "Who wast Thou, O Caesar, that Thou knewest God in an horse?"
+      },
+      {
+       "n": "29",
+       "t": "For lo! we beheld the White Horse of the Saxon engraven upon the earth; and we beheld the Horses of the Sea that flame about the old grey land, and the foam from their nostrils enlightens us!"
+      },
+      {
+       "n": "30",
+       "t": "Ah! but I love thee, God!"
+      },
+      {
+       "n": "31",
+       "t": "Thou art like a moon upon the ice-world."
+      },
+      {
+       "n": "32",
+       "t": "Thou art like the dawn of the utmost snows upon the burnt-up flats of the tiger’s land."
+      },
+      {
+       "n": "33",
+       "t": "By silence and by speech do I worship Thee."
+      },
+      {
+       "n": "34",
+       "t": "But all is in vain."
+      },
+      {
+       "n": "35",
+       "t": "Only Thy silence and Thy speech that worship me avail."
+      },
+      {
+       "n": "36",
+       "t": "Wail, O ye folk of the grey land, for we have drunk your wine, and left ye but the bitter dregs."
+      },
+      {
+       "n": "37",
+       "t": "Yet from these we will distil ye a liquor beyond the nectar of the Gods."
+      },
+      {
+       "n": "38",
+       "t": "There is value in our tincture for a world of Spice and gold."
+      },
+      {
+       "n": "39",
+       "t": "For our red powder of projection is beyond all possibilities."
+      },
+      {
+       "n": "40",
+       "t": "There are few men; there are enough."
+      },
+      {
+       "n": "41",
+       "t": "We shall be full of cup-bearers, and the wine is not stinted."
+      },
+      {
+       "n": "42",
+       "t": "O dear my God! what a feast Thou hast provided."
+      },
+      {
+       "n": "43",
+       "t": "Behold the lights and the flowers and the maidens!"
+      },
+      {
+       "n": "44",
+       "t": "Taste of the wines and the cates and the splendid meats!"
+      },
+      {
+       "n": "45",
+       "t": "Breathe in the perfumes and the clouds of little gods like wood-nymphs that inhabit the nostrils!"
+      },
+      {
+       "n": "46",
+       "t": "Feel with your whole body the glorious smoothness of the marble coolth and the generous warmth of the sun and the slaves!"
+      },
+      {
+       "n": "47",
+       "t": "Let the Invisible inform all the devouring Light of its disruptive vigour!"
+      },
+      {
+       "n": "48",
+       "t": "Yea! all the world is split apart, as an old grey tree by the lightning!"
+      },
+      {
+       "n": "49",
+       "t": "Come, O ye gods, and let us feast."
+      },
+      {
+       "n": "50",
+       "t": "Thou, O my darling, O my ceaseless Sparrow-God, my delight, my desire, my deceiver, come Thou and chirp at my right hand!"
+      },
+      {
+       "n": "51",
+       "t": "This was the tale of the memory of Al A’in the priest; yea, of Al A’in the priest."
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter VII",
+     "versos": [
+      {
+       "n": "1",
+       "t": "By the burning of the incense was the Word revealed, and by the distant drug."
+      },
+      {
+       "n": "2",
+       "t": "O meal and honey and oil! O beautiful flag of the moon, that she hangs out in the centre of bliss!"
+      },
+      {
+       "n": "3",
+       "t": "These loosen the swathings of the corpse; these unbind the feet of Osiris, so that the flaming God may rage through the firmament with his fantastic spear."
+      },
+      {
+       "n": "4",
+       "t": "But of pure black marble is the sorry statue, and the changeless pain of the eyes is bitter to the blind."
+      },
+      {
+       "n": "5",
+       "t": "We understand the rapture of that shaken marble, torn by the throes of the crowned child, the golden rod of the golden God."
+      },
+      {
+       "n": "6",
+       "t": "We know why all is hidden in the stone, within the coffin, within the mighty sepulchre, and we too answer Olalám! Imál! Tutúlu! as it is written in the ancient book."
+      },
+      {
+       "n": "7",
+       "t": "Three words of that book are as life to a new aeon; no god has read the whole."
+      },
+      {
+       "n": "8",
+       "t": "But thou and I, O God, have written it page by page."
+      },
+      {
+       "n": "9",
+       "t": "Ours is the elevenfold reading of the Elevenfold word."
+      },
+      {
+       "n": "10",
+       "t": "These seven letters together make seven diverse words; each word is divine, and seven sentences are hidden therein."
+      },
+      {
+       "n": "11",
+       "t": "Thou art the Word, O my darling, my lord, my master!"
+      },
+      {
+       "n": "12",
+       "t": "O come to me, mix the fire and the water, all shall dissolve."
+      },
+      {
+       "n": "13",
+       "t": "I await Thee in sleeping, in waking. I invoke Thee no more; for Thou art in me, O Thou who hast made me a beautiful instrument tuned to Thy rapture."
+      },
+      {
+       "n": "14",
+       "t": "Yet art Thou ever apart, even as I."
+      },
+      {
+       "n": "15",
+       "t": "I remember a certain holy day in the dusk of the year, in the dusk of the Equinox of Osiris, when first I beheld Thee visibly; when first the dreadful issue was fought out; when the Ibis-headed One charmed away the strife."
+      },
+      {
+       "n": "16",
+       "t": "I remember Thy first kiss, even as a maiden should. Nor in the dark byways was there another: Thy kisses abide."
+      },
+      {
+       "n": "17",
+       "t": "There is none other beside Thee in the whole Universe of Love."
+      },
+      {
+       "n": "18",
+       "t": "My God, I love Thee, O Thou goat with gilded horns!"
+      },
+      {
+       "n": "19",
+       "t": "Thou beautiful bull of Apis! Thou beautiful serpent of Apep! Thou beautiful child of the Pregnant Goddess!"
+      },
+      {
+       "n": "20",
+       "t": "Thou hast stirred in Thy sleep, O ancient sorrow of years! Thou hast raised Thine head to strike, and all is dissolved into the Abyss of Glory."
+      },
+      {
+       "n": "21",
+       "t": "An end to the letters of the words! An end to the sevenfold speech."
+      },
+      {
+       "n": "22",
+       "t": "Resolve me the wonder of it all into the figure of a gaunt swift camel striding over the sand."
+      },
+      {
+       "n": "23",
+       "t": "Lonely is he, and abominable; yet hath he gained the crown."
+      },
+      {
+       "n": "24",
+       "t": "Oh rejoice! rejoice!"
+      },
+      {
+       "n": "25",
+       "t": "My God! O my God! I am but a speck in the star-dust of ages; I am the Master of the Secret of Things."
+      },
+      {
+       "n": "26",
+       "t": "I am the Revealer and the Preparer. Mine is the Sword — and the Mitre and the Wingèd Wand!"
+      },
+      {
+       "n": "27",
+       "t": "I am the Initiator and the Destroyer. Mine is the Globe — and the Bennu bird and the Lotus of Isis my daughter!"
+      },
+      {
+       "n": "28",
+       "t": "I am the One beyond these all; and I bear the symbols of the mighty darkness."
+      },
+      {
+       "n": "29",
+       "t": "There shall be a sigil as of a vast black brooding ocean of death and the central blaze of darkness, radiating its night upon all."
+      },
+      {
+       "n": "30",
+       "t": "It shall swallow up that lesser darkness."
+      },
+      {
+       "n": "31",
+       "t": "But in that profound who shall answer: What is?"
+      },
+      {
+       "n": "32",
+       "t": "Not I."
+      },
+      {
+       "n": "33",
+       "t": "Not Thou, O God!"
+      },
+      {
+       "n": "34",
+       "t": "Come, let us no more reason together; let us enjoy! Let us be ourselves, silent, unique, apart."
+      },
+      {
+       "n": "35",
+       "t": "O lonely woods of the world! In what recesses will ye hide our love?"
+      },
+      {
+       "n": "36",
+       "t": "The forest of the spears of the Most High is called Night, and Hades, and the Day of Wrath; but I am His captain, and I bear His cup."
+      },
+      {
+       "n": "37",
+       "t": "Fear me not with my spearmen! They shall slay the demons with their petty prongs. Ye shall be free."
+      },
+      {
+       "n": "38",
+       "t": "Ah, slaves! ye will not — ye know not how to will."
+      },
+      {
+       "n": "39",
+       "t": "Yet the music of my spears shall be a song of freedom."
+      },
+      {
+       "n": "40",
+       "t": "A great bird shall sweep from the abyss of Joy, and bear ye away to be my cup-bearers."
+      },
+      {
+       "n": "41",
+       "t": "Come, O my God, in one last rapture let us attain to the Union with the Many!"
+      },
+      {
+       "n": "42",
+       "t": "In the silence of Things, in the Night of Forces, beyond the accursèd domain of the Three, let us enjoy our love!"
+      },
+      {
+       "n": "43",
+       "t": "My darling! My darling! away, away beyond the Assembly and the Law and the Enlightenment unto an Anarchy of solitude and Darkness!"
+      },
+      {
+       "n": "44",
+       "t": "For even thus must we veil the brilliance of our Self."
+      },
+      {
+       "n": "45",
+       "t": "My darling! My darling!"
+      },
+      {
+       "n": "46",
+       "t": "O my God, but the love in Me bursts over the bonds of Space and Time; my love is spilt among them that love not love."
+      },
+      {
+       "n": "47",
+       "t": "My wine is poured out for them that never tasted wine."
+      },
+      {
+       "n": "48",
+       "t": "The fumes thereof shall intoxicate them and the vigour of my love shall breed mighty children from their maidens."
+      },
+      {
+       "n": "49",
+       "t": "Yea! without draught, without embrace: — and the Voice answered Yea! these things shall be."
+      },
+      {
+       "n": "50",
+       "t": "Then I sought a Word for Myself; nay, for myself."
+      },
+      {
+       "n": "51",
+       "t": "And the Word came: O Thou! it is well. Heed naught! I love Thee! I love Thee!"
+      },
+      {
+       "n": "52",
+       "t": "Therefore had I faith unto the end of all; yea, unto the end of all."
+      }
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "rotulo": "Português (tradução do site)",
+   "tradutor": "Tradução de trabalho do site thelema.wiki (2026), feita a partir do inglês",
+   "capitulos": [
+    {
+     "titulo": "Prólogo do Não-Nascido",
+     "versos": [
+      {
+       "n": "",
+       "t": "Sendo a Emancipação Voluntária de um certo Adepto Isento de seu Adeptado. Estas são as Palavras de Nascimento de um Mestre do Templo."
+      },
+      {
+       "n": "1",
+       "t": "À minha solidão chega —"
+      },
+      {
+       "n": "2",
+       "t": "O som de uma flauta em bosques penumbrosos que assombram as colinas mais distantes."
+      },
+      {
+       "n": "3",
+       "t": "Desde o rio valente eles se estendem até a orla do ermo."
+      },
+      {
+       "n": "4",
+       "t": "E eu contemplo Pan."
+      },
+      {
+       "n": "5",
+       "t": "As neves são eternas no alto, no alto —"
+      },
+      {
+       "n": "6",
+       "t": "E o seu perfume sobe em fumo às narinas das estrelas."
+      },
+      {
+       "n": "7",
+       "t": "Mas que tenho eu com isso?"
+      },
+      {
+       "n": "8",
+       "t": "Para mim, apenas a flauta distante, a visão permanente de Pan."
+      },
+      {
+       "n": "9",
+       "t": "Por todos os lados, Pan aos olhos, aos ouvidos;"
+      },
+      {
+       "n": "10",
+       "t": "O perfume de Pan a tudo impregnando, o sabor dele enchendo por completo a minha boca, de modo que a língua irrompe numa fala estranha e monstruosa."
+      },
+      {
+       "n": "11",
+       "t": "O abraço dele, intenso, sobre cada centro de dor e de prazer."
+      },
+      {
+       "n": "12",
+       "t": "O sexto sentido interior em chamas com o eu mais íntimo d'Ele,"
+      },
+      {
+       "n": "13",
+       "t": "Eu mesmo lançado pelo precipício do ser"
+      },
+      {
+       "n": "14",
+       "t": "Até o abismo, a aniquilação."
+      },
+      {
+       "n": "15",
+       "t": "Um fim para a solidão, como para tudo."
+      },
+      {
+       "n": "16",
+       "t": "Pan! Pan! Io Pan! Io Pan!"
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo I",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Meu Deus, como eu Te amo!"
+      },
+      {
+       "n": "2",
+       "t": "Com o apetite veemente de uma besta eu Te caço através do Universo."
+      },
+      {
+       "n": "3",
+       "t": "Tu estás de pé como que sobre um pináculo à beira de alguma cidade fortificada. Eu sou um pássaro branco, e pouso sobre Ti."
+      },
+      {
+       "n": "4",
+       "t": "Tu és o Meu Amante: vejo-Te como uma ninfa com os seus membros brancos estendidos junto à fonte."
+      },
+      {
+       "n": "5",
+       "t": "Ela jaz sobre o musgo; não há outra senão ela:"
+      },
+      {
+       "n": "6",
+       "t": "Não és Tu Pan?"
+      },
+      {
+       "n": "7",
+       "t": "Eu sou Ele. Não fales, ó meu Deus! Que a obra se cumpra em silêncio."
+      },
+      {
+       "n": "8",
+       "t": "Que o meu grito de dor se cristalize num pequeno cervo branco que fuja para a floresta!"
+      },
+      {
+       "n": "9",
+       "t": "Tu és um centauro, ó meu Deus, desde as flores de violeta que Te coroam até os cascos do cavalo."
+      },
+      {
+       "n": "10",
+       "t": "Tu és mais duro que o aço temperado; não há diamante ao Teu lado."
+      },
+      {
+       "n": "11",
+       "t": "Não entreguei eu este corpo e esta alma?"
+      },
+      {
+       "n": "12",
+       "t": "Eu te cortejo com um punhal passado através da minha garganta."
+      },
+      {
+       "n": "13",
+       "t": "Que o jorro de sangue sacie a Tua sede de sangue, ó meu Deus!"
+      },
+      {
+       "n": "14",
+       "t": "Tu és um coelhinho branco na toca da Noite."
+      },
+      {
+       "n": "15",
+       "t": "Eu sou maior que a raposa e a toca."
+      },
+      {
+       "n": "16",
+       "t": "Dá-me os Teus beijos, ó Senhor Deus!"
+      },
+      {
+       "n": "17",
+       "t": "O relâmpago veio e lambeu o pequeno rebanho de ovelhas."
+      },
+      {
+       "n": "18",
+       "t": "Há uma língua e uma chama; vejo aquele tridente caminhando sobre o mar."
+      },
+      {
+       "n": "19",
+       "t": "Uma fênix lhe serve de cabeça; embaixo há duas pontas. Elas trespassam os perversos."
+      },
+      {
+       "n": "20",
+       "t": "Eu Te trespassarei, ó Tu, pequeno deus cinzento, a menos que Te acauteles!"
+      },
+      {
+       "n": "21",
+       "t": "Do cinzento ao ouro; do ouro àquilo que está além do ouro de Ofir."
+      },
+      {
+       "n": "22",
+       "t": "Meu Deus! mas eu Te amo!"
+      },
+      {
+       "n": "23",
+       "t": "Por que sussurraste coisas tão ambíguas? Tinhas medo, ó Tu de cascos de bode, ó Tu dos chifres, ó pilar de relâmpago?"
+      },
+      {
+       "n": "24",
+       "t": "Do relâmpago caem pérolas; das pérolas, manchas negras de nada."
+      },
+      {
+       "n": "25",
+       "t": "Fundei tudo sobre um, um sobre nada."
+      },
+      {
+       "n": "26",
+       "t": "Flutuando no éter, ó meu Deus, meu Deus!"
+      },
+      {
+       "n": "27",
+       "t": "Ó Tu, grande sol encapuzado de glória, corta estas pálpebras!"
+      },
+      {
+       "n": "28",
+       "t": "A Natureza há de extinguir-se; ela me oculta, fechando as minhas pálpebras com medo, ela me oculta da Minha destruição, ó Tu, olho aberto."
+      },
+      {
+       "n": "29",
+       "t": "Ó Tu que sempre choras!"
+      },
+      {
+       "n": "30",
+       "t": "Nem Ísis, minha mãe, nem Osíris, meu eu; mas o incestuoso Hórus entregue a Typhon, assim possa eu ser!"
+      },
+      {
+       "n": "31",
+       "t": "Ali houve pensamento; e o pensamento é mau."
+      },
+      {
+       "n": "32",
+       "t": "Pan! Pan! Io Pan! basta."
+      },
+      {
+       "n": "33",
+       "t": "Não caias na morte, ó minha alma! Pensa que a morte é o leito no qual estás caindo!"
+      },
+      {
+       "n": "34",
+       "t": "Ó como eu Te amo, ó meu Deus! Especialmente há uma veemente luz paralela vinda do infinito, vilmente difratada na névoa desta mente."
+      },
+      {
+       "n": "35",
+       "t": "Eu Te amo. Eu Te amo. Eu Te amo."
+      },
+      {
+       "n": "36",
+       "t": "Tu és uma coisa bela, mais branca que uma mulher, na coluna desta vibração."
+      },
+      {
+       "n": "37",
+       "t": "Disparo verticalmente como uma flecha, e torno-me aquele Acima."
+      },
+      {
+       "n": "38",
+       "t": "Mas é a morte, e a chama da pira."
+      },
+      {
+       "n": "39",
+       "t": "Sobe na chama da pira, ó minha alma! O teu Deus é como o vazio frio do céu mais alto, no qual irradias a tua pequena luz."
+      },
+      {
+       "n": "40",
+       "t": "Quando Tu me conheceres, ó Deus vazio, a minha chama expirará por completo em Teu grande N. O. X."
+      },
+      {
+       "n": "41",
+       "t": "Que serás Tu, meu Deus, quando eu tiver deixado de Te amar?"
+      },
+      {
+       "n": "42",
+       "t": "Um verme, um nada, um velhaco covarde!"
+      },
+      {
+       "n": "43",
+       "t": "Mas Oh! eu Te amo."
+      },
+      {
+       "n": "44",
+       "t": "Lancei a Teus pés um milhão de flores do cesto do Além, ungi-Te e ao Teu Bastão com óleo e sangue e beijos."
+      },
+      {
+       "n": "45",
+       "t": "Acendi o Teu mármore para a vida — sim! para a morte."
+      },
+      {
+       "n": "46",
+       "t": "Fui atingido pelo bafo da Tua boca, que jamais bebe vinho, mas vida."
+      },
+      {
+       "n": "47",
+       "t": "Como o orvalho do Universo embranquece os lábios!"
+      },
+      {
+       "n": "48",
+       "t": "Ah! fluxo gotejante das estrelas da mãe Suprema, vai-te!"
+      },
+      {
+       "n": "49",
+       "t": "Eu Sou Aquela que havia de vir, a Virgem de todos os homens."
+      },
+      {
+       "n": "50",
+       "t": "Sou um menino diante de Ti, ó Tu, Deus sátiro."
+      },
+      {
+       "n": "51",
+       "t": "Tu infligirás o castigo do prazer — Agora! Agora! Agora!"
+      },
+      {
+       "n": "52",
+       "t": "Io Pan! Io Pan! Eu Te amo. Eu Te amo."
+      },
+      {
+       "n": "53",
+       "t": "Ó meu Deus, poupa-me!"
+      },
+      {
+       "n": "54",
+       "t": "Agora! Está feito! Morte."
+      },
+      {
+       "n": "55",
+       "t": "Gritei em alta voz a palavra — e foi um feitiço poderoso para atar o Invisível, um encantamento para desatar o atado; sim, para desatar o atado."
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo II",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Ó meu Deus! usa-me Tu de novo, sempre. Para sempre! Para sempre!"
+      },
+      {
+       "n": "2",
+       "t": "Aquilo que de Ti veio como fogo sai de mim como água; que o Teu Espírito, pois, se apodere de mim, para que a minha mão direita solte o relâmpago."
+      },
+      {
+       "n": "3",
+       "t": "Viajando através do espaço, vi o arremesso de duas galáxias, que se chocavam e se escornavam como touros sobre a terra. Tive medo."
+      },
+      {
+       "n": "4",
+       "t": "Então cessaram a luta, e voltaram-se contra mim, e fui duramente esmagado e dilacerado."
+      },
+      {
+       "n": "5",
+       "t": "Antes queria ter sido pisoteado pelo Elefante do Mundo."
+      },
+      {
+       "n": "6",
+       "t": "Ó meu Deus! Tu és a minha tartaruguinha de estimação!"
+      },
+      {
+       "n": "7",
+       "t": "Contudo Tu sustentas o Elefante do Mundo."
+      },
+      {
+       "n": "8",
+       "t": "Rastejo para debaixo da Tua carapaça, como um amante para o leito da sua bela; rastejo para dentro, e me sento em Teu coração, tão aninhado e aconchegado quanto possível."
+      },
+      {
+       "n": "9",
+       "t": "Tu me abrigas, para que eu não ouça o barrido daquele Elefante do Mundo."
+      },
+      {
+       "n": "10",
+       "t": "Tu não vales um óbolo na ágora; contudo não podes ser comprado pelo resgate do Universo inteiro."
+      },
+      {
+       "n": "11",
+       "t": "Tu és como uma bela escrava núbia que encosta a sua púrpura nua contra os verdes pilares de mármore que estão acima do banho."
+      },
+      {
+       "n": "12",
+       "t": "Vinho jorra de seus mamilos negros."
+      },
+      {
+       "n": "13",
+       "t": "Bebi vinho há algum tempo na casa de Pertinax. O menino da taça favoreceu-me, e deu-me do bem doce vinho de Quios."
+      },
+      {
+       "n": "14",
+       "t": "Havia um menino dórico, hábil em proezas de força, um atleta. A lua cheia fugiu irada por entre as nuvens desfeitas. Ah! mas nós rimos."
+      },
+      {
+       "n": "15",
+       "t": "Eu estava perniciosamente bêbado, ó meu Deus! Contudo Pertinax levou-me às núpcias."
+      },
+      {
+       "n": "16",
+       "t": "Tive uma coroa de espinhos por todo o meu dote."
+      },
+      {
+       "n": "17",
+       "t": "Tu és como um chifre de bode de Astor, ó Tu, Deus meu, nodoso e torto e endiabradamente forte."
+      },
+      {
+       "n": "18",
+       "t": "Mais frio que todo o gelo de todas as geleiras da Montanha Nua era o vinho que ele verteu para mim."
+      },
+      {
+       "n": "19",
+       "t": "Uma terra selvagem e uma lua minguante. Nuvens correndo pelo céu. Um círculo de pinheiros, e de altos teixos além. Tu no meio!"
+      },
+      {
+       "n": "20",
+       "t": "Ó todos vós, sapos e gatos, regozijai-vos! Vós, coisas viscosas, vinde cá!"
+      },
+      {
+       "n": "21",
+       "t": "Dançai, dançai ao Senhor nosso Deus!"
+      },
+      {
+       "n": "22",
+       "t": "Ele é ele! Ele é ele! Ele é ele!"
+      },
+      {
+       "n": "23",
+       "t": "Por que haveria eu de continuar?"
+      },
+      {
+       "n": "24",
+       "t": "Por quê? Por quê? vem a súbita gargalhada de um milhão de diabretes do inferno."
+      },
+      {
+       "n": "25",
+       "t": "E o riso corre."
+      },
+      {
+       "n": "26",
+       "t": "Mas não enjoa o Universo; mas não sacode as estrelas."
+      },
+      {
+       "n": "27",
+       "t": "Deus! como eu Te amo!"
+      },
+      {
+       "n": "28",
+       "t": "Estou caminhando num hospício; todos os homens e mulheres ao meu redor são loucos."
+      },
+      {
+       "n": "29",
+       "t": "Oh loucura! loucura! loucura! desejável és tu!"
+      },
+      {
+       "n": "30",
+       "t": "Mas eu Te amo, ó Deus!"
+      },
+      {
+       "n": "31",
+       "t": "Estes homens e mulheres deliram e uivam; espumam insensatez."
+      },
+      {
+       "n": "32",
+       "t": "Começo a ter medo. Não tenho freio; estou só. Só. Só."
+      },
+      {
+       "n": "33",
+       "t": "Pensa, ó Deus, como sou feliz em Teu amor."
+      },
+      {
+       "n": "34",
+       "t": "Ó Pan de mármore! Ó falso rosto lascivo! Eu amo os Teus beijos escuros, sangrentos e fedorentos! Ó Pan de mármore! Os Teus beijos são como a luz do sol sobre o Egeu azul; o seu sangue é o sangue do pôr do sol sobre Atenas; o seu fedor é como um jardim de Rosas da Macedônia."
+      },
+      {
+       "n": "35",
+       "t": "Sonhei com o pôr do sol e com rosas e videiras; Tu estavas lá, ó meu Deus, Tu Te vestias como uma cortesã ateniense, e eu Te amei."
+      },
+      {
+       "n": "36",
+       "t": "Tu não és sonho, ó Tu, belo demais tanto para o sono quanto para a vigília!"
+      },
+      {
+       "n": "37",
+       "t": "Disperso o povo louco da terra; caminho sozinho com os meus pequenos fantoches no jardim."
+      },
+      {
+       "n": "38",
+       "t": "Sou grande como Gargântua; aquela galáxia não é mais que o anel de fumaça do meu incenso."
+      },
+      {
+       "n": "39",
+       "t": "Queima Tu ervas estranhas, ó Deus!"
+      },
+      {
+       "n": "40",
+       "t": "Preparai-me um licor mágico, meninos, com os vossos olhares!"
+      },
+      {
+       "n": "41",
+       "t": "A própria alma está embriagada."
+      },
+      {
+       "n": "42",
+       "t": "Tu estás embriagado, ó meu Deus, de meus beijos."
+      },
+      {
+       "n": "43",
+       "t": "O Universo cambaleia; Tu olhaste para ele."
+      },
+      {
+       "n": "44",
+       "t": "Duas vezes, e tudo está feito."
+      },
+      {
+       "n": "45",
+       "t": "Vem, ó meu Deus, e abracemo-nos!"
+      },
+      {
+       "n": "46",
+       "t": "Preguiçosamente, famintamente, ardentemente, pacientemente; assim trabalharei."
+      },
+      {
+       "n": "47",
+       "t": "Haverá um Fim."
+      },
+      {
+       "n": "48",
+       "t": "Ó Deus! Ó Deus!"
+      },
+      {
+       "n": "49",
+       "t": "Sou um tolo por Te amar; Tu és cruel, Tu Te reténs."
+      },
+      {
+       "n": "50",
+       "t": "Vem a mim agora! Eu Te amo! Eu Te amo!"
+      },
+      {
+       "n": "51",
+       "t": "Ó meu amado, meu amado — Beija-me! Beija-me! Ah! mas de novo."
+      },
+      {
+       "n": "52",
+       "t": "Sono, leva-me! Morte, leva-me! Esta vida é plena demais; ela dói, ela mata, ela basta."
+      },
+      {
+       "n": "53",
+       "t": "Deixa-me voltar ao mundo; sim, voltar ao mundo."
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo III",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Eu era o sacerdote de Ammon-Ra no templo de Ammon-Ra em Thebai."
+      },
+      {
+       "n": "2",
+       "t": "Mas Bacchus veio cantando com as suas tropas de moças vestidas de videira, de moças em mantos escuros; e Bacchus no meio, como um cervo!"
+      },
+      {
+       "n": "3",
+       "t": "Deus! como corri para fora em minha fúria e dispersei o coro!"
+      },
+      {
+       "n": "4",
+       "t": "Mas em meu templo estava Bacchus como o sacerdote de Ammon-Ra."
+      },
+      {
+       "n": "5",
+       "t": "Por isso fui desvairado com as moças para a Abissínia; e ali habitamos e nos regozijamos."
+      },
+      {
+       "n": "6",
+       "t": "Sobremaneira; sim, em boa verdade!"
+      },
+      {
+       "n": "7",
+       "t": "Comerei o fruto maduro e o verde para a glória de Bacchus."
+      },
+      {
+       "n": "8",
+       "t": "Terraços de azinheira, e degraus de ônix e opala e sardônica subindo até o fresco pórtico verde de malaquita."
+      },
+      {
+       "n": "9",
+       "t": "Dentro há uma concha de cristal, com a forma de uma ostra — ó glória de Priapus! ó beatitude da Grande Deusa!"
+      },
+      {
+       "n": "10",
+       "t": "Nela há uma pérola."
+      },
+      {
+       "n": "11",
+       "t": "Ó Pérola! tu vieste da majestade do temível Ammon-Ra."
+      },
+      {
+       "n": "12",
+       "t": "Então eu, o sacerdote, contemplei um brilho constante no coração da pérola."
+      },
+      {
+       "n": "13",
+       "t": "Tão brilhante que não podíamos olhar! Mas eis! uma rosa vermelho-sangue sobre uma cruz de ouro incandescente!"
+      },
+      {
+       "n": "14",
+       "t": "Assim adorei o Deus. Bacchus! tu és o amante do meu Deus!"
+      },
+      {
+       "n": "15",
+       "t": "Eu, que fui sacerdote de Ammon-Ra, que vi o Nilo passar por muitas luas, por muitas, muitas luas, sou o jovem cervo da terra cinzenta."
+      },
+      {
+       "n": "16",
+       "t": "Estabelecerei a minha dança em vossos conventículos, e os meus amores secretos serão doces entre vós."
+      },
+      {
+       "n": "17",
+       "t": "Tu terás um amante entre os senhores da terra cinzenta."
+      },
+      {
+       "n": "18",
+       "t": "Isto ele te trará, sem o que tudo é em vão: a vida de um homem derramada por teu amor sobre os Meus Altares."
+      },
+      {
+       "n": "19",
+       "t": "Amém."
+      },
+      {
+       "n": "20",
+       "t": "Que seja logo, ó Deus, meu Deus! Eu anseio por Ti, vagueio muito solitário entre o povo louco, na terra cinzenta da desolação."
+      },
+      {
+       "n": "21",
+       "t": "Tu erguerás a abominável Coisa solitária da perversidade. Oh alegria! assentar aquela pedra angular!"
+      },
+      {
+       "n": "22",
+       "t": "Ela ficará ereta sobre o alto monte; somente o meu Deus comungará com ela."
+      },
+      {
+       "n": "23",
+       "t": "Eu a construirei de um único rubi; ela será vista de longe."
+      },
+      {
+       "n": "24",
+       "t": "Vem! irritemos os vasos da terra: eles destilarão um vinho estranho."
+      },
+      {
+       "n": "25",
+       "t": "Ela cresce sob a minha mão: cobrirá o céu inteiro."
+      },
+      {
+       "n": "26",
+       "t": "Tu estás atrás de mim: grito com uma alegria louca."
+      },
+      {
+       "n": "27",
+       "t": "Então disse Ithuriel, o forte: Adoremos Nós também esta maravilha invisível!"
+      },
+      {
+       "n": "28",
+       "t": "Assim fizeram, e os arcanjos varreram o céu."
+      },
+      {
+       "n": "29",
+       "t": "Estranho e místico, como um sacerdote amarelo que invoca poderosos voos de grandes pássaros cinzentos do Norte, assim me ponho de pé e Te invoco!"
+      },
+      {
+       "n": "30",
+       "t": "Que não obscureçam o sol com as suas asas e o seu clamor!"
+      },
+      {
+       "n": "31",
+       "t": "Tira a forma e o seu séquito!"
+      },
+      {
+       "n": "32",
+       "t": "Estou quieto."
+      },
+      {
+       "n": "33",
+       "t": "Tu és como uma águia-pesqueira entre o arroz, eu sou o grande pelicano vermelho nas águas do poente."
+      },
+      {
+       "n": "34",
+       "t": "Sou como um eunuco negro; e Tu és a cimitarra. Decepo a cabeça do luminoso, daquele que parte o pão e o sal."
+      },
+      {
+       "n": "35",
+       "t": "Sim! eu golpeio — e o sangue faz como que um pôr do sol sobre o lápis-lazúli da Câmara de Dormir do Rei."
+      },
+      {
+       "n": "36",
+       "t": "Eu golpeio! O mundo inteiro se desfaz num vento poderoso, e uma voz clama em alta voz numa língua que os homens não podem falar."
+      },
+      {
+       "n": "37",
+       "t": "Conheço aquele som terrível da alegria primordial; sigamos nas asas do vendaval até a casa santa de Hathor; ofereçamos as cinco joias da vaca sobre o seu altar!"
+      },
+      {
+       "n": "38",
+       "t": "De novo a voz inumana!"
+      },
+      {
+       "n": "39",
+       "t": "Ergo a minha massa de Titã contra os dentes do vendaval, e golpeio e prevaleço, e lanço-me para fora sobre o mar."
+      },
+      {
+       "n": "40",
+       "t": "Há um estranho Deus pálido, um deus de dor e de perversidade mortal."
+      },
+      {
+       "n": "41",
+       "t": "A minha própria alma morde a si mesma, como um escorpião cercado de fogo."
+      },
+      {
+       "n": "42",
+       "t": "Aquele Deus pálido de rosto desviado, aquele Deus de sutileza e de riso, aquele jovem Deus dórico, a ele servirei."
+      },
+      {
+       "n": "43",
+       "t": "Pois o fim disso é tormento indizível."
+      },
+      {
+       "n": "44",
+       "t": "Melhor a solidão do grande mar cinzento!"
+      },
+      {
+       "n": "45",
+       "t": "Mas mal advenha ao povo da terra cinzenta, meu Deus!"
+      },
+      {
+       "n": "46",
+       "t": "Deixa-me sufocá-los com as minhas rosas!"
+      },
+      {
+       "n": "47",
+       "t": "Oh Tu, Deus delicioso, sorri sinistramente!"
+      },
+      {
+       "n": "48",
+       "t": "Eu Te colho, ó meu Deus, como uma ameixa púrpura numa árvore ensolarada. Como Tu derretes em minha boca, Tu, açúcar consagrado das Estrelas!"
+      },
+      {
+       "n": "49",
+       "t": "O mundo é todo cinzento diante dos meus olhos; é como um velho odre gasto."
+      },
+      {
+       "n": "50",
+       "t": "Todo o vinho dele está nestes lábios."
+      },
+      {
+       "n": "51",
+       "t": "Tu me geraste sobre uma Estátua de mármore, ó meu Deus!"
+      },
+      {
+       "n": "52",
+       "t": "O corpo está gelado com a frieza de um milhão de luas; é mais duro que o adamante da eternidade. Como sairei para a luz?"
+      },
+      {
+       "n": "53",
+       "t": "Tu és Ele, ó Deus! ó meu amado! meu filho! meu brinquedo! Tu és como um ramalhete de donzelas, como uma multidão de cisnes sobre o lago."
+      },
+      {
+       "n": "54",
+       "t": "Sinto a essência da maciez."
+      },
+      {
+       "n": "55",
+       "t": "Sou duro e forte e masculino; mas vem Tu! serei macio e fraco e feminino."
+      },
+      {
+       "n": "56",
+       "t": "Tu me esmagarás no lagar do Teu amor. O meu sangue tingirá os Teus pés de fogo com litanias de Amor em Angústia."
+      },
+      {
+       "n": "57",
+       "t": "Haverá uma flor nova nos campos, uma vindima nova nos vinhedos."
+      },
+      {
+       "n": "58",
+       "t": "As abelhas recolherão um mel novo; os poetas cantarão um canto novo."
+      },
+      {
+       "n": "59",
+       "t": "Ganharei a Dor do Bode como meu prêmio; e o Deus que se assenta sobre os ombros do Tempo cochilará."
+      },
+      {
+       "n": "60",
+       "t": "Então tudo isto que está escrito se cumprirá: sim, se cumprirá."
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo IV",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Sou como uma donzela banhando-se num lago límpido de água fresca."
+      },
+      {
+       "n": "2",
+       "t": "Ó meu Deus! vejo-Te escuro e desejável, erguendo-Te através da água como uma fumaça dourada."
+      },
+      {
+       "n": "3",
+       "t": "Tu és inteiramente dourado, o cabelo e as sobrancelhas e o rosto brilhante; até as pontas dos dedos das mãos e dos pés Tu és um só sonho róseo de ouro."
+      },
+      {
+       "n": "4",
+       "t": "Fundo em Teus olhos dourados a minha alma salta, como um arcanjo que ameaça o sol."
+      },
+      {
+       "n": "5",
+       "t": "A minha espada passa através de Ti de lado a lado; luas cristalinas escorrem do Teu belo corpo que está oculto por trás dos ovais dos Teus olhos."
+      },
+      {
+       "n": "6",
+       "t": "Mais fundo, sempre mais fundo. Caio, assim como o Universo inteiro cai pelo abismo dos Anos."
+      },
+      {
+       "n": "7",
+       "t": "Pois a Eternidade chama; o Supramundo chama; o mundo da Palavra nos aguarda."
+      },
+      {
+       "n": "8",
+       "t": "Acaba com a fala, ó Deus! Crava as presas do cão Eternidade nesta minha garganta!"
+      },
+      {
+       "n": "9",
+       "t": "Sou como um pássaro ferido que se debate em círculos."
+      },
+      {
+       "n": "10",
+       "t": "Quem sabe onde cairei?"
+      },
+      {
+       "n": "11",
+       "t": "Ó Bendito! Ó Deus! Ó meu devorador!"
+      },
+      {
+       "n": "12",
+       "t": "Deixa-me cair, cair para baixo, cair para longe, ao longe, sozinho!"
+      },
+      {
+       "n": "13",
+       "t": "Deixa-me cair!"
+      },
+      {
+       "n": "14",
+       "t": "Nem há repouso algum, Doce Coração, senão no berço do régio Bacchus, a coxa do Santíssimo."
+      },
+      {
+       "n": "15",
+       "t": "Ali repousa, sob o dossel da noite."
+      },
+      {
+       "n": "16",
+       "t": "Uranus repreendeu Eros; Marsyas repreendeu Olympas; eu repreendi o meu belo amante de crina de raios de sol; não hei de cantar?"
+      },
+      {
+       "n": "17",
+       "t": "Não trarão os meus encantamentos ao meu redor a maravilhosa companhia dos deuses do bosque, com os seus corpos reluzentes do unguento de luar e mel e mirra?"
+      },
+      {
+       "n": "18",
+       "t": "Dignos de adoração sois vós, ó meus amantes; avancemos até o vale mais sombrio!"
+      },
+      {
+       "n": "19",
+       "t": "Ali nos banquetearemos com mandrágora e com moly!"
+      },
+      {
+       "n": "20",
+       "t": "Ali o Amável nos estenderá o Seu santo banquete. Nos bolos morenos de trigo provaremos o alimento do mundo, e seremos fortes."
+      },
+      {
+       "n": "21",
+       "t": "Na taça rubra e terrível da morte beberemos o sangue do mundo, e ficaremos embriagados!"
+      },
+      {
+       "n": "22",
+       "t": "Ohe! o canto a Iao, o canto a Iao!"
+      },
+      {
+       "n": "23",
+       "t": "Vem, cantemos a ti, Iacchus invisível, Iacchus triunfante, Iacchus indizível!"
+      },
+      {
+       "n": "24",
+       "t": "Iacchus, ó Iacchus, ó Iacchus, fica perto de nós!"
+      },
+      {
+       "n": "25",
+       "t": "Então o semblante de todo o tempo escureceu, e a verdadeira luz brilhou."
+      },
+      {
+       "n": "26",
+       "t": "Houve também um certo grito numa língua desconhecida, cuja estridência perturbou as águas quietas da minha alma, de modo que a minha mente e o meu corpo foram curados de sua doença, o autoconhecimento."
+      },
+      {
+       "n": "27",
+       "t": "Sim, um anjo perturbou as águas."
+      },
+      {
+       "n": "28",
+       "t": "Este foi o grito d'Ele: IIIOOShBTh-IO-IIIIAMAMThIBI-II."
+      },
+      {
+       "n": "29",
+       "t": "Nem cantei eu isto mil vezes por noite durante mil noites antes que Tu viesses, ó meu Deus flamejante, e me trespassasses com a Tua lança. O Teu manto escarlate desdobrou os céus inteiros, de modo que os Deuses disseram: Tudo está queimando: é o fim."
+      },
+      {
+       "n": "30",
+       "t": "E Tu puseste os Teus lábios na ferida e sugaste um milhão de ovos. E a Tua mãe sentou-se sobre eles, e eis! estrelas e estrelas e Coisas derradeiras das quais as estrelas são os átomos."
+      },
+      {
+       "n": "31",
+       "t": "Então Te percebi, ó meu Deus, sentado como um gato branco sobre a treliça do caramanchão; e o zumbido dos mundos girantes não era senão o Teu prazer."
+      },
+      {
+       "n": "32",
+       "t": "Ó gato branco, as faíscas voam do Teu pelo! Tu crepitas ao partir os mundos."
+      },
+      {
+       "n": "33",
+       "t": "Vi mais de Ti no gato branco do que vi na Visão dos Éons."
+      },
+      {
+       "n": "34",
+       "t": "No barco de Ra viajei, mas jamais encontrei no Universo visível ser algum semelhante a Ti!"
+      },
+      {
+       "n": "35",
+       "t": "Tu eras como um cavalo branco alado, e eu corria contigo através da eternidade contra o Senhor dos Deuses."
+      },
+      {
+       "n": "36",
+       "t": "Assim ainda corremos!"
+      },
+      {
+       "n": "37",
+       "t": "Tu eras como um floco de neve caindo nos bosques vestidos de pinheiros."
+      },
+      {
+       "n": "38",
+       "t": "Num momento Tu Te perdeste num ermo do semelhante e do dessemelhante."
+      },
+      {
+       "n": "39",
+       "t": "Mas contemplei o belo Deus por trás da nevasca — e Tu eras Ele!"
+      },
+      {
+       "n": "40",
+       "t": "E li num grande Livro."
+      },
+      {
+       "n": "41",
+       "t": "Em pele antiga estava escrito em letras de ouro: Verbum fit Verbum."
+      },
+      {
+       "n": "42",
+       "t": "E Vitriol e o nome do hierofante, V.V.V.V.V."
+      },
+      {
+       "n": "43",
+       "t": "Tudo isto girava em fogo, em fogo de estrelas, raro e distante e inteiramente solitário — assim como Tu e eu, ó alma desolada, meu Deus!"
+      },
+      {
+       "n": "44",
+       "t": "Sim, e a escrita [segue-se um sigilo no original] Está bem. Esta é a voz que sacudiu a terra."
+      },
+      {
+       "n": "45",
+       "t": "Oito vezes ele gritou em alta voz, e por oito e por oito contarei os Teus favores, Oh Tu, Deus Undécuplo 418!"
+      },
+      {
+       "n": "46",
+       "t": "Sim, e por muitos mais; pelos dez nas vinte e duas direções; assim como a perpendicular da Pirâmide — assim serão os Teus favores."
+      },
+      {
+       "n": "47",
+       "t": "Se eu os enumero, são Um."
+      },
+      {
+       "n": "48",
+       "t": "Excelente é o Teu amor, Oh Senhor! Tu és revelado pela escuridão, e aquele que tateia no horror dos bosques porventura Te apanhará, assim como uma serpente que agarra um passarinho canoro."
+      },
+      {
+       "n": "49",
+       "t": "Apanhei-Te, ó meu tordo macio; sou como um falcão de matriz de esmeralda; apanho-Te por instinto, embora os meus olhos desfaleçam por causa da Tua glória."
+      },
+      {
+       "n": "50",
+       "t": "Contudo não são mais que gente tola aqueles lá adiante. Vejo-os sobre a areia amarela, todos vestidos de púrpura de Tiro."
+      },
+      {
+       "n": "51",
+       "t": "Eles puxam o seu Deus reluzente para a terra em redes; acendem um fogo ao Senhor do Fogo, e gritam palavras profanas, sim, a temível maldição Amri maratza, maratza, atman deona lastadza maratza maritza — marán!"
+      },
+      {
+       "n": "52",
+       "t": "Então cozinham o deus reluzente, e o engolem inteiro."
+      },
+      {
+       "n": "53",
+       "t": "Esta é gente má, ó belo menino! passemos ao Outro Mundo."
+      },
+      {
+       "n": "54",
+       "t": "Façamo-nos uma isca agradável, uma forma sedutora!"
+      },
+      {
+       "n": "55",
+       "t": "Serei como uma esplêndida mulher nua com seios de marfim e mamilos de ouro; o meu corpo inteiro será como o leite das estrelas. Serei lustrosa e grega, uma cortesã de Delos, da Ilha instável."
+      },
+      {
+       "n": "56",
+       "t": "Tu serás como um vermezinho vermelho num anzol."
+      },
+      {
+       "n": "57",
+       "t": "Mas tu e eu pescaremos o nosso peixe do mesmo modo."
+      },
+      {
+       "n": "58",
+       "t": "Então serás um peixe reluzente de dorso dourado e ventre de prata: eu serei como um homem violento e belo, mais forte que quarenta touros, um homem do Ocidente que carrega um grande saco de joias preciosas sobre um bastão maior que o eixo do todo."
+      },
+      {
+       "n": "59",
+       "t": "E o peixe será sacrificado a Ti e o homem forte crucificado por Mim, e Tu e eu nos beijaremos, e expiaremos o erro do Princípio; sim, o erro do princípio."
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo V",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Ó meu belo Deus! Nado em Teu coração como uma truta na torrente da montanha."
+      },
+      {
+       "n": "2",
+       "t": "Salto de poço em poço em minha alegria; sou formoso de castanho e ouro e prata."
+      },
+      {
+       "n": "3",
+       "t": "Ora, sou mais encantador que os bosques ruivos do outono na primeira nevada."
+      },
+      {
+       "n": "4",
+       "t": "E a caverna de cristal do meu pensamento é mais encantadora que eu."
+      },
+      {
+       "n": "5",
+       "t": "Só um anzol pode me puxar para fora; é uma mulher ajoelhada à margem do riacho. É ela que derrama o orvalho brilhante sobre si mesma, e na areia, de modo que o rio jorra."
+      },
+      {
+       "n": "6",
+       "t": "Há um pássaro naquela murta ali; só o canto daquele pássaro pode me puxar para fora do poço do Teu coração, ó meu Deus!"
+      },
+      {
+       "n": "7",
+       "t": "Quem é este menino napolitano que ri em sua felicidade? O seu amante é a poderosa cratera da Montanha de Fogo. Vi os seus membros carbonizados levados encosta abaixo numa furtiva língua de pedra líquida."
+      },
+      {
+       "n": "8",
+       "t": "E Oh! o cricrilar da cigarra!"
+      },
+      {
+       "n": "9",
+       "t": "Lembro-me dos dias em que eu era cacique no México."
+      },
+      {
+       "n": "10",
+       "t": "Ó meu Deus, eras Tu então, como agora, o meu belo amante?"
+      },
+      {
+       "n": "11",
+       "t": "Era a minha meninice então, como agora, o Teu brinquedo, a Tua alegria?"
+      },
+      {
+       "n": "12",
+       "t": "Em verdade, lembro-me daqueles dias de ferro."
+      },
+      {
+       "n": "13",
+       "t": "Lembro-me de como encharcamos os lagos amargos com a nossa torrente de ouro; de como afundamos a imagem preciosa na cratera do Citlaltepetl."
+      },
+      {
+       "n": "14",
+       "t": "De como a boa chama nos ergueu até as terras baixas, depositando-nos na floresta impenetrável."
+      },
+      {
+       "n": "15",
+       "t": "Sim, Tu eras um estranho pássaro escarlate de bico de ouro. Eu era o Teu par nas florestas da terra baixa; e sempre ouvíamos ao longe o canto estridente dos sacerdotes mutilados e o clamor insano do Sacrifício das Donzelas."
+      },
+      {
+       "n": "16",
+       "t": "Havia um estranho Deus alado que nos falou de sua sabedoria."
+      },
+      {
+       "n": "17",
+       "t": "Chegamos a ser grãos estrelados de pó de ouro nas areias de um rio lento."
+      },
+      {
+       "n": "18",
+       "t": "Sim, e aquele rio era também o rio do espaço e do tempo."
+      },
+      {
+       "n": "19",
+       "t": "Dali nos separamos; sempre ao menor, sempre ao maior, até que agora, ó doce Deus, somos nós mesmos, os mesmos."
+      },
+      {
+       "n": "20",
+       "t": "Ó Deus meu, Tu és como um cabritinho branco com relâmpagos nos chifres!"
+      },
+      {
+       "n": "21",
+       "t": "Eu Te amo, eu Te amo."
+      },
+      {
+       "n": "22",
+       "t": "Cada respiração, cada palavra, cada pensamento, cada ato é um ato de amor contigo."
+      },
+      {
+       "n": "23",
+       "t": "A batida do meu coração é o pêndulo do amor."
+      },
+      {
+       "n": "24",
+       "t": "Os meus cantos são os suspiros suaves:"
+      },
+      {
+       "n": "25",
+       "t": "Os meus pensamentos são puro arrebatamento:"
+      },
+      {
+       "n": "26",
+       "t": "E os meus atos são as miríades dos Teus filhos, as estrelas e os átomos."
+      },
+      {
+       "n": "27",
+       "t": "Que haja nada!"
+      },
+      {
+       "n": "28",
+       "t": "Que todas as coisas caiam neste oceano de amor!"
+      },
+      {
+       "n": "29",
+       "t": "Seja esta devoção um feitiço potente para exorcizar os demônios dos Cinco!"
+      },
+      {
+       "n": "30",
+       "t": "Ah Deus, tudo se foi! Tu consumas o Teu arrebatamento. Falútli! Falútli!"
+      },
+      {
+       "n": "31",
+       "t": "Há uma solenidade do silêncio. Não há mais voz alguma."
+      },
+      {
+       "n": "32",
+       "t": "Assim será até o fim. Nós, que éramos pó, jamais tornaremos ao pó."
+      },
+      {
+       "n": "33",
+       "t": "Assim será."
+      },
+      {
+       "n": "34",
+       "t": "Então, ó meu Deus, o hálito do Jardim das Especiarias. Todos estes têm um sabor avesso."
+      },
+      {
+       "n": "35",
+       "t": "O cone é cortado por um raio infinito; a curva da vida hiperbólica surge para o ser."
+      },
+      {
+       "n": "36",
+       "t": "Mais e mais longe flutuamos; contudo estamos quietos. É a cadeia de sistemas que se desprende de nós."
+      },
+      {
+       "n": "37",
+       "t": "Primeiro cai o mundo tolo; o mundo da velha terra cinzenta."
+      },
+      {
+       "n": "38",
+       "t": "Cai ele impensavelmente longe, com o seu rosto barbado e pesaroso a presidi-lo; desvanece-se em silêncio e aflição."
+      },
+      {
+       "n": "39",
+       "t": "Nós, em silêncio e bem-aventurança, e o rosto é o rosto risonho de Eros."
+      },
+      {
+       "n": "40",
+       "t": "Sorrindo o saudamos com os sinais secretos."
+      },
+      {
+       "n": "41",
+       "t": "Ele nos conduz ao Palácio Invertido."
+      },
+      {
+       "n": "42",
+       "t": "Ali está o Coração de Sangue, uma pirâmide que estende o seu vértice para baixo, além do Erro do Princípio."
+      },
+      {
+       "n": "43",
+       "t": "Sepulta-me para a Tua Glória, ó amado, ó principesco amante desta donzela meretriz, dentro da Câmara mais Secreta do Palácio!"
+      },
+      {
+       "n": "44",
+       "t": "Está feito depressa; sim, o selo está posto sobre a abóbada."
+      },
+      {
+       "n": "45",
+       "t": "Há um que será capaz de abri-la."
+      },
+      {
+       "n": "46",
+       "t": "Nem pela memória, nem pela imaginação, nem pela oração, nem pelo jejum, nem pelo açoite, nem pelas drogas, nem pelo ritual, nem pela meditação; somente pelo amor passivo será ele capaz."
+      },
+      {
+       "n": "47",
+       "t": "Ele aguardará a espada do Amado e desnudará a garganta para o golpe."
+      },
+      {
+       "n": "48",
+       "t": "Então o seu sangue saltará e escreverá para mim runas no céu; sim, escreverá para mim runas no céu."
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo VI",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Tu eras uma sacerdotisa, ó meu Deus, entre os Druidas; e conhecíamos os poderes do carvalho."
+      },
+      {
+       "n": "2",
+       "t": "Fizemo-nos um templo de pedras na forma do Universo, assim como tu usavas abertamente e eu ocultava."
+      },
+      {
+       "n": "3",
+       "t": "Ali realizamos muitas coisas maravilhosas à meia-noite."
+      },
+      {
+       "n": "4",
+       "t": "À lua minguante trabalhávamos."
+      },
+      {
+       "n": "5",
+       "t": "Sobre a planície vinha o grito atroz dos lobos."
+      },
+      {
+       "n": "6",
+       "t": "Respondíamos; caçávamos com a matilha."
+      },
+      {
+       "n": "7",
+       "t": "Chegamos até a nova Capela e Tu levaste o Santo Graal sob as Tuas vestes de Druida."
+      },
+      {
+       "n": "8",
+       "t": "Secreta e furtivamente bebemos do sacramento que dá forma."
+      },
+      {
+       "n": "9",
+       "t": "Então uma doença terrível se apoderou do povo da terra cinzenta; e nos regozijamos."
+      },
+      {
+       "n": "10",
+       "t": "Ó meu Deus, disfarça a Tua glória!"
+      },
+      {
+       "n": "11",
+       "t": "Vem como um ladrão, e roubemos os Sacramentos!"
+      },
+      {
+       "n": "12",
+       "t": "Em nossos bosques, em nossas celas claustrais, em nosso favo de felicidade, bebamos, bebamos!"
+      },
+      {
+       "n": "13",
+       "t": "É o vinho que tinge todas as coisas com a verdadeira tintura do ouro infalível."
+      },
+      {
+       "n": "14",
+       "t": "Há segredos profundos nestes cantos. Não basta ouvir o pássaro; para fruir o canto é preciso ser o pássaro."
+      },
+      {
+       "n": "15",
+       "t": "Eu sou o pássaro, e Tu és o meu canto, ó meu glorioso Deus galopante!"
+      },
+      {
+       "n": "16",
+       "t": "Tu refreias as estrelas; tu conduzes as constelações sete lado a lado através do circo do Nada."
+      },
+      {
+       "n": "17",
+       "t": "Tu, Deus Gladiador!"
+      },
+      {
+       "n": "18",
+       "t": "Toco a minha harpa; Tu combates as feras e as chamas."
+      },
+      {
+       "n": "19",
+       "t": "Tu tens o Teu prazer na música, e eu no combate."
+      },
+      {
+       "n": "20",
+       "t": "Tu e eu somos amados do Imperador."
+      },
+      {
+       "n": "21",
+       "t": "Vê! ele nos chamou ao estrado Imperial. A noite cai; é uma grande orgia de adoração e bem-aventurança."
+      },
+      {
+       "n": "22",
+       "t": "A noite cai como um manto de lantejoulas dos ombros de um príncipe sobre um escravo."
+      },
+      {
+       "n": "23",
+       "t": "Ele se levanta um homem livre!"
+      },
+      {
+       "n": "24",
+       "t": "Lança tu, ó profeta, o manto sobre estes escravos!"
+      },
+      {
+       "n": "25",
+       "t": "Uma grande noite, e poucos fogos nela; mas liberdade para o escravo que a sua glória envolver."
+      },
+      {
+       "n": "26",
+       "t": "Assim também desci à grande cidade triste."
+      },
+      {
+       "n": "27",
+       "t": "Ali a morta Messalina trocou a sua coroa por veneno da morta Locusta; ali estava Caligula, e golpeou os mares do esquecimento."
+      },
+      {
+       "n": "28",
+       "t": "Quem eras Tu, ó César, que conheceste Deus num cavalo?"
+      },
+      {
+       "n": "29",
+       "t": "Pois eis! contemplamos o Cavalo Branco do Saxão gravado sobre a terra; e contemplamos os Cavalos do Mar que flamejam em torno da velha terra cinzenta, e a espuma de suas narinas nos ilumina!"
+      },
+      {
+       "n": "30",
+       "t": "Ah! mas eu te amo, Deus!"
+      },
+      {
+       "n": "31",
+       "t": "Tu és como uma lua sobre o mundo de gelo."
+      },
+      {
+       "n": "32",
+       "t": "Tu és como a aurora das neves mais altas sobre as planícies queimadas da terra do tigre."
+      },
+      {
+       "n": "33",
+       "t": "Pelo silêncio e pela fala eu Te adoro."
+      },
+      {
+       "n": "34",
+       "t": "Mas tudo é em vão."
+      },
+      {
+       "n": "35",
+       "t": "Somente o Teu silêncio e a Tua fala que me adoram valem."
+      },
+      {
+       "n": "36",
+       "t": "Lamentai, ó vós, povo da terra cinzenta, pois bebemos o vosso vinho, e vos deixamos apenas as borras amargas."
+      },
+      {
+       "n": "37",
+       "t": "Contudo destas destilaremos para vós um licor além do néctar dos Deuses."
+      },
+      {
+       "n": "38",
+       "t": "Há valor em nossa tintura para um mundo de Especiarias e ouro."
+      },
+      {
+       "n": "39",
+       "t": "Pois o nosso pó vermelho de projeção está além de todas as possibilidades."
+      },
+      {
+       "n": "40",
+       "t": "Há poucos homens; há o bastante."
+      },
+      {
+       "n": "41",
+       "t": "Estaremos cheios de copeiros, e o vinho não é racionado."
+      },
+      {
+       "n": "42",
+       "t": "Ó querido meu Deus! que banquete Tu preparaste."
+      },
+      {
+       "n": "43",
+       "t": "Contemplai as luzes e as flores e as donzelas!"
+      },
+      {
+       "n": "44",
+       "t": "Provai dos vinhos e das iguarias e das carnes esplêndidas!"
+      },
+      {
+       "n": "45",
+       "t": "Aspirai os perfumes e as nuvens de pequenos deuses, como ninfas do bosque, que habitam as narinas!"
+      },
+      {
+       "n": "46",
+       "t": "Senti com o corpo inteiro a gloriosa lisura do frescor do mármore e o calor generoso do sol e dos escravos!"
+      },
+      {
+       "n": "47",
+       "t": "Que o Invisível imbua toda a Luz devoradora de seu vigor disruptivo!"
+      },
+      {
+       "n": "48",
+       "t": "Sim! o mundo inteiro está partido ao meio, como uma velha árvore cinzenta pelo relâmpago!"
+      },
+      {
+       "n": "49",
+       "t": "Vinde, ó vós, deuses, e banqueteemo-nos."
+      },
+      {
+       "n": "50",
+       "t": "Tu, ó meu amado, ó meu incessante Deus-Pardal, meu deleite, meu desejo, meu enganador, vem Tu e chilreia à minha mão direita!"
+      },
+      {
+       "n": "51",
+       "t": "Este foi o conto da memória de Al A'in, o sacerdote; sim, de Al A'in, o sacerdote."
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo VII",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Pela queima do incenso foi a Palavra revelada, e pela droga distante."
+      },
+      {
+       "n": "2",
+       "t": "Ó farinha e mel e azeite! Ó bela bandeira da lua, que ela pendura no centro da bem-aventurança!"
+      },
+      {
+       "n": "3",
+       "t": "Estes soltam as faixas do cadáver; estes desatam os pés de Osíris, para que o Deus flamejante possa enfurecer-se pelo firmamento com a sua lança fantástica."
+      },
+      {
+       "n": "4",
+       "t": "Mas de puro mármore negro é a lastimosa estátua, e a dor imutável dos olhos é amarga para o cego."
+      },
+      {
+       "n": "5",
+       "t": "Compreendemos o arrebatamento daquele mármore sacudido, dilacerado pelas convulsões da criança coroada, a vara de ouro do Deus de ouro."
+      },
+      {
+       "n": "6",
+       "t": "Sabemos por que tudo está oculto na pedra, dentro do esquife, dentro do poderoso sepulcro, e nós também respondemos Olalám! Imál! Tutúlu! como está escrito no livro antigo."
+      },
+      {
+       "n": "7",
+       "t": "Três palavras daquele livro são como vida para um novo éon; nenhum deus leu o todo."
+      },
+      {
+       "n": "8",
+       "t": "Mas tu e eu, ó Deus, o escrevemos página por página."
+      },
+      {
+       "n": "9",
+       "t": "Nossa é a leitura undécupla da palavra Undécupla."
+      },
+      {
+       "n": "10",
+       "t": "Estas sete letras juntas formam sete palavras diversas; cada palavra é divina, e sete sentenças estão nela ocultas."
+      },
+      {
+       "n": "11",
+       "t": "Tu és a Palavra, ó meu amado, meu senhor, meu mestre!"
+      },
+      {
+       "n": "12",
+       "t": "Ó vem a mim, mistura o fogo e a água, tudo se dissolverá."
+      },
+      {
+       "n": "13",
+       "t": "Aguardo-Te dormindo, desperto. Não Te invoco mais; pois Tu estás em mim, ó Tu que fizeste de mim um belo instrumento afinado ao Teu arrebatamento."
+      },
+      {
+       "n": "14",
+       "t": "Contudo estás sempre à parte, assim como eu."
+      },
+      {
+       "n": "15",
+       "t": "Lembro-me de um certo dia santo no crepúsculo do ano, no crepúsculo do Equinócio de Osíris, quando pela primeira vez Te contemplei visivelmente; quando pela primeira vez a temível contenda foi travada até o fim; quando Aquele de cabeça de Íbis afastou a discórdia por encantamento."
+      },
+      {
+       "n": "16",
+       "t": "Lembro-me do Teu primeiro beijo, assim como uma donzela deve lembrar. Nem nas vielas escuras houve outro: os Teus beijos permanecem."
+      },
+      {
+       "n": "17",
+       "t": "Não há outro além de Ti em todo o Universo do Amor."
+      },
+      {
+       "n": "18",
+       "t": "Meu Deus, eu Te amo, ó Tu, bode de chifres dourados!"
+      },
+      {
+       "n": "19",
+       "t": "Tu, belo touro de Apis! Tu, bela serpente de Apep! Tu, belo filho da Deusa Grávida!"
+      },
+      {
+       "n": "20",
+       "t": "Tu Te agitaste em Teu sono, ó antiga tristeza dos anos! Ergueste a Tua cabeça para golpear, e tudo se dissolveu no Abismo da Glória."
+      },
+      {
+       "n": "21",
+       "t": "Um fim às letras das palavras! Um fim à fala séptupla."
+      },
+      {
+       "n": "22",
+       "t": "Resolve-me a maravilha de tudo isto na figura de um camelo esguio e veloz caminhando a passos largos sobre a areia."
+      },
+      {
+       "n": "23",
+       "t": "Solitário é ele, e abominável; contudo ganhou a coroa."
+      },
+      {
+       "n": "24",
+       "t": "Oh regozija-te! regozija-te!"
+      },
+      {
+       "n": "25",
+       "t": "Meu Deus! Ó meu Deus! Não sou mais que um grão na poeira de estrelas das eras; sou o Mestre do Segredo das Coisas."
+      },
+      {
+       "n": "26",
+       "t": "Eu sou o Revelador e o Preparador. Minha é a Espada — e a Mitra e a Vara Alada!"
+      },
+      {
+       "n": "27",
+       "t": "Eu sou o Iniciador e o Destruidor. Meu é o Globo — e o pássaro Bennu e o Lótus de Ísis, minha filha!"
+      },
+      {
+       "n": "28",
+       "t": "Eu sou o Um além de todos estes; e carrego os símbolos da poderosa escuridão."
+      },
+      {
+       "n": "29",
+       "t": "Haverá um sigilo como de um vasto oceano negro e meditabundo de morte e o fulgor central da escuridão, irradiando a sua noite sobre todos."
+      },
+      {
+       "n": "30",
+       "t": "Ele engolirá aquela escuridão menor."
+      },
+      {
+       "n": "31",
+       "t": "Mas naquele profundo quem responderá: O que é?"
+      },
+      {
+       "n": "32",
+       "t": "Não eu."
+      },
+      {
+       "n": "33",
+       "t": "Não Tu, ó Deus!"
+      },
+      {
+       "n": "34",
+       "t": "Vem, não raciocinemos mais juntos; fruamos! Sejamos nós mesmos, silenciosos, únicos, à parte."
+      },
+      {
+       "n": "35",
+       "t": "Ó bosques solitários do mundo! Em que recessos escondereis o nosso amor?"
+      },
+      {
+       "n": "36",
+       "t": "A floresta das lanças do Altíssimo chama-se Noite, e Hades, e o Dia da Ira; mas eu sou o Seu capitão, e carrego a Sua taça."
+      },
+      {
+       "n": "37",
+       "t": "Não me temais com os meus lanceiros! Eles matarão os demônios com as suas pontas mesquinhas. Sereis livres."
+      },
+      {
+       "n": "38",
+       "t": "Ah, escravos! vós não quereis — não sabeis como querer."
+      },
+      {
+       "n": "39",
+       "t": "Contudo a música das minhas lanças será um canto de liberdade."
+      },
+      {
+       "n": "40",
+       "t": "Um grande pássaro varrerá desde o abismo da Alegria, e vos levará para serdes os meus copeiros."
+      },
+      {
+       "n": "41",
+       "t": "Vem, ó meu Deus, num último arrebatamento alcancemos a União com o Muitos!"
+      },
+      {
+       "n": "42",
+       "t": "No silêncio das Coisas, na Noite das Forças, além do domínio maldito dos Três, fruamos o nosso amor!"
+      },
+      {
+       "n": "43",
+       "t": "Meu amado! Meu amado! para longe, para longe, além da Assembleia e da Lei e da Iluminação, até uma Anarquia de solidão e Escuridão!"
+      },
+      {
+       "n": "44",
+       "t": "Pois assim mesmo devemos velar o esplendor do nosso Eu."
+      },
+      {
+       "n": "45",
+       "t": "Meu amado! Meu amado!"
+      },
+      {
+       "n": "46",
+       "t": "Ó meu Deus, mas o amor em Mim rebenta as amarras do Espaço e do Tempo; o meu amor é derramado entre os que não amam o amor."
+      },
+      {
+       "n": "47",
+       "t": "O meu vinho é vertido para os que jamais provaram vinho."
+      },
+      {
+       "n": "48",
+       "t": "Os seus vapores os embriagarão e o vigor do meu amor gerará filhos poderosos de suas donzelas."
+      },
+      {
+       "n": "49",
+       "t": "Sim! sem trago, sem abraço: — e a Voz respondeu Sim! estas coisas serão."
+      },
+      {
+       "n": "50",
+       "t": "Então busquei uma Palavra para Mim; não, para mim."
+      },
+      {
+       "n": "51",
+       "t": "E a Palavra veio: Ó Tu! está bem. Não faças caso de nada! Eu Te amo! Eu Te amo!"
+      },
+      {
+       "n": "52",
+       "t": "Por isso tive fé até o fim de tudo; sim, até o fim de tudo."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

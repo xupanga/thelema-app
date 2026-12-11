@@ -1,0 +1,112 @@
+{
+ "id": "liber-cd",
+ "numero": "CD",
+ "titulo": "Liber Tau vel Kabbalae Trium Literarum sub figurâ CD",
+ "titulo_pt": "O Livro de Tau, ou da Cabala das Três Letras",
+ "classe": "A",
+ "ano": "1912",
+ "resumo_pt": "Livro sagrado de Thelema publicado em The Equinox I:7 (1912), cujo original é uma única prancha: as letras hebraicas dispostas em três fileiras de sete dentro da letra Tau, com uma legenda para cada coluna. O ano indicado é o da publicação.",
+ "idiomas": {
+  "en": {
+   "rotulo": "English (original)",
+   "fonte": {
+    "titulo": "Hermetic Library — Liber CD (texto da edição eletrônica da O.T.O., a partir de The Equinox I:7, 1912)",
+    "url": "https://hermetic.com/crowley/libers/lib400"
+   },
+   "conferido_com": {
+    "titulo": "Sacred-Texts — Liber Tau vel Kabbalae Trium Literarum",
+    "url": "https://sacred-texts.com/oto/lib400.htm"
+   },
+   "capitulos": [
+    {
+     "titulo": "Liber Tau",
+     "versos": [
+      {
+       "n": "",
+       "t": "[The original is a plate. In the upper part an elongated Hebrew letter Tau contains the other twenty-one letters in three rows of seven, read from right to left: Aleph to Zain; Cheth to Nun; Samekh to Shin. Beneath each of the seven columns, beginning on the right, stands the text below; the letters of each column are given at the head of each line.]"
+      },
+      {
+       "n": "",
+       "t": "א ח ס — The Magister Templi, the Adeptus, the Neophyte [8°=3□, 5°=6□, 0°=0□]."
+      },
+      {
+       "n": "",
+       "t": "ב ט ע — The Ultimate Illusion, the Illusion of Force, the Illusion of Matter."
+      },
+      {
+       "n": "",
+       "t": "ג י פ — The Functions of the 3 Orders: Silence in Speech; Silence; Speech in Silence: Construction, Preservation, Destruction."
+      },
+      {
+       "n": "",
+       "t": "ד כ צ — The Supreme Unveiling (or Unveiling of Light), the Unveiling of Life, the Unveiling of Love."
+      },
+      {
+       "n": "",
+       "t": "ה ל ק — Equilibrium; on the Cubic Stone, on the Path, and among the Shells."
+      },
+      {
+       "n": "",
+       "t": "ו מ ר — The Rituals of Initiation, 8°=3□, 5°=6□, 0°=0□: Asar, as Bull, as Man, as Sun."
+      },
+      {
+       "n": "",
+       "t": "ז נ ש — The Ordeals of Initiation, 8°=3□, 5°=6□, 0°=0□: Birth, Death, Resurrection."
+      },
+      {
+       "n": "",
+       "t": "[This analysis may be checked by adding the columns vertically, 69, 81, 93, 114, 135, 246, 357. Dividing by 3 we get 23, 27, 31, 38, 45, 82, 119, which in the Sepher Sephiroth mean respectively Life, Purity, Negation, “38×11=418,” Innocent, Formation, Prayer, Weeping. The analogies are obvious.]"
+      }
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "rotulo": "Português (tradução do site)",
+   "tradutor": "Tradução de trabalho do site thelema.wiki (2026), feita a partir do inglês",
+   "capitulos": [
+    {
+     "titulo": "Liber Tau",
+     "versos": [
+      {
+       "n": "",
+       "t": "[O original é uma prancha. Na parte superior, uma letra hebraica Tau alongada contém as outras vinte e uma letras em três fileiras de sete, lidas da direita para a esquerda: de Aleph a Zain; de Cheth a Nun; de Samekh a Shin. Sob cada uma das sete colunas, começando pela direita, está o texto abaixo; as letras de cada coluna aparecem no início de cada linha.]"
+      },
+      {
+       "n": "",
+       "t": "א ח ס — O Magister Templi, o Adeptus, o Neófito [8°=3□, 5°=6□, 0°=0□]."
+      },
+      {
+       "n": "",
+       "t": "ב ט ע — A Ilusão Última, a Ilusão da Força, a Ilusão da Matéria."
+      },
+      {
+       "n": "",
+       "t": "ג י פ — As Funções das 3 Ordens: Silêncio na Fala; Silêncio; Fala no Silêncio: Construção, Preservação, Destruição."
+      },
+      {
+       "n": "",
+       "t": "ד כ צ — O Desvelamento Supremo (ou Desvelamento da Luz), o Desvelamento da Vida, o Desvelamento do Amor."
+      },
+      {
+       "n": "",
+       "t": "ה ל ק — Equilíbrio; sobre a Pedra Cúbica, sobre a Senda e entre as Cascas."
+      },
+      {
+       "n": "",
+       "t": "ו מ ר — Os Rituais de Iniciação, 8°=3□, 5°=6□, 0°=0□: Asar, como Touro, como Homem, como Sol."
+      },
+      {
+       "n": "",
+       "t": "ז נ ש — Os Ordálios de Iniciação, 8°=3□, 5°=6□, 0°=0□: Nascimento, Morte, Ressurreição."
+      },
+      {
+       "n": "",
+       "t": "[Esta análise pode ser verificada somando as colunas verticalmente: 69, 81, 93, 114, 135, 246, 357. Dividindo por 3 obtemos 23, 27, 31, 38, 45, 82, 119, que no Sepher Sephiroth significam respectivamente Vida, Pureza, Negação, “38×11=418”, Inocente, Formação, Oração, Pranto. As analogias são evidentes.]"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

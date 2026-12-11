@@ -1,0 +1,35 @@
+{
+ "sem_foto": [
+  {
+   "pessoa": "James A. Eshelman",
+   "slug_esperado": "james-a-eshelman",
+   "tentativas": [
+    "Wikipédia (en/pt): sem artigo",
+    "Wikidata/Commons: nada",
+    "thelema.org (College of Thelema): home e sitemap sem retrato; /about dá 404",
+    "buscas web 'James A. Eshelman photo' / 'Jim Eshelman': só posts de fórum e livrarias"
+   ]
+  },
+  {
+   "pessoa": "Ray Eales",
+   "conhecido_como": "Frater 939",
+   "slug_esperado": "ray-eales",
+   "tentativas": [
+    "Wikipédia/Commons: nada",
+    "hoor.org (Holy Order of RaHoorKhuit, site oficial): páginas home, archive, structure, preliminary-thoughts, publications — só capas de livros",
+    "buscas web: só livrarias (Lulu, AbeBooks) e encyclopedia.com"
+   ]
+  },
+  {
+   "pessoa": "Soror Shaitara",
+   "nome": "Marisol Seabra",
+   "slug_esperado": "soror-shaitara",
+   "tentativas": [
+    "Wikipédia/Wikidata/Commons: nada",
+    "otobr.com (O.T.O. Brasil) páginas /historia/ e /o-t-o-no-brasil/: citam Shaitara mas sem fotos dela",
+    "buscas web 'Soror Shaitara' / 'Marisol Seabra Shaitara': nada relevante",
+    "Pessoa privada e viva (aposentou-se da O.T.O. em 2017): melhor pedir foto diretamente a ela ou à O.T.O. Brasil"
+   ]
+  }
+ ]
+}

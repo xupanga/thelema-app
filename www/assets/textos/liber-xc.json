@@ -1,0 +1,408 @@
+{
+ "id": "liber-xc",
+ "numero": "XC",
+ "titulo": "Liber Tzaddi vel Hamus Hermeticus",
+ "titulo_pt": "O Anzol Hermético",
+ "classe": "A",
+ "ano": "1907",
+ "resumo_pt": "Livro em que um deus iniciador, sob o símbolo do falcão, convida os homens à alegria e à iniciação e descreve o equilíbrio entre o anjo e o demônio. Escrito por Crowley em 1907 e publicado em The Equinox (vol. I, n.º 6) em 1911.",
+ "idiomas": {
+  "en": {
+   "rotulo": "English (original)",
+   "fonte": {
+    "titulo": "O.T.O. U.S. Grand Lodge, Libri of Aleister Crowley",
+    "url": "https://lib.oto-usa.org/libri/liber0090.html"
+   },
+   "capitulos": [
+    {
+     "titulo": "",
+     "versos": [
+      {
+       "n": "0",
+       "t": "In the name of the Lord of Initiation, Amen."
+      },
+      {
+       "n": "1",
+       "t": "I fly and I alight as an hawk: of mother-of-emerald are my mighty-sweeping wings."
+      },
+      {
+       "n": "2",
+       "t": "I swoop down upon the black earth; and it gladdens into green at my coming."
+      },
+      {
+       "n": "3",
+       "t": "Children of Earth! rejoice! rejoice exceedingly; for your salvation is at hand."
+      },
+      {
+       "n": "4",
+       "t": "The end of sorrow is come; I will ravish you away into mine unutterable joy."
+      },
+      {
+       "n": "5",
+       "t": "I will kiss you, and bring you to the bridal: I will spread a feast before you in the house of happiness."
+      },
+      {
+       "n": "6",
+       "t": "I am not come to rebuke you, or to enslave you."
+      },
+      {
+       "n": "7",
+       "t": "I bid you not turn from your voluptuous ways, from your idleness, from your follies."
+      },
+      {
+       "n": "8",
+       "t": "But I bring you joy to your pleasure, peace to your languor, wisdom to your folly."
+      },
+      {
+       "n": "9",
+       "t": "All that ye do is right, if so be that ye enjoy it."
+      },
+      {
+       "n": "10",
+       "t": "I am come against sorrow, against weariness, against them that seek to enslave you."
+      },
+      {
+       "n": "11",
+       "t": "I pour you lustral wine, that giveth you delight both at the sunset and the dawn."
+      },
+      {
+       "n": "12",
+       "t": "Come with me, and I will give you all that is desirable upon the earth."
+      },
+      {
+       "n": "13",
+       "t": "Because I give you that of which Earth and its joys are but as shadows."
+      },
+      {
+       "n": "14",
+       "t": "They flee away, but my joy abideth even unto the end."
+      },
+      {
+       "n": "15",
+       "t": "I have hidden myself beneath a mask: I am a black and terrible God."
+      },
+      {
+       "n": "16",
+       "t": "With courage conquering fear shall ye approach me: ye shall lay down your heads upon mine altar, expecting the sweep of the sword."
+      },
+      {
+       "n": "17",
+       "t": "But the first kiss of love shall be radiant on your lips; and all my darkness and terror shall turn to light and joy."
+      },
+      {
+       "n": "18",
+       "t": "Only those who fear shall fail. Those who have bent their backs to the yoke of slavery until they can no longer stand upright; them will I despise."
+      },
+      {
+       "n": "19",
+       "t": "But you who have defied the law; you who have conquered by subtlety or force; you will I take unto me, even I will take you unto me."
+      },
+      {
+       "n": "20",
+       "t": "I ask you to sacrifice nothing at mine altar; I am the God who giveth all."
+      },
+      {
+       "n": "21",
+       "t": "Light, Life, Love; Force, Fantasy, Fire; these do I bring you: mine hands are full of these."
+      },
+      {
+       "n": "22",
+       "t": "There is joy in the setting-out; there is joy in the journey; there is joy in the goal."
+      },
+      {
+       "n": "23",
+       "t": "Only if ye are sorrowful, or weary, or angry, or discomforted; then ye may know that ye have lost the golden thread, the thread wherewith I guide you to the heart of the groves of Eleusis."
+      },
+      {
+       "n": "24",
+       "t": "My disciples are proud and beautiful; they are strong and swift; they rule their way like mighty conquerors."
+      },
+      {
+       "n": "25",
+       "t": "The weak, the timid, the imperfect, the cowardly, the poor, the tearful— these are mine enemies, and I am come to destroy them."
+      },
+      {
+       "n": "26",
+       "t": "This also is compassion: an end to the sickness of earth. A rooting-out of the weeds: a watering of the flowers."
+      },
+      {
+       "n": "27",
+       "t": "O my children, ye are more beautiful than the flowers: ye must not fade in your season."
+      },
+      {
+       "n": "28",
+       "t": "I love you; I would sprinkle you with the divine dew of immortality."
+      },
+      {
+       "n": "29",
+       "t": "This immortality is no vain hope beyond the grave: I offer you the certain consciousness of bliss."
+      },
+      {
+       "n": "30",
+       "t": "I offer it at once, on earth; before an hour hath struck upon the bell, ye shall be with Me in the Abodes that are beyond Decay."
+      },
+      {
+       "n": "31",
+       "t": "Also I give you power earthly and joy earthly; wealth, and health, and length of days. Adoration and love shall cling to your feet, and twine around your heart."
+      },
+      {
+       "n": "32",
+       "t": "Only your mouths shall drink of a delicious wine— the wine of Iacchus; they shall reach ever to the heavenly kiss of the Beautiful God."
+      },
+      {
+       "n": "33",
+       "t": "I reveal unto you a great mystery. Ye stand between the abyss of height and the abyss of depth."
+      },
+      {
+       "n": "34",
+       "t": "In either awaits you a Companion; and that Companion is Yourself."
+      },
+      {
+       "n": "35",
+       "t": "Ye can have no other Companion."
+      },
+      {
+       "n": "36",
+       "t": "Many have arisen, being wise. They have said “Seek out the glittering Image in the place ever golden, and unite yourselves with It.”"
+      },
+      {
+       "n": "37",
+       "t": "Many have arisen, being foolish. They have said, “Stoop down unto the darkly splendid world, and be wedded to that Blind Creature of the Slime.”"
+      },
+      {
+       "n": "38",
+       "t": "I who am beyond Wisdom and Folly, arise and say unto you: achieve both weddings! Unite yourselves with both!"
+      },
+      {
+       "n": "39",
+       "t": "Beware, beware, I say, lest ye seek after the one and lose the other!"
+      },
+      {
+       "n": "40",
+       "t": "My adepts stand upright; their head above the heavens, their feet below the hells."
+      },
+      {
+       "n": "41",
+       "t": "But since one is naturally attracted to the Angel, another to the Demon, let the first strengthen the lower link, the last attach more firmly to the higher."
+      },
+      {
+       "n": "42",
+       "t": "Thus shall equilibrium become perfect. I will aid my disciples; as fast as they acquire this balanced power and joy so faster will I push them."
+      },
+      {
+       "n": "43",
+       "t": "They shall in their turn speak from this Invisible Throne; their words shall illumine the worlds."
+      },
+      {
+       "n": "44",
+       "t": "They shall be masters of majesty and might; they shall be beautiful and joyous; they shall be clothed with victory and splendour; they shall stand upon the firm foundation; the kingdom shall be theirs; yea, the kingdom shall be theirs."
+      },
+      {
+       "n": "",
+       "t": "In the name of the Lord of Initiation. Amen."
+      }
+     ]
+    }
+   ],
+   "conferido_com": {
+    "titulo": "Wikisource (en), \"Liber Tzaddi vel Hamus Hermeticus\"",
+    "url": "https://en.wikisource.org/wiki/Liber_Tzaddi_vel_Hamus_Hermeticus"
+   }
+  },
+  "pt": {
+   "rotulo": "Português (tradução do site)",
+   "tradutor": "Tradução de trabalho do site thelema.wiki (2026), feita a partir do inglês",
+   "capitulos": [
+    {
+     "titulo": "",
+     "versos": [
+      {
+       "n": "0",
+       "t": "Em nome do Senhor da Iniciação, Amém."
+      },
+      {
+       "n": "1",
+       "t": "Eu voo e pouso como um falcão: de mãe-de-esmeralda são as minhas asas de poderoso impulso."
+      },
+      {
+       "n": "2",
+       "t": "Eu desço num mergulho sobre a terra negra; e ela se alegra em verde à minha chegada."
+      },
+      {
+       "n": "3",
+       "t": "Filhos da Terra! regozijai-vos! regozijai-vos sobremaneira; pois a vossa salvação está próxima."
+      },
+      {
+       "n": "4",
+       "t": "O fim da tristeza chegou; eu vos arrebatarei para a minha alegria indizível."
+      },
+      {
+       "n": "5",
+       "t": "Eu vos beijarei, e vos levarei às núpcias: estenderei um banquete diante de vós na casa da felicidade."
+      },
+      {
+       "n": "6",
+       "t": "Não vim para vos repreender, nem para vos escravizar."
+      },
+      {
+       "n": "7",
+       "t": "Não vos mando abandonar vossos caminhos voluptuosos, vossa ociosidade, vossas loucuras."
+      },
+      {
+       "n": "8",
+       "t": "Mas eu vos trago alegria para o vosso prazer, paz para o vosso langor, sabedoria para a vossa loucura."
+      },
+      {
+       "n": "9",
+       "t": "Tudo o que fazeis é certo, contanto que o desfruteis."
+      },
+      {
+       "n": "10",
+       "t": "Eu vim contra a tristeza, contra o cansaço, contra os que procuram vos escravizar."
+      },
+      {
+       "n": "11",
+       "t": "Eu vos verto vinho lustral, que vos dá deleite tanto no pôr do sol quanto na aurora."
+      },
+      {
+       "n": "12",
+       "t": "Vinde comigo, e eu vos darei tudo o que é desejável sobre a terra."
+      },
+      {
+       "n": "13",
+       "t": "Porque eu vos dou aquilo de que a Terra e suas alegrias não são senão como sombras."
+      },
+      {
+       "n": "14",
+       "t": "Elas fogem, mas a minha alegria permanece até o fim."
+      },
+      {
+       "n": "15",
+       "t": "Eu me escondi sob uma máscara: eu sou um Deus negro e terrível."
+      },
+      {
+       "n": "16",
+       "t": "Com coragem vencendo o medo vos aproximareis de mim: deitareis vossas cabeças sobre o meu altar, esperando o golpe da espada."
+      },
+      {
+       "n": "17",
+       "t": "Mas o primeiro beijo do amor será radiante em vossos lábios; e toda a minha escuridão e terror se converterão em luz e alegria."
+      },
+      {
+       "n": "18",
+       "t": "Somente os que temem falharão. Os que curvaram as costas ao jugo da escravidão até não poderem mais ficar de pé; a esses eu desprezarei."
+      },
+      {
+       "n": "19",
+       "t": "Mas vós que desafiastes a lei; vós que conquistastes pela sutileza ou pela força; a vós eu tomarei para mim, sim, eu vos tomarei para mim."
+      },
+      {
+       "n": "20",
+       "t": "Não vos peço que sacrifiqueis coisa alguma em meu altar; eu sou o Deus que dá tudo."
+      },
+      {
+       "n": "21",
+       "t": "Luz, Vida, Amor; Força, Fantasia, Fogo; estes eu vos trago: as minhas mãos estão cheias deles."
+      },
+      {
+       "n": "22",
+       "t": "Há alegria na partida; há alegria na jornada; há alegria na meta."
+      },
+      {
+       "n": "23",
+       "t": "Somente se estiverdes tristes, ou cansados, ou irados, ou desconfortados; então podereis saber que perdestes o fio de ouro, o fio com que eu vos guio ao coração dos bosques de Elêusis."
+      },
+      {
+       "n": "24",
+       "t": "Os meus discípulos são orgulhosos e belos; são fortes e ágeis; governam o seu caminho como poderosos conquistadores."
+      },
+      {
+       "n": "25",
+       "t": "Os fracos, os tímidos, os imperfeitos, os covardes, os pobres, os chorosos — estes são os meus inimigos, e eu vim para destruí-los."
+      },
+      {
+       "n": "26",
+       "t": "Isto também é compaixão: um fim para a doença da terra. Um arrancar das ervas daninhas: um regar das flores."
+      },
+      {
+       "n": "27",
+       "t": "Ó meus filhos, vós sois mais belos que as flores: não deveis murchar em vossa estação."
+      },
+      {
+       "n": "28",
+       "t": "Eu vos amo; eu vos aspergiria com o orvalho divino da imortalidade."
+      },
+      {
+       "n": "29",
+       "t": "Esta imortalidade não é vã esperança além do túmulo: eu vos ofereço a consciência certa da bem-aventurança."
+      },
+      {
+       "n": "30",
+       "t": "Eu a ofereço desde já, na terra; antes que uma hora tenha soado no sino, estareis comigo nas Moradas que estão além da Decadência."
+      },
+      {
+       "n": "31",
+       "t": "Também vos dou poder terreno e alegria terrena; riqueza, e saúde, e longura de dias. A adoração e o amor se apegarão aos vossos pés, e se enroscarão em volta de vosso coração."
+      },
+      {
+       "n": "32",
+       "t": "Mas as vossas bocas beberão de um vinho delicioso — o vinho de Iacchus; elas alcançarão sempre o beijo celestial do Belo Deus."
+      },
+      {
+       "n": "33",
+       "t": "Eu vos revelo um grande mistério. Vós estais entre o abismo da altura e o abismo da profundeza."
+      },
+      {
+       "n": "34",
+       "t": "Em cada um vos aguarda um Companheiro; e esse Companheiro sois Vós Mesmos."
+      },
+      {
+       "n": "35",
+       "t": "Não podeis ter outro Companheiro."
+      },
+      {
+       "n": "36",
+       "t": "Muitos se ergueram, sendo sábios. Disseram: “Buscai a Imagem resplandecente no lugar sempre dourado, e uni-vos a Ela.”"
+      },
+      {
+       "n": "37",
+       "t": "Muitos se ergueram, sendo tolos. Disseram: “Inclinai-vos para o mundo sombriamente esplêndido, e casai-vos com aquela Criatura Cega do Lodo.”"
+      },
+      {
+       "n": "38",
+       "t": "Eu, que estou além da Sabedoria e da Loucura, ergo-me e vos digo: realizai ambas as núpcias! Uni-vos com ambos!"
+      },
+      {
+       "n": "39",
+       "t": "Cuidado, cuidado, eu digo, para que não busqueis um e percais o outro!"
+      },
+      {
+       "n": "40",
+       "t": "Os meus adeptos ficam de pé, eretos; a cabeça acima dos céus, os pés abaixo dos infernos."
+      },
+      {
+       "n": "41",
+       "t": "Mas, uma vez que um é naturalmente atraído para o Anjo, outro para o Demônio, que o primeiro fortaleça o elo inferior, e o último se prenda mais firmemente ao superior."
+      },
+      {
+       "n": "42",
+       "t": "Assim o equilíbrio se tornará perfeito. Eu ajudarei os meus discípulos; tão depressa quanto adquirirem este poder e esta alegria equilibrados, tanto mais depressa eu os impelirei."
+      },
+      {
+       "n": "43",
+       "t": "Eles, por sua vez, falarão deste Trono Invisível; suas palavras iluminarão os mundos."
+      },
+      {
+       "n": "44",
+       "t": "Eles serão senhores de majestade e poder; serão belos e alegres; serão vestidos de vitória e esplendor; estarão sobre o fundamento firme; o reino será deles; sim, o reino será deles."
+      },
+      {
+       "n": "",
+       "t": "Em nome do Senhor da Iniciação. Amém."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

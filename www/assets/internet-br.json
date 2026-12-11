@@ -1,0 +1,557 @@
+{
+ "_nota": "Levantamento feito em 05/11/2026 pela API CDX da Wayback Machine (web.archive.org/cdx/search/cdx) e por abertura direta das capturas (web.archive.org/web/<timestamp>/<url>), com WebSearch como apoio. O Internet Archive esteve instável (respostas 'Temporarily Offline'/504), sobretudo em consultas grandes com filtro de regex. Por isso as consultas foram feitas por domínio exato ou por prefixo de usuário/grupo, e outros sites foram achados nas próprias páginas arquivadas (redirecionamentos do otobr.org, a 'barra 93' do thelema.org.br, o ensaio do Espaço Novo Æon). 'aberto' = a captura foi baixada e lida, e o link é o da captura efetiva (após redirecionamento). 'só índice' = a URL consta do índice CDX ou de um redirecionamento, mas a captura não foi confirmada com conteúdo (erro 999 do Yahoo, redirecionamento para a home do Yahoo ou 'não arquivado'). E-mails pessoais e endereços postais foram omitidos de propósito. Falsos positivos descartados: telemarketing/telematica/telemensagem, horusdancadoventre/horustrategy/horus_eye e ordens não thelêmicas (OrdoIlluminati, ordodracul etc.).",
+ "achados": [
+  {
+   "ano": 1998,
+   "plataforma": "Site próprio",
+   "titulo": "Loja Nova Isis (novaisis.com.br)",
+   "quem": "Loja Nova Isis",
+   "descricao": "Site da Loja Nova Isis. A página de novidades registra atualizações desde 28/03/1998, e a captura mais antiga da página inicial é de 01/12/1998. É o site thelêmico brasileiro mais antigo achado até agora; os provedores gratuitos da época ainda não foram varridos, então não dá para dizer que foi o primeiro.",
+   "captura_wayback": "https://web.archive.org/web/19981202042337/http://www.novaisis.com.br/",
+   "url_original": "http://www.novaisis.com.br/",
+   "status": "aberto",
+   "trecho": "Loja Nova Isis"
+  },
+  {
+   "ano": 1999,
+   "plataforma": "Site próprio",
+   "titulo": "Thelema (thelema.com.br, versão de 1999)",
+   "quem": null,
+   "descricao": "Captura mais antiga do domínio thelema.com.br: uma página em frames (criaback.htm + main.htm) com o título 'Thelema'. Os frames internos não foram arquivados em 1999; em 2001 o domínio mostrava 'Site em construção' do provedor i-Motion.",
+   "captura_wayback": "https://web.archive.org/web/19990208020840/http://www.thelema.com.br/",
+   "url_original": "http://www.thelema.com.br/",
+   "status": "aberto",
+   "trecho": "This page uses frames, but your browser doesn't support them."
+  },
+  {
+   "ano": 2001,
+   "plataforma": "Site próprio",
+   "titulo": "thelema.com.br em construção (provedor i-Motion)",
+   "quem": null,
+   "descricao": "Em março de 2001 o domínio thelema.com.br exibia apenas a página padrão de 'Site em construção' do provedor i-Motion - Internet em Movimento. Mostra o hiato entre a página de 1999 e o portal de 2006.",
+   "captura_wayback": "https://web.archive.org/web/20010302134513/http://www.thelema.com.br/",
+   "url_original": "http://www.thelema.com.br/",
+   "status": "aberto",
+   "trecho": "Site em construção."
+  },
+  {
+   "ano": 2006,
+   "plataforma": "Site próprio",
+   "titulo": "..:: THÉLEMA: A Lei é para todos ::..",
+   "quem": null,
+   "descricao": "Portal thelema.com.br em 2006, com sistema próprio (appHome/thelema_hp.tpl) e webmail. O conteúdo é carregado por script e não aparece no HTML arquivado; só o título e a folha de estilo foram preservados.",
+   "captura_wayback": "https://web.archive.org/web/20061126014533/http://www.thelema.com.br/",
+   "url_original": "http://www.thelema.com.br/",
+   "status": "aberto",
+   "trecho": "THÉLEMA: A Lei é para todos"
+  },
+  {
+   "ano": 2013,
+   "plataforma": "Blog",
+   "titulo": "Organizações que difundem o pensamento Thelêmico no Brasil (Espaço Novo Æon)",
+   "quem": "Jonatas Lacerda / Espaço Novo Æon",
+   "descricao": "Ensaio do Espaço Novo Æon (WordPress hospedado em thelema.com.br/espaco-novo-aeon) que lista as organizações thelêmicas ativas no Brasil: duas linhagens de A∴A∴, C∴I∴H∴, F.R.A., O.T.O./E.G.C., S.C.T. e Sociedade Novo Aeon Funciona como mapa da cena brasileira por volta de 2012.",
+   "captura_wayback": "https://web.archive.org/web/20130124030409/http://www.thelema.com.br/espaco-novo-aeon/ensaios/organizacoes-que-difundem-o-pensamento-thelemico-no-brasil/",
+   "url_original": "http://www.thelema.com.br/espaco-novo-aeon/ensaios/organizacoes-que-difundem-o-pensamento-thelemico-no-brasil/",
+   "status": "aberto",
+   "trecho": "O objetivo deste artigo é listar Organizações de fito Thelêmico que atuam no Brasil"
+  },
+  {
+   "ano": 2012,
+   "plataforma": "Blog",
+   "titulo": "Espaço Novo Æon (página de erro 404 com o menu do site)",
+   "quem": "Espaço Novo Æon",
+   "descricao": "Esta captura de thelema.com.br/main.htm é de 2012, não de 1999: o endereço antigo já caía numa página 404 do Espaço Novo Æon. A página guarda o menu completo do site (O Livro da Lei, Estela da Revelação, Baú Thelêmico, Kine Thelema, e-Books) e links para Twitter e Facebook @EspacoNovoAeon.",
+   "captura_wayback": "https://web.archive.org/web/20120709230055/http://www.thelema.com.br/main.htm",
+   "url_original": "http://www.thelema.com.br/main.htm",
+   "status": "aberto",
+   "trecho": "O Espaço Novo Æon é um site dedicado à difusão da Lei de Thelema."
+  },
+  {
+   "ano": 2012,
+   "plataforma": "Fórum",
+   "titulo": "Agape, um canal Thelêmico e Ocultista (fórum)",
+   "quem": "Agape93",
+   "descricao": "Fórum IP.Board ligado a thelema.com.br/forum, que redirecionava para agape93.com.br/forum. Tinha seções como 'Novo Æon de Hórus' e 'Lei de Thelema', blogs de membros e links para HadNu.org e o Espaço Novo Æon.",
+   "captura_wayback": "https://web.archive.org/web/20120419091710/http://www.agape93.com.br/forum/",
+   "url_original": "http://www.thelema.com.br/forum/",
+   "status": "aberto",
+   "trecho": "Discussões sobre a Lei de Thelema dentro do contexto histórico, filosófico"
+  },
+  {
+   "ano": 2001,
+   "plataforma": "Yahoo Grupos",
+   "titulo": "Thelema-Br · Fórum Brasileiro sobre a Lei de Thelema",
+   "quem": null,
+   "descricao": "Lista de discussão em português criada em 19/02/2001. Em dezembro de 2005 tinha 648 associados e 27 mensagens na última semana. Tratava de Crowley, A∴A∴, O.T.O., E.G.C. e do 'Eon de Maat'. A barra de links do thelema.org.br ainda a indicava em 2012.",
+   "captura_wayback": "https://web.archive.org/web/20051206083648/http://br.groups.yahoo.com/group/Thelema-Br/",
+   "url_original": "http://br.groups.yahoo.com/group/Thelema-Br/",
+   "status": "aberto",
+   "trecho": "Thelema-BR é uma Lista Brasileira para discussão e debates de assuntos relacionados a Lei de Thelema"
+  },
+  {
+   "ano": 2004,
+   "plataforma": "Yahoo Grupos",
+   "titulo": "otobrasil · Ordo Templi Orientis (Repr. Brasileira)",
+   "quem": "Representação Brasileira da O.T.O.",
+   "descricao": "Lista oficial de discussão da Representação Brasileira da O.T.O., criada em 02/03/2004. Em março de 2006 tinha 347 associados e 28 mensagens na semana. A descrição abria com a saudação thelêmica e a ampliava para magia, paganismo, yoga e maçonaria.",
+   "captura_wayback": "https://web.archive.org/web/20060311070641/http://br.groups.yahoo.com/group/otobrasil/",
+   "url_original": "http://br.groups.yahoo.com/group/otobrasil/",
+   "status": "aberto",
+   "trecho": "Esta é a lista de discussões oficial da Representação Brasileira da O.T.O."
+  },
+  {
+   "ano": 2001,
+   "plataforma": "Yahoo Grupos",
+   "titulo": "Aleister_Crowley · ALEISTER CROWLEY MAGIA",
+   "quem": null,
+   "descricao": "Grupo criado em 28/10/2001 que tinha 124 associados em 2007. O histórico de mensagens mostra o pico de atividade em 2005 e uma descrição cheia de palavras-chave (taro, cabala, caos, necronomicon, satanismo). É o tipo de lista ocultista genérica com Crowley no nome.",
+   "captura_wayback": "https://web.archive.org/web/20070829122559/http://br.groups.yahoo.com/group/Aleister_Crowley",
+   "url_original": "http://br.groups.yahoo.com/group/Aleister_Crowley",
+   "status": "aberto",
+   "trecho": "Aleister Crowley,magia,taro,cabala,thelema,magick necromancia,astrologia,bruxaria"
+  },
+  {
+   "ano": 2008,
+   "plataforma": "Yahoo Grupos",
+   "titulo": "OTO_Antiquabrasil · Ordo Templi Orientis Antiqua",
+   "quem": null,
+   "descricao": "Grupo em português da O.T.O.A. (ramo de origem haitiana, de Lucien-François Jean-Maine), criado em 19/02/2008, com 44 associados em 2013. A descrição está em inglês.",
+   "captura_wayback": "https://web.archive.org/web/20130409205334/http://br.groups.yahoo.com/group/OTO_Antiquabrasil/",
+   "url_original": "http://br.groups.yahoo.com/group/OTO_Antiquabrasil/",
+   "status": "aberto",
+   "trecho": "Ordo Templi Orientis Antiqua is an initiatic gnostic-magical order founded in 1921 in Haiti"
+  },
+  {
+   "ano": null,
+   "plataforma": "Yahoo Grupos",
+   "titulo": "666_freedom",
+   "quem": "Sakntath (Portal da Besta 666)",
+   "descricao": "Grupo divulgado na página inicial do aleistercrowley.com.br em 2003 ('Inscreva-se em 666_freedom'). A captura do grupo, de 2004, mostra só o erro 999 do Yahoo.",
+   "captura_wayback": "https://web.archive.org/web/20041212113302/http://br.groups.yahoo.com/group/666_freedom/",
+   "url_original": "http://br.groups.yahoo.com/group/666_freedom/",
+   "status": "só índice",
+   "trecho": null
+  },
+  {
+   "ano": null,
+   "plataforma": "Yahoo Grupos",
+   "titulo": "astrumargentumbrasil",
+   "quem": null,
+   "descricao": "Grupo Yahoo da A∴A∴ no Brasil, que aparece no índice CDX com capturas de 2007 e 2021. A captura de 2007 abriu no erro 999 do Yahoo. Há também um grupo Astrum_Argentum_Br, capturado em 2021.",
+   "captura_wayback": "https://web.archive.org/web/20070331021349/http://br.groups.yahoo.com/group/astrumargentumbrasil/",
+   "url_original": "http://br.groups.yahoo.com/group/astrumargentumbrasil/",
+   "status": "só índice",
+   "trecho": null
+  },
+  {
+   "ano": null,
+   "plataforma": "Yahoo Grupos",
+   "titulo": "Thelema (br.groups.yahoo.com/group/Thelema)",
+   "quem": null,
+   "descricao": "Grupo de nome 'Thelema' no Yahoo Grupos Brasil, capturado em 06/02/2004. A captura mostra só a página de erro do Yahoo.",
+   "captura_wayback": "https://web.archive.org/web/20040206105035/http://br.groups.yahoo.com/group/Thelema/",
+   "url_original": "http://br.groups.yahoo.com/group/Thelema/",
+   "status": "só índice",
+   "trecho": null
+  },
+  {
+   "ano": null,
+   "plataforma": "Yahoo Grupos",
+   "titulo": "thelema-brasil / thelemitasemagistas / thelema-recantodabruxa / horus-maat / Laylah / Aleister-Crowley",
+   "quem": null,
+   "descricao": "Outros grupos thelêmicos que só aparecem no índice CDX, com capturas de 2021 que redirecionam para a home do Yahoo. Ficam registrados os nomes; o conteúdo não foi preservado nessas capturas.",
+   "captura_wayback": "https://web.archive.org/web/20210125065329/http://br.groups.yahoo.com/group/thelema-brasil/",
+   "url_original": "http://br.groups.yahoo.com/group/thelema-brasil/",
+   "status": "só índice",
+   "trecho": null
+  },
+  {
+   "ano": 2001,
+   "plataforma": "Geocities",
+   "titulo": "otobr.org → página no Geocities (cienciashermeticas/otobr.html)",
+   "quem": null,
+   "descricao": "Em julho de 2001 o domínio otobr.org redirecionava (302) para br.geocities.com/cienciashermeticas/otobr.html. Isso indica que a primeira presença da O.T.O. brasileira na web estava hospedada no Geocities. A página-destino não foi arquivada; a raiz do usuário 'cienciashermeticas' mostra só o modelo vazio do Yahoo.",
+   "captura_wayback": "https://web.archive.org/web/20010724061549/http://www.otobr.org/",
+   "url_original": "http://br.geocities.com/cienciashermeticas/otobr.html",
+   "status": "só índice",
+   "trecho": null
+  },
+  {
+   "ano": 2001,
+   "plataforma": "Site próprio",
+   "titulo": "Loja Therion (lojatherion.otobr.org → lojatherion.cjb.net)",
+   "quem": "Loja Therion",
+   "descricao": "Subdomínio lojatherion.otobr.org redirecionava em 2001 para lojatherion.cjb.net (redirecionador gratuito). A página 'Intro', feita no FrontPage 4.0, tinha só uma imagem (magia0333.jpg) com link para Index2.htm, que não foi arquivado.",
+   "captura_wayback": "https://web.archive.org/web/20010616013425/http://lojatherion.otobr.org/",
+   "url_original": "http://lojatherion.cjb.net/",
+   "status": "aberto",
+   "trecho": null
+  },
+  {
+   "ano": 2003,
+   "plataforma": "Site próprio",
+   "titulo": "Ordo Templi Orientis . Brasil - Divulgando Thelema e Magick no Brasil",
+   "quem": "O.T.O. Brasil",
+   "descricao": "Site ordotempliorientisbrasil.org, para onde otobr.com redirecionava em 2003. O texto arquivado é sobretudo uma longa lista de palavras-chave de SEO (califado, liber al, boleskine, cefalú, goécia…). Havia um endereço /forum93, que já dava erro 404 em 2003.",
+   "captura_wayback": "https://web.archive.org/web/20031205010134/http://www.ordotempliorientisbrasil.org/",
+   "url_original": "http://www.otobr.com/",
+   "status": "aberto",
+   "trecho": "Divulgando Thelema e Magick no Brasil, criando um Novo Aeon"
+  },
+  {
+   "ano": 2001,
+   "plataforma": "Site próprio",
+   "titulo": "I-ENOTO – 1º Encontro Nacional da O.T.O. - Brasil (Paraty)",
+   "quem": "O.T.O. Brasil",
+   "descricao": "Minissite do Primeiro Encontro Nacional da O.T.O. no Brasil, de 23 a 25/11/2001, em Paraty. Tem carta aos membros, palestras, álbum de fotos e versão em inglês; a captura é de 2004.",
+   "captura_wayback": "https://web.archive.org/web/20041028083806/http://www.otobr.com/enoto/port/index.html",
+   "url_original": "http://www.otobr.com/enoto/port/index.html",
+   "status": "aberto",
+   "trecho": "concluímos, entre 23 e 25 de novembro de 2001 e.v., o Primeiro Encontro Nacional da O.T.O. - Brasil"
+  },
+  {
+   "ano": 2004,
+   "plataforma": "Site próprio",
+   "titulo": "O.T.O. x Motta - Fac Símile",
+   "quem": "O.T.O. Brasil",
+   "descricao": "Transcrição publicada no otobr.com da sentença de 1985 (McMurtry v. Society Ordo Templi Orientis) contra a sociedade de Marcelo Ramos Motta. O site também tinha a página motta_weisser.html e historia_da_oto.doc.",
+   "captura_wayback": "https://web.archive.org/web/20041025131441/http://www.otobr.com/arquivos/oto_motta.html",
+   "url_original": "http://www.otobr.com/arquivos/oto_motta.html",
+   "status": "aberto",
+   "trecho": "GRADY McMURTRY, et al ) Plaintiffs, ) ) v. ) No. C-83-5434-CAL"
+  },
+  {
+   "ano": 2006,
+   "plataforma": "Site próprio",
+   "titulo": "Ordo Templi Orientis, Representação Brasileira - Divulgando Thelema e Magick no Brasil",
+   "quem": "O.T.O. Brasil",
+   "descricao": "Portal otobr.com em ASP, em 2006, com seções 'Thelema no Brasil', 'O Que é o \"93\"?', calendário thelêmico, gematria hebraica e inglesa, formulário de afiliação e 'Lojinha da Sarah'. Usava licença Creative Commons BR.",
+   "captura_wayback": "https://web.archive.org/web/20060205170207/http://otobr.com/",
+   "url_original": "http://otobr.com/",
+   "status": "aberto",
+   "trecho": "O Que é Thelema A História de Thelema Thelema no Brasil Panteão Telêmico"
+  },
+  {
+   "ano": 2005,
+   "plataforma": "Site próprio",
+   "titulo": "otobr.org abandonado (página genérica 'Welcome')",
+   "quem": null,
+   "descricao": "Em 2005 o antigo domínio otobr.org já não pertencia à O.T.O. e servia páginas genéricas de anúncio (lesko.html, housing-grant.html). Isto explica por que capturas posteriores do domínio não têm conteúdo thelêmico.",
+   "captura_wayback": "https://web.archive.org/web/20050526124851/http://www.otobr.org/lesko.html",
+   "url_original": "http://www.otobr.org/lesko.html",
+   "status": "aberto",
+   "trecho": null
+  },
+  {
+   "ano": 2003,
+   "plataforma": "Site próprio",
+   "titulo": "Aleister Crowley - Portal da Besta 666",
+   "quem": "Sakntath",
+   "descricao": "Portal aleistercrowley.com.br, em PHP, com cadastro de usuários e votação. A página inicial abria com uma saudação do Liber Resh que mudava conforme a hora do dia. Em 2003 anunciava iniciação de Minerval da O.T.O. e o grupo 666_freedom; em 2004 otobr.org redirecionava para ele.",
+   "captura_wayback": "https://web.archive.org/web/20030112103826/http://www.aleistercrowley.com.br/",
+   "url_original": "http://www.aleistercrowley.com.br/",
+   "status": "aberto",
+   "trecho": "Iniciação na Ordo Templi Orientis ao grau zero"
+  },
+  {
+   "ano": 2004,
+   "plataforma": "Site próprio",
+   "titulo": "Sobre Thelema, por Aleister Crowley (3 de 3) – Portal da Besta 666",
+   "quem": "Soror Ishtar (tradução)",
+   "descricao": "Tradução em português do texto de Crowley sobre Thelema, publicada em capítulos no aleistercrowley.com.br e atribuída a 'Soror Ishtar - Ordo Templi Orientis'. O portal também tinha seções sobre vampiros, Matrix e bruxaria europeia.",
+   "captura_wayback": "https://web.archive.org/web/20040326092527/http://www.aleistercrowley.com.br/lu/thelema02.php",
+   "url_original": "http://www.aleistercrowley.com.br/lu/thelema02.php",
+   "status": "aberto",
+   "trecho": "A palavra Pecado é Restrição"
+  },
+  {
+   "ano": 2004,
+   "plataforma": "Site próprio",
+   "titulo": "otobr.org → aleistercrowley.com.br (redirecionamento)",
+   "quem": null,
+   "descricao": "Em janeiro de 2004 o domínio otobr.org redirecionava (302) para www.aleistercrowley.com.br. Isso liga o 'Portal da Besta 666' à rede da O.T.O. brasileira no período.",
+   "captura_wayback": "https://web.archive.org/web/20040129074046/http://www.otobr.org/",
+   "url_original": "http://www.aleistercrowley.com.br/",
+   "status": "só índice",
+   "trecho": null
+  },
+  {
+   "ano": 2006,
+   "plataforma": "Geocities",
+   "titulo": "Templo do Saber – O Livro da Lei (Aleister Crowley)",
+   "quem": "Templo do Saber",
+   "descricao": "Página do Geocities brasileiro (usuário templodosaber) com o Livro da Lei em português e a introdução de Crowley. O site tinha seções de Thelema, caos, wicca, yoga, hermetismo, satanismo e rock 'satânico'.",
+   "captura_wayback": "https://web.archive.org/web/20060710002605/http://br.geocities.com/templodosaber/thelema/livrodalei.htm",
+   "url_original": "http://br.geocities.com/templodosaber/thelema/livrodalei.htm",
+   "status": "aberto",
+   "trecho": "Este Livro foi ditado no Cairo entre meio-dia e 13 horas em três dias sucessivos"
+  },
+  {
+   "ano": 2006,
+   "plataforma": "Geocities",
+   "titulo": "Para Viver/Magia/Thelema/Biografia de Aleister Crowley",
+   "quem": "Templo do Saber",
+   "descricao": "Biografia de Crowley no Templo do Saber, no mesmo padrão de títulos 'Para Viver/Magia/Thelema' do texto de Carlos Raposo (Safira Estrela, 1995). Retrata Crowley com tom apologético.",
+   "captura_wayback": "https://web.archive.org/web/20060710024642/http://br.geocities.com/templodosaber/thelema/crowleybiografia.htm",
+   "url_original": "http://br.geocities.com/templodosaber/thelema/crowleybiografia.htm",
+   "status": "aberto",
+   "trecho": "Aleister Crowley foi sem sombra de dúvida o maior mago do século XX."
+  },
+  {
+   "ano": 2006,
+   "plataforma": "Geocities",
+   "titulo": "Templo do Saber – subdiretório thelema/ (Liber 333, cultodassombras, livrodalei.zip)",
+   "quem": "Templo do Saber",
+   "descricao": "O índice CDX lista mais arquivos thelêmicos do site: liber333.pdf (2006), cultodassombras.htm e livrodalei.zip (capturas de 2009 com erro 503). O cultodassombras.htm é o texto de Carlos Raposo que o espelho do Geocities.ws ainda guarda.",
+   "captura_wayback": "https://web.archive.org/web/20060709233311/http://br.geocities.com/templodosaber/thelema/liber333.pdf",
+   "url_original": "http://br.geocities.com/templodosaber/thelema/",
+   "status": "só índice",
+   "trecho": null
+  },
+  {
+   "ano": 2007,
+   "plataforma": "Site próprio",
+   "titulo": "Oásis Quetzalcoatl - OTO Brasil",
+   "quem": "Oásis Quetzalcoatl (O.T.O., Rio de Janeiro)",
+   "descricao": "Primeira captura do quetzalcoatl-oto.org (2007): página mínima com pedido de afiliação e confirmação de depósito. Em 2010 o site já se apresentava como 'Loja Quetzalcoatl', corpo local da O.T.O. no Rio de Janeiro, montado em WordPress.",
+   "captura_wayback": "https://web.archive.org/web/20070818232211/http://www.quetzalcoatl-oto.org/",
+   "url_original": "http://www.quetzalcoatl-oto.org/",
+   "status": "aberto",
+   "trecho": "Ordo Templi Orientis Oásis Quetzalcoatl Rio de Janeiro - Brasil"
+  },
+  {
+   "ano": 2010,
+   "plataforma": "Site próprio",
+   "titulo": "Loja Quetzalcoatl - Ordo Templi Orientis",
+   "quem": "Loja Quetzalcoatl",
+   "descricao": "Site da Loja Quetzalcoatl em 2010, que se apresenta como corpo local da O.T.O. para o Rio de Janeiro e professa a Lei de Thelema segundo o Liber AL.",
+   "captura_wayback": "https://web.archive.org/web/20100107224339/http://www.quetzalcoatl-oto.org/",
+   "url_original": "http://www.quetzalcoatl-oto.org/",
+   "status": "aberto",
+   "trecho": "Este é o site oficial da Loja Quetzalcoatl, Corpo Local para o Rio de Janeiro"
+  },
+  {
+   "ano": 2009,
+   "plataforma": "Site próprio",
+   "titulo": "Astrum Argentum (astrumargentum.org.br)",
+   "quem": "Frater Keron-ε (linhagem Motta/Euclydes Lacerda)",
+   "descricao": "Representação brasileira da A∴A∴. A página inicial de 2009 abre com a citação de Éliphas Lévi sobre os espíritos elementais. Segundo o ensaio do Espaço Novo Æon, a linhagem é Crowley → Germer → Motta → Euclydes Lacerda de Almeida.",
+   "captura_wayback": "https://web.archive.org/web/20090113010145/http://www.astrumargentum.org.br/",
+   "url_original": "http://www.astrumargentum.org.br/",
+   "status": "aberto",
+   "trecho": "Sê alerta e ativo como os Silfos, mas evita frivolidade e capricho."
+  },
+  {
+   "ano": 2010,
+   "plataforma": "Site próprio",
+   "titulo": "Hadnu.org – Livros sobre Magia, Ocultismo e Religião",
+   "quem": "Hadnu.org",
+   "descricao": "Biblioteca virtual de e-books em português. Em 2010 destacava o Liber 777 traduzido e anunciava 'O Coração do Mestre', de Crowley. Fazia parte da 'barra 93' que ligava os sites thelêmicos brasileiros.",
+   "captura_wayback": "https://web.archive.org/web/20100529182448/http://hadnu.org/",
+   "url_original": "http://hadnu.org/",
+   "status": "aberto",
+   "trecho": "Destaque: Liber 777 , em português!"
+  },
+  {
+   "ano": 2012,
+   "plataforma": "Site próprio",
+   "titulo": "thelema.org.br + 'barra 93' (rede de sites thelêmicos)",
+   "quem": null,
+   "descricao": "thelema.org.br era só uma página-logo, mas carregava o script barra93/barra.js. O script montava uma barra comum de links: AstrumArgentum.org.br, Ocultura.org.br, Hadnu.org, Collegium.org.br, Equinocio.ws, fórum do thelema.com.br e o grupo Thelema-BR. É um retrato da rede de sites brasileiros de c. 2011–2012.",
+   "captura_wayback": "https://web.archive.org/web/20120510002606/http://thelema.org.br/barra93/barra.js",
+   "url_original": "http://thelema.org.br/",
+   "status": "aberto",
+   "trecho": "Faze o que tu queres deverá ser o todo da Lei"
+  },
+  {
+   "ano": 2009,
+   "plataforma": "Site próprio",
+   "titulo": "Sagrado Círculo de Thelema (SCT)",
+   "quem": "SCT",
+   "descricao": "Página do Sagrado Círculo de Thelema, hospedada em nitcult.com.br. Apresenta uma 'ordem iniciática do Novo Aeon de Horus' com textos próprios (Neo Liber Legis, Spira Legis) e uma Igreja Gnóstica dos Templários Universais. Numa versão de 2019 (SCT2014.htm), o grupo diz ter sido \"criado em 1982\".",
+   "captura_wayback": "https://web.archive.org/web/20090312005937/http://www.nitcult.com.br/SCTgeral.htm",
+   "url_original": "http://www.nitcult.com.br/SCTgeral.htm",
+   "status": "aberto",
+   "trecho": "O Sagrado Círculo de Thelema - SCT - é uma ordem iniciática do Novo Aeon de Horus."
+  },
+  {
+   "ano": 2013,
+   "plataforma": "Site próprio",
+   "titulo": "Sociedade Novo Aeon",
+   "quem": "Sociedade Novo Aeon",
+   "descricao": "Site sociedadenovoaeon.org (a 'Ordem dos Cavaleiros de Thelema' do ensaio do Espaço Novo Æon). A captura de 2013 tem só o título; a busca CDX por sociedadenovoaeon.com.br voltou vazia.",
+   "captura_wayback": "https://web.archive.org/web/20130719055255/http://sociedadenovoaeon.org/",
+   "url_original": "http://www.sociedadenovoaeon.org/",
+   "status": "aberto",
+   "trecho": null
+  },
+  {
+   "ano": null,
+   "plataforma": "Geocities",
+   "titulo": "windshaunting – Thelema (main)",
+   "quem": null,
+   "descricao": "Página em português sobre ocultismo da mão esquerda e metal extremo, com textos como Liber Oz e Liber II. Foi achada no espelho geocities.ws por busca na web; a Wayback não tem captura dessa URL.",
+   "captura_wayback": "https://web.archive.org/web/2010/http://www.geocities.ws/windshaunting/thelema.htm",
+   "url_original": "http://www.geocities.ws/windshaunting/thelema.htm",
+   "status": "só índice",
+   "trecho": null
+  }
+ ],
+ "consultas_feitas": [
+  {
+   "consulta": "CDX br.geocities.com/* com filtro de regex (thelema|crowley…), limite 300",
+   "resultado": "erro: 'Temporarily Offline'/504 em 4 tentativas"
+  },
+  {
+   "consulta": "CDX geocities.yahoo.com.br/* com filtro de regex",
+   "resultado": "erro: Offline/504"
+  },
+  {
+   "consulta": "CDX quetzalcoatl-oto.org (domínio, 1 por ano)",
+   "resultado": "60 linhas (2007–2026)"
+  },
+  {
+   "consulta": "CDX otobr.org (domínio)",
+   "resultado": "28 linhas (2001–2021; redirecionamentos para Geocities, lojatherion.cjb.net e aleistercrowley.com.br)"
+  },
+  {
+   "consulta": "CDX thelema.org.br (domínio)",
+   "resultado": "60 linhas (2011–2026)"
+  },
+  {
+   "consulta": "CDX otobr.com/*",
+   "resultado": "500 linhas (atingiu o limite; truncado)"
+  },
+  {
+   "consulta": "CDX thelema.com.br/*",
+   "resultado": "500 linhas (atingiu o limite; truncado; captura mais antiga 1999)"
+  },
+  {
+   "consulta": "CDX aleistercrowley.com.br/*",
+   "resultado": "455 linhas (2003–2011)"
+  },
+  {
+   "consulta": "CDX br.geocities.com/templodosaber/*",
+   "resultado": "139 linhas"
+  },
+  {
+   "consulta": "CDX sociedadenovoaeon.com.br/*",
+   "resultado": "vazio (0 linhas)"
+  },
+  {
+   "consulta": "CDX por domínio em paralelo: thelema.com.br, espaconovoaeon.com.br, ordoaa.com.br, novoaeon.com.br, astrumargentum.com.br, hadnu.org, aleistercrowley.com.br, thelemabrasil.com.br, raulseixas.com.br",
+   "resultado": "erro: Offline (provável limite de taxa); parte foi repetida depois em sequência"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/thelem*",
+   "resultado": "139 linhas"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/telem*",
+   "resultado": "92 linhas (quase só falsos positivos: telemarketing, telematica)"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/aleister*",
+   "resultado": "12 linhas"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/otobr*",
+   "resultado": "431 linhas"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/astrum*",
+   "resultado": "34 linhas"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/horus*",
+   "resultado": "24 linhas (maioria falso positivo)"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/ordo*",
+   "resultado": "10 linhas (ordens não thelêmicas; descartadas)"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/oto_*",
+   "resultado": "2 linhas"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/laylah*",
+   "resultado": "1 linha"
+  },
+  {
+   "consulta": "CDX br.groups.yahoo.com/group/{crowley,novoaeon,novo_aeon,therion,93,magick,quetzal}*",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "CDX br.geocities.com/thelem*",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "CDX br.geocities.com/telem*",
+   "resultado": "500 linhas, todas falsos positivos (telemensagens, telemaco…)"
+  },
+  {
+   "consulta": "WebSearch 'thelema site:geocities.ws'",
+   "resultado": "só g_m_kelly (EUA); nada brasileiro"
+  },
+  {
+   "consulta": "WebSearch 'thelema crowley site:oocities.org br'",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "WebSearch '\"br.geocities.com\" thelema OR crowley…'",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "WebSearch '\"Faça o que tu queres\" thelema oocities OR geocities.ws'",
+   "resultado": "1 achado: geocities.ws/windshaunting"
+  },
+  {
+   "consulta": "WebSearch '\"hpg.ig.com.br\" thelema crowley'",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "WebSearch orkut: 'comunidade Thelema', 'orkut.google.com thelema', '\"Community.aspx?cmm=\" thelema'",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "WebSearch grupos.yahoo.com.br / br.groups.yahoo.com thelema",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "WebSearch blogspot/wordpress thelema 2008–2010",
+   "resultado": "sem achados utilizáveis"
+  },
+  {
+   "consulta": "CDX br.geocities.com/crowley*",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "CDX br.geocities.com/aleister*",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "CDX br.geocities.com/oto_*",
+   "resultado": "vazio"
+  },
+  {
+   "consulta": "CDX br.geocities.com/novoaeon*",
+   "resultado": "erro: Offline"
+  },
+  {
+   "consulta": "CDX br.geocities.com/{otobr,therion,laylah,horus93,magick,astrum,hoor,babalon,93,liber}*",
+   "resultado": "não concluída (interrompida)"
+  }
+ ],
+ "pendentes": [
+  "Orkut: nenhuma comunidade localizada. O CDX não filtra por nome de comunidade (as URLs são Community.aspx?cmm=<número>) e a busca na web não achou IDs. Próximo passo: achar IDs em páginas antigas que linkem comunidades e abrir orkut.google.com/c<ID>.html.",
+  "HPG (hpg.ig.com.br), Kit.net, Terra/Sites, sites.uol.com.br, Tripod/Lycos: as varreduras CDX com filtro não chegaram a rodar (o lote foi interrompido por causa da instabilidade do Archive). Fazer depois com consultas por prefixo de usuário (ex.: <dominio>/thelema*).",
+  "br.geocities.com e geocities.yahoo.com.br por prefixo de usuário: completar crowley*, aleister*, novoaeon*, oto_*, otobr*, therion*, laylah*, astrum*, hoor*, babalon* (rodadas parcialmente; ver consultas).",
+  "thelema.com.br de 1999: os frames criaback.htm/main.htm de 1999 não foram arquivados; testar outras capturas de 1999–2000.",
+  "otobr.com 2004–2006: abrir as páginas 'Thelema no Brasil' e 'A História da O.T.O.' (pagina.asp?pg=…) e historia_da_oto.doc / motta_weisser.html.",
+  "Grupos Yahoo só no índice (Thelema, astrumargentumbrasil, thelema-brasil, thelemitasemagistas, horus-maat, Laylah, 666_freedom): procurar capturas de 2003–2009 sem erro 999.",
+  "geocities.ws/templodosaber e geocities.ws/windshaunting: ler os espelhos vivos e identificar o ano de origem.",
+  "Blogs Blogspot/WordPress 2005–2012 (ex.: Lucas'Ville, Scribatus) e os sites cih.org.br, fra.org.br, opussolis.com.br, cursosdemagia.com.br e equinocio.ws, citados no ensaio do Espaço Novo Æon: checar capturas na Wayback."
+ ]
+}

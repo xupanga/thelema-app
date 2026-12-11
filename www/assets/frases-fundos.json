@@ -1,0 +1,6317 @@
+{
+ "_nota": "Gerado por ferramentas/montar_fundos_frases.py. Fundos sugeridos para os posts de frases (ferramenta interna). Créditos completos em img/creditos.json.",
+ "fundos": {
+  "crowley-pensador": {
+   "arquivo": "img/aleister-crowley-1.jpg",
+   "nome": "Crowley, o pensador",
+   "foco": [
+    0.45,
+    0.3
+   ],
+   "credito": {
+    "autor": "Aleister Crowley",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley,_thinker.jpg"
+   },
+   "tipo": "autor"
+  },
+  "crowley-1913": {
+   "arquivo": "img/aleister-crowley-2.jpg",
+   "nome": "Crowley em 1913",
+   "foco": [
+    0.5,
+    0.32
+   ],
+   "credito": {
+    "autor": "Aleister Crowley",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley,_wickedest_man_in_the_world.jpg"
+   },
+   "tipo": "autor"
+  },
+  "crowley-chapeu": {
+   "arquivo": "img/aleister-crowley-4.jpg",
+   "nome": "Crowley de chapéu (anos 1930)",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley_-_1929.jpg"
+   },
+   "tipo": "autor"
+  },
+  "crowley-osiris": {
+   "arquivo": "img/aleister-crowley-3.png",
+   "nome": "Crowley em traje ritual",
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley_as_Osiris.png"
+   },
+   "tipo": "autor"
+  },
+  "crowley-baphomet": {
+   "arquivo": "img/frases/crowley-baphomet.jpg",
+   "nome": "Crowley como Baphomet, O.T.O. (1919)",
+   "foco": [
+    0.5,
+    0.25
+   ],
+   "credito": {
+    "autor": "Arnold Genthe",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley_as_Baphomet_X%C2%B0_O.T.O.jpg"
+   },
+   "tipo": "autor"
+  },
+  "crowley-jovem": {
+   "arquivo": "img/frases/crowley-jovem.jpg",
+   "nome": "Crowley jovem",
+   "foco": [
+    0.45,
+    0.3
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley_in_youth.jpg"
+   },
+   "tipo": "autor"
+  },
+  "crowley-collected-works": {
+   "arquivo": "img/frases/crowley-collected-works.jpg",
+   "nome": "Crowley em 1905 (Collected Works)",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://keepsilence.org/the-equinox/"
+   },
+   "tipo": "autor"
+  },
+  "crowley-golden-dawn": {
+   "arquivo": "img/frases/crowley-golden-dawn.jpg",
+   "nome": "Crowley na Golden Dawn",
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley,_Golden_Dawn.jpg"
+   },
+   "tipo": "autor"
+  },
+  "crowley-sentado": {
+   "arquivo": "img/frases/crowley-sentado.jpg",
+   "nome": "Crowley sentado",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley_seated.jpg"
+   },
+   "tipo": "autor"
+  },
+  "crowley-silencio": {
+   "arquivo": "img/frases/crowley-silencio-equinox.jpg",
+   "nome": "Crowley no sinal do silêncio (Equinox, 1909)",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://keepsilence.org/the-equinox/"
+   },
+   "tipo": "autor"
+  },
+  "estela": {
+   "arquivo": "img/estela-revelacao-2.png",
+   "nome": "Estela da Revelação",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "AnkhDuck",
+    "licenca": "CC0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Stele_of_Ankh-ef-en-Khonsu_vector_art,_colour.svg"
+   },
+   "tipo": "tema"
+  },
+  "liber-al-titulo": {
+   "arquivo": "img/liber-al-vel-legis.jpg",
+   "nome": "Página de título do Liber AL",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "Aleister Crowley",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Liber_AL_Vel_Legis.png"
+   },
+   "tipo": "obra"
+  },
+  "liber-al-manuscrito": {
+   "arquivo": "img/frases/liber-al-pagina.jpg",
+   "nome": "Manuscrito do Livro da Lei",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "credito": {
+    "autor": "Aleister Crowley",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Liber_AL_-_page_60.jpg"
+   },
+   "tipo": "tema"
+  },
+  "laylah": {
+   "arquivo": "img/frases/laylah-book-of-lies.jpg",
+   "nome": "Laylah, frontispício do Book of Lies",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://keepsilence.org/the-equinox/"
+   },
+   "tipo": "obra"
+  },
+  "abadia": {
+   "arquivo": "img/abadia-thelema-1.jpg",
+   "nome": "Abadia de Thelema, Cefalù",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "Erik Albers",
+    "licenca": "CC0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Abbey_of_Thelema_01.jpg"
+   },
+   "tipo": "tema"
+  },
+  "boleskine": {
+   "arquivo": "img/boleskine-house-2.png",
+   "nome": "Boleskine House",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "Aleister Crowley",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Boleskine_house.png"
+   },
+   "tipo": "tema"
+  },
+  "hexagrama": {
+   "arquivo": "img/hexagrama-unicursal-2.png",
+   "nome": "Hexagrama unicursal",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "Craig James Wilhelm Jr",
+    "licenca": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Unicursal_Hexagram-Bold.svg"
+   },
+   "tipo": "obra"
+  },
+  "arvore": {
+   "arquivo": "img/arvore-da-vida-1.png",
+   "nome": "Árvore da Vida (Kircher)",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "credito": {
+    "autor": "Athanasius Kircher",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Kircher_Tree_of_Life.png"
+   },
+   "tipo": "tema"
+  },
+  "selo-aa": {
+   "arquivo": "img/web/selo-aa-1400.jpg",
+   "nome": "Selo da A∴A∴",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "ordemaa.org",
+    "licenca": "Uso autorizado (imagem da internet)",
+    "fonte": "https://ordemaa.org/assets/images/AA-Sigil.svg"
+   },
+   "tipo": "obra"
+  },
+  "laozi": {
+   "arquivo": "img/frases/laozi-boi.jpg",
+   "nome": "Lao-Tsé no boi (Zhang Lu)",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "credito": {
+    "autor": "Zhang Lu",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox.jpg"
+   },
+   "tipo": "tema"
+  },
+  "pan": {
+   "arquivo": "img/frases/pan-heraklion.jpg",
+   "nome": "Estátuas de Pã (Heraklion)",
+   "foco": [
+    0.3,
+    0.4
+   ],
+   "credito": {
+    "autor": "Syrio",
+    "licenca": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Museo_archeologico_di_Iraklio_-_Statue_di_Pan.jpg"
+   },
+   "tipo": "tema"
+  },
+  "kangchenjunga": {
+   "arquivo": "img/frases/kangchenjunga.jpg",
+   "nome": "Kangchenjunga",
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "credito": {
+    "autor": "Istiakuddin Ahmed",
+    "licenca": "CC BY 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:The_Kangchenjunga_from_darjeeling.jpg"
+   },
+   "tipo": "tema"
+  },
+  "harpocrates": {
+   "arquivo": "img/frases/harpocrates.jpg",
+   "nome": "Harpócrates",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "Didier Descouens",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:(Toulouse)_Harpocrate_-_Mus%C3%A9e_Saint-Raymond,_Ra_40.jpg"
+   },
+   "tipo": "tema"
+  },
+  "silencio-fuseli": {
+   "arquivo": "img/frases/fuseli-silencio.jpg",
+   "nome": "O Silêncio (Füssli)",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "credito": {
+    "autor": "Henry Fuseli",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_Silence_-_WGA08336.jpg"
+   },
+   "tipo": "tema"
+  },
+  "circulo-magico": {
+   "arquivo": "img/frases/waterhouse-circulo-magico.jpg",
+   "nome": "O Círculo Mágico (Waterhouse)",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "credito": {
+    "autor": "John William Waterhouse",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:The_Magic_Circle_-_John_William_Waterhouse.jpg"
+   },
+   "tipo": "tema"
+  },
+  "flammarion": {
+   "arquivo": "img/frases/flammarion.jpg",
+   "nome": "Gravura de Flammarion",
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "credito": {
+    "autor": "Anônimo",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Flammarion.jpg"
+   },
+   "tipo": "tema"
+  },
+  "vanitas": {
+   "arquivo": "img/frases/vanitas-champaigne.jpg",
+   "nome": "Vanitas (Champaigne)",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "Philippe de Champaigne",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:StillLifeWithASkull.jpg"
+   },
+   "tipo": "tema"
+  },
+  "ilha-dos-mortos": {
+   "arquivo": "img/frases/ilha-dos-mortos.jpg",
+   "nome": "A Ilha dos Mortos (Böcklin)",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "Arnold Böcklin",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_I_(Basel,_Kunstmuseum).jpg"
+   },
+   "tipo": "tema"
+  },
+  "julgamento": {
+   "arquivo": "img/frases/julgamento-hunefer.jpg",
+   "nome": "Julgamento dos mortos (Papiro de Hunefer)",
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "credito": {
+    "autor": "Hunefer",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris.jpg"
+   },
+   "tipo": "tema"
+  },
+  "beijo": {
+   "arquivo": "img/frases/beijo-hayez.jpg",
+   "nome": "O Beijo (Hayez)",
+   "foco": [
+    0.45,
+    0.35
+   ],
+   "credito": {
+    "autor": "Francesco Hayez",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Francesco_Hayez_008.jpg"
+   },
+   "tipo": "tema"
+  },
+  "extase": {
+   "arquivo": "img/frases/extase-teresa.jpg",
+   "nome": "Êxtase de Santa Teresa (Bernini)",
+   "foco": [
+    0.45,
+    0.6
+   ],
+   "credito": {
+    "autor": "Livioandronico2013",
+    "licenca": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ecstasy_of_St._Teresa_HDR.jpg"
+   },
+   "tipo": "tema"
+  },
+  "via-lactea": {
+   "arquivo": "img/frases/via-lactea.jpg",
+   "nome": "Via Láctea sobre o Paranal",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "credito": {
+    "autor": "ESO/H.H.Heyer",
+    "licenca": "CC BY 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_Paranal_(img_7704).jpg"
+   },
+   "tipo": "tema"
+  },
+  "pilares": {
+   "arquivo": "img/frases/pilares-da-criacao.jpg",
+   "nome": "Pilares da Criação (Hubble)",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg"
+   },
+   "tipo": "tema"
+  },
+  "sol": {
+   "arquivo": "img/frases/sol.jpg",
+   "nome": "O Sol",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "NASA/SDO (AIA)",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+   },
+   "tipo": "tema"
+  },
+  "lua": {
+   "arquivo": "img/frases/lua-cheia.jpg",
+   "nome": "Lua cheia",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "credito": {
+    "autor": "Gregory H. Revera",
+    "licenca": "CC BY-SA 3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+   },
+   "tipo": "tema"
+  },
+  "leao": {
+   "arquivo": "img/frases/leao.jpg",
+   "nome": "Leão",
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "credito": {
+    "autor": "Kevin Pluck",
+    "licenca": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lion_waiting_in_Namibia.jpg"
+   },
+   "tipo": "tema"
+  },
+  "viajante": {
+   "arquivo": "img/frases/viajante-nevoa.jpg",
+   "nome": "Viajante sobre o mar de névoa (Friedrich)",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "Caspar David Friedrich",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+   },
+   "tipo": "tema"
+  },
+  "ancient-of-days": {
+   "arquivo": "img/frases/ancient-of-days.jpg",
+   "nome": "O Ancião dos Dias (Blake)",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "credito": {
+    "autor": "William Blake",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:The_Ancient_of_Days_-_etching_with_pen_%26_ink_wc_Whitworth_Art_Gallery_The_University_of_Manchester_UK_The_Bridgeman_Art_Library.jpg"
+   },
+   "tipo": "tema"
+  },
+  "melencolia": {
+   "arquivo": "img/frases/melencolia.jpg",
+   "nome": "Melencolia I (Dürer)",
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "credito": {
+    "autor": "Albrecht Dürer",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_(427760).jpg"
+   },
+   "tipo": "tema"
+  },
+  "fogo": {
+   "arquivo": "img/frases/fogo.jpg",
+   "nome": "Fogo",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "credito": {
+    "autor": "Nenad Stojkovic",
+    "licenca": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Closeup_of_raging_flames_in_a_large_bonfire._-_Flickr_-_shixart1985.jpg"
+   },
+   "tipo": "tema"
+  },
+  "esfinge": {
+   "arquivo": "img/frases/esfinge-roberts.jpg",
+   "nome": "A Esfinge (David Roberts)",
+   "foco": [
+    0.4,
+    0.55
+   ],
+   "credito": {
+    "autor": "David Roberts",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg"
+   },
+   "tipo": "tema"
+  },
+  "diary-capa": {
+   "arquivo": "img/frases/diary-drug-fiend-capa.jpg",
+   "nome": "Diary of a Drug Fiend, 1ª edição (1922)",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "obra"
+  },
+  "crowley-acervo-1": {
+   "arquivo": "img/frases/autores/crowley-1.jpg",
+   "nome": "Crowley no Ceilão (1901), restaurada",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "autor",
+   "acervo": true
+  },
+  "crowley-acervo-2": {
+   "arquivo": "img/frases/autores/crowley-2.jpg",
+   "nome": "Crowley jovem, de gravata-laço (colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "autor",
+   "acervo": true
+  },
+  "crowley-acervo-3": {
+   "arquivo": "img/frases/autores/crowley-3.jpg",
+   "nome": "Crowley jovem, sentado (colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "autor",
+   "acervo": true
+  },
+  "crowley-acervo-4": {
+   "arquivo": "img/frases/autores/crowley-4.jpg",
+   "nome": "Crowley com Rose e Lola (1910, colorizada)",
+   "foco": [
+    0.55,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "crowley-acervo-5": {
+   "arquivo": "img/frases/autores/crowley-5.jpg",
+   "nome": "Crowley de túnica listrada (colorizada)",
+   "foco": [
+    0.5,
+    0.25
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "crowley-acervo-6": {
+   "arquivo": "img/frases/autores/crowley-6.jpg",
+   "nome": "Crowley de túnica listrada e turbante, restaurada",
+   "foco": [
+    0.45,
+    0.25
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "crowley-acervo-7": {
+   "arquivo": "img/frases/autores/crowley-7.jpg",
+   "nome": "Crowley de chapéu e cachimbo (colorizada)",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "autor",
+   "acervo": true
+  },
+  "crowley-acervo-8": {
+   "arquivo": "img/frases/autores/crowley-8.jpg",
+   "nome": "Crowley maduro (colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "autor",
+   "acervo": true
+  },
+  "crowley-acervo-9": {
+   "arquivo": "img/frases/autores/crowley-9.jpg",
+   "nome": "Crowley idoso, de chapéu e cachimbo (colorizada)",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "autor",
+   "acervo": true
+  },
+  "crowley-acervo-10": {
+   "arquivo": "img/frases/autores/crowley-10.jpg",
+   "nome": "Crowley em Londres (c. 1943, colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "autor",
+   "acervo": true
+  },
+  "acervo-charles-stansfeld-jones-1": {
+   "arquivo": "img/frases/autores/charles-stansfeld-jones-1.jpg",
+   "nome": "Charles Stansfeld Jones, Frater Achad (colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-charles-stansfeld-jones-2": {
+   "arquivo": "img/frases/autores/charles-stansfeld-jones-2.jpg",
+   "nome": "Charles Stansfeld Jones de chapéu (colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-charles-stansfeld-jones-3": {
+   "arquivo": "img/frases/autores/charles-stansfeld-jones-3.jpg",
+   "nome": "Charles Stansfeld Jones de túnica (colorizada)",
+   "foco": [
+    0.6,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-austin-osman-spare-1": {
+   "arquivo": "img/frases/autores/austin-osman-spare-1.jpg",
+   "nome": "Austin Osman Spare jovem (colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-annie-besant-1": {
+   "arquivo": "img/frases/autores/annie-besant-1.jpg",
+   "nome": "Annie Besant (colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-motta-1": {
+   "arquivo": "img/frases/autores/motta-1.jpg",
+   "nome": "Marcelo Ramos Motta, restaurada",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-motta-2": {
+   "arquivo": "img/frases/autores/motta-2.jpg",
+   "nome": "Marcelo Ramos Motta junto ao mar",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-motta-3": {
+   "arquivo": "img/frases/autores/motta-3.jpg",
+   "nome": "Marcelo Ramos Motta sorrindo",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-euclydes-1": {
+   "arquivo": "img/frases/autores/euclydes-1.jpg",
+   "nome": "Euclydes Lacerda de Almeida",
+   "foco": [
+    0.65,
+    0.4
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-grady-mcmurtry-1": {
+   "arquivo": "img/frases/autores/grady-mcmurtry-1.jpg",
+   "nome": "Grady McMurtry de túnica vermelha",
+   "foco": [
+    0.5,
+    0.25
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-grady-mcmurtry-2": {
+   "arquivo": "img/frases/autores/grady-mcmurtry-2.jpg",
+   "nome": "Grady McMurtry em meditação",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-grady-e-phyllis-1": {
+   "arquivo": "img/frases/autores/grady-e-phyllis-1.jpg",
+   "nome": "Grady McMurtry e Phyllis Seckler",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-phyllis-seckler-1": {
+   "arquivo": "img/frases/autores/phyllis-seckler-1.jpg",
+   "nome": "Phyllis Seckler com a Árvore da Vida",
+   "foco": [
+    0.5,
+    0.25
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-phyllis-seckler-2": {
+   "arquivo": "img/frases/autores/phyllis-seckler-2.jpg",
+   "nome": "Phyllis Seckler diante do altar",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-gerald-yorke-1": {
+   "arquivo": "img/frases/autores/gerald-yorke-1.jpg",
+   "nome": "Gerald Yorke jovem (colorizada)",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-frieda-harris-1": {
+   "arquivo": "img/frases/autores/frieda-harris-1.jpg",
+   "nome": "Lady Frieda Harris",
+   "foco": [
+    0.55,
+    0.25
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-kenneth-grant-1": {
+   "arquivo": "img/frases/autores/kenneth-grant-1.jpg",
+   "nome": "Kenneth Grant jovem (colorizada)",
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "credito": {
+    "autor": "foto restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-raul-seixas-1": {
+   "arquivo": "img/frases/autores/raul-seixas-1.jpg",
+   "nome": "Raul Seixas, capa de Krig-ha, Bandolo! (1973)",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "credito": {
+    "autor": "capa de disco (Philips, 1973), restaurada (acervo do Seu Chaos)",
+    "licenca": "direitos da foto original não verificados; uso interno",
+    "fonte": ""
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-raul-seixas-2": {
+   "arquivo": "img/frases/autores/raul-seixas-2.jpg",
+   "nome": "Raul Seixas de óculos (1972)",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "credito": {
+    "autor": "Correio da Manhã (Arquivo Nacional)",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Raul_Seixas_(1972).tif"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-raul-seixas-3": {
+   "arquivo": "img/frases/autores/raul-seixas-3.jpg",
+   "nome": "Raul Seixas no palco (1972)",
+   "foco": [
+    0.47,
+    0.2
+   ],
+   "credito": {
+    "autor": "Correio da Manhã (Arquivo Nacional)",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Raul_Seixas_2_(1972).tif"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-raul-seixas-4": {
+   "arquivo": "img/frases/autores/raul-seixas-4.jpg",
+   "nome": "Raul Seixas sentado (1972)",
+   "foco": [
+    0.63,
+    0.21
+   ],
+   "credito": {
+    "autor": "Correio da Manhã (Arquivo Nacional)",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Raul_Seixas_3_(1972).jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-raul-seixas-5": {
+   "arquivo": "img/frases/autores/raul-seixas-5.jpg",
+   "nome": "Capa de Gita (1974)",
+   "foco": [
+    0.4,
+    0.2
+   ],
+   "credito": {
+    "autor": "capa de disco (Philips, 1974); autor da foto desconhecido",
+    "licenca": "direitos reservados (capa de disco; arquivo não livre da Wikipédia em português); uso interno",
+    "fonte": "https://pt.wikipedia.org/wiki/Ficheiro:Gita.jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-raul-seixas-6": {
+   "arquivo": "img/frases/autores/raul-seixas-6.jpg",
+   "nome": "Capa de Novo Aeon (1975)",
+   "foco": [
+    0.22,
+    0.42
+   ],
+   "credito": {
+    "autor": "capa de disco (Philips, 1975); foto de Aldo Luiz",
+    "licenca": "direitos reservados (capa de disco; arquivo não livre da Wikipédia em português); uso interno",
+    "fonte": "https://pt.wikipedia.org/wiki/Ficheiro:Novo-aeon.jpeg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-fernando-pessoa-1": {
+   "arquivo": "img/frases/autores/fernando-pessoa-1.jpg",
+   "nome": "Fernando Pessoa de chapéu (c. 1914)",
+   "foco": [
+    0.45,
+    0.42
+   ],
+   "credito": {
+    "autor": "Autor desconhecido (domínio público)",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pessoa_chapeu.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-fernando-pessoa-2": {
+   "arquivo": "img/frases/autores/fernando-pessoa-2.jpg",
+   "nome": "Fernando Pessoa aos 40 anos (1928)",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fp40.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-fernando-pessoa-3": {
+   "arquivo": "img/frases/autores/fernando-pessoa-3.jpg",
+   "nome": "Pessoa no balcão do Abel, Lisboa (1929)",
+   "foco": [
+    0.43,
+    0.33
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pessoacopo.jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-helena-blavatsky-1": {
+   "arquivo": "img/frases/autores/helena-blavatsky-1.jpg",
+   "nome": "Helena Blavatsky com a mão no rosto",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "credito": {
+    "autor": "George Grantham Bain Collection (Library of Congress)",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Mme._Blavatsky,_head-and-shoulders_portrait_LCCN2005688465.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-helena-blavatsky-2": {
+   "arquivo": "img/frases/autores/helena-blavatsky-2.jpg",
+   "nome": "Helena Blavatsky em Londres (1889)",
+   "foco": [
+    0.5,
+    0.38
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Blavatsky.006.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-helena-blavatsky-3": {
+   "arquivo": "img/frases/autores/helena-blavatsky-3.jpg",
+   "nome": "Helena Blavatsky de perfil (1875)",
+   "foco": [
+    0.66,
+    0.22
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Blavatsky_1875.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-helena-blavatsky-4": {
+   "arquivo": "img/frases/autores/helena-blavatsky-4.jpg",
+   "nome": "Blavatsky pintada por Schmiechen (1884)",
+   "foco": [
+    0.47,
+    0.41
+   ],
+   "credito": {
+    "autor": "Hermann Schmiechen (1855-1923)",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:HPB_by_Schmiechen.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-eliphas-levi-1": {
+   "arquivo": "img/frases/autores/eliphas-levi-1.jpg",
+   "nome": "Éliphas Lévi (1874)",
+   "foco": [
+    0.47,
+    0.33
+   ],
+   "credito": {
+    "autor": "Charles Revel",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Eliphas_Levi_1874.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-eliphas-levi-2": {
+   "arquivo": "img/frases/autores/eliphas-levi-2.jpg",
+   "nome": "Éliphas Lévi sentado (1872)",
+   "foco": [
+    0.47,
+    0.22
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Eliphas_Levi_1872_Photo_Originale.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-eliphas-levi-3": {
+   "arquivo": "img/frases/autores/eliphas-levi-3.jpg",
+   "nome": "Éliphas Lévi de pé (1864)",
+   "foco": [
+    0.44,
+    0.22
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Eliphas_Levi_1864_Photo_Originale.jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-dion-fortune-1": {
+   "arquivo": "img/frases/autores/dion-fortune-1.jpg",
+   "nome": "Dion Fortune jovem",
+   "foco": [
+    0.48,
+    0.3
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Violet_Mary_Firthova_(1890_1946).jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-victor-neuburg-1": {
+   "arquivo": "img/frases/autores/victor-neuburg-1.jpg",
+   "nome": "Victor Neuburg (c. 1923)",
+   "foco": [
+    0.5,
+    0.24
+   ],
+   "credito": {
+    "autor": "Desconhecido",
+    "licenca": "Desconhecida",
+    "fonte": "https://aleistercrowleytimeline.com/People/Neuburg-Victor.html"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-jack-parsons-2": {
+   "arquivo": "img/frases/autores/jack-parsons-2.jpg",
+   "nome": "Jack Parsons no Arroyo Seco (1943)",
+   "foco": [
+    0.65,
+    0.12
+   ],
+   "credito": {
+    "autor": "NASA/JPL",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Jack_Parsons_(cropped).jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-jack-parsons-1": {
+   "arquivo": "img/frases/autores/jack-parsons-1.jpg",
+   "nome": "Jack Parsons (1941)",
+   "foco": [
+    0.5,
+    0.38
+   ],
+   "credito": {
+    "autor": "NASA/JPL",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Jack_Parsons_2.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-jack-parsons-3": {
+   "arquivo": "img/frases/autores/jack-parsons-3.jpg",
+   "nome": "Parsons com a equipe do JATO (1941)",
+   "foco": [
+    0.17,
+    0.15
+   ],
+   "credito": {
+    "autor": "NASA/JPL",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:JATO_Flight_Test_Crew_-_GPN-2000-001537.jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-israel-regardie-1": {
+   "arquivo": "img/frases/autores/israel-regardie-1.jpg",
+   "nome": "Israel Regardie",
+   "foco": [
+    0.65,
+    0.33
+   ],
+   "credito": {
+    "autor": "Desconhecido",
+    "licenca": "Non-free (fair use, Wikipedia)",
+    "fonte": "https://en.wikipedia.org/wiki/File:Israel_Regardie.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-jane-wolfe-1": {
+   "arquivo": "img/frases/autores/jane-wolfe-1.jpg",
+   "nome": "Jane Wolfe atriz (1914)",
+   "foco": [
+    0.6,
+    0.3
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Jane_Wolfe,_stage_actress_(SAYRE_11489).jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-jane-wolfe-2": {
+   "arquivo": "img/frases/autores/jane-wolfe-2.jpg",
+   "nome": "Jane Wolfe em Cefalù",
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Jane_Wolfe_Cefal%C3%B9.jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-jane-wolfe-3": {
+   "arquivo": "img/frases/autores/jane-wolfe-3.jpg",
+   "nome": "Jane Wolfe na capa do Kalem Kalendar (1912)",
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "credito": {
+    "autor": "Kalem Company",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Kalem_Kalendar_1912-01-05_Jane_Wolfe.jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-leah-hirsig-1": {
+   "arquivo": "img/frases/autores/leah-hirsig-1.jpg",
+   "nome": "Leah Hirsig, Alostrael (1919)",
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "credito": {
+    "autor": "Autor desconhecido",
+    "licenca": "Public domain",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Leah_Hirsig.jpg"
+   },
+   "tipo": "cena",
+   "acervo": true
+  },
+  "acervo-paulo-coelho-2": {
+   "arquivo": "img/frases/autores/paulo-coelho-2.jpg",
+   "nome": "Paulo Coelho (2007)",
+   "foco": [
+    0.45,
+    0.42
+   ],
+   "credito": {
+    "autor": "Paul Macleod",
+    "licenca": "CC BY 3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Paulo_Coelho_2007-04-09_001_(cropped).jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-paulo-coelho-5": {
+   "arquivo": "img/frases/autores/paulo-coelho-5.jpg",
+   "nome": "Paulo Coelho em Genebra (2024)",
+   "foco": [
+    0.5,
+    0.38
+   ],
+   "credito": {
+    "autor": "Lula Oficial (foto de Ricardo Stuckert / PR)",
+    "licenca": "CC BY-SA 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Paulo_Coelho,_June_2024.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-paulo-coelho-3": {
+   "arquivo": "img/frases/autores/paulo-coelho-3.jpg",
+   "nome": "Paulo Coelho falando (2008)",
+   "foco": [
+    0.4,
+    0.3
+   ],
+   "credito": {
+    "autor": "nrkbeta",
+    "licenca": "CC BY-SA 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Paulo_Coelho_nrkbeta.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-paulo-coelho-4": {
+   "arquivo": "img/frases/autores/paulo-coelho-4.jpg",
+   "nome": "Paulo Coelho em Zurique (2007)",
+   "foco": [
+    0.5,
+    0.33
+   ],
+   "credito": {
+    "autor": "Marcello Casal Jr./ABr",
+    "licenca": "CC BY 3.0 br",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Paulo_Coelho_30102007.jpg"
+   },
+   "tipo": "pessoa",
+   "acervo": true
+  },
+  "acervo-paulo-coelho-1": {
+   "arquivo": "img/frases/autores/paulo-coelho-1.jpg",
+   "nome": "Paulo Coelho em Riga (1998)",
+   "foco": [
+    0.3,
+    0.35
+   ],
+   "credito": {
+    "autor": "Einarspetz (sv.wikipedia)",
+    "licenca": "CC BY-SA 3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Paulo.JPG"
+   },
+   "tipo": "cena",
+   "acervo": true
+  }
+ },
+ "autores": {
+  "Aleister Crowley": [
+   "crowley-acervo-1",
+   "crowley-acervo-4",
+   "crowley-acervo-5",
+   "crowley-pensador",
+   "crowley-1913",
+   "crowley-baphomet",
+   "crowley-jovem",
+   "crowley-chapeu",
+   "crowley-osiris",
+   "crowley-golden-dawn",
+   "crowley-sentado",
+   "crowley-collected-works",
+   "crowley-silencio",
+   "crowley-acervo-2",
+   "crowley-acervo-3",
+   "crowley-acervo-6",
+   "crowley-acervo-7",
+   "crowley-acervo-8",
+   "crowley-acervo-9",
+   "crowley-acervo-10"
+  ],
+  "Charles Stansfeld Jones": [
+   "acervo-charles-stansfeld-jones-1",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3"
+  ],
+  "Austin Osman Spare": [
+   "acervo-austin-osman-spare-1"
+  ],
+  "Annie Besant": [
+   "acervo-annie-besant-1"
+  ],
+  "Marcelo Ramos Motta": [
+   "acervo-motta-1",
+   "acervo-motta-2",
+   "acervo-motta-3"
+  ],
+  "Euclydes Lacerda de Almeida": [
+   "acervo-euclydes-1"
+  ],
+  "Grady McMurtry": [
+   "acervo-grady-mcmurtry-1",
+   "acervo-grady-mcmurtry-2",
+   "acervo-grady-e-phyllis-1"
+  ],
+  "Phyllis Seckler": [
+   "acervo-phyllis-seckler-1",
+   "acervo-phyllis-seckler-2"
+  ],
+  "Gerald Yorke": [
+   "acervo-gerald-yorke-1"
+  ],
+  "Frieda Harris": [
+   "acervo-frieda-harris-1"
+  ],
+  "Kenneth Grant": [
+   "acervo-kenneth-grant-1"
+  ],
+  "Raul Seixas": [
+   "acervo-raul-seixas-2",
+   "acervo-raul-seixas-1",
+   "acervo-raul-seixas-3",
+   "acervo-raul-seixas-4",
+   "acervo-raul-seixas-5",
+   "acervo-raul-seixas-6"
+  ],
+  "Fernando Pessoa": [
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "Helena Blavatsky": [
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4"
+  ],
+  "Éliphas Lévi": [
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "Dion Fortune": [
+   "acervo-dion-fortune-1"
+  ],
+  "Victor Neuburg": [
+   "acervo-victor-neuburg-1"
+  ],
+  "Jack Parsons": [
+   "acervo-jack-parsons-2",
+   "acervo-jack-parsons-3",
+   "acervo-jack-parsons-1"
+  ],
+  "Israel Regardie": [
+   "acervo-israel-regardie-1"
+  ],
+  "Jane Wolfe": [
+   "acervo-jane-wolfe-1",
+   "acervo-jane-wolfe-3",
+   "acervo-jane-wolfe-2"
+  ],
+  "Leah Hirsig": [
+   "acervo-leah-hirsig-1"
+  ],
+  "Paulo Coelho": [
+   "acervo-paulo-coelho-2",
+   "acervo-paulo-coelho-5",
+   "acervo-paulo-coelho-3",
+   "acervo-paulo-coelho-4",
+   "acervo-paulo-coelho-1"
+  ]
+ },
+ "retratos": {
+  "Aleister Crowley": "crowley-pensador",
+  "Charles Stansfeld Jones": "acervo-charles-stansfeld-jones-1",
+  "Austin Osman Spare": "acervo-austin-osman-spare-1",
+  "Annie Besant": "acervo-annie-besant-1",
+  "Marcelo Ramos Motta": "acervo-motta-1",
+  "Euclydes Lacerda de Almeida": "acervo-euclydes-1",
+  "Grady McMurtry": "acervo-grady-mcmurtry-1",
+  "Phyllis Seckler": "acervo-phyllis-seckler-1",
+  "Gerald Yorke": "acervo-gerald-yorke-1",
+  "Frieda Harris": "acervo-frieda-harris-1",
+  "Kenneth Grant": "acervo-kenneth-grant-1",
+  "Raul Seixas": "acervo-raul-seixas-2",
+  "Fernando Pessoa": "acervo-fernando-pessoa-1",
+  "Helena Blavatsky": "acervo-helena-blavatsky-1",
+  "Éliphas Lévi": "acervo-eliphas-levi-1",
+  "Dion Fortune": "acervo-dion-fortune-1",
+  "Victor Neuburg": "acervo-victor-neuburg-1",
+  "Jack Parsons": "acervo-jack-parsons-1",
+  "Israel Regardie": "acervo-israel-regardie-1",
+  "Jane Wolfe": "acervo-jane-wolfe-1",
+  "Paulo Coelho": "acervo-paulo-coelho-2"
+ },
+ "obras": {
+  "Liber AL vel Legis (The Book of the Law)": [
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo"
+  ],
+  "The Book of Lies (Liber CCCXXXIII)": [
+   "laylah",
+   "crowley-collected-works"
+  ],
+  "Magick in Theory and Practice": [
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama"
+  ],
+  "Little Essays Toward Truth": [
+   "crowley-pensador",
+   "crowley-chapeu"
+  ],
+  "Liber Aleph vel CXI: The Book of Wisdom or Folly": [
+   "crowley-osiris",
+   "arvore"
+  ],
+  "Duty": [
+   "viajante",
+   "crowley-1913"
+  ],
+  "Magick Without Tears": [
+   "crowley-chapeu",
+   "crowley-sentado"
+  ],
+  "The Confessions of Aleister Crowley": [
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine"
+  ],
+  "Tao Teh King (Liber CLVII), versão de Crowley": [
+   "laozi"
+  ],
+  "The Book of Thoth": [
+   "arvore",
+   "hexagrama"
+  ],
+  "Liber II: The Message of the Master Therion": [
+   "estela",
+   "sol"
+  ],
+  "Liber DCCCXXXVII: The Law of Liberty": [
+   "viajante",
+   "leao"
+  ],
+  "Liber CVI: Concerning Death": [
+   "julgamento",
+   "ilha-dos-mortos"
+  ],
+  "Liber Oz (Liber LXXVII)": [
+   "viajante",
+   "leao"
+  ],
+  "Hymn to Pan (poema)": [
+   "pan"
+  ],
+  "Eight Lectures on Yoga": [
+   "crowley-silencio",
+   "laozi"
+  ],
+  "Diary of a Drug Fiend": [
+   "diary-capa",
+   "abadia"
+  ],
+  "Moonchild": [
+   "lua"
+  ],
+  "Hino a Pã (tradução do poema de Crowley)": [
+   "pan"
+  ],
+  "No Túmulo de Christian Rosenkreutz": [
+   "arvore",
+   "flammarion"
+  ],
+  "Na sombra do Monte Abiegno": [
+   "kangchenjunga",
+   "arvore"
+  ],
+  "Iniciação": [
+   "flammarion"
+  ],
+  "The Voice of the Silence": [
+   "harpocrates",
+   "laozi"
+  ],
+  "Liber 49 (The Book of Babalon)": [
+   "fogo",
+   "lua"
+  ],
+  "The Book of Babalon": [
+   "fogo",
+   "lua"
+  ],
+  "The Mystical Qabalah": [
+   "arvore"
+  ],
+  "The Tree of Life: A Study in Magic": [
+   "arvore",
+   "circulo-magico"
+  ]
+ },
+ "temas": {
+  "silêncio": [
+   "harpocrates",
+   "silencio-fuseli",
+   "crowley-silencio"
+  ],
+  "harpócrates": [
+   "harpocrates",
+   "crowley-silencio"
+  ],
+  "segredo": [
+   "harpocrates",
+   "esfinge"
+  ],
+  "vontade": [
+   "estela",
+   "viajante",
+   "sol"
+  ],
+  "identidade": [
+   "via-lactea",
+   "pilares"
+  ],
+  "amor": [
+   "beijo",
+   "extase"
+  ],
+  "união": [
+   "beijo"
+  ],
+  "sexo": [
+   "beijo",
+   "extase"
+  ],
+  "prazer": [
+   "extase",
+   "beijo"
+  ],
+  "desejo": [
+   "fogo",
+   "beijo"
+  ],
+  "êxtase": [
+   "extase",
+   "sol"
+  ],
+  "devoção": [
+   "extase"
+  ],
+  "entrega": [
+   "extase"
+  ],
+  "fé": [
+   "extase"
+  ],
+  "liberdade": [
+   "viajante",
+   "via-lactea"
+  ],
+  "autonomia": [
+   "viajante"
+  ],
+  "ousadia": [
+   "leao",
+   "viajante"
+  ],
+  "morte": [
+   "vanitas",
+   "ilha-dos-mortos",
+   "julgamento"
+  ],
+  "dor": [
+   "ilha-dos-mortos"
+  ],
+  "tempo": [
+   "vanitas"
+  ],
+  "ciclo": [
+   "lua"
+  ],
+  "alegria": [
+   "sol",
+   "pan"
+  ],
+  "vida": [
+   "sol",
+   "pilares"
+  ],
+  "luz": [
+   "sol"
+  ],
+  "renovação": [
+   "sol"
+  ],
+  "magia": [
+   "circulo-magico",
+   "crowley-baphomet"
+  ],
+  "ritual": [
+   "circulo-magico"
+  ],
+  "prática": [
+   "circulo-magico",
+   "crowley-silencio"
+  ],
+  "iniciação": [
+   "flammarion",
+   "crowley-golden-dawn"
+  ],
+  "aspiração": [
+   "flammarion",
+   "kangchenjunga"
+  ],
+  "grande obra": [
+   "flammarion",
+   "arvore"
+  ],
+  "caminho": [
+   "kangchenjunga",
+   "viajante"
+  ],
+  "abismo": [
+   "kangchenjunga"
+  ],
+  "mistério": [
+   "esfinge",
+   "lua",
+   "flammarion"
+  ],
+  "esfinge": [
+   "esfinge"
+  ],
+  "coragem": [
+   "leao",
+   "kangchenjunga"
+  ],
+  "força": [
+   "leao",
+   "sol"
+  ],
+  "poder": [
+   "leao"
+  ],
+  "luta": [
+   "leao",
+   "fogo"
+  ],
+  "humor ácido": [
+   "crowley-1913",
+   "melencolia"
+  ],
+  "dúvida": [
+   "melencolia"
+  ],
+  "razão": [
+   "melencolia",
+   "ancient-of-days"
+  ],
+  "mente": [
+   "melencolia"
+  ],
+  "sabedoria": [
+   "melencolia",
+   "laozi"
+  ],
+  "verdade": [
+   "julgamento",
+   "sol"
+  ],
+  "moral": [
+   "julgamento"
+  ],
+  "arte": [
+   "ancient-of-days",
+   "pan"
+  ],
+  "poesia": [
+   "pan"
+  ],
+  "criação": [
+   "ancient-of-days",
+   "pilares"
+  ],
+  "tao": [
+   "laozi"
+  ],
+  "harmonia": [
+   "laozi"
+  ],
+  "equanimidade": [
+   "laozi"
+  ],
+  "paciência": [
+   "laozi"
+  ],
+  "desapego": [
+   "laozi"
+  ],
+  "meditação": [
+   "crowley-silencio",
+   "laozi"
+  ],
+  "foco": [
+   "crowley-silencio"
+  ],
+  "disciplina": [
+   "crowley-silencio"
+  ],
+  "fogo": [
+   "fogo"
+  ],
+  "excesso": [
+   "fogo"
+  ],
+  "loucura": [
+   "fogo",
+   "melencolia"
+  ],
+  "instinto": [
+   "leao",
+   "pan"
+  ],
+  "sagrado": [
+   "estela",
+   "extase"
+  ],
+  "lei": [
+   "estela",
+   "liber-al-manuscrito"
+  ],
+  "pureza": [
+   "lua"
+  ],
+  "inocência": [
+   "lua"
+  ],
+  "solidão": [
+   "viajante"
+  ],
+  "ego": [
+   "melencolia"
+  ],
+  "microcosmo": [
+   "pilares",
+   "arvore"
+  ],
+  "unidade": [
+   "pilares"
+  ],
+  "tarô": [
+   "arvore"
+  ],
+  "origem": [
+   "pilares"
+  ],
+  "perfeição": [
+   "pilares"
+  ],
+  "consciência": [
+   "via-lactea"
+  ],
+  "respeito": [
+   "via-lactea"
+  ],
+  "tolerância": [
+   "via-lactea"
+  ],
+  "comunidade": [
+   "abadia"
+  ],
+  "sociedade": [
+   "abadia"
+  ],
+  "política": [
+   "viajante"
+  ],
+  "ação": [
+   "leao",
+   "sol"
+  ],
+  "pã": [
+   "pan"
+  ],
+  "refúgio": [
+   "abadia"
+  ],
+  "medo": [
+   "ilha-dos-mortos"
+  ],
+  "mal": [
+   "vanitas"
+  ],
+  "experiência": [
+   "kangchenjunga"
+  ],
+  "memória": [
+   "vanitas"
+  ],
+  "história": [
+   "boleskine"
+  ],
+  "linguagem": [
+   "liber-al-manuscrito"
+  ],
+  "espanto": [
+   "pilares",
+   "via-lactea"
+  ],
+  "prudência": [
+   "esfinge"
+  ],
+  "autoconhecimento": [
+   "esfinge",
+   "via-lactea"
+  ],
+  "sonho": [
+   "lua",
+   "viajante"
+  ],
+  "alma": [
+   "via-lactea",
+   "flammarion"
+  ],
+  "deus": [
+   "ancient-of-days",
+   "sol"
+  ],
+  "natureza": [
+   "pan",
+   "viajante"
+  ]
+ },
+ "frases": {
+  "f001": [
+   "crowley-acervo-1",
+   "via-lactea",
+   "pilares",
+   "estela",
+   "crowley-acervo-2",
+   "crowley-pensador"
+  ],
+  "f002": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-1913"
+  ],
+  "f003": [
+   "crowley-acervo-1",
+   "via-lactea",
+   "pilares",
+   "estela",
+   "crowley-acervo-2",
+   "crowley-acervo-5"
+  ],
+  "f004": [
+   "crowley-acervo-4",
+   "via-lactea",
+   "pilares",
+   "beijo",
+   "crowley-acervo-3",
+   "crowley-pensador"
+  ],
+  "f005": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-1913"
+  ],
+  "f006": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-baphomet"
+  ],
+  "f007": [
+   "crowley-acervo-1",
+   "beijo",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-2",
+   "crowley-jovem"
+  ],
+  "f008": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-chapeu"
+  ],
+  "f009": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-osiris"
+  ],
+  "f010": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-golden-dawn"
+  ],
+  "f011": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-2",
+   "crowley-sentado"
+  ],
+  "f012": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-3",
+   "crowley-collected-works"
+  ],
+  "f013": [
+   "crowley-acervo-1",
+   "beijo",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-2",
+   "crowley-silencio"
+  ],
+  "f014": [
+   "crowley-acervo-4",
+   "beijo",
+   "estela",
+   "crowley-acervo-3",
+   "crowley-acervo-2",
+   "crowley-acervo-7"
+  ],
+  "f015": [
+   "crowley-acervo-1",
+   "vanitas",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-2",
+   "crowley-acervo-3"
+  ],
+  "f016": [
+   "crowley-acervo-4",
+   "via-lactea",
+   "pilares",
+   "fogo",
+   "crowley-acervo-3",
+   "crowley-acervo-6"
+  ],
+  "f017": [
+   "crowley-acervo-1",
+   "vanitas",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-2",
+   "crowley-acervo-7"
+  ],
+  "f018": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-acervo-8"
+  ],
+  "f019": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-acervo-9"
+  ],
+  "f020": [
+   "crowley-acervo-4",
+   "fogo",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-3",
+   "crowley-acervo-10"
+  ],
+  "f021": [
+   "crowley-acervo-1",
+   "vanitas",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-2",
+   "crowley-pensador"
+  ],
+  "f022": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-1913"
+  ],
+  "f023": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-acervo-5"
+  ],
+  "f024": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-pensador"
+  ],
+  "f025": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-1913"
+  ],
+  "f026": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-baphomet"
+  ],
+  "f027": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-jovem"
+  ],
+  "f028": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-chapeu"
+  ],
+  "f029": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-osiris"
+  ],
+  "f030": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-golden-dawn"
+  ],
+  "f031": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-sentado"
+  ],
+  "f032": [
+   "crowley-acervo-4",
+   "vanitas",
+   "estela",
+   "liber-al-manuscrito",
+   "crowley-acervo-3",
+   "crowley-collected-works"
+  ],
+  "f033": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-silencio"
+  ],
+  "f034": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-acervo-2"
+  ],
+  "f035": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-acervo-3"
+  ],
+  "f036": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-acervo-6"
+  ],
+  "f037": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-acervo-7"
+  ],
+  "f038": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-acervo-8"
+  ],
+  "f039": [
+   "crowley-acervo-1",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-2",
+   "crowley-acervo-9"
+  ],
+  "f040": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-acervo-10"
+  ],
+  "f041": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "beijo",
+   "crowley-acervo-3",
+   "crowley-acervo-1"
+  ],
+  "f042": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "melencolia",
+   "crowley-acervo-2",
+   "crowley-acervo-4"
+  ],
+  "f043": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "kangchenjunga",
+   "crowley-acervo-3",
+   "crowley-acervo-5"
+  ],
+  "f044": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "crowley-1913",
+   "crowley-acervo-2",
+   "crowley-pensador"
+  ],
+  "f045": [
+   "crowley-acervo-4",
+   "vanitas",
+   "beijo",
+   "laylah",
+   "crowley-acervo-3",
+   "crowley-1913"
+  ],
+  "f046": [
+   "crowley-acervo-5",
+   "vanitas",
+   "beijo",
+   "laylah",
+   "crowley-acervo-2",
+   "crowley-baphomet"
+  ],
+  "f047": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "viajante",
+   "crowley-acervo-3",
+   "crowley-jovem"
+  ],
+  "f048": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "via-lactea",
+   "crowley-acervo-2",
+   "crowley-chapeu"
+  ],
+  "f049": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "viajante",
+   "crowley-acervo-3",
+   "crowley-osiris"
+  ],
+  "f050": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "viajante",
+   "crowley-acervo-2",
+   "crowley-golden-dawn"
+  ],
+  "f051": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "extase",
+   "crowley-acervo-3",
+   "crowley-sentado"
+  ],
+  "f052": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "ancient-of-days",
+   "crowley-acervo-2",
+   "crowley-acervo-3"
+  ],
+  "f053": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "flammarion",
+   "crowley-acervo-3",
+   "crowley-silencio"
+  ],
+  "f054": [
+   "crowley-acervo-5",
+   "beijo",
+   "laylah",
+   "crowley-collected-works",
+   "crowley-acervo-2",
+   "crowley-acervo-7"
+  ],
+  "f055": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "via-lactea",
+   "crowley-acervo-3",
+   "crowley-acervo-8"
+  ],
+  "f056": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "circulo-magico",
+   "crowley-acervo-2",
+   "crowley-acervo-6"
+  ],
+  "f057": [
+   "crowley-acervo-4",
+   "vanitas",
+   "beijo",
+   "laylah",
+   "crowley-acervo-3",
+   "crowley-acervo-7"
+  ],
+  "f058": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "extase",
+   "crowley-acervo-2",
+   "crowley-acervo-8"
+  ],
+  "f059": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "melencolia",
+   "crowley-acervo-3",
+   "crowley-acervo-9"
+  ],
+  "f060": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "melencolia",
+   "crowley-acervo-2",
+   "crowley-acervo-10"
+  ],
+  "f061": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "fogo",
+   "crowley-acervo-3",
+   "crowley-acervo-1"
+  ],
+  "f062": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "crowley-1913",
+   "crowley-acervo-2",
+   "crowley-acervo-4"
+  ],
+  "f063": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "melencolia",
+   "crowley-acervo-3",
+   "crowley-acervo-5"
+  ],
+  "f064": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "julgamento",
+   "crowley-acervo-2",
+   "crowley-pensador"
+  ],
+  "f065": [
+   "crowley-acervo-4",
+   "laylah",
+   "crowley-collected-works",
+   "leao",
+   "crowley-acervo-3",
+   "crowley-1913"
+  ],
+  "f066": [
+   "crowley-acervo-4",
+   "estela",
+   "sol",
+   "crowley-acervo-7",
+   "crowley-baphomet",
+   "crowley-osiris"
+  ],
+  "f067": [
+   "crowley-acervo-5",
+   "estela",
+   "sol",
+   "crowley-acervo-6",
+   "crowley-jovem",
+   "crowley-golden-dawn"
+  ],
+  "f068": [
+   "crowley-acervo-4",
+   "estela",
+   "sol",
+   "crowley-acervo-7",
+   "crowley-chapeu",
+   "crowley-sentado"
+  ],
+  "f069": [
+   "crowley-acervo-5",
+   "estela",
+   "sol",
+   "crowley-acervo-6",
+   "crowley-osiris",
+   "crowley-collected-works"
+  ],
+  "f070": [
+   "crowley-acervo-4",
+   "estela",
+   "sol",
+   "crowley-acervo-7",
+   "crowley-golden-dawn",
+   "crowley-silencio"
+  ],
+  "f071": [
+   "crowley-acervo-5",
+   "beijo",
+   "estela",
+   "sol",
+   "crowley-acervo-6",
+   "crowley-sentado"
+  ],
+  "f072": [
+   "crowley-acervo-4",
+   "viajante",
+   "leao",
+   "crowley-acervo-10",
+   "crowley-collected-works",
+   "crowley-acervo-3"
+  ],
+  "f073": [
+   "crowley-acervo-5",
+   "viajante",
+   "leao",
+   "crowley-acervo-9",
+   "crowley-silencio",
+   "crowley-acervo-6"
+  ],
+  "f074": [
+   "crowley-acervo-4",
+   "viajante",
+   "leao",
+   "crowley-acervo-10",
+   "crowley-acervo-2",
+   "crowley-acervo-7"
+  ],
+  "f075": [
+   "crowley-acervo-5",
+   "viajante",
+   "crowley-1913",
+   "via-lactea",
+   "crowley-acervo-7",
+   "crowley-acervo-3"
+  ],
+  "f076": [
+   "crowley-acervo-4",
+   "viajante",
+   "crowley-1913",
+   "flammarion",
+   "crowley-acervo-6",
+   "crowley-acervo-9"
+  ],
+  "f077": [
+   "crowley-acervo-5",
+   "estela",
+   "viajante",
+   "crowley-1913",
+   "crowley-acervo-7",
+   "crowley-acervo-10"
+  ],
+  "f078": [
+   "crowley-acervo-4",
+   "estela",
+   "viajante",
+   "crowley-1913",
+   "crowley-acervo-6",
+   "crowley-acervo-8"
+  ],
+  "f079": [
+   "crowley-acervo-5",
+   "viajante",
+   "crowley-1913",
+   "sol",
+   "crowley-acervo-7",
+   "crowley-acervo-9"
+  ],
+  "f080": [
+   "crowley-acervo-4",
+   "viajante",
+   "crowley-1913",
+   "via-lactea",
+   "crowley-acervo-6",
+   "crowley-acervo-10"
+  ],
+  "f081": [
+   "crowley-acervo-5",
+   "viajante",
+   "crowley-1913",
+   "via-lactea",
+   "crowley-acervo-7",
+   "crowley-acervo-1"
+  ],
+  "f082": [
+   "crowley-acervo-4",
+   "viajante",
+   "crowley-1913",
+   "via-lactea",
+   "crowley-acervo-6"
+  ],
+  "f083": [
+   "crowley-acervo-5",
+   "viajante",
+   "crowley-1913",
+   "crowley-acervo-7",
+   "crowley-baphomet"
+  ],
+  "f084": [
+   "crowley-acervo-4",
+   "viajante",
+   "leao",
+   "crowley-acervo-7",
+   "crowley-pensador",
+   "crowley-jovem"
+  ],
+  "f085": [
+   "crowley-acervo-5",
+   "viajante",
+   "leao",
+   "via-lactea",
+   "crowley-acervo-6",
+   "crowley-1913"
+  ],
+  "f086": [
+   "crowley-acervo-4",
+   "viajante",
+   "leao",
+   "circulo-magico",
+   "crowley-acervo-7",
+   "crowley-baphomet"
+  ],
+  "f087": [
+   "crowley-acervo-5",
+   "viajante",
+   "leao",
+   "extase",
+   "crowley-acervo-6",
+   "crowley-jovem"
+  ],
+  "f088": [
+   "crowley-acervo-4",
+   "beijo",
+   "viajante",
+   "leao",
+   "crowley-acervo-7",
+   "crowley-chapeu"
+  ],
+  "f089": [
+   "crowley-acervo-5",
+   "via-lactea",
+   "pilares",
+   "harpocrates",
+   "crowley-acervo-6",
+   "crowley-osiris"
+  ],
+  "f090": [
+   "crowley-acervo-4",
+   "julgamento",
+   "ilha-dos-mortos",
+   "vanitas",
+   "crowley-acervo-7",
+   "crowley-golden-dawn"
+  ],
+  "f091": [
+   "crowley-acervo-5",
+   "julgamento",
+   "ilha-dos-mortos",
+   "vanitas",
+   "crowley-acervo-6",
+   "crowley-sentado"
+  ],
+  "f092": [
+   "crowley-acervo-4",
+   "vanitas",
+   "beijo",
+   "julgamento",
+   "crowley-acervo-7",
+   "crowley-collected-works"
+  ],
+  "f093": [
+   "crowley-acervo-5",
+   "vanitas",
+   "julgamento",
+   "ilha-dos-mortos",
+   "crowley-acervo-6",
+   "crowley-silencio"
+  ],
+  "f094": [
+   "crowley-acervo-4",
+   "estela",
+   "circulo-magico",
+   "crowley-baphomet",
+   "crowley-acervo-8",
+   "crowley-acervo-2"
+  ],
+  "f095": [
+   "crowley-acervo-5",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-7",
+   "crowley-acervo-3"
+  ],
+  "f096": [
+   "crowley-acervo-4",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-8",
+   "crowley-acervo-6"
+  ],
+  "f097": [
+   "crowley-acervo-5",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-7",
+   "crowley-acervo-10"
+  ],
+  "f098": [
+   "crowley-acervo-4",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-8",
+   "crowley-acervo-1"
+  ],
+  "f099": [
+   "crowley-acervo-5",
+   "estela",
+   "circulo-magico",
+   "crowley-baphomet",
+   "crowley-acervo-7",
+   "crowley-acervo-9"
+  ],
+  "f100": [
+   "crowley-acervo-4",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-8",
+   "crowley-acervo-10"
+  ],
+  "f101": [
+   "crowley-acervo-5",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-7",
+   "crowley-acervo-1"
+  ],
+  "f102": [
+   "crowley-acervo-4",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-8",
+   "crowley-1913"
+  ],
+  "f103": [
+   "crowley-acervo-5",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-7"
+  ],
+  "f104": [
+   "crowley-acervo-4",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-8",
+   "crowley-pensador"
+  ],
+  "f105": [
+   "crowley-acervo-5",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-7",
+   "crowley-1913"
+  ],
+  "f106": [
+   "crowley-acervo-4",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-8",
+   "crowley-osiris"
+  ],
+  "f107": [
+   "crowley-acervo-5",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-7",
+   "crowley-jovem"
+  ],
+  "f108": [
+   "crowley-acervo-4",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-8",
+   "crowley-chapeu"
+  ],
+  "f109": [
+   "crowley-acervo-5",
+   "circulo-magico",
+   "crowley-baphomet",
+   "hexagrama",
+   "crowley-acervo-7",
+   "crowley-osiris"
+  ],
+  "f110": [
+   "crowley-acervo-5",
+   "pan",
+   "extase",
+   "sol",
+   "crowley-acervo-2",
+   "crowley-golden-dawn"
+  ],
+  "f111": [
+   "crowley-acervo-4",
+   "pan",
+   "crowley-acervo-3",
+   "crowley-sentado",
+   "crowley-acervo-2"
+  ],
+  "f112": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "estela",
+   "crowley-osiris",
+   "crowley-acervo-7",
+   "crowley-collected-works"
+  ],
+  "f113": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "crowley-osiris",
+   "arvore",
+   "crowley-acervo-6",
+   "crowley-silencio"
+  ],
+  "f114": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "crowley-osiris",
+   "arvore",
+   "crowley-acervo-7",
+   "crowley-acervo-2"
+  ],
+  "f115": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "crowley-osiris",
+   "arvore",
+   "crowley-acervo-6",
+   "crowley-acervo-3"
+  ],
+  "f116": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "crowley-osiris",
+   "arvore",
+   "crowley-acervo-7",
+   "crowley-acervo-6"
+  ],
+  "f117": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "leao",
+   "crowley-osiris",
+   "crowley-acervo-6",
+   "crowley-acervo-7"
+  ],
+  "f118": [
+   "crowley-acervo-4",
+   "leao",
+   "crowley-osiris",
+   "arvore",
+   "crowley-acervo-7",
+   "crowley-acervo-8"
+  ],
+  "f119": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "crowley-osiris",
+   "arvore",
+   "crowley-acervo-6",
+   "crowley-acervo-9"
+  ],
+  "f120": [
+   "crowley-acervo-4",
+   "estela",
+   "crowley-osiris",
+   "arvore",
+   "crowley-acervo-7",
+   "crowley-acervo-10"
+  ],
+  "f121": [
+   "crowley-acervo-5",
+   "via-lactea",
+   "pilares",
+   "crowley-osiris",
+   "crowley-acervo-6",
+   "crowley-acervo-1"
+  ],
+  "f122": [
+   "crowley-acervo-4",
+   "estela",
+   "laozi",
+   "harpocrates",
+   "crowley-acervo-7",
+   "crowley-1913"
+  ],
+  "f123": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "laozi",
+   "crowley-acervo-6",
+   "crowley-baphomet"
+  ],
+  "f124": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "laozi",
+   "crowley-acervo-7",
+   "crowley-pensador",
+   "crowley-jovem"
+  ],
+  "f125": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "laozi",
+   "crowley-acervo-6",
+   "crowley-1913",
+   "crowley-chapeu"
+  ],
+  "f126": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "laozi",
+   "crowley-acervo-7",
+   "crowley-baphomet",
+   "crowley-osiris"
+  ],
+  "f127": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "laozi",
+   "crowley-acervo-6",
+   "crowley-jovem",
+   "crowley-golden-dawn"
+  ],
+  "f128": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "laozi",
+   "crowley-acervo-7",
+   "crowley-chapeu",
+   "crowley-sentado"
+  ],
+  "f129": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "esfinge",
+   "crowley-pensador",
+   "crowley-acervo-9",
+   "crowley-osiris"
+  ],
+  "f130": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "crowley-acervo-8",
+   "crowley-golden-dawn"
+  ],
+  "f131": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "crowley-acervo-9",
+   "crowley-sentado"
+  ],
+  "f132": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "esfinge",
+   "crowley-pensador",
+   "crowley-acervo-8",
+   "crowley-collected-works"
+  ],
+  "f133": [
+   "crowley-acervo-5",
+   "beijo",
+   "estela",
+   "crowley-pensador",
+   "crowley-acervo-9",
+   "crowley-silencio"
+  ],
+  "f134": [
+   "crowley-acervo-4",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "harpocrates",
+   "crowley-acervo-8",
+   "crowley-acervo-2"
+  ],
+  "f135": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "crowley-acervo-9",
+   "crowley-acervo-3"
+  ],
+  "f136": [
+   "crowley-acervo-4",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "crowley-1913",
+   "crowley-acervo-8",
+   "crowley-acervo-6"
+  ],
+  "f137": [
+   "crowley-acervo-5",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "crowley-1913",
+   "crowley-acervo-9",
+   "crowley-acervo-7"
+  ],
+  "f138": [
+   "crowley-acervo-4",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "ilha-dos-mortos",
+   "crowley-acervo-8",
+   "crowley-acervo-1"
+  ],
+  "f139": [
+   "crowley-acervo-5",
+   "beijo",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "crowley-acervo-9",
+   "crowley-acervo-4"
+  ],
+  "f140": [
+   "crowley-acervo-4",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "pilares",
+   "crowley-acervo-8",
+   "crowley-acervo-10"
+  ],
+  "f141": [
+   "crowley-acervo-5",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "laozi",
+   "crowley-acervo-9",
+   "crowley-acervo-1"
+  ],
+  "f142": [
+   "crowley-acervo-4",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "vanitas",
+   "crowley-acervo-8",
+   "crowley-1913"
+  ],
+  "f143": [
+   "crowley-acervo-5",
+   "beijo",
+   "estela",
+   "crowley-pensador",
+   "crowley-acervo-9",
+   "crowley-baphomet"
+  ],
+  "f144": [
+   "crowley-acervo-4",
+   "crowley-pensador",
+   "crowley-chapeu",
+   "pilares",
+   "crowley-acervo-8",
+   "crowley-jovem"
+  ],
+  "f145": [
+   "crowley-acervo-5",
+   "arvore",
+   "hexagrama",
+   "leao",
+   "crowley-acervo-10",
+   "crowley-1913"
+  ],
+  "f146": [
+   "crowley-acervo-4",
+   "arvore",
+   "hexagrama",
+   "fogo",
+   "crowley-acervo-9",
+   "crowley-baphomet"
+  ],
+  "f147": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "arvore",
+   "hexagrama",
+   "crowley-acervo-10",
+   "crowley-jovem"
+  ],
+  "f148": [
+   "crowley-acervo-4",
+   "arvore",
+   "hexagrama",
+   "lua",
+   "crowley-acervo-9",
+   "crowley-chapeu"
+  ],
+  "f149": [
+   "crowley-acervo-5",
+   "arvore",
+   "hexagrama",
+   "laozi",
+   "crowley-acervo-10",
+   "crowley-osiris"
+  ],
+  "f150": [
+   "crowley-acervo-4",
+   "vanitas",
+   "arvore",
+   "hexagrama",
+   "crowley-acervo-9",
+   "crowley-golden-dawn"
+  ],
+  "f151": [
+   "crowley-acervo-5",
+   "arvore",
+   "hexagrama",
+   "crowley-acervo-10",
+   "crowley-sentado",
+   "crowley-acervo-2"
+  ],
+  "f152": [
+   "crowley-acervo-4",
+   "crowley-chapeu",
+   "crowley-sentado",
+   "julgamento",
+   "crowley-acervo-9",
+   "crowley-collected-works"
+  ],
+  "f153": [
+   "crowley-acervo-5",
+   "crowley-chapeu",
+   "crowley-sentado",
+   "circulo-magico",
+   "crowley-acervo-10",
+   "crowley-silencio"
+  ],
+  "f154": [
+   "crowley-acervo-4",
+   "crowley-chapeu",
+   "crowley-sentado",
+   "crowley-1913",
+   "crowley-acervo-9",
+   "crowley-acervo-2"
+  ],
+  "f155": [
+   "crowley-acervo-5",
+   "crowley-chapeu",
+   "crowley-sentado",
+   "sol",
+   "crowley-acervo-10",
+   "crowley-acervo-3"
+  ],
+  "f156": [
+   "crowley-acervo-4",
+   "crowley-chapeu",
+   "crowley-sentado",
+   "flammarion",
+   "crowley-acervo-9",
+   "crowley-acervo-6"
+  ],
+  "f157": [
+   "crowley-acervo-5",
+   "crowley-chapeu",
+   "crowley-sentado",
+   "crowley-1913",
+   "crowley-acervo-10",
+   "crowley-acervo-7"
+  ],
+  "f158": [
+   "crowley-acervo-4",
+   "crowley-chapeu",
+   "crowley-sentado",
+   "crowley-1913",
+   "crowley-acervo-9",
+   "crowley-acervo-8"
+  ],
+  "f159": [
+   "crowley-acervo-5",
+   "crowley-chapeu",
+   "crowley-sentado",
+   "crowley-1913",
+   "crowley-acervo-10",
+   "crowley-acervo-9"
+  ],
+  "f160": [
+   "crowley-acervo-4",
+   "crowley-silencio",
+   "laozi",
+   "harpocrates",
+   "crowley-acervo-8",
+   "crowley-acervo-10"
+  ],
+  "f161": [
+   "crowley-acervo-5",
+   "crowley-silencio",
+   "laozi",
+   "beijo",
+   "crowley-acervo-9",
+   "crowley-acervo-1"
+  ],
+  "f162": [
+   "crowley-acervo-4",
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine",
+   "crowley-acervo-8",
+   "crowley-1913"
+  ],
+  "f163": [
+   "crowley-acervo-5",
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine",
+   "crowley-acervo-7",
+   "crowley-baphomet"
+  ],
+  "f164": [
+   "crowley-acervo-4",
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine",
+   "crowley-acervo-8",
+   "crowley-pensador"
+  ],
+  "f165": [
+   "crowley-acervo-5",
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine",
+   "crowley-acervo-7",
+   "crowley-1913"
+  ],
+  "f166": [
+   "crowley-acervo-4",
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine",
+   "crowley-acervo-8",
+   "crowley-baphomet"
+  ],
+  "f167": [
+   "crowley-acervo-5",
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine",
+   "crowley-acervo-7",
+   "crowley-golden-dawn"
+  ],
+  "f168": [
+   "crowley-acervo-4",
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine",
+   "crowley-acervo-8",
+   "crowley-chapeu"
+  ],
+  "f169": [
+   "crowley-acervo-5",
+   "crowley-jovem",
+   "kangchenjunga",
+   "boleskine",
+   "crowley-acervo-7",
+   "crowley-osiris"
+  ],
+  "f170": [
+   "crowley-acervo-4",
+   "diary-capa",
+   "abadia",
+   "melencolia",
+   "crowley-acervo-7",
+   "crowley-golden-dawn"
+  ],
+  "f171": [
+   "crowley-acervo-5",
+   "diary-capa",
+   "abadia",
+   "crowley-1913",
+   "crowley-acervo-6",
+   "crowley-sentado"
+  ],
+  "f172": [
+   "crowley-acervo-4",
+   "lua",
+   "crowley-1913",
+   "melencolia",
+   "crowley-acervo-8",
+   "crowley-collected-works"
+  ],
+  "f173": [
+   "crowley-acervo-5",
+   "lua",
+   "leao",
+   "pan",
+   "crowley-acervo-7",
+   "crowley-silencio"
+  ],
+  "f174": [
+   "crowley-acervo-4",
+   "estela",
+   "liber-al-manuscrito",
+   "liber-al-titulo",
+   "crowley-acervo-3",
+   "crowley-acervo-2"
+  ],
+  "f175": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "laylah",
+   "crowley-collected-works",
+   "crowley-acervo-3",
+   "crowley-acervo-8"
+  ],
+  "f176": [
+   "crowley-acervo-5",
+   "harpocrates",
+   "laylah",
+   "crowley-collected-works",
+   "crowley-acervo-2",
+   "crowley-acervo-6"
+  ],
+  "f177": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "laylah",
+   "crowley-collected-works",
+   "crowley-acervo-3",
+   "crowley-acervo-7"
+  ],
+  "f178": [
+   "crowley-acervo-5",
+   "laylah",
+   "crowley-collected-works",
+   "harpocrates",
+   "crowley-acervo-2",
+   "crowley-acervo-8"
+  ],
+  "f179": [
+   "crowley-acervo-4",
+   "harpocrates",
+   "laylah",
+   "crowley-collected-works",
+   "crowley-acervo-3",
+   "crowley-acervo-9"
+  ],
+  "pessoa-001": [
+   "acervo-fernando-pessoa-1",
+   "ancient-of-days",
+   "pilares",
+   "estela",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-002": [
+   "acervo-fernando-pessoa-2",
+   "flammarion",
+   "arvore",
+   "via-lactea",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-003": [
+   "acervo-fernando-pessoa-3",
+   "estela",
+   "lua",
+   "viajante",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-004": [
+   "acervo-fernando-pessoa-1",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-005": [
+   "acervo-fernando-pessoa-2",
+   "leao",
+   "kangchenjunga",
+   "via-lactea",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-006": [
+   "acervo-fernando-pessoa-3",
+   "ilha-dos-mortos",
+   "kangchenjunga",
+   "leao",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-007": [
+   "acervo-fernando-pessoa-1",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-008": [
+   "acervo-fernando-pessoa-2",
+   "fogo",
+   "melencolia",
+   "flammarion",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-009": [
+   "acervo-fernando-pessoa-3",
+   "vanitas",
+   "sol",
+   "esfinge",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-010": [
+   "acervo-fernando-pessoa-1",
+   "flammarion",
+   "crowley-golden-dawn",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3",
+   "via-lactea"
+  ],
+  "pessoa-011": [
+   "acervo-fernando-pessoa-2",
+   "vanitas",
+   "flammarion",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1",
+   "crowley-golden-dawn"
+  ],
+  "pessoa-012": [
+   "acervo-fernando-pessoa-3",
+   "flammarion",
+   "crowley-golden-dawn",
+   "esfinge",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-013": [
+   "acervo-fernando-pessoa-1",
+   "flammarion",
+   "crowley-golden-dawn",
+   "julgamento",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-014": [
+   "acervo-fernando-pessoa-2",
+   "circulo-magico",
+   "crowley-baphomet",
+   "vanitas",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-015": [
+   "acervo-fernando-pessoa-3",
+   "circulo-magico",
+   "crowley-baphomet",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2",
+   "melencolia"
+  ],
+  "pessoa-016": [
+   "acervo-fernando-pessoa-1",
+   "julgamento",
+   "sol",
+   "lua",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-017": [
+   "acervo-fernando-pessoa-2",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-018": [
+   "acervo-fernando-pessoa-3",
+   "arvore",
+   "flammarion",
+   "ancient-of-days",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-019": [
+   "acervo-fernando-pessoa-1",
+   "arvore",
+   "flammarion",
+   "julgamento",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-020": [
+   "acervo-fernando-pessoa-2",
+   "kangchenjunga",
+   "arvore",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1",
+   "viajante"
+  ],
+  "pessoa-021": [
+   "acervo-fernando-pessoa-3",
+   "via-lactea",
+   "pilares",
+   "viajante",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-022": [
+   "acervo-fernando-pessoa-1",
+   "pan",
+   "ancient-of-days",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3",
+   "ilha-dos-mortos"
+  ],
+  "pessoa-023": [
+   "acervo-fernando-pessoa-2",
+   "flammarion",
+   "crowley-golden-dawn",
+   "kangchenjunga",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-024": [
+   "acervo-fernando-pessoa-3",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-025": [
+   "acervo-fernando-pessoa-1",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3",
+   "julgamento"
+  ],
+  "pessoa-026": [
+   "acervo-fernando-pessoa-2",
+   "circulo-magico",
+   "crowley-baphomet",
+   "pilares",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-027": [
+   "acervo-fernando-pessoa-3",
+   "flammarion",
+   "crowley-golden-dawn",
+   "leao",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-028": [
+   "acervo-fernando-pessoa-1",
+   "fogo",
+   "circulo-magico",
+   "crowley-baphomet",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-029": [
+   "acervo-fernando-pessoa-2",
+   "melencolia",
+   "lua",
+   "viajante",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-030": [
+   "acervo-fernando-pessoa-3",
+   "via-lactea",
+   "viajante",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2",
+   "pilares"
+  ],
+  "pessoa-031": [
+   "acervo-fernando-pessoa-1",
+   "crowley-silencio",
+   "leao",
+   "sol",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-032": [
+   "acervo-fernando-pessoa-2",
+   "kangchenjunga",
+   "sol",
+   "pilares",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1"
+  ],
+  "pessoa-033": [
+   "acervo-fernando-pessoa-3",
+   "pan",
+   "ancient-of-days",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2",
+   "pilares"
+  ],
+  "pessoa-034": [
+   "acervo-fernando-pessoa-1",
+   "pan",
+   "estela",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3",
+   "viajante"
+  ],
+  "pessoa-035": [
+   "acervo-fernando-pessoa-2",
+   "pan",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1",
+   "viajante",
+   "pilares"
+  ],
+  "pessoa-036": [
+   "acervo-fernando-pessoa-3",
+   "lua",
+   "viajante",
+   "via-lactea",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-037": [
+   "acervo-fernando-pessoa-1",
+   "via-lactea",
+   "flammarion",
+   "esfinge",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "pessoa-038": [
+   "acervo-fernando-pessoa-2",
+   "beijo",
+   "extase",
+   "acervo-fernando-pessoa-3",
+   "acervo-fernando-pessoa-1",
+   "via-lactea"
+  ],
+  "pessoa-039": [
+   "acervo-fernando-pessoa-3",
+   "julgamento",
+   "sol",
+   "melencolia",
+   "acervo-fernando-pessoa-1",
+   "acervo-fernando-pessoa-2"
+  ],
+  "pessoa-040": [
+   "acervo-fernando-pessoa-1",
+   "sol",
+   "pilares",
+   "via-lactea",
+   "acervo-fernando-pessoa-2",
+   "acervo-fernando-pessoa-3"
+  ],
+  "raul-seixas-001": [
+   "acervo-raul-seixas-2",
+   "estela",
+   "viajante",
+   "sol",
+   "acervo-raul-seixas-1",
+   "acervo-raul-seixas-3"
+  ],
+  "raul-seixas-002": [
+   "acervo-raul-seixas-1",
+   "via-lactea",
+   "pilares",
+   "acervo-raul-seixas-3",
+   "acervo-raul-seixas-4",
+   "viajante"
+  ],
+  "raul-seixas-003": [
+   "acervo-raul-seixas-3",
+   "estela",
+   "viajante",
+   "sol",
+   "acervo-raul-seixas-4",
+   "acervo-raul-seixas-5"
+  ],
+  "raul-seixas-004": [
+   "acervo-raul-seixas-4",
+   "julgamento",
+   "via-lactea",
+   "pilares",
+   "acervo-raul-seixas-5",
+   "acervo-raul-seixas-6"
+  ],
+  "raul-seixas-005": [
+   "acervo-raul-seixas-2",
+   "estela",
+   "viajante",
+   "sol",
+   "acervo-raul-seixas-6",
+   "leao"
+  ],
+  "raul-seixas-006": [
+   "acervo-raul-seixas-1",
+   "via-lactea",
+   "pilares",
+   "estela",
+   "acervo-raul-seixas-2",
+   "viajante"
+  ],
+  "raul-seixas-007": [
+   "acervo-raul-seixas-3",
+   "beijo",
+   "extase",
+   "acervo-raul-seixas-1",
+   "viajante",
+   "via-lactea"
+  ],
+  "raul-seixas-008": [
+   "acervo-raul-seixas-4",
+   "beijo",
+   "extase",
+   "viajante",
+   "acervo-raul-seixas-3",
+   "via-lactea"
+  ],
+  "raul-seixas-009": [
+   "acervo-raul-seixas-2",
+   "beijo",
+   "estela",
+   "acervo-raul-seixas-4",
+   "acervo-raul-seixas-5",
+   "extase"
+  ],
+  "raul-seixas-010": [
+   "acervo-raul-seixas-1",
+   "kangchenjunga",
+   "viajante",
+   "acervo-raul-seixas-5",
+   "acervo-raul-seixas-6",
+   "via-lactea"
+  ],
+  "raul-seixas-011": [
+   "acervo-raul-seixas-3",
+   "pilares",
+   "arvore",
+   "via-lactea",
+   "acervo-raul-seixas-6",
+   "acervo-raul-seixas-2"
+  ],
+  "raul-seixas-012": [
+   "acervo-raul-seixas-4",
+   "vanitas",
+   "melencolia",
+   "laozi",
+   "acervo-raul-seixas-2",
+   "acervo-raul-seixas-1"
+  ],
+  "raul-seixas-013": [
+   "acervo-raul-seixas-2",
+   "fogo",
+   "melencolia",
+   "acervo-raul-seixas-1",
+   "acervo-raul-seixas-3",
+   "ancient-of-days"
+  ],
+  "raul-seixas-014": [
+   "acervo-raul-seixas-1",
+   "sol",
+   "viajante",
+   "via-lactea",
+   "acervo-raul-seixas-3",
+   "acervo-raul-seixas-4"
+  ],
+  "raul-seixas-015": [
+   "acervo-raul-seixas-3",
+   "vanitas",
+   "ilha-dos-mortos",
+   "julgamento",
+   "acervo-raul-seixas-4",
+   "acervo-raul-seixas-5"
+  ],
+  "raul-seixas-016": [
+   "acervo-raul-seixas-4",
+   "lua",
+   "sol",
+   "vanitas",
+   "acervo-raul-seixas-5",
+   "acervo-raul-seixas-6"
+  ],
+  "raul-seixas-017": [
+   "acervo-raul-seixas-2",
+   "melencolia",
+   "julgamento",
+   "sol",
+   "acervo-raul-seixas-6",
+   "kangchenjunga"
+  ],
+  "raul-seixas-018": [
+   "acervo-raul-seixas-1",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "acervo-raul-seixas-2",
+   "vanitas"
+  ],
+  "raul-seixas-019": [
+   "acervo-raul-seixas-3",
+   "crowley-1913",
+   "melencolia",
+   "viajante",
+   "acervo-raul-seixas-1",
+   "estela"
+  ],
+  "raul-seixas-020": [
+   "acervo-raul-seixas-4",
+   "viajante",
+   "via-lactea",
+   "acervo-raul-seixas-3",
+   "leao",
+   "pilares"
+  ],
+  "motta-001": [
+   "acervo-motta-1",
+   "via-lactea",
+   "pilares",
+   "kangchenjunga",
+   "acervo-motta-2",
+   "acervo-motta-3"
+  ],
+  "motta-002": [
+   "acervo-motta-2",
+   "crowley-1913",
+   "melencolia",
+   "acervo-motta-3",
+   "acervo-motta-1",
+   "via-lactea"
+  ],
+  "motta-003": [
+   "acervo-motta-3",
+   "kangchenjunga",
+   "viajante",
+   "flammarion",
+   "acervo-motta-1",
+   "acervo-motta-2"
+  ],
+  "motta-004": [
+   "acervo-motta-1",
+   "leao",
+   "viajante",
+   "via-lactea",
+   "acervo-motta-2",
+   "acervo-motta-3"
+  ],
+  "motta-005": [
+   "acervo-motta-2",
+   "crowley-1913",
+   "melencolia",
+   "acervo-motta-3",
+   "acervo-motta-1",
+   "laozi"
+  ],
+  "motta-006": [
+   "acervo-motta-3",
+   "crowley-1913",
+   "melencolia",
+   "fogo",
+   "acervo-motta-1",
+   "acervo-motta-2"
+  ],
+  "motta-007": [
+   "acervo-motta-1",
+   "ancient-of-days",
+   "sol",
+   "melencolia",
+   "acervo-motta-2",
+   "acervo-motta-3"
+  ],
+  "motta-008": [
+   "acervo-motta-2",
+   "extase",
+   "flammarion",
+   "crowley-golden-dawn",
+   "acervo-motta-3",
+   "acervo-motta-1"
+  ],
+  "motta-009": [
+   "acervo-motta-3",
+   "harpocrates",
+   "esfinge",
+   "kangchenjunga",
+   "acervo-motta-1",
+   "acervo-motta-2"
+  ],
+  "motta-010": [
+   "acervo-motta-1",
+   "melencolia",
+   "laozi",
+   "harpocrates",
+   "acervo-motta-2",
+   "acervo-motta-3"
+  ],
+  "motta-011": [
+   "acervo-motta-2",
+   "viajante",
+   "estela",
+   "extase",
+   "acervo-motta-3",
+   "acervo-motta-1"
+  ],
+  "motta-012": [
+   "acervo-motta-3",
+   "leao",
+   "fogo",
+   "acervo-motta-1",
+   "acervo-motta-2",
+   "kangchenjunga"
+  ],
+  "motta-013": [
+   "acervo-motta-1",
+   "ancient-of-days",
+   "sol",
+   "crowley-1913",
+   "acervo-motta-2",
+   "acervo-motta-3"
+  ],
+  "motta-014": [
+   "acervo-motta-2",
+   "lua",
+   "viajante",
+   "ancient-of-days",
+   "acervo-motta-3",
+   "acervo-motta-1"
+  ],
+  "motta-015": [
+   "acervo-motta-3",
+   "beijo",
+   "harpocrates",
+   "silencio-fuseli",
+   "acervo-motta-1",
+   "acervo-motta-2"
+  ],
+  "motta-016": [
+   "acervo-motta-1",
+   "pilares",
+   "abadia",
+   "acervo-motta-2",
+   "acervo-motta-3",
+   "via-lactea"
+  ],
+  "motta-017": [
+   "acervo-motta-2",
+   "viajante",
+   "via-lactea",
+   "acervo-motta-3",
+   "acervo-motta-1",
+   "pilares"
+  ],
+  "motta-018": [
+   "acervo-motta-3",
+   "kangchenjunga",
+   "circulo-magico",
+   "crowley-silencio",
+   "acervo-motta-1",
+   "acervo-motta-2"
+  ],
+  "motta-019": [
+   "acervo-motta-1",
+   "harpocrates",
+   "silencio-fuseli",
+   "crowley-silencio",
+   "acervo-motta-2",
+   "acervo-motta-3"
+  ],
+  "motta-020": [
+   "acervo-motta-2",
+   "flammarion",
+   "crowley-golden-dawn",
+   "julgamento",
+   "acervo-motta-3",
+   "acervo-motta-1"
+  ],
+  "euclydes-001": [
+   "acervo-euclydes-1",
+   "viajante",
+   "kangchenjunga",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "euclydes-002": [
+   "acervo-euclydes-1",
+   "kangchenjunga",
+   "viajante",
+   "julgamento",
+   "via-lactea",
+   "pilares"
+  ],
+  "euclydes-003": [
+   "acervo-euclydes-1",
+   "melencolia",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "euclydes-004": [
+   "acervo-euclydes-1",
+   "esfinge",
+   "via-lactea",
+   "ilha-dos-mortos",
+   "pilares",
+   "flammarion"
+  ],
+  "euclydes-005": [
+   "acervo-euclydes-1",
+   "beijo",
+   "extase",
+   "estela",
+   "ancient-of-days",
+   "pilares"
+  ],
+  "euclydes-006": [
+   "acervo-euclydes-1",
+   "circulo-magico",
+   "crowley-baphomet",
+   "flammarion",
+   "kangchenjunga",
+   "via-lactea"
+  ],
+  "euclydes-007": [
+   "acervo-euclydes-1",
+   "leao",
+   "abadia",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "euclydes-008": [
+   "acervo-euclydes-1",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "melencolia",
+   "ancient-of-days"
+  ],
+  "euclydes-009": [
+   "acervo-euclydes-1",
+   "viajante",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "euclydes-010": [
+   "acervo-euclydes-1",
+   "fogo",
+   "melencolia",
+   "flammarion",
+   "crowley-golden-dawn",
+   "via-lactea"
+  ],
+  "euclydes-011": [
+   "acervo-euclydes-1",
+   "estela",
+   "viajante",
+   "via-lactea",
+   "sol",
+   "pilares"
+  ],
+  "euclydes-012": [
+   "acervo-euclydes-1",
+   "vanitas",
+   "beijo",
+   "sol",
+   "pilares",
+   "extase"
+  ],
+  "euclydes-013": [
+   "acervo-euclydes-1",
+   "viajante",
+   "via-lactea",
+   "leao",
+   "fogo",
+   "pilares"
+  ],
+  "euclydes-014": [
+   "acervo-euclydes-1",
+   "via-lactea",
+   "pilares",
+   "kangchenjunga",
+   "viajante",
+   "flammarion"
+  ],
+  "euclydes-015": [
+   "acervo-euclydes-1",
+   "vanitas",
+   "ilha-dos-mortos",
+   "julgamento",
+   "sol",
+   "pilares"
+  ],
+  "paulo-coelho-001": [
+   "acervo-paulo-coelho-2",
+   "via-lactea",
+   "pilares",
+   "sol",
+   "acervo-paulo-coelho-5",
+   "acervo-paulo-coelho-3"
+  ],
+  "paulo-coelho-002": [
+   "acervo-paulo-coelho-5",
+   "kangchenjunga",
+   "pilares",
+   "esfinge",
+   "acervo-paulo-coelho-3",
+   "acervo-paulo-coelho-4"
+  ],
+  "paulo-coelho-003": [
+   "acervo-paulo-coelho-3",
+   "fogo",
+   "pilares",
+   "arvore",
+   "acervo-paulo-coelho-4",
+   "acervo-paulo-coelho-1"
+  ],
+  "paulo-coelho-004": [
+   "acervo-paulo-coelho-4",
+   "pilares",
+   "estela",
+   "extase",
+   "acervo-paulo-coelho-1",
+   "acervo-paulo-coelho-2"
+  ],
+  "paulo-coelho-005": [
+   "acervo-paulo-coelho-2",
+   "lua",
+   "pilares",
+   "vanitas",
+   "acervo-paulo-coelho-5",
+   "via-lactea"
+  ],
+  "paulo-coelho-006": [
+   "acervo-paulo-coelho-5",
+   "vanitas",
+   "melencolia",
+   "ancient-of-days",
+   "acervo-paulo-coelho-3",
+   "via-lactea"
+  ],
+  "paulo-coelho-007": [
+   "acervo-paulo-coelho-3",
+   "melencolia",
+   "kangchenjunga",
+   "acervo-paulo-coelho-4",
+   "via-lactea",
+   "pilares"
+  ],
+  "paulo-coelho-008": [
+   "acervo-paulo-coelho-4",
+   "vanitas",
+   "ilha-dos-mortos",
+   "viajante",
+   "acervo-paulo-coelho-1",
+   "via-lactea"
+  ],
+  "levi-001": [
+   "acervo-eliphas-levi-1",
+   "circulo-magico",
+   "crowley-baphomet",
+   "leao",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "levi-002": [
+   "acervo-eliphas-levi-2",
+   "circulo-magico",
+   "crowley-baphomet",
+   "crowley-1913",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1"
+  ],
+  "levi-003": [
+   "acervo-eliphas-levi-3",
+   "circulo-magico",
+   "crowley-baphomet",
+   "esfinge",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2"
+  ],
+  "levi-004": [
+   "acervo-eliphas-levi-1",
+   "esfinge",
+   "harpocrates",
+   "silencio-fuseli",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "levi-005": [
+   "acervo-eliphas-levi-2",
+   "estela",
+   "viajante",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1",
+   "sol"
+  ],
+  "levi-006": [
+   "acervo-eliphas-levi-3",
+   "esfinge",
+   "via-lactea",
+   "flammarion",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2"
+  ],
+  "levi-007": [
+   "acervo-eliphas-levi-1",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3",
+   "julgamento"
+  ],
+  "levi-008": [
+   "acervo-eliphas-levi-2",
+   "estela",
+   "viajante",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1",
+   "sol"
+  ],
+  "levi-009": [
+   "acervo-eliphas-levi-3",
+   "estela",
+   "viajante",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2",
+   "sol"
+  ],
+  "levi-010": [
+   "acervo-eliphas-levi-1",
+   "melencolia",
+   "laozi",
+   "leao",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "levi-011": [
+   "acervo-eliphas-levi-2",
+   "flammarion",
+   "crowley-golden-dawn",
+   "leao",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1"
+  ],
+  "levi-012": [
+   "acervo-eliphas-levi-3",
+   "leao",
+   "kangchenjunga",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2",
+   "sol"
+  ],
+  "levi-013": [
+   "acervo-eliphas-levi-1",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3",
+   "julgamento"
+  ],
+  "levi-014": [
+   "acervo-eliphas-levi-2",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1",
+   "julgamento"
+  ],
+  "levi-015": [
+   "acervo-eliphas-levi-3",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2",
+   "julgamento"
+  ],
+  "levi-016": [
+   "acervo-eliphas-levi-1",
+   "estela",
+   "viajante",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3",
+   "sol"
+  ],
+  "levi-017": [
+   "acervo-eliphas-levi-2",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1",
+   "julgamento"
+  ],
+  "levi-018": [
+   "acervo-eliphas-levi-3",
+   "sol",
+   "fogo",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2",
+   "via-lactea"
+  ],
+  "levi-019": [
+   "acervo-eliphas-levi-1",
+   "viajante",
+   "via-lactea",
+   "kangchenjunga",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "levi-020": [
+   "acervo-eliphas-levi-2",
+   "vanitas",
+   "leao",
+   "fogo",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1"
+  ],
+  "levi-021": [
+   "acervo-eliphas-levi-3",
+   "viajante",
+   "via-lactea",
+   "sol",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2"
+  ],
+  "levi-022": [
+   "acervo-eliphas-levi-1",
+   "sol",
+   "esfinge",
+   "lua",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "levi-023": [
+   "acervo-eliphas-levi-2",
+   "circulo-magico",
+   "crowley-baphomet",
+   "leao",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1"
+  ],
+  "levi-024": [
+   "acervo-eliphas-levi-3",
+   "crowley-1913",
+   "melencolia",
+   "circulo-magico",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2"
+  ],
+  "levi-025": [
+   "acervo-eliphas-levi-1",
+   "sol",
+   "lua",
+   "extase",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "levi-026": [
+   "acervo-eliphas-levi-2",
+   "flammarion",
+   "crowley-golden-dawn",
+   "ilha-dos-mortos",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1"
+  ],
+  "levi-027": [
+   "acervo-eliphas-levi-3",
+   "circulo-magico",
+   "crowley-baphomet",
+   "leao",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2"
+  ],
+  "levi-028": [
+   "acervo-eliphas-levi-1",
+   "extase",
+   "melencolia",
+   "ancient-of-days",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "levi-029": [
+   "acervo-eliphas-levi-2",
+   "fogo",
+   "beijo",
+   "extase",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1"
+  ],
+  "levi-030": [
+   "acervo-eliphas-levi-3",
+   "ancient-of-days",
+   "sol",
+   "estela",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2"
+  ],
+  "levi-031": [
+   "acervo-eliphas-levi-1",
+   "vanitas",
+   "viajante",
+   "via-lactea",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3"
+  ],
+  "levi-032": [
+   "acervo-eliphas-levi-2",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-eliphas-levi-3",
+   "acervo-eliphas-levi-1",
+   "julgamento"
+  ],
+  "levi-033": [
+   "acervo-eliphas-levi-3",
+   "viajante",
+   "via-lactea",
+   "estela",
+   "acervo-eliphas-levi-1",
+   "acervo-eliphas-levi-2"
+  ],
+  "levi-034": [
+   "acervo-eliphas-levi-1",
+   "beijo",
+   "extase",
+   "acervo-eliphas-levi-2",
+   "acervo-eliphas-levi-3",
+   "ilha-dos-mortos"
+  ],
+  "blavatsky-001": [
+   "acervo-helena-blavatsky-1",
+   "harpocrates",
+   "laozi",
+   "melencolia",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3"
+  ],
+  "blavatsky-002": [
+   "acervo-helena-blavatsky-2",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4",
+   "silencio-fuseli"
+  ],
+  "blavatsky-003": [
+   "acervo-helena-blavatsky-3",
+   "harpocrates",
+   "laozi",
+   "kangchenjunga",
+   "acervo-helena-blavatsky-4",
+   "acervo-helena-blavatsky-1"
+  ],
+  "blavatsky-004": [
+   "acervo-helena-blavatsky-4",
+   "sol",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2"
+  ],
+  "blavatsky-005": [
+   "acervo-helena-blavatsky-1",
+   "sol",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3"
+  ],
+  "blavatsky-006": [
+   "acervo-helena-blavatsky-2",
+   "vanitas",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4"
+  ],
+  "blavatsky-007": [
+   "acervo-helena-blavatsky-3",
+   "harpocrates",
+   "laozi",
+   "pan",
+   "acervo-helena-blavatsky-4",
+   "acervo-helena-blavatsky-1"
+  ],
+  "blavatsky-008": [
+   "acervo-helena-blavatsky-4",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2",
+   "silencio-fuseli"
+  ],
+  "blavatsky-009": [
+   "acervo-helena-blavatsky-1",
+   "harpocrates",
+   "laozi",
+   "melencolia",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3"
+  ],
+  "blavatsky-010": [
+   "acervo-helena-blavatsky-2",
+   "harpocrates",
+   "laozi",
+   "melencolia",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4"
+  ],
+  "blavatsky-011": [
+   "acervo-helena-blavatsky-3",
+   "harpocrates",
+   "laozi",
+   "melencolia",
+   "acervo-helena-blavatsky-4",
+   "acervo-helena-blavatsky-1"
+  ],
+  "blavatsky-012": [
+   "acervo-helena-blavatsky-4",
+   "harpocrates",
+   "laozi",
+   "leao",
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2"
+  ],
+  "blavatsky-013": [
+   "acervo-helena-blavatsky-1",
+   "harpocrates",
+   "laozi",
+   "crowley-silencio",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3"
+  ],
+  "blavatsky-014": [
+   "acervo-helena-blavatsky-2",
+   "sol",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4"
+  ],
+  "blavatsky-015": [
+   "acervo-helena-blavatsky-3",
+   "kangchenjunga",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-4",
+   "acervo-helena-blavatsky-1"
+  ],
+  "blavatsky-016": [
+   "acervo-helena-blavatsky-4",
+   "harpocrates",
+   "laozi",
+   "beijo",
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2"
+  ],
+  "blavatsky-017": [
+   "acervo-helena-blavatsky-1",
+   "harpocrates",
+   "laozi",
+   "melencolia",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3"
+  ],
+  "blavatsky-018": [
+   "acervo-helena-blavatsky-2",
+   "harpocrates",
+   "laozi",
+   "pilares",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4"
+  ],
+  "blavatsky-019": [
+   "acervo-helena-blavatsky-3",
+   "estela",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-4",
+   "acervo-helena-blavatsky-1"
+  ],
+  "blavatsky-020": [
+   "acervo-helena-blavatsky-4",
+   "fogo",
+   "harpocrates",
+   "laozi",
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2"
+  ],
+  "blavatsky-021": [
+   "acervo-helena-blavatsky-1",
+   "harpocrates",
+   "laozi",
+   "esfinge",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3"
+  ],
+  "blavatsky-022": [
+   "acervo-helena-blavatsky-2",
+   "melencolia",
+   "pilares",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4",
+   "via-lactea"
+  ],
+  "blavatsky-023": [
+   "acervo-helena-blavatsky-3",
+   "melencolia",
+   "julgamento",
+   "sol",
+   "acervo-helena-blavatsky-4",
+   "acervo-helena-blavatsky-1"
+  ],
+  "blavatsky-024": [
+   "acervo-helena-blavatsky-4",
+   "circulo-magico",
+   "crowley-baphomet",
+   "julgamento",
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2"
+  ],
+  "blavatsky-025": [
+   "acervo-helena-blavatsky-1",
+   "circulo-magico",
+   "crowley-baphomet",
+   "vanitas",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3"
+  ],
+  "blavatsky-026": [
+   "acervo-helena-blavatsky-2",
+   "estela",
+   "ancient-of-days",
+   "pilares",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4"
+  ],
+  "blavatsky-027": [
+   "acervo-helena-blavatsky-3",
+   "via-lactea",
+   "estela",
+   "extase",
+   "acervo-helena-blavatsky-4",
+   "acervo-helena-blavatsky-1"
+  ],
+  "blavatsky-028": [
+   "acervo-helena-blavatsky-4",
+   "viajante",
+   "via-lactea",
+   "extase",
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2"
+  ],
+  "blavatsky-029": [
+   "acervo-helena-blavatsky-1",
+   "pilares",
+   "esfinge",
+   "lua",
+   "acervo-helena-blavatsky-2",
+   "acervo-helena-blavatsky-3"
+  ],
+  "blavatsky-030": [
+   "acervo-helena-blavatsky-2",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "acervo-helena-blavatsky-3",
+   "acervo-helena-blavatsky-4"
+  ],
+  "blavatsky-031": [
+   "acervo-helena-blavatsky-3",
+   "sol",
+   "esfinge",
+   "lua",
+   "acervo-helena-blavatsky-4",
+   "acervo-helena-blavatsky-1"
+  ],
+  "blavatsky-032": [
+   "acervo-helena-blavatsky-4",
+   "melencolia",
+   "laozi",
+   "vanitas",
+   "acervo-helena-blavatsky-1",
+   "acervo-helena-blavatsky-2"
+  ],
+  "besant-001": [
+   "acervo-annie-besant-1",
+   "via-lactea",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "sol"
+  ],
+  "besant-002": [
+   "acervo-annie-besant-1",
+   "melencolia",
+   "ancient-of-days",
+   "pilares",
+   "via-lactea",
+   "flammarion"
+  ],
+  "besant-003": [
+   "acervo-annie-besant-1",
+   "crowley-silencio",
+   "laozi",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-004": [
+   "acervo-annie-besant-1",
+   "circulo-magico",
+   "crowley-silencio",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-005": [
+   "acervo-annie-besant-1",
+   "crowley-silencio",
+   "laozi",
+   "circulo-magico",
+   "via-lactea",
+   "pilares"
+  ],
+  "besant-006": [
+   "acervo-annie-besant-1",
+   "estela",
+   "viajante",
+   "sol",
+   "melencolia",
+   "ancient-of-days"
+  ],
+  "besant-007": [
+   "acervo-annie-besant-1",
+   "extase",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-008": [
+   "acervo-annie-besant-1",
+   "melencolia",
+   "leao",
+   "sol",
+   "via-lactea",
+   "pilares"
+  ],
+  "besant-009": [
+   "acervo-annie-besant-1",
+   "viajante",
+   "melencolia",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-010": [
+   "acervo-annie-besant-1",
+   "leao",
+   "viajante",
+   "melencolia",
+   "ancient-of-days",
+   "via-lactea"
+  ],
+  "besant-011": [
+   "acervo-annie-besant-1",
+   "melencolia",
+   "ancient-of-days",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-012": [
+   "acervo-annie-besant-1",
+   "melencolia",
+   "extase",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-013": [
+   "acervo-annie-besant-1",
+   "beijo",
+   "extase",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-014": [
+   "acervo-annie-besant-1",
+   "vanitas",
+   "ilha-dos-mortos",
+   "julgamento",
+   "via-lactea",
+   "flammarion"
+  ],
+  "besant-015": [
+   "acervo-annie-besant-1",
+   "estela",
+   "extase",
+   "beijo",
+   "via-lactea",
+   "pilares"
+  ],
+  "besant-016": [
+   "acervo-annie-besant-1",
+   "melencolia",
+   "laozi",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-017": [
+   "acervo-annie-besant-1",
+   "pilares",
+   "estela",
+   "extase",
+   "via-lactea",
+   "flammarion"
+  ],
+  "besant-018": [
+   "acervo-annie-besant-1",
+   "beijo",
+   "julgamento",
+   "sol",
+   "kangchenjunga",
+   "viajante"
+  ],
+  "besant-019": [
+   "acervo-annie-besant-1",
+   "viajante",
+   "via-lactea",
+   "abadia",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-020": [
+   "acervo-annie-besant-1",
+   "viajante",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "besant-021": [
+   "acervo-annie-besant-1",
+   "ancient-of-days",
+   "pan",
+   "sol",
+   "pilares",
+   "via-lactea"
+  ],
+  "besant-022": [
+   "acervo-annie-besant-1",
+   "ancient-of-days",
+   "pan",
+   "estela",
+   "extase",
+   "via-lactea"
+  ],
+  "besant-023": [
+   "acervo-annie-besant-1",
+   "vanitas",
+   "ilha-dos-mortos",
+   "julgamento",
+   "sol",
+   "via-lactea"
+  ],
+  "besant-024": [
+   "acervo-annie-besant-1",
+   "sol",
+   "julgamento",
+   "melencolia",
+   "ancient-of-days",
+   "via-lactea"
+  ],
+  "achad-001": [
+   "acervo-charles-stansfeld-jones-1",
+   "sol",
+   "crowley-silencio",
+   "laozi",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3"
+  ],
+  "achad-002": [
+   "acervo-charles-stansfeld-jones-1",
+   "kangchenjunga",
+   "viajante",
+   "esfinge",
+   "acervo-charles-stansfeld-jones-3",
+   "via-lactea"
+  ],
+  "achad-003": [
+   "acervo-charles-stansfeld-jones-1",
+   "extase",
+   "sol",
+   "fogo",
+   "acervo-charles-stansfeld-jones-2",
+   "melencolia"
+  ],
+  "achad-004": [
+   "acervo-charles-stansfeld-jones-1",
+   "melencolia",
+   "laozi",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3",
+   "via-lactea"
+  ],
+  "achad-005": [
+   "acervo-charles-stansfeld-jones-1",
+   "estela",
+   "viajante",
+   "acervo-charles-stansfeld-jones-3",
+   "sol",
+   "via-lactea"
+  ],
+  "achad-006": [
+   "acervo-charles-stansfeld-jones-1",
+   "ilha-dos-mortos",
+   "melencolia",
+   "acervo-charles-stansfeld-jones-2",
+   "via-lactea",
+   "pilares"
+  ],
+  "achad-007": [
+   "acervo-charles-stansfeld-jones-1",
+   "leao",
+   "sol",
+   "vanitas",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3"
+  ],
+  "achad-008": [
+   "acervo-charles-stansfeld-jones-1",
+   "extase",
+   "sol",
+   "harpocrates",
+   "acervo-charles-stansfeld-jones-3",
+   "silencio-fuseli"
+  ],
+  "achad-009": [
+   "acervo-charles-stansfeld-jones-1",
+   "extase",
+   "sol",
+   "acervo-charles-stansfeld-jones-2",
+   "via-lactea",
+   "pilares"
+  ],
+  "achad-010": [
+   "acervo-charles-stansfeld-jones-1",
+   "ilha-dos-mortos",
+   "melencolia",
+   "laozi",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3"
+  ],
+  "achad-011": [
+   "acervo-charles-stansfeld-jones-1",
+   "extase",
+   "flammarion",
+   "arvore",
+   "acervo-charles-stansfeld-jones-3",
+   "via-lactea"
+  ],
+  "achad-012": [
+   "acervo-charles-stansfeld-jones-1",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-charles-stansfeld-jones-2",
+   "julgamento",
+   "extase"
+  ],
+  "achad-013": [
+   "acervo-charles-stansfeld-jones-1",
+   "extase",
+   "sol",
+   "julgamento",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3"
+  ],
+  "achad-014": [
+   "acervo-charles-stansfeld-jones-1",
+   "flammarion",
+   "arvore",
+   "pilares",
+   "acervo-charles-stansfeld-jones-3",
+   "beijo"
+  ],
+  "achad-015": [
+   "acervo-charles-stansfeld-jones-1",
+   "estela",
+   "viajante",
+   "acervo-charles-stansfeld-jones-2",
+   "sol",
+   "circulo-magico"
+  ],
+  "achad-016": [
+   "acervo-charles-stansfeld-jones-1",
+   "estela",
+   "crowley-silencio",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3",
+   "viajante"
+  ],
+  "achad-017": [
+   "acervo-charles-stansfeld-jones-1",
+   "estela",
+   "viajante",
+   "sol",
+   "acervo-charles-stansfeld-jones-3",
+   "fogo"
+  ],
+  "achad-018": [
+   "acervo-charles-stansfeld-jones-1",
+   "esfinge",
+   "via-lactea",
+   "acervo-charles-stansfeld-jones-2",
+   "pilares",
+   "flammarion"
+  ],
+  "achad-019": [
+   "acervo-charles-stansfeld-jones-1",
+   "esfinge",
+   "via-lactea",
+   "crowley-1913",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3"
+  ],
+  "achad-020": [
+   "acervo-charles-stansfeld-jones-1",
+   "crowley-1913",
+   "melencolia",
+   "viajante",
+   "acervo-charles-stansfeld-jones-3",
+   "via-lactea"
+  ],
+  "achad-021": [
+   "acervo-charles-stansfeld-jones-1",
+   "julgamento",
+   "sol",
+   "acervo-charles-stansfeld-jones-2",
+   "via-lactea",
+   "pilares"
+  ],
+  "achad-022": [
+   "acervo-charles-stansfeld-jones-1",
+   "julgamento",
+   "sol",
+   "kangchenjunga",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3"
+  ],
+  "achad-023": [
+   "acervo-charles-stansfeld-jones-1",
+   "via-lactea",
+   "pilares",
+   "estela",
+   "acervo-charles-stansfeld-jones-3",
+   "viajante"
+  ],
+  "achad-024": [
+   "acervo-charles-stansfeld-jones-1",
+   "julgamento",
+   "sol",
+   "melencolia",
+   "acervo-charles-stansfeld-jones-2",
+   "ancient-of-days"
+  ],
+  "achad-025": [
+   "acervo-charles-stansfeld-jones-1",
+   "flammarion",
+   "arvore",
+   "julgamento",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3"
+  ],
+  "achad-026": [
+   "acervo-charles-stansfeld-jones-1",
+   "estela",
+   "viajante",
+   "acervo-charles-stansfeld-jones-3",
+   "sol",
+   "melencolia"
+  ],
+  "achad-027": [
+   "acervo-charles-stansfeld-jones-1",
+   "via-lactea",
+   "acervo-charles-stansfeld-jones-2",
+   "pilares",
+   "flammarion"
+  ],
+  "achad-028": [
+   "acervo-charles-stansfeld-jones-1",
+   "crowley-1913",
+   "melencolia",
+   "acervo-charles-stansfeld-jones-2",
+   "acervo-charles-stansfeld-jones-3",
+   "laozi"
+  ],
+  "achad-029": [
+   "acervo-charles-stansfeld-jones-1",
+   "kangchenjunga",
+   "viajante",
+   "julgamento",
+   "acervo-charles-stansfeld-jones-3",
+   "sol"
+  ],
+  "achad-030": [
+   "acervo-charles-stansfeld-jones-1",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "acervo-charles-stansfeld-jones-2",
+   "pilares"
+  ],
+  "neuburg-001": [
+   "acervo-victor-neuburg-1",
+   "crowley-1913",
+   "melencolia",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "neuburg-002": [
+   "acervo-victor-neuburg-1",
+   "pan",
+   "ancient-of-days",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "neuburg-003": [
+   "acervo-victor-neuburg-1",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "extase",
+   "via-lactea"
+  ],
+  "neuburg-004": [
+   "acervo-victor-neuburg-1",
+   "vanitas",
+   "pan",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "neuburg-005": [
+   "acervo-victor-neuburg-1",
+   "pan",
+   "flammarion",
+   "crowley-golden-dawn",
+   "via-lactea",
+   "pilares"
+  ],
+  "neuburg-006": [
+   "acervo-victor-neuburg-1",
+   "fogo",
+   "ancient-of-days",
+   "pan",
+   "leao",
+   "via-lactea"
+  ],
+  "neuburg-007": [
+   "acervo-victor-neuburg-1",
+   "circulo-magico",
+   "crowley-baphomet",
+   "flammarion",
+   "crowley-golden-dawn",
+   "via-lactea"
+  ],
+  "neuburg-008": [
+   "acervo-victor-neuburg-1",
+   "via-lactea",
+   "pilares",
+   "kangchenjunga",
+   "viajante",
+   "vanitas"
+  ],
+  "neuburg-009": [
+   "acervo-victor-neuburg-1",
+   "fogo",
+   "beijo",
+   "pan",
+   "via-lactea",
+   "pilares"
+  ],
+  "neuburg-010": [
+   "acervo-victor-neuburg-1",
+   "harpocrates",
+   "silencio-fuseli",
+   "crowley-silencio",
+   "esfinge",
+   "via-lactea"
+  ],
+  "neuburg-011": [
+   "acervo-victor-neuburg-1",
+   "sol",
+   "vanitas",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "neuburg-012": [
+   "acervo-victor-neuburg-1",
+   "estela",
+   "extase",
+   "lua",
+   "viajante",
+   "via-lactea"
+  ],
+  "neuburg-013": [
+   "acervo-victor-neuburg-1",
+   "via-lactea",
+   "pilares",
+   "harpocrates",
+   "pan",
+   "silencio-fuseli"
+  ],
+  "neuburg-014": [
+   "acervo-victor-neuburg-1",
+   "beijo",
+   "sol",
+   "extase",
+   "via-lactea",
+   "pilares"
+  ],
+  "neuburg-015": [
+   "acervo-victor-neuburg-1",
+   "via-lactea",
+   "pilares",
+   "lua",
+   "sol",
+   "flammarion"
+  ],
+  "neuburg-016": [
+   "acervo-victor-neuburg-1",
+   "sol",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "via-lactea"
+  ],
+  "neuburg-017": [
+   "acervo-victor-neuburg-1",
+   "beijo",
+   "extase",
+   "sol",
+   "pilares",
+   "via-lactea"
+  ],
+  "neuburg-018": [
+   "acervo-victor-neuburg-1",
+   "beijo",
+   "kangchenjunga",
+   "viajante",
+   "extase",
+   "via-lactea"
+  ],
+  "neuburg-019": [
+   "acervo-victor-neuburg-1",
+   "kangchenjunga",
+   "viajante",
+   "beijo",
+   "via-lactea",
+   "pilares"
+  ],
+  "neuburg-020": [
+   "acervo-victor-neuburg-1",
+   "beijo",
+   "extase",
+   "ancient-of-days",
+   "pilares",
+   "via-lactea"
+  ],
+  "neuburg-021": [
+   "acervo-victor-neuburg-1",
+   "beijo",
+   "sol",
+   "pilares",
+   "extase",
+   "via-lactea"
+  ],
+  "neuburg-022": [
+   "acervo-victor-neuburg-1",
+   "vanitas",
+   "beijo",
+   "pan",
+   "extase",
+   "via-lactea"
+  ],
+  "neuburg-023": [
+   "acervo-victor-neuburg-1",
+   "vanitas",
+   "beijo",
+   "ilha-dos-mortos",
+   "julgamento",
+   "extase"
+  ],
+  "neuburg-024": [
+   "acervo-victor-neuburg-1",
+   "vanitas",
+   "beijo",
+   "esfinge",
+   "lua",
+   "flammarion"
+  ],
+  "neuburg-025": [
+   "acervo-victor-neuburg-1",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "kangchenjunga",
+   "via-lactea"
+  ],
+  "fortune-001": [
+   "acervo-dion-fortune-1",
+   "flammarion",
+   "crowley-golden-dawn",
+   "kangchenjunga",
+   "viajante",
+   "via-lactea"
+  ],
+  "fortune-002": [
+   "acervo-dion-fortune-1",
+   "estela",
+   "circulo-magico",
+   "crowley-baphomet",
+   "julgamento",
+   "viajante"
+  ],
+  "fortune-003": [
+   "acervo-dion-fortune-1",
+   "leao",
+   "sol",
+   "crowley-silencio",
+   "circulo-magico",
+   "via-lactea"
+  ],
+  "fortune-004": [
+   "acervo-dion-fortune-1",
+   "flammarion",
+   "crowley-golden-dawn",
+   "estela",
+   "liber-al-manuscrito",
+   "via-lactea"
+  ],
+  "fortune-005": [
+   "acervo-dion-fortune-1",
+   "viajante",
+   "kangchenjunga",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "fortune-006": [
+   "acervo-dion-fortune-1",
+   "flammarion",
+   "crowley-golden-dawn",
+   "esfinge",
+   "via-lactea",
+   "pilares"
+  ],
+  "fortune-007": [
+   "acervo-dion-fortune-1",
+   "kangchenjunga",
+   "viajante",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "fortune-008": [
+   "acervo-dion-fortune-1",
+   "kangchenjunga",
+   "viajante",
+   "leao",
+   "sol",
+   "via-lactea"
+  ],
+  "fortune-009": [
+   "acervo-dion-fortune-1",
+   "viajante",
+   "julgamento",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "fortune-010": [
+   "acervo-dion-fortune-1",
+   "julgamento",
+   "sol",
+   "leao",
+   "kangchenjunga",
+   "via-lactea"
+  ],
+  "fortune-011": [
+   "acervo-dion-fortune-1",
+   "flammarion",
+   "crowley-golden-dawn",
+   "kangchenjunga",
+   "viajante",
+   "estela"
+  ],
+  "fortune-012": [
+   "acervo-dion-fortune-1",
+   "arvore",
+   "melencolia",
+   "laozi",
+   "julgamento",
+   "sol"
+  ],
+  "fortune-013": [
+   "acervo-dion-fortune-1",
+   "arvore",
+   "melencolia",
+   "laozi",
+   "vanitas",
+   "via-lactea"
+  ],
+  "fortune-014": [
+   "acervo-dion-fortune-1",
+   "arvore",
+   "melencolia",
+   "laozi",
+   "pilares",
+   "via-lactea"
+  ],
+  "fortune-015": [
+   "acervo-dion-fortune-1",
+   "arvore",
+   "flammarion",
+   "crowley-golden-dawn",
+   "pilares",
+   "kangchenjunga"
+  ],
+  "fortune-016": [
+   "acervo-dion-fortune-1",
+   "arvore",
+   "melencolia",
+   "circulo-magico",
+   "crowley-silencio",
+   "via-lactea"
+  ],
+  "fortune-017": [
+   "acervo-dion-fortune-1",
+   "arvore",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "melencolia"
+  ],
+  "fortune-018": [
+   "acervo-dion-fortune-1",
+   "kangchenjunga",
+   "viajante",
+   "abadia",
+   "via-lactea",
+   "pilares"
+  ],
+  "fortune-019": [
+   "acervo-dion-fortune-1",
+   "flammarion",
+   "crowley-golden-dawn",
+   "sol",
+   "via-lactea",
+   "pilares"
+  ],
+  "fortune-020": [
+   "acervo-dion-fortune-1",
+   "lua",
+   "vanitas",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "fortune-021": [
+   "acervo-dion-fortune-1",
+   "melencolia",
+   "extase",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "fortune-022": [
+   "acervo-dion-fortune-1",
+   "circulo-magico",
+   "crowley-silencio",
+   "crowley-baphomet",
+   "via-lactea",
+   "pilares"
+  ],
+  "fortune-023": [
+   "acervo-dion-fortune-1",
+   "harpocrates",
+   "esfinge",
+   "vanitas",
+   "crowley-1913",
+   "melencolia"
+  ],
+  "fortune-024": [
+   "acervo-dion-fortune-1",
+   "extase",
+   "flammarion",
+   "crowley-golden-dawn",
+   "via-lactea",
+   "pilares"
+  ],
+  "fortune-025": [
+   "acervo-dion-fortune-1",
+   "flammarion",
+   "crowley-golden-dawn",
+   "kangchenjunga",
+   "viajante",
+   "via-lactea"
+  ],
+  "fortune-026": [
+   "acervo-dion-fortune-1",
+   "melencolia",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "parsons-001": [
+   "acervo-jack-parsons-2",
+   "viajante",
+   "via-lactea",
+   "estela",
+   "acervo-jack-parsons-3",
+   "acervo-jack-parsons-1"
+  ],
+  "parsons-002": [
+   "acervo-jack-parsons-3",
+   "julgamento",
+   "sol",
+   "viajante",
+   "acervo-jack-parsons-1",
+   "acervo-jack-parsons-2"
+  ],
+  "parsons-003": [
+   "acervo-jack-parsons-2",
+   "viajante",
+   "via-lactea",
+   "acervo-jack-parsons-3",
+   "pilares",
+   "flammarion"
+  ],
+  "parsons-004": [
+   "acervo-jack-parsons-3",
+   "viajante",
+   "via-lactea",
+   "acervo-jack-parsons-1",
+   "pilares",
+   "flammarion"
+  ],
+  "parsons-005": [
+   "acervo-jack-parsons-2",
+   "viajante",
+   "abadia",
+   "acervo-jack-parsons-1",
+   "via-lactea",
+   "pilares"
+  ],
+  "parsons-006": [
+   "acervo-jack-parsons-3",
+   "viajante",
+   "via-lactea",
+   "crowley-silencio",
+   "acervo-jack-parsons-2",
+   "pilares"
+  ],
+  "parsons-007": [
+   "acervo-jack-parsons-2",
+   "leao",
+   "kangchenjunga",
+   "acervo-jack-parsons-3",
+   "acervo-jack-parsons-1",
+   "via-lactea"
+  ],
+  "parsons-008": [
+   "acervo-jack-parsons-3",
+   "vanitas",
+   "lua",
+   "pan",
+   "acervo-jack-parsons-1",
+   "acervo-jack-parsons-2"
+  ],
+  "parsons-009": [
+   "acervo-jack-parsons-2",
+   "pilares",
+   "sol",
+   "acervo-jack-parsons-3",
+   "via-lactea",
+   "flammarion"
+  ],
+  "parsons-010": [
+   "acervo-jack-parsons-3",
+   "ancient-of-days",
+   "pan",
+   "acervo-jack-parsons-1",
+   "pilares",
+   "via-lactea"
+  ],
+  "parsons-011": [
+   "acervo-jack-parsons-2",
+   "beijo",
+   "estela",
+   "kangchenjunga",
+   "acervo-jack-parsons-1",
+   "viajante"
+  ],
+  "parsons-012": [
+   "acervo-jack-parsons-3",
+   "julgamento",
+   "acervo-jack-parsons-2",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "parsons-013": [
+   "acervo-jack-parsons-2",
+   "esfinge",
+   "via-lactea",
+   "melencolia",
+   "acervo-jack-parsons-3",
+   "acervo-jack-parsons-1"
+  ],
+  "parsons-014": [
+   "acervo-jack-parsons-3",
+   "sol",
+   "viajante",
+   "via-lactea",
+   "acervo-jack-parsons-1",
+   "acervo-jack-parsons-2"
+  ],
+  "parsons-015": [
+   "acervo-jack-parsons-2",
+   "via-lactea",
+   "pilares",
+   "beijo",
+   "acervo-jack-parsons-3",
+   "leao"
+  ],
+  "parsons-016": [
+   "acervo-jack-parsons-3",
+   "sol",
+   "pilares",
+   "leao",
+   "acervo-jack-parsons-1",
+   "kangchenjunga"
+  ],
+  "parsons-017": [
+   "acervo-jack-parsons-2",
+   "viajante",
+   "via-lactea",
+   "leao",
+   "acervo-jack-parsons-1",
+   "fogo"
+  ],
+  "parsons-018": [
+   "acervo-jack-parsons-3",
+   "estela",
+   "viajante",
+   "acervo-jack-parsons-2",
+   "sol",
+   "melencolia"
+  ],
+  "parsons-019": [
+   "acervo-jack-parsons-2",
+   "beijo",
+   "estela",
+   "acervo-jack-parsons-3",
+   "acervo-jack-parsons-1",
+   "extase"
+  ],
+  "parsons-020": [
+   "acervo-jack-parsons-3",
+   "viajante",
+   "via-lactea",
+   "leao",
+   "acervo-jack-parsons-1",
+   "acervo-jack-parsons-2"
+  ],
+  "parsons-021": [
+   "acervo-jack-parsons-2",
+   "leao",
+   "sol",
+   "acervo-jack-parsons-3",
+   "via-lactea",
+   "pilares"
+  ],
+  "parsons-022": [
+   "acervo-jack-parsons-3",
+   "fogo",
+   "lua",
+   "beijo",
+   "acervo-jack-parsons-1",
+   "extase"
+  ],
+  "parsons-023": [
+   "acervo-jack-parsons-2",
+   "fogo",
+   "lua",
+   "viajante",
+   "acervo-jack-parsons-1",
+   "via-lactea"
+  ],
+  "parsons-024": [
+   "acervo-jack-parsons-3",
+   "fogo",
+   "lua",
+   "extase",
+   "acervo-jack-parsons-2",
+   "sol"
+  ],
+  "parsons-025": [
+   "acervo-jack-parsons-2",
+   "estela",
+   "viajante",
+   "acervo-jack-parsons-3",
+   "acervo-jack-parsons-1",
+   "sol"
+  ],
+  "spare-001": [
+   "acervo-austin-osman-spare-1",
+   "via-lactea",
+   "pilares",
+   "extase",
+   "flammarion"
+  ],
+  "spare-002": [
+   "acervo-austin-osman-spare-1",
+   "extase",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "spare-003": [
+   "acervo-austin-osman-spare-1",
+   "extase",
+   "viajante",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "spare-004": [
+   "acervo-austin-osman-spare-1",
+   "estela",
+   "extase",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "spare-005": [
+   "acervo-austin-osman-spare-1",
+   "fogo",
+   "beijo",
+   "circulo-magico",
+   "crowley-baphomet",
+   "via-lactea"
+  ],
+  "spare-006": [
+   "acervo-austin-osman-spare-1",
+   "julgamento",
+   "sol",
+   "vanitas",
+   "via-lactea",
+   "pilares"
+  ],
+  "spare-007": [
+   "acervo-austin-osman-spare-1",
+   "circulo-magico",
+   "crowley-baphomet",
+   "crowley-1913",
+   "melencolia",
+   "via-lactea"
+  ],
+  "spare-008": [
+   "acervo-austin-osman-spare-1",
+   "circulo-magico",
+   "crowley-baphomet",
+   "fogo",
+   "beijo",
+   "via-lactea"
+  ],
+  "spare-009": [
+   "acervo-austin-osman-spare-1",
+   "leao",
+   "kangchenjunga",
+   "viajante",
+   "via-lactea",
+   "pilares"
+  ],
+  "spare-010": [
+   "acervo-austin-osman-spare-1",
+   "via-lactea",
+   "lua",
+   "pilares",
+   "flammarion"
+  ],
+  "spare-011": [
+   "acervo-austin-osman-spare-1",
+   "estela",
+   "extase",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "spare-012": [
+   "acervo-austin-osman-spare-1",
+   "via-lactea",
+   "esfinge",
+   "lua",
+   "flammarion",
+   "pilares"
+  ],
+  "spare-013": [
+   "acervo-austin-osman-spare-1",
+   "harpocrates",
+   "silencio-fuseli",
+   "crowley-silencio",
+   "esfinge",
+   "lua"
+  ],
+  "wolfe-001": [
+   "acervo-jane-wolfe-1",
+   "viajante",
+   "leao",
+   "acervo-jane-wolfe-3",
+   "acervo-jane-wolfe-2",
+   "via-lactea"
+  ],
+  "wolfe-002": [
+   "acervo-jane-wolfe-3",
+   "viajante",
+   "via-lactea",
+   "beijo",
+   "acervo-jane-wolfe-2",
+   "acervo-jane-wolfe-1"
+  ],
+  "wolfe-003": [
+   "acervo-jane-wolfe-1",
+   "melencolia",
+   "leao",
+   "viajante",
+   "acervo-jane-wolfe-3",
+   "via-lactea"
+  ],
+  "wolfe-004": [
+   "acervo-jane-wolfe-3",
+   "viajante",
+   "via-lactea",
+   "pilares",
+   "acervo-jane-wolfe-2",
+   "flammarion"
+  ],
+  "wolfe-005": [
+   "acervo-jane-wolfe-1",
+   "kangchenjunga",
+   "sol",
+   "pilares",
+   "acervo-jane-wolfe-2",
+   "via-lactea"
+  ],
+  "wolfe-006": [
+   "acervo-jane-wolfe-3",
+   "beijo",
+   "extase",
+   "acervo-jane-wolfe-1",
+   "sol",
+   "pan"
+  ],
+  "wolfe-007": [
+   "acervo-jane-wolfe-1",
+   "estela",
+   "sol",
+   "leao",
+   "acervo-jane-wolfe-3",
+   "acervo-jane-wolfe-2"
+  ],
+  "wolfe-008": [
+   "acervo-jane-wolfe-3",
+   "viajante",
+   "via-lactea",
+   "acervo-jane-wolfe-2",
+   "acervo-jane-wolfe-1",
+   "pilares"
+  ],
+  "regardie-001": [
+   "acervo-israel-regardie-1",
+   "harpocrates",
+   "estela",
+   "arvore",
+   "circulo-magico",
+   "viajante"
+  ],
+  "regardie-002": [
+   "acervo-israel-regardie-1",
+   "arvore",
+   "circulo-magico",
+   "flammarion",
+   "crowley-baphomet",
+   "via-lactea"
+  ],
+  "regardie-003": [
+   "acervo-israel-regardie-1",
+   "arvore",
+   "circulo-magico",
+   "crowley-baphomet",
+   "crowley-silencio",
+   "laozi"
+  ],
+  "regardie-004": [
+   "acervo-israel-regardie-1",
+   "estela",
+   "arvore",
+   "circulo-magico",
+   "viajante",
+   "sol"
+  ],
+  "regardie-005": [
+   "acervo-israel-regardie-1",
+   "arvore",
+   "circulo-magico",
+   "crowley-silencio",
+   "crowley-baphomet",
+   "via-lactea"
+  ],
+  "regardie-006": [
+   "acervo-israel-regardie-1",
+   "arvore",
+   "circulo-magico",
+   "leao",
+   "via-lactea",
+   "pilares"
+  ],
+  "regardie-007": [
+   "acervo-israel-regardie-1",
+   "estela",
+   "arvore",
+   "circulo-magico",
+   "viajante",
+   "sol"
+  ],
+  "regardie-008": [
+   "acervo-israel-regardie-1",
+   "sol",
+   "flammarion",
+   "crowley-golden-dawn",
+   "via-lactea",
+   "pilares"
+  ],
+  "regardie-009": [
+   "acervo-israel-regardie-1",
+   "circulo-magico",
+   "crowley-baphomet",
+   "crowley-silencio",
+   "via-lactea",
+   "pilares"
+  ],
+  "seckler-001": [
+   "acervo-phyllis-seckler-1",
+   "leao",
+   "kangchenjunga",
+   "viajante",
+   "acervo-phyllis-seckler-2",
+   "via-lactea"
+  ],
+  "seckler-002": [
+   "acervo-phyllis-seckler-2",
+   "esfinge",
+   "via-lactea",
+   "leao",
+   "acervo-phyllis-seckler-1",
+   "sol"
+  ],
+  "seckler-003": [
+   "acervo-phyllis-seckler-1",
+   "beijo",
+   "harpocrates",
+   "silencio-fuseli",
+   "acervo-phyllis-seckler-2",
+   "crowley-silencio"
+  ],
+  "seckler-004": [
+   "acervo-phyllis-seckler-2",
+   "crowley-silencio",
+   "kangchenjunga",
+   "viajante",
+   "acervo-phyllis-seckler-1",
+   "via-lactea"
+  ],
+  "seckler-005": [
+   "acervo-phyllis-seckler-1",
+   "via-lactea",
+   "pilares",
+   "acervo-phyllis-seckler-2",
+   "viajante",
+   "flammarion"
+  ],
+  "seckler-006": [
+   "acervo-phyllis-seckler-2",
+   "viajante",
+   "via-lactea",
+   "crowley-silencio",
+   "acervo-phyllis-seckler-1",
+   "pilares"
+  ],
+  "seckler-007": [
+   "acervo-phyllis-seckler-1",
+   "estela",
+   "extase",
+   "crowley-silencio",
+   "acervo-phyllis-seckler-2",
+   "via-lactea"
+  ],
+  "seckler-008": [
+   "acervo-phyllis-seckler-2",
+   "circulo-magico",
+   "crowley-silencio",
+   "acervo-phyllis-seckler-1",
+   "via-lactea",
+   "pilares"
+  ],
+  "seckler-009": [
+   "acervo-phyllis-seckler-1",
+   "estela",
+   "viajante",
+   "sol",
+   "acervo-phyllis-seckler-2",
+   "pan"
+  ],
+  "mcmurtry-001": [
+   "acervo-grady-mcmurtry-1",
+   "via-lactea",
+   "pilares",
+   "kangchenjunga",
+   "acervo-grady-mcmurtry-2",
+   "acervo-grady-e-phyllis-1"
+  ],
+  "mcmurtry-002": [
+   "acervo-grady-mcmurtry-2",
+   "viajante",
+   "via-lactea",
+   "acervo-grady-e-phyllis-1",
+   "acervo-grady-mcmurtry-1",
+   "flammarion"
+  ],
+  "mcmurtry-003": [
+   "acervo-grady-e-phyllis-1",
+   "viajante",
+   "via-lactea",
+   "acervo-grady-mcmurtry-1",
+   "acervo-grady-mcmurtry-2",
+   "pilares"
+  ],
+  "mcmurtry-004": [
+   "acervo-grady-mcmurtry-1",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-grady-mcmurtry-2",
+   "acervo-grady-e-phyllis-1",
+   "julgamento"
+  ],
+  "mcmurtry-005": [
+   "acervo-grady-mcmurtry-2",
+   "vanitas",
+   "ilha-dos-mortos",
+   "acervo-grady-e-phyllis-1",
+   "acervo-grady-mcmurtry-1",
+   "julgamento"
+  ],
+  "mcmurtry-006": [
+   "acervo-grady-e-phyllis-1",
+   "estela",
+   "extase",
+   "vanitas",
+   "acervo-grady-mcmurtry-1",
+   "acervo-grady-mcmurtry-2"
+  ],
+  "mcmurtry-007": [
+   "acervo-grady-mcmurtry-1",
+   "lua",
+   "melencolia",
+   "viajante",
+   "acervo-grady-mcmurtry-2",
+   "acervo-grady-e-phyllis-1"
+  ],
+  "mcmurtry-008": [
+   "acervo-grady-mcmurtry-2",
+   "flammarion",
+   "crowley-golden-dawn",
+   "estela",
+   "acervo-grady-e-phyllis-1",
+   "acervo-grady-mcmurtry-1"
+  ],
+  "mcmurtry-009": [
+   "acervo-grady-e-phyllis-1",
+   "vanitas",
+   "sol",
+   "pilares",
+   "acervo-grady-mcmurtry-1",
+   "acervo-grady-mcmurtry-2"
+  ],
+  "grant-001": [
+   "acervo-kenneth-grant-1",
+   "circulo-magico",
+   "crowley-baphomet",
+   "melencolia",
+   "laozi",
+   "via-lactea"
+  ],
+  "grant-002": [
+   "acervo-kenneth-grant-1",
+   "vanitas",
+   "harpocrates",
+   "esfinge",
+   "fogo",
+   "melencolia"
+  ],
+  "grant-003": [
+   "acervo-kenneth-grant-1",
+   "estela",
+   "fogo",
+   "viajante",
+   "sol",
+   "via-lactea"
+  ],
+  "grant-004": [
+   "acervo-kenneth-grant-1",
+   "via-lactea",
+   "sol",
+   "extase",
+   "pilares",
+   "flammarion"
+  ],
+  "grant-005": [
+   "acervo-kenneth-grant-1",
+   "kangchenjunga",
+   "viajante",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "barden-001": [
+   "beijo",
+   "extase",
+   "julgamento",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "barden-002": [
+   "circulo-magico",
+   "flammarion",
+   "crowley-golden-dawn",
+   "via-lactea",
+   "pilares"
+  ],
+  "barden-003": [
+   "beijo",
+   "vanitas",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "barden-004": [
+   "via-lactea",
+   "pilares",
+   "viajante",
+   "flammarion"
+  ],
+  "barden-005": [
+   "estela",
+   "liber-al-manuscrito",
+   "viajante",
+   "via-lactea",
+   "pilares",
+   "flammarion"
+  ],
+  "barden-006": [
+   "crowley-1913",
+   "melencolia",
+   "leao",
+   "sol",
+   "via-lactea",
+   "pilares"
+  ]
+ }
+}

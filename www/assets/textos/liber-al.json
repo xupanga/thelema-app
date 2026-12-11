@@ -1,0 +1,1847 @@
+{
+ "id": "liber-al",
+ "numero": "CCXX",
+ "titulo": "Liber AL vel Legis",
+ "titulo_pt": "O Livro da Lei",
+ "classe": "A",
+ "ano": "1904",
+ "resumo_pt": "Texto central de Thelema, ditado a Aleister Crowley no Cairo em 8, 9 e 10 de abril de 1904, em três sessões de uma hora, por uma inteligência que se apresentou como Aiwass. Os três capítulos falam pelas vozes de Nuit, Hadit e Ra-Hoor-Khuit. Foi impresso pela primeira vez em 1909 e incluído em The Equinox (vol. I, n.º 10) em 1913.",
+ "idiomas": {
+  "en": {
+   "rotulo": "English (original)",
+   "fonte": {
+    "titulo": "O.T.O. U.S. Grand Lodge, Libri of Aleister Crowley",
+    "url": "https://lib.oto-usa.org/libri/liber0220.html"
+   },
+   "capitulos": [
+    {
+     "titulo": "Chapter I",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Had! The manifestation of Nuit."
+      },
+      {
+       "n": "2",
+       "t": "The unveiling of the company of heaven."
+      },
+      {
+       "n": "3",
+       "t": "Every man and every woman is a star."
+      },
+      {
+       "n": "4",
+       "t": "Every number is infinite; there is no difference."
+      },
+      {
+       "n": "5",
+       "t": "Help me, o warrior lord of Thebes, in my unveiling before the Children of men!"
+      },
+      {
+       "n": "6",
+       "t": "Be thou Hadit, my secret centre, my heart & my tongue!"
+      },
+      {
+       "n": "7",
+       "t": "Behold! it is revealed by Aiwass the minister of Hoor-paar-kraat."
+      },
+      {
+       "n": "8",
+       "t": "The Khabs is in the Khu, not the Khu in the Khabs."
+      },
+      {
+       "n": "9",
+       "t": "Worship then the Khabs, and behold my light shed over you!"
+      },
+      {
+       "n": "10",
+       "t": "Let my servants be few & secret: they shall rule the many & the known."
+      },
+      {
+       "n": "11",
+       "t": "These are fools that men adore; both their Gods & their men are fools."
+      },
+      {
+       "n": "12",
+       "t": "Come forth, o children, under the stars, & take your fill of love!"
+      },
+      {
+       "n": "13",
+       "t": "I am above you and in you. My ecstasy is in yours. My joy is to see your joy."
+      },
+      {
+       "n": "14",
+       "t": "Above, the gemmèd azure is\nThe naked splendour of Nuit;\nShe bends in ecstasy to kiss\nThe secret ardours of Hadit.\nThe wingèd globe, the starry blue,\nAre mine, O Ankh-af-na-khonsu!"
+      },
+      {
+       "n": "15",
+       "t": "Now ye shall know that the chosen priest & apostle of infinite space is the prince-priest the Beast; and in his woman called the Scarlet Woman is all power given. They shall gather my children into their fold: they shall bring the glory of the stars into the hearts of men."
+      },
+      {
+       "n": "16",
+       "t": "For he is ever a sun, and she a moon. But to him is the winged secret flame, and to her the stooping starlight."
+      },
+      {
+       "n": "17",
+       "t": "But ye are not so chosen."
+      },
+      {
+       "n": "18",
+       "t": "Burn upon their brows, o splendrous serpent!"
+      },
+      {
+       "n": "19",
+       "t": "O azure-lidded woman, bend upon them!"
+      },
+      {
+       "n": "20",
+       "t": "The key of the rituals is in the secret word which I have given unto him."
+      },
+      {
+       "n": "21",
+       "t": "With the God & the Adorer I am nothing: they do not see me. They are as upon the earth; I am Heaven, and there is no other God than me, and my lord Hadit."
+      },
+      {
+       "n": "22",
+       "t": "Now, therefore, I am known to ye by my name Nuit, and to him by a secret name which I will give him when at last he knoweth me. Since I am Infinite Space, and the Infinite Stars thereof, do ye also thus. Bind nothing! Let there be no difference made among you between any one thing & any other thing; for thereby there cometh hurt."
+      },
+      {
+       "n": "23",
+       "t": "But whoso availeth in this, let him be the chief of all!"
+      },
+      {
+       "n": "24",
+       "t": "I am Nuit, and my word is six and fifty."
+      },
+      {
+       "n": "25",
+       "t": "Divide, add, multiply, and understand."
+      },
+      {
+       "n": "26",
+       "t": "Then saith the prophet and slave of the beauteous one: Who am I, and what shall be the sign? So she answered him, bending down, a lambent flame of blue, all-touching, all penetrant, her lovely hands upon the black earth, & her lithe body arched for love, and her soft feet not hurting the little flowers: Thou knowest! And the sign shall be my ecstasy, the consciousness of the continuity of existence, the omnipresence of my body."
+      },
+      {
+       "n": "27",
+       "t": "Then the priest answered & said unto the Queen of Space, kissing her lovely brows, and the dew of her light bathing his whole body in a sweet-smelling perfume of sweat: O Nuit, continuous one of Heaven, let it be ever thus; that men speak not of Thee as One but as None; and let them speak not of thee at all, since thou art continuous!"
+      },
+      {
+       "n": "28",
+       "t": "None, breathed the light, faint & faery, of the stars, and two."
+      },
+      {
+       "n": "29",
+       "t": "For I am divided for love’s sake, for the chance of union."
+      },
+      {
+       "n": "30",
+       "t": "This is the creation of the world, that the pain of division is as nothing, and the joy of dissolution all."
+      },
+      {
+       "n": "31",
+       "t": "For these fools of men and their woes care not thou at all! They feel little; what is, is balanced by weak joys; but ye are my chosen ones."
+      },
+      {
+       "n": "32",
+       "t": "Obey my prophet! follow out the ordeals of my knowledge! seek me only! Then the joys of my love will redeem ye from all pain. This is so: I swear it by the vault of my body; by my sacred heart and tongue; by all I can give, by all I desire of ye all."
+      },
+      {
+       "n": "33",
+       "t": "Then the priest fell into a deep trance or swoon, & said unto the Queen of Heaven; Write unto us the ordeals; write unto us the rituals; write unto us the law!"
+      },
+      {
+       "n": "34",
+       "t": "But she said: the ordeals I write not: the rituals shall be half known and half concealed: the Law is for all."
+      },
+      {
+       "n": "35",
+       "t": "This that thou writest is the threefold book of Law."
+      },
+      {
+       "n": "36",
+       "t": "My scribe Ankh-af-na-khonsu, the priest of the princes, shall not in one letter change this book; but lest there be folly, he shall comment thereupon by the wisdom of Ra-Hoor-Khu-it."
+      },
+      {
+       "n": "37",
+       "t": "Also the mantras and spells; the obeah and the wanga; the work of the wand and the work of the sword; these he shall learn and teach."
+      },
+      {
+       "n": "38",
+       "t": "He must teach; but he may make severe the ordeals."
+      },
+      {
+       "n": "39",
+       "t": "The word of the Law is Θελημα."
+      },
+      {
+       "n": "40",
+       "t": "Who calls us Thelemites will do no wrong, if he look but close into the word. For there are therein Three Grades, the Hermit, and the Lover, and the man of Earth. Do what thou wilt shall be the whole of the Law."
+      },
+      {
+       "n": "41",
+       "t": "The word of Sin is Restriction. O man! refuse not thy wife, if she will! O lover, if thou wilt, depart! There is no bond that can unite the divided but love: all else is a curse. Accurséd! Accurséd be it to the aeons! Hell."
+      },
+      {
+       "n": "42",
+       "t": "Let it be that state of manyhood bound and loathing. So with thy all; thou hast no right but to do thy will."
+      },
+      {
+       "n": "43",
+       "t": "Do that, and no other shall say nay."
+      },
+      {
+       "n": "44",
+       "t": "For pure will, unassuaged of purpose, delivered from the lust of result, is every way perfect."
+      },
+      {
+       "n": "45",
+       "t": "The Perfect and the Perfect are one Perfect and not two; nay, are none!"
+      },
+      {
+       "n": "46",
+       "t": "Nothing is a secret key of this law. Sixty-one the Jews call it; I call it eight, eighty, four hundred & eighteen."
+      },
+      {
+       "n": "47",
+       "t": "But they have the half: unite by thine art so that all disappear."
+      },
+      {
+       "n": "48",
+       "t": "My prophet is a fool with his one, one, one; are not they the Ox, and none by the Book?"
+      },
+      {
+       "n": "49",
+       "t": "Abrogate are all rituals, all ordeals, all words and signs. Ra-Hoor-Khuit hath taken his seat in the East at the Equinox of the Gods; and let Asar be with Isa, who also are one. But they are not of me. Let Asar be the adorant, Isa the sufferer; Hoor in his secret name and splendour is the Lord initiating."
+      },
+      {
+       "n": "50",
+       "t": "There is a word to say about the Hierophantic task. Behold! there are three ordeals in one, and it may be given in three ways. The gross must pass through fire; let the fine be tried in intellect, and the lofty chosen ones in the highest. Thus ye have star & star, system & system; let not one know well the other!"
+      },
+      {
+       "n": "51",
+       "t": "There are four gates to one palace; the floor of that palace is of silver and gold; lapis lazuli & jasper are there; and all rare scents; jasmine & rose, and the emblems of death. Let him enter in turn or at once the four gates; let him stand on the floor of the palace. Will he not sink? Amn. Ho! warrior, if thy servant sink? But there are means and means. Be goodly therefore: dress ye all in fine apparel; eat rich foods and drink sweet wines and wines that foam! Also, take your fill and will of love as ye will, when, where and with whom ye will! But always unto me."
+      },
+      {
+       "n": "52",
+       "t": "If this be not aright; if ye confound the space-marks, saying: They are one; or saying, They are many; if the ritual be not ever unto me: then expect the direful judgments of Ra Hoor Khuit!"
+      },
+      {
+       "n": "53",
+       "t": "This shall regenerate the world, the little world my sister, my heart & my tongue, unto whom I send this kiss. Also, o scribe and prophet, though thou be of the princes, it shall not assuage thee nor absolve thee. But ecstasy be thine and joy of earth: ever To me! To me!"
+      },
+      {
+       "n": "54",
+       "t": "Change not as much as the style of a letter; for behold! thou, o prophet, shalt not behold all these mysteries hidden therein."
+      },
+      {
+       "n": "55",
+       "t": "The child of thy bowels, he shall behold them."
+      },
+      {
+       "n": "56",
+       "t": "Expect him not from the East, nor from the West; for from no expected house cometh that child. Aum! All words are sacred and all prophets true; save only that they understand a little; solve the first half of the equation, leave the second unattacked. But thou hast all in the clear light, and some, though not all, in the dark."
+      },
+      {
+       "n": "57",
+       "t": "Invoke me under my stars! Love is the law, love under will. Nor let the fools mistake love; for there are love and love. There is the dove, and there is the serpent. Choose ye well! He, my prophet, hath chosen, knowing the law of the fortress, and the great mystery of the House of God.\nAll these old letters of my Book are aright; but צ is not the Star. This also is secret: my prophet shall reveal it to the wise."
+      },
+      {
+       "n": "58",
+       "t": "I give unimaginable joys on earth: certainty, not faith, while in life, upon death; peace unutterable, rest, ecstasy; nor do I demand aught in sacrifice."
+      },
+      {
+       "n": "59",
+       "t": "My incense is of resinous woods & gums; and there is no blood therein: because of my hair the trees of Eternity."
+      },
+      {
+       "n": "60",
+       "t": "My number is 11, as all their numbers who are of us. The Five Pointed Star, with a Circle in the Middle, & the circle is Red. My colour is black to the blind, but the blue & gold are seen of the seeing. Also I have a secret glory for them that love me."
+      },
+      {
+       "n": "61",
+       "t": "But to love me is better than all things: if under the night-stars in the desert thou presently burnest mine incense before me, invoking me with a pure heart, and the Serpent flame therein, thou shalt come a little to lie in my bosom. For one kiss wilt thou then be willing to give all; but whoso gives one particle of dust shall lose all in that hour. Ye shall gather goods and store of women and spices; ye shall wear rich jewels; ye shall exceed the nations of the earth in splendour & pride; but always in the love of me, and so shall ye come to my joy. I charge you earnestly to come before me in a single robe, and covered with a rich headdress. I love you! I yearn to you! Pale or purple, veiled or voluptuous, I who am all pleasure and purple, and drunkenness of the innermost sense, desire you. Put on the wings, and arouse the coiled splendour within you: come unto me!"
+      },
+      {
+       "n": "62",
+       "t": "At all my meetings with you shall the priestess say— and her eyes shall burn with desire as she stands bare and rejoicing in my secret temple— To me! To me! calling forth the flame of the hearts of all in her love-chant."
+      },
+      {
+       "n": "63",
+       "t": "Sing the rapturous love-song unto me! Burn to me perfumes! Wear to me jewels! Drink to me, for I love you! I love you!"
+      },
+      {
+       "n": "64",
+       "t": "I am the blue-lidded daughter of Sunset; I am the naked brilliance of the voluptuous night-sky."
+      },
+      {
+       "n": "65",
+       "t": "To me! To me!"
+      },
+      {
+       "n": "66",
+       "t": "The Manifestation of Nuit is at an end."
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter II",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Nu! the hiding of Hadit."
+      },
+      {
+       "n": "2",
+       "t": "Come! all ye, and learn the secret that hath not yet been revealed. I, Hadit, am the complement of Nu, my bride. I am not extended, and Khabs is the name of my House."
+      },
+      {
+       "n": "3",
+       "t": "In the sphere I am everywhere the centre, as she, the circumference, is nowhere found."
+      },
+      {
+       "n": "4",
+       "t": "Yet she shall be known & I never."
+      },
+      {
+       "n": "5",
+       "t": "Behold! the rituals of the old time are black. Let the evil ones be cast away; let the good ones be purged by the prophet! Then shall this Knowledge go aright."
+      },
+      {
+       "n": "6",
+       "t": "I am the flame that burns in every heart of man, and in the core of every star. I am Life, and the giver of Life, yet therefore is the knowledge of me the knowledge of death."
+      },
+      {
+       "n": "7",
+       "t": "I am the Magician and the Exorcist. I am the axle of the wheel, and the cube in the circle. “Come unto me” is a foolish word: for it is I that go."
+      },
+      {
+       "n": "8",
+       "t": "Who worshipped Heru-pa-kraath have worshipped me; ill, for I am the worshipper."
+      },
+      {
+       "n": "9",
+       "t": "Remember all ye that existence is pure joy; that all the sorrows are but as shadows; they pass & are done; but there is that which remains."
+      },
+      {
+       "n": "10",
+       "t": "O prophet! thou hast ill will to learn this writing."
+      },
+      {
+       "n": "11",
+       "t": "I see thee hate the hand & the pen; but I am stronger."
+      },
+      {
+       "n": "12",
+       "t": "Because of me in Thee which thou knewest not."
+      },
+      {
+       "n": "13",
+       "t": "for why? Because thou wast the knower, and me."
+      },
+      {
+       "n": "14",
+       "t": "Now let there be a veiling of this shrine: now let the light devour men and eat them up with blindness!"
+      },
+      {
+       "n": "15",
+       "t": "For I am perfect, being Not; and my number is nine by the fools; but with the just I am eight, and one in eight: Which is vital, for I am none indeed. The Empress and the King are not of me; for there is a further secret."
+      },
+      {
+       "n": "16",
+       "t": "I am The Empress & the Hierophant. Thus eleven, as my bride is eleven."
+      },
+      {
+       "n": "17",
+       "t": "Hear me, ye people of sighing!\nThe sorrows of pain and regret\nAre left to the dead and the dying,\nThe folk that not know me as yet."
+      },
+      {
+       "n": "18",
+       "t": "These are dead, these fellows; they feel not. We are not for the poor and sad: the lords of the earth are our kinsfolk."
+      },
+      {
+       "n": "19",
+       "t": "Is a God to live in a dog? No! but the highest are of us. They shall rejoice, our chosen: who sorroweth is not of us."
+      },
+      {
+       "n": "20",
+       "t": "Beauty and strength, leaping laughter and delicious languor, force and fire, are of us."
+      },
+      {
+       "n": "21",
+       "t": "We have nothing with the outcast and the unfit: let them die in their misery. For they feel not. Compassion is the vice of kings: stamp down the wretched & the weak: this is the law of the strong: this is our law and the joy of the world. Think not, o king, upon that lie: That Thou Must Die: verily thou shalt not die, but live. Now let it be understood: If the body of the King dissolve, he shall remain in pure ecstasy for ever. Nuit! Hadit! Ra-Hoor-Khuit! The Sun, Strength & Sight, Light; these are for the servants of the Star & the Snake."
+      },
+      {
+       "n": "22",
+       "t": "I am the Snake that giveth Knowledge & Delight and bright glory, and stir the hearts of men with drunkenness. To worship me take wine and strange drugs whereof I will tell my prophet, & be drunk thereof! They shall not harm ye at all. It is a lie, this folly against self. The exposure of innocence is a lie. Be strong, o man! lust, enjoy all things of sense and rapture: fear not that any God shall deny thee for this."
+      },
+      {
+       "n": "23",
+       "t": "I am alone: there is no God where I am."
+      },
+      {
+       "n": "24",
+       "t": "Behold! these be grave mysteries; for there are also of my friends who be hermits. Now think not to find them in the forest or on the mountain; but in beds of purple, caressed by magnificent beasts of women with large limbs, and fire and light in their eyes, and masses of flaming hair about them; there shall ye find them. Ye shall see them at rule, at victorious armies, at all the joy; and there shall be in them a joy a million times greater than this. Beware lest any force another, King against King! Love one another with burning hearts; on the low men trample in the fierce lust of your pride, in the day of your wrath."
+      },
+      {
+       "n": "25",
+       "t": "Ye are against the people, O my chosen!"
+      },
+      {
+       "n": "26",
+       "t": "I am the secret Serpent coiled about to spring: in my coiling there is joy. If I lift up my head, I and my Nuit are one. If I droop down mine head, and shoot forth venom, then is rapture of the earth, and I and the earth are one."
+      },
+      {
+       "n": "27",
+       "t": "There is great danger in me; for who doth not understand these runes shall make a great miss. He shall fall down into the pit called Because, and there he shall perish with the dogs of Reason."
+      },
+      {
+       "n": "28",
+       "t": "Now a curse upon Because and his kin!"
+      },
+      {
+       "n": "29",
+       "t": "May Because be accursèd for ever!"
+      },
+      {
+       "n": "30",
+       "t": "If Will stops and cries Why, invoking Because, then Will stops & does nought."
+      },
+      {
+       "n": "31",
+       "t": "If Power asks why, then is Power weakness."
+      },
+      {
+       "n": "32",
+       "t": "Also reason is a lie; for there is a factor infinite & unknown; & all their words are skew-wise."
+      },
+      {
+       "n": "33",
+       "t": "Enough of Because! Be he damned for a dog!"
+      },
+      {
+       "n": "34",
+       "t": "But ye, o my people, rise up & awake!"
+      },
+      {
+       "n": "35",
+       "t": "Let the rituals be rightly performed with joy & beauty!"
+      },
+      {
+       "n": "36",
+       "t": "There are rituals of the elements and feasts of the times."
+      },
+      {
+       "n": "37",
+       "t": "A feast for the first night of the Prophet and his Bride!"
+      },
+      {
+       "n": "38",
+       "t": "A feast for the three days of the writing of the Book of the Law."
+      },
+      {
+       "n": "39",
+       "t": "A feast for Tahuti and the child of the Prophet— secret, O Prophet!"
+      },
+      {
+       "n": "40",
+       "t": "A feast for the Supreme Ritual, and a feast for the Equinox of the Gods."
+      },
+      {
+       "n": "41",
+       "t": "A feast for fire and a feast for water; a feast for life and a greater feast for death!"
+      },
+      {
+       "n": "42",
+       "t": "A feast every day in your hearts in the joy of my rapture!"
+      },
+      {
+       "n": "43",
+       "t": "A feast every night unto Nu, and the pleasure of uttermost delight!"
+      },
+      {
+       "n": "44",
+       "t": "Aye! feast! rejoice! there is no dread hereafter. There is the dissolution, and eternal ecstasy in the kisses of Nu."
+      },
+      {
+       "n": "45",
+       "t": "There is death for the dogs."
+      },
+      {
+       "n": "46",
+       "t": "Dost thou fail? Art thou sorry? Is fear in thine heart?"
+      },
+      {
+       "n": "47",
+       "t": "Where I am these are not."
+      },
+      {
+       "n": "48",
+       "t": "Pity not the fallen! I never knew them. I am not for them. I console not: I hate the consoled & the consoler."
+      },
+      {
+       "n": "49",
+       "t": "I am unique & conqueror. I am not of the slaves that perish. Be they damned & dead! Amen. (This is of the 4: there is a fifth who is invisible, & therein am I as a babe in an egg.)"
+      },
+      {
+       "n": "50",
+       "t": "Blue am I and gold in the light of my bride: but the red gleam is in my eyes; & my spangles are purple & green."
+      },
+      {
+       "n": "51",
+       "t": "Purple beyond purple: it is the light higher than eyesight."
+      },
+      {
+       "n": "52",
+       "t": "There is a veil: that veil is black. It is the veil of the modest woman; it is the veil of sorrow, & the pall of death: this is none of me. Tear down that lying spectre of the centuries: veil not your vices in virtuous words: these vices are my service; ye do well, & I will reward you here and hereafter."
+      },
+      {
+       "n": "53",
+       "t": "Fear not, o prophet, when these words are said, thou shalt not be sorry. Thou art emphatically my chosen; and blessed are the eyes that thou shalt look upon with gladness. But I will hide thee in a mask of sorrow: they that see thee shall fear thou art fallen: but I lift thee up."
+      },
+      {
+       "n": "54",
+       "t": "Nor shall they who cry aloud their folly that thou meanest nought avail; thou shall reveal it: thou availest: they are the slaves of because: They are not of me. The stops as thou wilt; the letters? change them not in style or value!"
+      },
+      {
+       "n": "55",
+       "t": "Thou shalt obtain the order & value of the English Alphabet; thou shalt find new symbols to attribute them unto."
+      },
+      {
+       "n": "56",
+       "t": "Begone! ye mockers; even though ye laugh in my honour ye shall laugh not long: then when ye are sad know that I have forsaken you."
+      },
+      {
+       "n": "57",
+       "t": "He that is righteous shall be righteous still; he that is filthy shall be filthy still."
+      },
+      {
+       "n": "58",
+       "t": "Yea! deem not of change: ye shall be as ye are, & not other. Therefore the kings of the earth shall be Kings for ever: the slaves shall serve. There is none that shall be cast down or lifted up: all is ever as it was. Yet there are masked ones my servants: it may be that yonder beggar is a King. A King may choose his garment as he will: there is no certain test: but a beggar cannot hide his poverty."
+      },
+      {
+       "n": "59",
+       "t": "Beware therefore! Love all, lest perchance is a King concealed! Say you so? Fool! If he be a King, thou canst not hurt him."
+      },
+      {
+       "n": "60",
+       "t": "Therefore strike hard & low, and to hell with them, master!"
+      },
+      {
+       "n": "61",
+       "t": "There is a light before thine eyes, o prophet, a light undesired, most desirable."
+      },
+      {
+       "n": "62",
+       "t": "I am uplifted in thine heart; and the kisses of the stars rain hard upon thy body."
+      },
+      {
+       "n": "63",
+       "t": "Thou art exhaust in the voluptuous fullness of the inspiration; the expiration is sweeter than death, more rapid and laughterful than a caress of Hell’s own worm."
+      },
+      {
+       "n": "64",
+       "t": "Oh! thou art overcome: we are upon thee; our delight is all over thee: hail! hail: prophet of Nu! prophet of Had! prophet of Ra-Hoor-Khu! Now rejoice! now come in our splendour & rapture! Come in our passionate peace, & write sweet words for the Kings!"
+      },
+      {
+       "n": "65",
+       "t": "I am the Master: thou art the Holy Chosen One."
+      },
+      {
+       "n": "66",
+       "t": "Write, & find ecstasy in writing! Work, & be our bed in working! Thrill with the joy of life & death! Ah! thy death shall be lovely: whoso seeth it shall be glad. Thy death shall be the seal of the promise of our agelong love. Come! lift up thine heart & rejoice! We are one; we are none."
+      },
+      {
+       "n": "67",
+       "t": "Hold! Hold! Bear up in thy rapture; fall not in swoon of the excellent kisses!"
+      },
+      {
+       "n": "68",
+       "t": "Harder! Hold up thyself! Lift thine head! breathe not so deep— die!"
+      },
+      {
+       "n": "69",
+       "t": "Ah! Ah! What do I feel? Is the word exhausted?"
+      },
+      {
+       "n": "70",
+       "t": "There is help & hope in other spells. Wisdom says: be strong! Then canst thou bear more joy. Be not animal; refine thy rapture! If thou drink, drink by the eight and ninety rules of art: if thou love, exceed by delicacy; and if thou do aught joyous, let there be subtlety therein!"
+      },
+      {
+       "n": "71",
+       "t": "But exceed! exceed!"
+      },
+      {
+       "n": "72",
+       "t": "Strive ever to more! and if thou art truly mine— and doubt it not, an if thou art ever joyous!— death is the crown of all."
+      },
+      {
+       "n": "73",
+       "t": "Ah! Ah! Death! Death! thou shalt long for death. Death is forbidden, o man, unto thee."
+      },
+      {
+       "n": "74",
+       "t": "The length of thy longing shall be the strength of its glory. He that lives long & desires death much is ever the King among the Kings."
+      },
+      {
+       "n": "75",
+       "t": "Aye! listen to the numbers & the words:"
+      },
+      {
+       "n": "76",
+       "t": "4 6 3 8 A B K 2 4 A L G M O R 3 Y X 24 89 R P S T O V A L. What meaneth this, o prophet? Thou knowest not; nor shalt thou know ever. There cometh one to follow thee: he shall expound it. But remember, o chosen one, to be me; to follow the love of Nu in the star-lit heaven; to look forth upon men, to tell them this glad word."
+      },
+      {
+       "n": "77",
+       "t": "O be thou proud and mighty among men!"
+      },
+      {
+       "n": "78",
+       "t": "Lift up thyself! for there is none like unto thee among men or among Gods! Lift up thyself, o my prophet, thy stature shall surpass the stars. They shall worship thy name, foursquare, mystic, wonderful, the number of the man; and the name of thy house 418."
+      },
+      {
+       "n": "79",
+       "t": "The end of the hiding of Hadit; and blessing & worship to the prophet of the lovely Star!"
+      }
+     ]
+    },
+    {
+     "titulo": "Chapter III",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Abrahadabra; the reward of Ra Hoor Khut."
+      },
+      {
+       "n": "2",
+       "t": "There is division hither homeward; there is a word not known. Spelling is defunct; all is not aught. Beware! Hold! Raise the spell of Ra-Hoor-Khuit!"
+      },
+      {
+       "n": "3",
+       "t": "Now let it be first understood that I am a god of War and of Vengeance. I shall deal hardly with them."
+      },
+      {
+       "n": "4",
+       "t": "Choose ye an island!"
+      },
+      {
+       "n": "5",
+       "t": "Fortify it!"
+      },
+      {
+       "n": "6",
+       "t": "Dung it about with enginery of war!"
+      },
+      {
+       "n": "7",
+       "t": "I will give you a war-engine."
+      },
+      {
+       "n": "8",
+       "t": "With it ye shall smite the peoples; and none shall stand before you."
+      },
+      {
+       "n": "9",
+       "t": "Lurk! Withdraw! Upon them! this is the Law of the Battle of Conquest: thus shall my worship be about my secret house."
+      },
+      {
+       "n": "10",
+       "t": "Get the stélé of revealing itself; set it in thy secret temple— and that temple is already aright disposed— & it shall be your Kiblah for ever. It shall not fade, but miraculous colour shall come back to it day after day. Close it in locked glass for a proof to the world."
+      },
+      {
+       "n": "11",
+       "t": "This shall be your only proof. I forbid argument. Conquer! That is enough. I will make easy to you the abstruction from the ill-ordered house in the Victorious City. Thou shalt thyself convey it with worship, o prophet, though thou likest it not. Thou shalt have danger & trouble. Ra-Hoor-Khu is with thee. Worship me with fire & blood; worship me with swords & with spears. Let the woman be girt with a sword before me: let blood flow to my name. Trample down the Heathen; be upon them, o warrior, I will give you of their flesh to eat!"
+      },
+      {
+       "n": "12",
+       "t": "Sacrifice cattle, little and big: after a child."
+      },
+      {
+       "n": "13",
+       "t": "But not now."
+      },
+      {
+       "n": "14",
+       "t": "Ye shall see that hour, o blessèd Beast, and thou the Scarlet Concubine of his desire!"
+      },
+      {
+       "n": "15",
+       "t": "Ye shall be sad thereof."
+      },
+      {
+       "n": "16",
+       "t": "Deem not too eagerly to catch the promises; fear not to undergo the curses. Ye, even ye, know not this meaning all."
+      },
+      {
+       "n": "17",
+       "t": "Fear not at all; fear neither men nor Fates, nor gods, nor anything. Money fear not, nor laughter of the folk folly, nor any other power in heaven or upon the earth or under the earth. Nu is your refuge as Hadit your light; and I am the strength, force, vigour, of your arms."
+      },
+      {
+       "n": "18",
+       "t": "Mercy let be off: damn them who pity! Kill and torture; spare not; be upon them!"
+      },
+      {
+       "n": "19",
+       "t": "That stélé they shall call the Abomination of Desolation; count well its name, & it shall be to you as 718."
+      },
+      {
+       "n": "20",
+       "t": "Why? Because of the fall of Because, that he is not there again."
+      },
+      {
+       "n": "21",
+       "t": "Set up my image in the East: thou shalt buy thee an image which I will show thee, especial, not unlike the one thou knowest. And it shall be suddenly easy for thee to do this."
+      },
+      {
+       "n": "22",
+       "t": "The other images group around me to support me: let all be worshipped, for they shall cluster to exalt me. I am the visible object of worship; the others are secret; for the Beast & his Bride are they: and for the winners of the Ordeal x. What is this? Thou shalt know."
+      },
+      {
+       "n": "23",
+       "t": "For perfume mix meal & honey & thick leavings of red wine: then oil of Abramelin and olive oil, and afterward soften & smooth down with rich fresh blood."
+      },
+      {
+       "n": "24",
+       "t": "The best blood is of the moon, monthly: then the fresh blood of a child, or dropping from the host of heaven: then of enemies; then of the priest or of the worshippers: last of some beast, no matter what."
+      },
+      {
+       "n": "25",
+       "t": "This burn: of this make cakes & eat unto me. This hath also another use; let it be laid before me, and kept thick with perfumes of your orison: it shall become full of beetles as it were and creeping things sacred unto me."
+      },
+      {
+       "n": "26",
+       "t": "These slay, naming your enemies; & they shall fall before you."
+      },
+      {
+       "n": "27",
+       "t": "Also these shall breed lust & power of lust in you at the eating thereof."
+      },
+      {
+       "n": "28",
+       "t": "Also ye shall be strong in war."
+      },
+      {
+       "n": "29",
+       "t": "Moreover, be they long kept, it is better; for they swell with my force. All before me."
+      },
+      {
+       "n": "30",
+       "t": "My altar is of open brass work: burn thereon in silver or gold!"
+      },
+      {
+       "n": "31",
+       "t": "There cometh a rich man from the West who shall pour his gold upon thee."
+      },
+      {
+       "n": "32",
+       "t": "From gold forge steel!"
+      },
+      {
+       "n": "33",
+       "t": "Be ready to fly or to smite!"
+      },
+      {
+       "n": "34",
+       "t": "But your holy place shall be untouched throughout the centuries: though with fire and sword it be burnt down & shattered, yet an invisible house there standeth, and shall stand until the fall of the Great Equinox; when Hrumachis shall arise and the double-wanded one assume my throne and place. Another prophet shall arise, and bring fresh fever from the skies; another woman shall awake the lust & worship of the Snake; another soul of God and beast shall mingle in the globèd priest; another sacrifice shall stain the tomb; another king shall reign; and blessing no longer be poured To the Hawk-headed mystical Lord!"
+      },
+      {
+       "n": "35",
+       "t": "The half of the word of Heru-ra-ha, called Hoor-pa-kraat and Ra-Hoor-Khut."
+      },
+      {
+       "n": "36",
+       "t": "Then said the prophet unto the God:"
+      },
+      {
+       "n": "37",
+       "t": "I adore thee in the song:—\nI am the Lord of Thebes, and I\nThe inspired forth-speaker of Mentu;\nFor me unveils the veilèd sky,\nThe self-slain Ankh-af-na-khonsu\nWhose words are truth. I invoke, I greet\nThy presence, O Ra-Hoor-Khuit!\nUnity uttermost showed!\nI adore the might of Thy breath,\nSupreme and terrible God,\nWho makest the gods and death\nTo tremble before Thee—\nI, I adore thee!\nAppear on the throne of Ra!\nOpen the ways of the Khu!\nLighten the ways of the Ka!\nThe ways of the Khabs run through\nTo stir me or still me!\nAum! let it fill me! [Site note: the 1909 and 1913 printings read “fill”; the current O.T.O. edition reads “kill”, following a pencil correction by Crowley in the manuscript.]"
+      },
+      {
+       "n": "38",
+       "t": "So that thy light is in me; & its red flame is as a sword in my hand to push thy order. There is a secret door that I shall make to establish thy way in all the quarters, (these are the adorations, as thou hast written), as it is said:\nThe light is mine; its rays consume\nMe: I have made a secret door\nInto the House of Ra and Tum,\nOf Khephra and of Ahathoor.\nI am thy Theban, O Mentu,\nThe prophet Ankh-af-na-khonsu!\nBy Bes-na-Maut my breast I beat;\nBy wise Ta-Nech I weave my spell.\nShow thy star-splendour, O Nuit!\nBid me within thine House to dwell,\nO wingèd snake of light, Hadit!\nAbide with me, Ra-Hoor-Khuit!"
+      },
+      {
+       "n": "39",
+       "t": "All this and a book to say how thou didst come hither and a reproduction of this ink and paper for ever— for in it is the word secret & not only in the English— and thy comment upon this the Book of the Law shall be printed beautifully in red ink and black upon beautiful paper made by hand; and to each man and woman that thou meetest, were it but to dine or to drink at them, it is the Law to give. Then they shall chance to abide in this bliss or no; it is no odds. Do this quickly!"
+      },
+      {
+       "n": "40",
+       "t": "But the work of the comment? That is easy; and Hadit burning in thy heart shall make swift and secure thy pen."
+      },
+      {
+       "n": "41",
+       "t": "Establish at thy Kaaba a clerk-house: all must be done well and with business way."
+      },
+      {
+       "n": "42",
+       "t": "The ordeals thou shalt oversee thyself, save only the blind ones. Refuse none, but thou shalt know & destroy the traitors. I am Ra-Hoor-Khuit; and I am powerful to protect my servant. Success is thy proof: argue not; convert not; talk not overmuch! Them that seek to entrap thee, to overthrow thee, them attack without pity or quarter; & destroy them utterly. Swift as a trodden serpent turn and strike! Be thou yet deadlier than he! Drag down their souls to awful torment: laugh at their fear: spit upon them!"
+      },
+      {
+       "n": "43",
+       "t": "Let the Scarlet Woman beware! If pity and compassion and tenderness visit her heart; if she leave my work to toy with old sweetnesses; then shall my vengeance be known. I will slay me her child: I will alienate her heart: I will cast her out from men: as a shrinking and despised harlot shall she crawl through dusk wet streets, and die cold and an-hungered."
+      },
+      {
+       "n": "44",
+       "t": "But let her raise herself in pride! Let her follow me in my way! Let her work the work of wickedness! Let her kill her heart! Let her be loud and adulterous! Let her be covered with jewels, and rich garments, and let her be shameless before all men!"
+      },
+      {
+       "n": "45",
+       "t": "Then will I lift her to pinnacles of power: then will I breed from her a child mightier than all the kings of the earth. I will fill her with joy: with my force shall she see & strike at the worship of Nu: she shall achieve Hadit."
+      },
+      {
+       "n": "46",
+       "t": "I am the warrior Lord of the Forties: the Eighties cower before me, & are abased. I will bring you to victory & joy: I will be at your arms in battle & ye shall delight to slay. Success is your proof; courage is your armour; go on, go on, in my strength; & ye shall turn not back for any!"
+      },
+      {
+       "n": "47",
+       "t": "This book shall be translated into all tongues: but always with the original in the writing of the Beast; for in the chance shape of the letters and their position to one another: in these are mysteries that no Beast shall divine. Let him not seek to try: but one cometh after him, whence I say not, who shall discover the Key of it all. Then this line drawn is a key: then this circle squared in its failure is a key also. And Abrahadabra. It shall be his child & that strangely. Let him not seek after this; for thereby alone can he fall from it."
+      },
+      {
+       "n": "48",
+       "t": "Now this mystery of the letters is done, and I want to go on to the holier place."
+      },
+      {
+       "n": "49",
+       "t": "I am in a secret fourfold word, the blasphemy against all gods of men."
+      },
+      {
+       "n": "50",
+       "t": "Curse them! Curse them! Curse them!"
+      },
+      {
+       "n": "51",
+       "t": "With my Hawk’s head I peck at the eyes of Jesus as he hangs upon the cross."
+      },
+      {
+       "n": "52",
+       "t": "I flap my wings in the face of Mohammed & blind him."
+      },
+      {
+       "n": "53",
+       "t": "With my claws I tear out the flesh of the Indian and the Buddhist, Mongol and Din."
+      },
+      {
+       "n": "54",
+       "t": "Bahlasti! Ompehda! I spit on your crapulous creeds."
+      },
+      {
+       "n": "55",
+       "t": "Let Mary inviolate be torn upon wheels: for her sake let all chaste women be utterly despised among you!"
+      },
+      {
+       "n": "56",
+       "t": "Also for beauty’s sake and love’s!"
+      },
+      {
+       "n": "57",
+       "t": "Despise also all cowards; professional soldiers who dare not fight, but play; all fools despise!"
+      },
+      {
+       "n": "58",
+       "t": "But the keen and the proud, the royal and the lofty; ye are brothers!"
+      },
+      {
+       "n": "59",
+       "t": "As brothers fight ye!"
+      },
+      {
+       "n": "60",
+       "t": "There is no law beyond Do what thou wilt."
+      },
+      {
+       "n": "61",
+       "t": "There is an end of the word of the God enthroned in Ra’s seat, lightening the girders of the soul."
+      },
+      {
+       "n": "62",
+       "t": "To Me do ye reverence! to me come ye through tribulation of ordeal, which is bliss."
+      },
+      {
+       "n": "63",
+       "t": "The fool readeth this Book of the Law, and its comment; & he understandeth it not."
+      },
+      {
+       "n": "64",
+       "t": "Let him come through the first ordeal, & it will be to him as silver."
+      },
+      {
+       "n": "65",
+       "t": "Through the second, gold."
+      },
+      {
+       "n": "66",
+       "t": "Through the third, stones of precious water."
+      },
+      {
+       "n": "67",
+       "t": "Through the fourth, ultimate sparks of the intimate fire."
+      },
+      {
+       "n": "68",
+       "t": "Yet to all it shall seem beautiful. Its enemies who say not so, are mere liars."
+      },
+      {
+       "n": "69",
+       "t": "There is success."
+      },
+      {
+       "n": "70",
+       "t": "I am the Hawk-Headed Lord of Silence & of Strength; my nemyss shrouds the night-blue sky."
+      },
+      {
+       "n": "71",
+       "t": "Hail! ye twin warriors about the pillars of the world! for your time is nigh at hand."
+      },
+      {
+       "n": "72",
+       "t": "I am the Lord of the Double Wand of Power; the wand of the Force of Coph Nia— but my left hand is empty, for I have crushed an Universe; & nought remains."
+      },
+      {
+       "n": "73",
+       "t": "Paste the sheets from right to left and from top to bottom: then behold!"
+      },
+      {
+       "n": "74",
+       "t": "There is a splendour in my name hidden and glorious, as the sun of midnight is ever the son."
+      },
+      {
+       "n": "75",
+       "t": "The ending of the words is the Word Abrahadabra."
+      },
+      {
+       "n": "",
+       "t": "The Book of the Law is Written\nand Concealed.\nAum. Ha."
+      }
+     ]
+    },
+    {
+     "titulo": "The Comment",
+     "versos": [
+      {
+       "n": "",
+       "t": "Do what thou wilt shall be the whole of the Law.\nThe study of this Book is forbidden. It is wise to destroy this copy after the first reading.\nWhosoever disregards this does so at his own risk and peril. These are most dire.\nThose who discuss the contents of this Book are to be shunned by all, as centres of pestilence.\nAll questions of the Law are to be decided only by appeal to my writings, each for himself.\nThere is no law beyond Do what thou wilt.\nLove is the law, love under will.\nThe priest of the princes,\nANKH-F-N-KHONSU"
+      }
+     ]
+    }
+   ],
+   "conferido_com": {
+    "titulo": "Wikisource (en), \"Liber AL vel Legis\"",
+    "url": "https://en.wikisource.org/wiki/Liber_AL_vel_Legis"
+   }
+  },
+  "pt": {
+   "rotulo": "Português (tradução do site)",
+   "tradutor": "Tradução de trabalho do site thelema.wiki (2026), feita a partir do inglês",
+   "capitulos": [
+    {
+     "titulo": "Capítulo I",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Had! A manifestação de Nuit."
+      },
+      {
+       "n": "2",
+       "t": "O desvelar da companhia do céu."
+      },
+      {
+       "n": "3",
+       "t": "Todo homem e toda mulher é uma estrela."
+      },
+      {
+       "n": "4",
+       "t": "Todo número é infinito; não há diferença."
+      },
+      {
+       "n": "5",
+       "t": "Ajuda-me, ó senhor guerreiro de Tebas, em meu desvelar diante dos Filhos dos homens!"
+      },
+      {
+       "n": "6",
+       "t": "Sê tu Hadit, meu centro secreto, meu coração & minha língua!"
+      },
+      {
+       "n": "7",
+       "t": "Contemplai! isto é revelado por Aiwass, o ministro de Hoor-paar-kraat."
+      },
+      {
+       "n": "8",
+       "t": "O Khabs está no Khu, não o Khu no Khabs."
+      },
+      {
+       "n": "9",
+       "t": "Adorai então o Khabs, e contemplai minha luz derramada sobre vós!"
+      },
+      {
+       "n": "10",
+       "t": "Que meus servos sejam poucos & secretos: eles governarão os muitos & os conhecidos."
+      },
+      {
+       "n": "11",
+       "t": "São tolos esses que os homens adoram; tanto os seus Deuses quanto os seus homens são tolos."
+      },
+      {
+       "n": "12",
+       "t": "Vinde, ó filhos, sob as estrelas, & saciai-vos de amor!"
+      },
+      {
+       "n": "13",
+       "t": "Eu estou acima de vós e em vós. Meu êxtase está no vosso. Minha alegria é ver a vossa alegria."
+      },
+      {
+       "n": "14",
+       "t": "Acima, o azul cravejado é\nO nu esplendor de Nuit;\nEla se inclina em êxtase para beijar\nOs ardores secretos de Hadit.\nO globo alado, o azul estrelado,\nSão meus, ó Ankh-af-na-khonsu!"
+      },
+      {
+       "n": "15",
+       "t": "Agora sabereis que o sacerdote escolhido & apóstolo do espaço infinito é o príncipe-sacerdote, a Besta; e em sua mulher, chamada a Mulher Escarlate, está dado todo o poder. Eles reunirão meus filhos em seu aprisco: trarão a glória das estrelas aos corações dos homens."
+      },
+      {
+       "n": "16",
+       "t": "Pois ele é sempre um sol, e ela uma lua. Mas a ele pertence a chama secreta alada, e a ela a luz estelar que se inclina."
+      },
+      {
+       "n": "17",
+       "t": "Mas vós não sois assim escolhidos."
+      },
+      {
+       "n": "18",
+       "t": "Arde sobre suas frontes, ó serpente esplêndida!"
+      },
+      {
+       "n": "19",
+       "t": "Ó mulher de pálpebras azuis, inclina-te sobre eles!"
+      },
+      {
+       "n": "20",
+       "t": "A chave dos rituais está na palavra secreta que eu lhe dei."
+      },
+      {
+       "n": "21",
+       "t": "Com o Deus & o Adorador eu nada sou: eles não me veem. Eles estão como que sobre a terra; eu sou o Céu, e não há outro Deus além de mim e de meu senhor Hadit."
+      },
+      {
+       "n": "22",
+       "t": "Agora, portanto, sou conhecida de vós por meu nome Nuit, e dele por um nome secreto que lhe darei quando enfim ele me conhecer. Uma vez que eu sou o Espaço Infinito, e as Estrelas Infinitas que nele há, fazei vós também assim. Nada atai! Que não se faça entre vós diferença alguma entre uma coisa qualquer & qualquer outra coisa; pois daí advém o dano."
+      },
+      {
+       "n": "23",
+       "t": "Mas quem nisto prevalecer, que seja o chefe de todos!"
+      },
+      {
+       "n": "24",
+       "t": "Eu sou Nuit, e minha palavra é seis e cinquenta."
+      },
+      {
+       "n": "25",
+       "t": "Dividi, somai, multiplicai, e compreendei."
+      },
+      {
+       "n": "26",
+       "t": "Então diz o profeta e escravo da formosa: Quem sou eu, e qual será o sinal? Então ela lhe respondeu, inclinando-se, uma chama azul lambente, que tudo toca, que tudo penetra, suas mãos adoráveis sobre a terra negra, & seu corpo flexível arqueado para o amor, e seus pés macios sem ferir as pequenas flores: Tu sabes! E o sinal será o meu êxtase, a consciência da continuidade da existência, a onipresença do meu corpo."
+      },
+      {
+       "n": "27",
+       "t": "Então o sacerdote respondeu & disse à Rainha do Espaço, beijando suas frontes adoráveis, enquanto o orvalho de sua luz banhava todo o corpo dele num perfume de suor de doce aroma: Ó Nuit, contínua do Céu, que seja sempre assim; que os homens não falem de Ti como Uma, mas como Nenhuma; e que não falem de ti de modo algum, já que tu és contínua!"
+      },
+      {
+       "n": "28",
+       "t": "Nenhuma, sussurrou a luz, tênue & feérica, das estrelas, e duas."
+      },
+      {
+       "n": "29",
+       "t": "Pois eu estou dividida por causa do amor, pela possibilidade da união."
+      },
+      {
+       "n": "30",
+       "t": "Esta é a criação do mundo: que a dor da divisão é como nada, e a alegria da dissolução, tudo."
+      },
+      {
+       "n": "31",
+       "t": "Com esses tolos dentre os homens e seus infortúnios não te importes de modo algum! Eles sentem pouco; o que existe é equilibrado por alegrias fracas; mas vós sois os meus escolhidos."
+      },
+      {
+       "n": "32",
+       "t": "Obedecei ao meu profeta! cumpri os ordálios do meu conhecimento! buscai somente a mim! Então as alegrias do meu amor vos redimirão de toda dor. Assim é: eu o juro pela abóbada do meu corpo; pelo meu sagrado coração e língua; por tudo o que posso dar, por tudo o que desejo de todos vós."
+      },
+      {
+       "n": "33",
+       "t": "Então o sacerdote caiu num profundo transe ou desfalecimento, & disse à Rainha do Céu; Escreve-nos os ordálios; escreve-nos os rituais; escreve-nos a lei!"
+      },
+      {
+       "n": "34",
+       "t": "Mas ela disse: os ordálios eu não escrevo: os rituais serão metade conhecidos e metade ocultos: a Lei é para todos."
+      },
+      {
+       "n": "35",
+       "t": "Isto que tu escreves é o tríplice livro da Lei."
+      },
+      {
+       "n": "36",
+       "t": "Meu escriba Ankh-af-na-khonsu, o sacerdote dos príncipes, não mudará uma só letra deste livro; mas, para que não haja insensatez, ele o comentará pela sabedoria de Ra-Hoor-Khu-it."
+      },
+      {
+       "n": "37",
+       "t": "Também os mantras e encantamentos; o obeah e o wanga; o trabalho da varinha e o trabalho da espada; estes ele aprenderá e ensinará."
+      },
+      {
+       "n": "38",
+       "t": "Ele deve ensinar; mas pode tornar severos os ordálios."
+      },
+      {
+       "n": "39",
+       "t": "A palavra da Lei é Θελημα."
+      },
+      {
+       "n": "40",
+       "t": "Quem nos chama Thelemitas não errará, se olhar bem de perto a palavra. Pois há nela Três Graus, o Eremita, e o Amante, e o homem da Terra. Faze o que tu queres há de ser o todo da Lei."
+      },
+      {
+       "n": "41",
+       "t": "A palavra do Pecado é Restrição. Ó homem! não recuses tua esposa, se ela quiser! Ó amante, se quiseres, parte! Não há laço que possa unir os divididos senão o amor: tudo o mais é maldição. Maldito! Maldito seja pelos éons! Inferno."
+      },
+      {
+       "n": "42",
+       "t": "Que seja esse estado de multiplicidade, atado e repugnante. Assim com o teu todo; tu não tens direito senão a fazer a tua vontade."
+      },
+      {
+       "n": "43",
+       "t": "Faze isso, e nenhum outro dirá não."
+      },
+      {
+       "n": "44",
+       "t": "Pois a vontade pura, não aplacada por propósito, livre da ânsia de resultado, é perfeita em todos os sentidos."
+      },
+      {
+       "n": "45",
+       "t": "O Perfeito e o Perfeito são um só Perfeito e não dois; não, são nenhum!"
+      },
+      {
+       "n": "46",
+       "t": "Nada é uma chave secreta desta lei. Sessenta e um, chamam-na os judeus; eu a chamo oito, oitenta, quatrocentos & dezoito."
+      },
+      {
+       "n": "47",
+       "t": "Mas eles têm a metade: une pela tua arte, de modo que tudo desapareça."
+      },
+      {
+       "n": "48",
+       "t": "Meu profeta é um tolo com o seu um, um, um; não são eles o Boi, e nenhum segundo o Livro?"
+      },
+      {
+       "n": "49",
+       "t": "Ab-rogados estão todos os rituais, todos os ordálios, todas as palavras e sinais. Ra-Hoor-Khuit tomou seu assento no Oriente no Equinócio dos Deuses; e que Asar esteja com Isa, que também são um. Mas eles não são de mim. Que Asar seja o adorante, Isa a sofredora; Hoor, em seu nome secreto e esplendor, é o Senhor iniciador."
+      },
+      {
+       "n": "50",
+       "t": "Há uma palavra a dizer sobre a tarefa Hierofântica. Contemplai! há três ordálios em um, e ele pode ser dado de três maneiras. Os grosseiros devem passar pelo fogo; que os sutis sejam provados no intelecto, e os elevados escolhidos no mais alto. Assim tendes estrela & estrela, sistema & sistema; que nenhum conheça bem o outro!"
+      },
+      {
+       "n": "51",
+       "t": "Há quatro portões para um palácio; o chão desse palácio é de prata e ouro; lápis-lazúli & jaspe lá estão; e todos os perfumes raros; jasmim & rosa, e os emblemas da morte. Que ele entre, um de cada vez ou todos de uma vez, pelos quatro portões; que ele se ponha de pé sobre o chão do palácio. Não afundará ele? Amn. Ho! guerreiro, e se teu servo afundar? Mas há meios e meios. Sede, pois, de bela aparência: vesti-vos todos com trajes finos; comei alimentos ricos e bebei vinhos doces e vinhos que espumam! Também, saciai-vos de amor e fazei dele a vossa vontade, como quiserdes, quando, onde e com quem quiserdes! Mas sempre para mim."
+      },
+      {
+       "n": "52",
+       "t": "Se isto não estiver certo; se confundirdes as marcas do espaço, dizendo: Elas são uma; ou dizendo: Elas são muitas; se o ritual não for sempre para mim: então esperai os terríveis juízos de Ra Hoor Khuit!"
+      },
+      {
+       "n": "53",
+       "t": "Isto regenerará o mundo, o pequeno mundo, minha irmã, meu coração & minha língua, a quem envio este beijo. Também, ó escriba e profeta, ainda que sejas dos príncipes, isto não te aliviará nem te absolverá. Mas que sejam teus o êxtase e a alegria da terra: sempre A mim! A mim!"
+      },
+      {
+       "n": "54",
+       "t": "Não mudes nem sequer o estilo de uma letra; pois contempla! tu, ó profeta, não contemplarás todos esses mistérios nele ocultos."
+      },
+      {
+       "n": "55",
+       "t": "O filho de tuas entranhas, ele os contemplará."
+      },
+      {
+       "n": "56",
+       "t": "Não o esperes do Oriente, nem do Ocidente; pois de nenhuma casa esperada vem essa criança. Aum! Todas as palavras são sagradas e todos os profetas verdadeiros; exceto apenas que eles entendem um pouco; resolvem a primeira metade da equação, deixam a segunda sem atacar. Mas tu tens tudo na luz clara, e algo, embora não tudo, no escuro."
+      },
+      {
+       "n": "57",
+       "t": "Invocai-me sob as minhas estrelas! Amor é a lei, amor sob vontade. Nem deixeis os tolos se enganarem quanto ao amor; pois há amor e amor. Há a pomba, e há a serpente. Escolhei bem! Ele, meu profeta, escolheu, conhecendo a lei da fortaleza, e o grande mistério da Casa de Deus.\nTodas estas velhas letras do meu Livro estão certas; mas צ não é a Estrela. Isto também é secreto: meu profeta o revelará aos sábios."
+      },
+      {
+       "n": "58",
+       "t": "Eu dou alegrias inimagináveis sobre a terra: certeza, não fé, enquanto em vida, sobre a morte; paz indizível, repouso, êxtase; nem exijo coisa alguma em sacrifício."
+      },
+      {
+       "n": "59",
+       "t": "Meu incenso é de madeiras & gomas resinosas; e não há sangue nele: por causa do meu cabelo, as árvores da Eternidade."
+      },
+      {
+       "n": "60",
+       "t": "Meu número é 11, como os números de todos os que são de nós. A Estrela de Cinco Pontas, com um Círculo no Meio, & o círculo é Vermelho. Minha cor é negra para os cegos, mas o azul & o ouro são vistos pelos que veem. Também tenho uma glória secreta para os que me amam."
+      },
+      {
+       "n": "61",
+       "t": "Mas amar-me é melhor do que todas as coisas: se sob as estrelas da noite, no deserto, tu desde já queimares o meu incenso diante de mim, invocando-me com um coração puro, e a chama da Serpente nele, virás um pouco a repousar em meu seio. Por um beijo estarás então disposto a dar tudo; mas quem der uma partícula de pó perderá tudo naquela hora. Juntareis bens e provisão de mulheres e especiarias; usareis joias ricas; excedereis as nações da terra em esplendor & orgulho; mas sempre no amor de mim, e assim chegareis à minha alegria. Eu vos ordeno com insistência que venhais diante de mim numa única veste, e cobertos com um rico adorno de cabeça. Eu vos amo! Eu anseio por vós! Pálida ou púrpura, velada ou voluptuosa, eu, que sou todo prazer e púrpura, e embriaguez do sentido mais íntimo, vos desejo. Ponde as asas, e despertai o esplendor enrodilhado dentro de vós: vinde a mim!"
+      },
+      {
+       "n": "62",
+       "t": "Em todos os meus encontros convosco dirá a sacerdotisa — e seus olhos arderão de desejo enquanto ela estiver nua e jubilosa em meu templo secreto — A mim! A mim! evocando a chama dos corações de todos em seu canto de amor."
+      },
+      {
+       "n": "63",
+       "t": "Cantai para mim o arrebatado canto de amor! Queimai para mim perfumes! Usai para mim joias! Bebei a mim, pois eu vos amo! Eu vos amo!"
+      },
+      {
+       "n": "64",
+       "t": "Eu sou a filha de pálpebras azuis do Poente; eu sou o brilho nu do voluptuoso céu noturno."
+      },
+      {
+       "n": "65",
+       "t": "A mim! A mim!"
+      },
+      {
+       "n": "66",
+       "t": "A Manifestação de Nuit chegou ao fim."
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo II",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Nu! o ocultamento de Hadit."
+      },
+      {
+       "n": "2",
+       "t": "Vinde! todos vós, e aprendei o segredo que ainda não foi revelado. Eu, Hadit, sou o complemento de Nu, minha noiva. Eu não sou extenso, e Khabs é o nome de minha Casa."
+      },
+      {
+       "n": "3",
+       "t": "Na esfera eu sou em toda parte o centro, assim como ela, a circunferência, em parte alguma é encontrada."
+      },
+      {
+       "n": "4",
+       "t": "Contudo ela será conhecida & eu nunca."
+      },
+      {
+       "n": "5",
+       "t": "Contemplai! os rituais do tempo antigo são negros. Que os maus sejam lançados fora; que os bons sejam purificados pelo profeta! Então este Conhecimento seguirá direito."
+      },
+      {
+       "n": "6",
+       "t": "Eu sou a chama que arde em todo coração de homem, e no âmago de toda estrela. Eu sou a Vida, e o doador da Vida; contudo, por isso mesmo, o conhecimento de mim é o conhecimento da morte."
+      },
+      {
+       "n": "7",
+       "t": "Eu sou o Mago e o Exorcista. Eu sou o eixo da roda, e o cubo no círculo. “Vinde a mim” é uma palavra tola: pois sou eu que vou."
+      },
+      {
+       "n": "8",
+       "t": "Os que adoraram Heru-pa-kraath adoraram a mim; mal, pois eu sou o adorador."
+      },
+      {
+       "n": "9",
+       "t": "Lembrai-vos, todos vós, de que a existência é pura alegria; de que todas as tristezas não são senão como sombras; elas passam & acabam; mas há aquilo que permanece."
+      },
+      {
+       "n": "10",
+       "t": "Ó profeta! tu tens má vontade em aprender esta escrita."
+      },
+      {
+       "n": "11",
+       "t": "Vejo-te odiar a mão & a pena; mas eu sou mais forte."
+      },
+      {
+       "n": "12",
+       "t": "Por causa de mim em Ti, que tu não conhecias."
+      },
+      {
+       "n": "13",
+       "t": "pois por quê? Porque tu eras o conhecedor, e eu."
+      },
+      {
+       "n": "14",
+       "t": "Agora que haja um velar deste santuário: agora que a luz devore os homens e os consuma com cegueira!"
+      },
+      {
+       "n": "15",
+       "t": "Pois eu sou perfeito, sendo Não; e o meu número é nove para os tolos; mas com os justos eu sou oito, e um em oito: O que é vital, pois eu sou nenhum, de fato. A Imperatriz e o Rei não são de mim; pois há um segredo ulterior."
+      },
+      {
+       "n": "16",
+       "t": "Eu sou A Imperatriz & o Hierofante. Assim, onze, como minha noiva é onze."
+      },
+      {
+       "n": "17",
+       "t": "Ouvi-me, ó povo dos suspiros!\nAs tristezas da dor e do pesar\nSão deixadas aos mortos e aos que morrem,\nÀ gente que ainda não me conhece."
+      },
+      {
+       "n": "18",
+       "t": "Estes estão mortos, esses sujeitos; eles não sentem. Nós não somos para os pobres e tristes: os senhores da terra são nossa parentela."
+      },
+      {
+       "n": "19",
+       "t": "Deve um Deus viver num cão? Não! mas os mais altos são de nós. Eles se regozijarão, os nossos escolhidos: quem se entristece não é de nós."
+      },
+      {
+       "n": "20",
+       "t": "Beleza e força, riso saltitante e langor delicioso, força e fogo, são de nós."
+      },
+      {
+       "n": "21",
+       "t": "Nada temos com o pária e o inapto: que morram em sua miséria. Pois eles não sentem. A compaixão é o vício dos reis: esmagai os miseráveis & os fracos: esta é a lei dos fortes: esta é a nossa lei e a alegria do mundo. Não penses, ó rei, naquela mentira: Que Tu Deves Morrer: em verdade tu não morrerás, mas viverás. Agora que se entenda: Se o corpo do Rei se dissolver, ele permanecerá em puro êxtase para sempre. Nuit! Hadit! Ra-Hoor-Khuit! O Sol, Força & Visão, Luz; estes são para os servos da Estrela & da Serpente."
+      },
+      {
+       "n": "22",
+       "t": "Eu sou a Serpente que dá Conhecimento & Deleite e glória brilhante, e agito os corações dos homens com embriaguez. Para me adorar tomai vinho e drogas estranhas, das quais falarei ao meu profeta, & embriagai-vos delas! Elas não vos farão mal algum. É uma mentira, essa insensatez contra o eu. A exposição da inocência é uma mentira. Sê forte, ó homem! deseja, desfruta todas as coisas dos sentidos e do arrebatamento: não temas que algum Deus te renegue por isto."
+      },
+      {
+       "n": "23",
+       "t": "Eu estou só: não há Deus onde eu estou."
+      },
+      {
+       "n": "24",
+       "t": "Contemplai! estes são graves mistérios; pois há também amigos meus que são eremitas. Ora, não penseis encontrá-los na floresta ou na montanha; mas em leitos de púrpura, acariciados por magníficas bestas de mulheres de membros largos, e fogo e luz em seus olhos, e massas de cabelo flamejante ao seu redor; lá os encontrareis. Vós os vereis governando, em exércitos vitoriosos, em toda a alegria; e haverá neles uma alegria um milhão de vezes maior que esta. Cuidai que nenhum force o outro, Rei contra Rei! Amai-vos uns aos outros com corações ardentes; os homens baixos pisoteai na feroz luxúria do vosso orgulho, no dia da vossa ira."
+      },
+      {
+       "n": "25",
+       "t": "Vós sois contra o povo, ó meus escolhidos!"
+      },
+      {
+       "n": "26",
+       "t": "Eu sou a Serpente secreta enrodilhada, pronta para dar o bote: em meu enrodilhar há alegria. Se ergo a cabeça, eu e minha Nuit somos um. Se abaixo a cabeça, e lanço veneno, então é o arrebatamento da terra, e eu e a terra somos um."
+      },
+      {
+       "n": "27",
+       "t": "Há grande perigo em mim; pois quem não compreende estas runas cometerá um grande erro. Ele cairá no poço chamado Porque, e lá perecerá com os cães da Razão."
+      },
+      {
+       "n": "28",
+       "t": "Agora uma maldição sobre Porque e sua parentela!"
+      },
+      {
+       "n": "29",
+       "t": "Que Porque seja maldito para sempre!"
+      },
+      {
+       "n": "30",
+       "t": "Se a Vontade para e grita Por quê, invocando Porque, então a Vontade para & nada faz."
+      },
+      {
+       "n": "31",
+       "t": "Se o Poder pergunta por quê, então o Poder é fraqueza."
+      },
+      {
+       "n": "32",
+       "t": "Também a razão é uma mentira; pois há um fator infinito & desconhecido; & todas as suas palavras são tortas."
+      },
+      {
+       "n": "33",
+       "t": "Basta de Porque! Seja ele condenado como um cão!"
+      },
+      {
+       "n": "34",
+       "t": "Mas vós, ó meu povo, erguei-vos & despertai!"
+      },
+      {
+       "n": "35",
+       "t": "Que os rituais sejam corretamente executados com alegria & beleza!"
+      },
+      {
+       "n": "36",
+       "t": "Há rituais dos elementos e festas dos tempos."
+      },
+      {
+       "n": "37",
+       "t": "Uma festa para a primeira noite do Profeta e sua Noiva!"
+      },
+      {
+       "n": "38",
+       "t": "Uma festa para os três dias da escrita do Livro da Lei."
+      },
+      {
+       "n": "39",
+       "t": "Uma festa para Tahuti e o filho do Profeta — secreta, ó Profeta!"
+      },
+      {
+       "n": "40",
+       "t": "Uma festa para o Ritual Supremo, e uma festa para o Equinócio dos Deuses."
+      },
+      {
+       "n": "41",
+       "t": "Uma festa para o fogo e uma festa para a água; uma festa para a vida e uma festa maior para a morte!"
+      },
+      {
+       "n": "42",
+       "t": "Uma festa todo dia em vossos corações, na alegria do meu arrebatamento!"
+      },
+      {
+       "n": "43",
+       "t": "Uma festa toda noite para Nu, e o prazer do deleite extremo!"
+      },
+      {
+       "n": "44",
+       "t": "Sim! festejai! regozijai-vos! não há pavor no porvir. Há a dissolução, e o êxtase eterno nos beijos de Nu."
+      },
+      {
+       "n": "45",
+       "t": "Há morte para os cães."
+      },
+      {
+       "n": "46",
+       "t": "Falhas tu? Estás pesaroso? Há medo em teu coração?"
+      },
+      {
+       "n": "47",
+       "t": "Onde eu estou, estes não estão."
+      },
+      {
+       "n": "48",
+       "t": "Não tenhais piedade dos caídos! Eu nunca os conheci. Eu não sou para eles. Eu não consolo: odeio o consolado & o consolador."
+      },
+      {
+       "n": "49",
+       "t": "Eu sou único & conquistador. Não sou dos escravos que perecem. Sejam eles condenados & mortos! Amém. (Isto é dos 4: há um quinto que é invisível, & nele estou como um bebê num ovo.)"
+      },
+      {
+       "n": "50",
+       "t": "Azul sou eu e ouro na luz de minha noiva: mas o brilho vermelho está em meus olhos; & minhas lantejoulas são púrpura & verde."
+      },
+      {
+       "n": "51",
+       "t": "Púrpura além da púrpura: é a luz mais alta que a visão."
+      },
+      {
+       "n": "52",
+       "t": "Há um véu: esse véu é negro. É o véu da mulher recatada; é o véu da tristeza, & a mortalha da morte: isto nada tem de mim. Derrubai esse espectro mentiroso dos séculos: não veleis vossos vícios com palavras virtuosas: esses vícios são o meu serviço; fazeis bem, & eu vos recompensarei aqui e no porvir."
+      },
+      {
+       "n": "53",
+       "t": "Não temas, ó profeta, quando estas palavras forem ditas, tu não te arrependerás. Tu és enfaticamente o meu escolhido; e benditos são os olhos para os quais olhares com alegria. Mas eu te esconderei numa máscara de tristeza: os que te virem temerão que estejas caído: mas eu te levanto."
+      },
+      {
+       "n": "54",
+       "t": "Nem prevalecerão os que proclamam em alta voz sua tolice, dizendo que tu nada queres dizer; tu o revelarás: tu prevaleces: eles são os escravos do porque: Eles não são de mim. A pontuação, como quiseres; as letras? não as mudes em estilo nem em valor!"
+      },
+      {
+       "n": "55",
+       "t": "Tu obterás a ordem & o valor do Alfabeto Inglês; tu encontrarás novos símbolos aos quais atribuí-los."
+      },
+      {
+       "n": "56",
+       "t": "Ide-vos! ó zombadores; ainda que riais em minha honra, não rireis por muito tempo: então, quando estiverdes tristes, sabei que eu vos abandonei."
+      },
+      {
+       "n": "57",
+       "t": "Aquele que é justo será justo ainda; aquele que é imundo será imundo ainda."
+      },
+      {
+       "n": "58",
+       "t": "Sim! não penseis em mudança: sereis como sois, & não outros. Portanto os reis da terra serão Reis para sempre: os escravos servirão. Não há quem seja derrubado ou erguido: tudo é sempre como era. Contudo há mascarados que são meus servos: pode ser que aquele mendigo ali seja um Rei. Um Rei pode escolher sua veste como quiser: não há prova certa: mas um mendigo não pode esconder sua pobreza."
+      },
+      {
+       "n": "59",
+       "t": "Cuidado, portanto! Amai a todos, para que porventura não haja um Rei oculto! Dizes assim? Tolo! Se ele for um Rei, tu não podes feri-lo."
+      },
+      {
+       "n": "60",
+       "t": "Portanto golpeia forte & baixo, e ao inferno com eles, mestre!"
+      },
+      {
+       "n": "61",
+       "t": "Há uma luz diante de teus olhos, ó profeta, uma luz não desejada, desejabilíssima."
+      },
+      {
+       "n": "62",
+       "t": "Estou erguido em teu coração; e os beijos das estrelas chovem fortes sobre o teu corpo."
+      },
+      {
+       "n": "63",
+       "t": "Estás exausto na voluptuosa plenitude da inspiração; a expiração é mais doce que a morte, mais rápida e risonha que uma carícia do próprio verme do Inferno."
+      },
+      {
+       "n": "64",
+       "t": "Oh! tu estás vencido: estamos sobre ti; nosso deleite está todo sobre ti: salve! salve: profeta de Nu! profeta de Had! profeta de Ra-Hoor-Khu! Agora regozija-te! agora vem em nosso esplendor & arrebatamento! Vem em nossa paz apaixonada, & escreve doces palavras para os Reis!"
+      },
+      {
+       "n": "65",
+       "t": "Eu sou o Mestre: tu és o Santo Escolhido."
+      },
+      {
+       "n": "66",
+       "t": "Escreve, & encontra êxtase no escrever! Trabalha, & sê o nosso leito no trabalhar! Estremece com a alegria da vida & da morte! Ah! tua morte será adorável: quem a vir ficará alegre. Tua morte será o selo da promessa do nosso amor de eras. Vem! ergue o teu coração & regozija-te! Nós somos um; nós somos nenhum."
+      },
+      {
+       "n": "67",
+       "t": "Firme! Firme! Sustenta-te em teu arrebatamento; não caias em desmaio sob os excelentes beijos!"
+      },
+      {
+       "n": "68",
+       "t": "Mais forte! Sustenta-te! Ergue a cabeça! não respires tão fundo — morre!"
+      },
+      {
+       "n": "69",
+       "t": "Ah! Ah! Que sinto eu? Está a palavra exaurida?"
+      },
+      {
+       "n": "70",
+       "t": "Há ajuda & esperança em outros encantamentos. A Sabedoria diz: sê forte! Então poderás suportar mais alegria. Não sejas animal; refina o teu arrebatamento! Se beberes, bebe segundo as oito e noventa regras da arte: se amares, excede em delicadeza; e se fizeres algo alegre, que haja sutileza nisso!"
+      },
+      {
+       "n": "71",
+       "t": "Mas excede! excede!"
+      },
+      {
+       "n": "72",
+       "t": "Esforça-te sempre por mais! e se tu és verdadeiramente meu — e não duvides disso, se és sempre alegre! — a morte é a coroa de tudo."
+      },
+      {
+       "n": "73",
+       "t": "Ah! Ah! Morte! Morte! tu ansiarás pela morte. A morte é proibida, ó homem, a ti."
+      },
+      {
+       "n": "74",
+       "t": "A extensão do teu anseio será a força da sua glória. Aquele que vive muito & muito deseja a morte é sempre o Rei entre os Reis."
+      },
+      {
+       "n": "75",
+       "t": "Sim! escuta os números & as palavras:"
+      },
+      {
+       "n": "76",
+       "t": "4 6 3 8 A B K 2 4 A L G M O R 3 Y X 24 89 R P S T O V A L. Que significa isto, ó profeta? Tu não sabes; nem saberás jamais. Vem um que te seguirá: ele o exporá. Mas lembra-te, ó escolhido, de ser eu; de seguir o amor de Nu no céu iluminado de estrelas; de olhar para os homens, de lhes dizer esta palavra alegre."
+      },
+      {
+       "n": "77",
+       "t": "Ó sê tu orgulhoso e poderoso entre os homens!"
+      },
+      {
+       "n": "78",
+       "t": "Ergue-te! pois não há ninguém como tu entre os homens ou entre os Deuses! Ergue-te, ó meu profeta, tua estatura ultrapassará as estrelas. Eles adorarão o teu nome, quadrado, místico, maravilhoso, o número do homem; e o nome de tua casa, 418."
+      },
+      {
+       "n": "79",
+       "t": "O fim do ocultamento de Hadit; e bênção & adoração ao profeta da adorável Estrela!"
+      }
+     ]
+    },
+    {
+     "titulo": "Capítulo III",
+     "versos": [
+      {
+       "n": "1",
+       "t": "Abrahadabra; a recompensa de Ra Hoor Khut."
+      },
+      {
+       "n": "2",
+       "t": "Há divisão daqui rumo à casa; há uma palavra não conhecida. A ortografia está extinta; tudo não é coisa alguma. Cuidado! Firme! Erguei o encantamento de Ra-Hoor-Khuit!"
+      },
+      {
+       "n": "3",
+       "t": "Agora que primeiro se entenda que eu sou um deus de Guerra e de Vingança. Tratarei duramente com eles."
+      },
+      {
+       "n": "4",
+       "t": "Escolhei uma ilha!"
+      },
+      {
+       "n": "5",
+       "t": "Fortificai-a!"
+      },
+      {
+       "n": "6",
+       "t": "Adubai-a em volta com maquinaria de guerra!"
+      },
+      {
+       "n": "7",
+       "t": "Eu vos darei uma máquina de guerra."
+      },
+      {
+       "n": "8",
+       "t": "Com ela ferireis os povos; e ninguém resistirá diante de vós."
+      },
+      {
+       "n": "9",
+       "t": "Espreitai! Retirai-vos! Sobre eles! esta é a Lei da Batalha de Conquista: assim será a minha adoração em torno de minha casa secreta."
+      },
+      {
+       "n": "10",
+       "t": "Toma a própria estela da revelação; coloca-a em teu templo secreto — e esse templo já está corretamente disposto — & ela será a vossa Kiblah para sempre. Ela não desbotará, mas uma cor miraculosa voltará a ela dia após dia. Encerra-a em vidro trancado como prova para o mundo."
+      },
+      {
+       "n": "11",
+       "t": "Esta será a vossa única prova. Eu proíbo a argumentação. Conquistai! Isso basta. Tornarei fácil para vós a abstrução da casa mal-ordenada na Cidade Vitoriosa. Tu mesmo a transportarás com adoração, ó profeta, ainda que isso não te agrade. Terás perigo & aflição. Ra-Hoor-Khu está contigo. Adorai-me com fogo & sangue; adorai-me com espadas & com lanças. Que a mulher seja cingida com uma espada diante de mim: que o sangue corra em meu nome. Pisoteai os Pagãos; caí sobre eles, ó guerreiro, eu vos darei de sua carne para comer!"
+      },
+      {
+       "n": "12",
+       "t": "Sacrificai gado, pequeno e grande: depois uma criança."
+      },
+      {
+       "n": "13",
+       "t": "Mas não agora."
+      },
+      {
+       "n": "14",
+       "t": "Vereis essa hora, ó Besta bendita, e tu, a Concubina Escarlate de seu desejo!"
+      },
+      {
+       "n": "15",
+       "t": "Ficareis tristes por isso."
+      },
+      {
+       "n": "16",
+       "t": "Não penseis com demasiada ânsia em agarrar as promessas; não temais sofrer as maldições. Vós, mesmo vós, não conheceis todo este significado."
+      },
+      {
+       "n": "17",
+       "t": "Não temais de modo algum; não temais nem homens nem Fados, nem deuses, nem coisa alguma. Não temais o dinheiro, nem o riso da gente tola, nem qualquer outro poder no céu, ou sobre a terra, ou sob a terra. Nu é o vosso refúgio, como Hadit a vossa luz; e eu sou a força, o poder, o vigor de vossos braços."
+      },
+      {
+       "n": "18",
+       "t": "Ponde de lado a misericórdia: malditos os que se compadecem! Matai e torturai; não poupeis; caí sobre eles!"
+      },
+      {
+       "n": "19",
+       "t": "Aquela estela eles chamarão a Abominação da Desolação; conta bem o seu nome, & ela será para vós como 718."
+      },
+      {
+       "n": "20",
+       "t": "Por quê? Por causa da queda de Porque, para que ele não esteja lá de novo."
+      },
+      {
+       "n": "21",
+       "t": "Ergue a minha imagem no Oriente: comprarás para ti uma imagem que eu te mostrarei, especial, não diferente daquela que conheces. E de repente será fácil para ti fazer isto."
+      },
+      {
+       "n": "22",
+       "t": "As outras imagens agrupam-se ao meu redor para me sustentar: que todas sejam adoradas, pois elas se reunirão para me exaltar. Eu sou o objeto visível de adoração; as outras são secretas; pois elas são a Besta & sua Noiva: e para os vencedores do Ordálio x. O que é isto? Tu saberás."
+      },
+      {
+       "n": "23",
+       "t": "Para perfume, mistura farinha & mel & borra espessa de vinho tinto: depois óleo de Abramelin e azeite de oliva, e em seguida amacia & alisa com sangue rico e fresco."
+      },
+      {
+       "n": "24",
+       "t": "O melhor sangue é o da lua, mensal: depois o sangue fresco de uma criança, ou o que goteja da hoste do céu: depois o de inimigos; depois o do sacerdote ou dos adoradores: por último o de algum animal, não importa qual."
+      },
+      {
+       "n": "25",
+       "t": "Queima isto: disto faze bolos & come-os para mim. Isto tem também outro uso; que seja posto diante de mim, e mantido espesso com perfumes de vossa oração: ficará cheio como que de besouros e de coisas rastejantes sagradas para mim."
+      },
+      {
+       "n": "26",
+       "t": "Matai-os, nomeando os vossos inimigos; & eles cairão diante de vós."
+      },
+      {
+       "n": "27",
+       "t": "Também estes gerarão em vós luxúria & poder de luxúria quando os comerdes."
+      },
+      {
+       "n": "28",
+       "t": "Também sereis fortes na guerra."
+      },
+      {
+       "n": "29",
+       "t": "Além disso, se forem guardados por muito tempo, é melhor; pois eles incham com a minha força. Tudo diante de mim."
+      },
+      {
+       "n": "30",
+       "t": "O meu altar é de obra vazada de latão: queimai sobre ele em prata ou ouro!"
+      },
+      {
+       "n": "31",
+       "t": "Vem um homem rico do Ocidente, que derramará o seu ouro sobre ti."
+      },
+      {
+       "n": "32",
+       "t": "Do ouro forjai aço!"
+      },
+      {
+       "n": "33",
+       "t": "Estai prontos para fugir ou para golpear!"
+      },
+      {
+       "n": "34",
+       "t": "Mas o vosso lugar santo ficará intocado através dos séculos: ainda que com fogo e espada seja queimado & despedaçado, contudo uma casa invisível ali permanece, e permanecerá até a queda do Grande Equinócio; quando Hrumachis se erguerá e o de dupla varinha assumirá o meu trono e lugar. Outro profeta se erguerá, e trará nova febre dos céus; outra mulher despertará a luxúria & a adoração da Serpente; outra alma de Deus e de besta se mesclará no sacerdote globado; outro sacrifício manchará o túmulo; outro rei reinará; e a bênção não mais será derramada Ao místico Senhor de cabeça de Falcão!"
+      },
+      {
+       "n": "35",
+       "t": "A metade da palavra de Heru-ra-ha, chamada Hoor-pa-kraat e Ra-Hoor-Khut."
+      },
+      {
+       "n": "36",
+       "t": "Então disse o profeta ao Deus:"
+      },
+      {
+       "n": "37",
+       "t": "Eu te adoro no canto:—\nEu sou o Senhor de Tebas, e eu\nO inspirado porta-voz de Mentu;\nPara mim se desvela o céu velado,\nO auto-imolado Ankh-af-na-khonsu\nCujas palavras são verdade. Eu invoco, eu saúdo\nTua presença, ó Ra-Hoor-Khuit!\nUnidade suprema manifestada!\nEu adoro o poder do Teu sopro,\nDeus supremo e terrível,\nQue fazes os deuses e a morte\nTremerem diante de Ti—\nEu, eu te adoro!\nAparece no trono de Ra!\nAbre os caminhos do Khu!\nIlumina os caminhos do Ka!\nOs caminhos do Khabs correm através\nPara me agitar ou me aquietar!\nAum! que ele me preencha! [Nota do site: as edições de 1909 e 1913 trazem “fill” (preencha); a edição atual da O.T.O. lê “kill” (mate), seguindo uma correção a lápis de Crowley no manuscrito.]"
+      },
+      {
+       "n": "38",
+       "t": "De modo que a tua luz está em mim; & sua chama vermelha é como uma espada em minha mão para impor a tua ordem. Há uma porta secreta que eu farei para estabelecer o teu caminho em todos os quadrantes, (estas são as adorações, como tu escreveste), como está dito:\nA luz é minha; seus raios consomem\nA mim: eu fiz uma porta secreta\nPara a Casa de Ra e Tum,\nDe Khephra e de Ahathoor.\nEu sou o teu Tebano, ó Mentu,\nO profeta Ankh-af-na-khonsu!\nPor Bes-na-Maut eu bato o meu peito;\nPela sábia Ta-Nech eu teço o meu encanto.\nMostra o teu esplendor estelar, ó Nuit!\nManda-me habitar em tua Casa,\nÓ serpente alada de luz, Hadit!\nPermanece comigo, Ra-Hoor-Khuit!"
+      },
+      {
+       "n": "39",
+       "t": "Tudo isto e um livro para dizer como chegaste aqui e uma reprodução desta tinta e deste papel para sempre — pois nela está a palavra secreta & não somente no inglês — e o teu comentário sobre este, o Livro da Lei, será impresso belamente em tinta vermelha e negra sobre belo papel feito à mão; e a cada homem e mulher que encontrares, ainda que seja só para jantar ou beber com eles, é a Lei dá-lo. Então eles terão a chance de permanecer nesta bem-aventurança ou não; não faz diferença. Faze isto depressa!"
+      },
+      {
+       "n": "40",
+       "t": "Mas o trabalho do comentário? Isso é fácil; e Hadit, ardendo em teu coração, tornará rápida e segura a tua pena."
+      },
+      {
+       "n": "41",
+       "t": "Estabelece em tua Kaaba um escritório: tudo deve ser bem feito e de modo comercial."
+      },
+      {
+       "n": "42",
+       "t": "Os ordálios tu mesmo supervisionarás, exceto apenas os cegos. Não recuses ninguém, mas conhecerás & destruirás os traidores. Eu sou Ra-Hoor-Khuit; e sou poderoso para proteger o meu servo. O sucesso é a tua prova: não argumentes; não convertas; não fales demais! Os que procuram enredar-te, derrubar-te, a esses ataca sem piedade nem quartel; & destrói-os por completo. Rápido como uma serpente pisada, volta-te e golpeia! Sê tu ainda mais mortal que ela! Arrasta suas almas a um tormento terrível: ri de seu medo: cospe sobre eles!"
+      },
+      {
+       "n": "43",
+       "t": "Que a Mulher Escarlate se acautele! Se a piedade e a compaixão e a ternura visitarem o seu coração; se ela deixar a minha obra para brincar com velhas doçuras; então a minha vingança será conhecida. Eu lhe matarei o filho: eu alienarei o seu coração: eu a lançarei para fora do meio dos homens: como uma meretriz encolhida e desprezada ela se arrastará por ruas úmidas e sombrias, e morrerá fria e faminta."
+      },
+      {
+       "n": "44",
+       "t": "Mas que ela se erga em orgulho! Que ela me siga em meu caminho! Que ela opere a obra da perversidade! Que ela mate o seu coração! Que ela seja ruidosa e adúltera! Que ela seja coberta de joias, e de ricas vestes, e que seja despudorada diante de todos os homens!"
+      },
+      {
+       "n": "45",
+       "t": "Então eu a elevarei a pináculos de poder: então gerarei dela uma criança mais poderosa que todos os reis da terra. Eu a encherei de alegria: com a minha força ela verá & golpeará na adoração de Nu: ela alcançará Hadit."
+      },
+      {
+       "n": "46",
+       "t": "Eu sou o Senhor guerreiro dos Quarenta: os Oitenta se acovardam diante de mim, & são humilhados. Eu vos levarei à vitória & à alegria: estarei junto às vossas armas na batalha & vos deleitareis em matar. O sucesso é a vossa prova; a coragem é a vossa armadura; avançai, avançai, em minha força; & não voltareis atrás por ninguém!"
+      },
+      {
+       "n": "47",
+       "t": "Este livro será traduzido em todas as línguas: mas sempre com o original na escrita da Besta; pois na forma casual das letras e na sua posição umas em relação às outras: nestas há mistérios que nenhuma Besta adivinhará. Que ele não procure tentar: mas vem um depois dele, de onde não digo, que descobrirá a Chave de tudo isto. Então esta linha traçada é uma chave: então este círculo quadrado em seu fracasso é uma chave também. E Abrahadabra. Será seu filho & isso estranhamente. Que ele não busque isto; pois só por isso pode ele decair disso."
+      },
+      {
+       "n": "48",
+       "t": "Agora este mistério das letras está feito, e quero seguir para o lugar mais santo."
+      },
+      {
+       "n": "49",
+       "t": "Eu estou numa secreta palavra quádrupla, a blasfêmia contra todos os deuses dos homens."
+      },
+      {
+       "n": "50",
+       "t": "Amaldiçoai-os! Amaldiçoai-os! Amaldiçoai-os!"
+      },
+      {
+       "n": "51",
+       "t": "Com minha cabeça de Falcão eu bico os olhos de Jesus enquanto ele pende da cruz."
+      },
+      {
+       "n": "52",
+       "t": "Eu bato as minhas asas na face de Maomé & o cego."
+      },
+      {
+       "n": "53",
+       "t": "Com as minhas garras eu arranco a carne do Indiano e do Budista, do Mongol e do Din."
+      },
+      {
+       "n": "54",
+       "t": "Bahlasti! Ompehda! Eu cuspo em vossos credos crapulosos."
+      },
+      {
+       "n": "55",
+       "t": "Que Maria inviolada seja despedaçada sobre rodas: por causa dela, que todas as mulheres castas sejam completamente desprezadas entre vós!"
+      },
+      {
+       "n": "56",
+       "t": "Também por causa da beleza e do amor!"
+      },
+      {
+       "n": "57",
+       "t": "Desprezai também todos os covardes; soldados profissionais que não ousam lutar, mas brincam; todos os tolos desprezai!"
+      },
+      {
+       "n": "58",
+       "t": "Mas os perspicazes e os orgulhosos, os régios e os elevados; vós sois irmãos!"
+      },
+      {
+       "n": "59",
+       "t": "Como irmãos lutai!"
+      },
+      {
+       "n": "60",
+       "t": "Não há lei além de Faze o que tu queres."
+      },
+      {
+       "n": "61",
+       "t": "Há um fim da palavra do Deus entronizado no assento de Ra, iluminando as vigas da alma."
+      },
+      {
+       "n": "62",
+       "t": "A Mim prestai reverência! a mim vinde através da tribulação do ordálio, que é bem-aventurança."
+      },
+      {
+       "n": "63",
+       "t": "O tolo lê este Livro da Lei, e o seu comentário; & não o entende."
+      },
+      {
+       "n": "64",
+       "t": "Que ele passe pelo primeiro ordálio, & será para ele como prata."
+      },
+      {
+       "n": "65",
+       "t": "Pelo segundo, ouro."
+      },
+      {
+       "n": "66",
+       "t": "Pelo terceiro, pedras de água preciosa."
+      },
+      {
+       "n": "67",
+       "t": "Pelo quarto, centelhas últimas do fogo íntimo."
+      },
+      {
+       "n": "68",
+       "t": "Contudo a todos parecerá belo. Seus inimigos que não dizem assim são meros mentirosos."
+      },
+      {
+       "n": "69",
+       "t": "Há sucesso."
+      },
+      {
+       "n": "70",
+       "t": "Eu sou o Senhor de Cabeça de Falcão, do Silêncio & da Força; o meu nemyss envolve o céu azul-noite."
+      },
+      {
+       "n": "71",
+       "t": "Salve! vós, guerreiros gêmeos em torno dos pilares do mundo! pois o vosso tempo está próximo."
+      },
+      {
+       "n": "72",
+       "t": "Eu sou o Senhor da Dupla Varinha de Poder; a varinha da Força de Coph Nia — mas a minha mão esquerda está vazia, pois esmaguei um Universo; & nada resta."
+      },
+      {
+       "n": "73",
+       "t": "Colai as folhas da direita para a esquerda e de cima para baixo: então contemplai!"
+      },
+      {
+       "n": "74",
+       "t": "Há um esplendor em meu nome, oculto e glorioso, como o sol da meia-noite é sempre o filho."
+      },
+      {
+       "n": "75",
+       "t": "O fim das palavras é a Palavra Abrahadabra."
+      },
+      {
+       "n": "",
+       "t": "O Livro da Lei está Escrito\ne Oculto.\nAum. Ha."
+      }
+     ]
+    },
+    {
+     "titulo": "O Comentário",
+     "versos": [
+      {
+       "n": "",
+       "t": "Faze o que tu queres há de ser o todo da Lei.\nO estudo deste Livro é proibido. É sábio destruir esta cópia após a primeira leitura.\nQuem desconsiderar isto o faz por sua conta e risco. Estes são terríveis.\nOs que discutem o conteúdo deste Livro devem ser evitados por todos, como focos de pestilência.\nTodas as questões da Lei devem ser decididas apenas por apelo aos meus escritos, cada um por si.\nNão há lei além de Faze o que tu queres.\nAmor é a lei, amor sob vontade.\nO sacerdote dos príncipes,\nANKH-F-N-KHONSU"
+      }
+     ]
+    }
+   ],
+   "nota": "O texto inglês é o canônico; esta é uma tradução de trabalho, apenas para estudo."
+  }
+ }
+}

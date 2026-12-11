@@ -1,0 +1,15 @@
+# robots.txt do site thelema.wiki
+# Atenção: robots.txt não protege arquivos. Material interno e PDFs com direitos
+# reservados não devem ser publicados no servidor; as regras abaixo só pedem que
+# buscadores não indexem essas pastas e arquivos.
+
+User-agent: *
+Allow: /
+Disallow: /fontes/
+Disallow: /testes/
+Disallow: /*.md$
+Disallow: /*.bak
+Disallow: /*.bak-*
+Disallow: /wayback_cdx_resultados.txt
+
+Sitemap: https://thelema.wiki/sitemap.xml

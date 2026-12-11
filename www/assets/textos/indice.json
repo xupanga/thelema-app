@@ -1,0 +1,119 @@
+[
+ {
+  "id": "liber-al",
+  "numero": "CCXX",
+  "titulo": "Liber AL vel Legis",
+  "titulo_pt": "O Livro da Lei",
+  "classe": "A",
+  "ano": "1904",
+  "resumo_pt": "Texto central de Thelema, ditado a Aleister Crowley no Cairo em 8, 9 e 10 de abril de 1904, em três sessões de uma hora, por uma inteligência que se apresentou como Aiwass. Os três capítulos falam pelas vozes de Nuit, Hadit e Ra-Hoor-Khuit. Foi impresso pela primeira vez em 1909 e incluído em The Equinox (vol. I, n.º 10) em 1913.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-xxvii",
+  "numero": "XXVII",
+  "titulo": "Liber Trigrammaton",
+  "titulo_pt": "O Livro dos Trigramas",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Breve livro de 27 estrofes, cada uma ligada a um trigrama formado por três tipos de linha (Tao, Yang e Yin), que descreve em linguagem simbólica o processo da criação. Foi escrito por Crowley em 1907 e publicado em 1909 no volume ΘΕΛΗΜΑ.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-i",
+  "numero": "I",
+  "titulo": "Liber B vel Magi",
+  "titulo_pt": "O Livro do Mago",
+  "classe": "A",
+  "ano": "1911",
+  "resumo_pt": "Texto curto sobre o grau de Magus da A∴A∴, descrito como aquele cuja maldição é falar a Verdade de modo que ela se torne ilusão. Recebido por Crowley e publicado em The Equinox (vol. I, n.º 7) em 1912.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-xc",
+  "numero": "XC",
+  "titulo": "Liber Tzaddi vel Hamus Hermeticus",
+  "titulo_pt": "O Anzol Hermético",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Livro em que um deus iniciador, sob o símbolo do falcão, convida os homens à alegria e à iniciação e descreve o equilíbrio entre o anjo e o demônio. Escrito por Crowley em 1907 e publicado em The Equinox (vol. I, n.º 6) em 1911.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-clvi",
+  "numero": "CLVI",
+  "titulo": "Liber Cheth vel Vallum Abiegni",
+  "titulo_pt": "O Muro de Abiegnus",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Texto sobre o \"segredo do Santo Graal\" e a entrega total do eu a Babalon, em linguagem de imagens extremas sobre a aniquilação do ego. Escrito por Crowley em 1907 e publicado em The Equinox (vol. I, n.º 6) em 1911.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-ccclxx",
+  "numero": "CCCLXX",
+  "titulo": "Liber A'ash vel Capricorni Pneumatici",
+  "titulo_pt": "O Livro do Bode Espiritual",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Livro sobre a força criadora e mágica, tendo como imagens o carvalho golpeado pela tempestade e o bode do espírito, que fala na segunda parte. Escrito por Crowley em 1907 e publicado em The Equinox (vol. I, n.º 6) em 1911.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-x",
+  "numero": "X",
+  "titulo": "Liber Porta Lucis",
+  "titulo_pt": "A Porta da Luz",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Descrição da missão da A∴A∴ e da natureza de sua Obra, contada como uma mensagem enviada por meio de V.V.V.V.V. a um pequeno orbe escuro, a Terra. Escrito por Crowley em 1907 e publicado em The Equinox (vol. I, n.º 6) em 1911.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-lxvi",
+  "numero": "LXVI",
+  "titulo": "Liber Stellae Rubeae",
+  "titulo_pt": "O Livro da Estrela Rubra",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Ritual secreto de Apep, apresentado como \"o coração de IAO-OAI\", escrito em símbolos deliberadamente obscuros, segundo o próprio texto. Escrito por Crowley em 1907 e publicado em The Equinox (vol. I, n.º 7) em 1912.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ },
+ {
+  "id": "liber-dcccxiii",
+  "numero": "DCCCXIII",
+  "titulo": "Liber DCCCXIII vel Ararita",
+  "titulo_pt": "Ararita",
+  "classe": "A",
+  "ano": "1907",
+  "resumo_pt": "Livro em sete capítulos, cada um sob uma letra do nome hebraico ARARITA, que descreve o processo de reduzir a multiplicidade das formas divinas à unidade e além dela. Escrito por Crowley em 1907 e publicado em 1909 no volume ΘΕΛΗΜΑ.",
+  "idiomas": [
+   "en",
+   "pt"
+  ]
+ }
+]

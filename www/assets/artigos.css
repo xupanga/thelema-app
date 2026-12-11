@@ -1,0 +1,32 @@
+/* Área de artigos (artigos.html e artigo-*.html). Usa os tokens de site.css. */
+.art * { min-width: 0; }
+.art-autor { color: var(--tinta-2); font-size: .95rem; margin: 6px 0 0; }
+.art-autor a, .art-texto a, .art-mais a:not(.botao) { color: var(--ouro); }
+.art-texto { max-width: 74ch; padding-bottom: 40px; font-size: 1.05rem; }
+.art-texto h2 { font-family: var(--serif); font-size: clamp(1.6rem, 1.3rem + 1vw, 2.2rem); margin: 34px 0 10px; line-height: 1.1; color: var(--ouro-claro); }
+.art-texto h3 { font-family: var(--serif); font-size: 1.35rem; margin: 22px 0 6px; }
+.art-texto p, .art-texto li { color: var(--tinta-2); overflow-wrap: anywhere; }
+.art-texto b { color: var(--tinta); }
+.art-texto ol, .art-texto ul { padding-left: 1.3em; display: grid; gap: 6px; }
+.art-texto table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 10px 0 16px; display: block; overflow-x: auto; }
+.art-texto th, .art-texto td { text-align: left; padding: 8px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+.art-texto th { font: 500 .66rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ouro); }
+.art-aviso { border-left: 2px solid var(--brasa); background: rgba(224, 135, 74, .06); padding: 12px 14px; border-radius: 0 10px 10px 0; color: var(--tinta-2); font-size: .95rem; margin: 6px 0 24px; }
+.art-assina { text-align: right; font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--ouro-claro); margin-top: 30px; }
+.art-mais { padding-bottom: 80px; }
+.art-mais h2 { font-family: var(--serif); }
+.art-mais ul { padding-left: 1.2em; display: grid; gap: 6px; }
+.art-lista { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.art-cartao { display: grid; gap: 6px; align-content: start; text-decoration: none; }
+.art-img { display: block; width: 100%; height: 170px; object-fit: contain; border-radius: 10px; margin-bottom: 6px; background: #f4efe4; }
+.art-cartao h3 { font-family: var(--serif); font-size: 1.5rem; margin: 6px 0 0; line-height: 1.1; }
+.art-cartao p { color: var(--tinta-2); margin: 0; font-size: .95rem; }
+.art-cartao small { color: var(--apagado); font-size: .8rem; }
+.art-envio { padding: 40px 0 90px; }
+.art-campos { display: grid; gap: 0 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .art-campos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.art-envio textarea { width: 100%; }
+.art-pote { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.art-envio .check { display: flex; gap: 10px; align-items: flex-start; margin: 12px 0; color: var(--tinta-2); font-size: .92rem; }
+.art-envio .check input { margin-top: 4px; width: 20px; height: 20px; flex: 0 0 20px; }
+.art-envio .botao { min-height: 48px; }

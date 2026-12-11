@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Biblioteca: livros de Crowley e do ocultismo em domínio público para baixar | thelema.wiki</title>
+  <meta name="description" content="Livros de Aleister Crowley e clássicos do ocultismo em domínio público no Brasil, para baixar de graça e legalmente: edições originais em PDF, EPUB e texto, com explicação de cada obra em português.">
+  <meta name="theme-color" content="#050506">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' rx='22' fill='%23050506'/%3E%3Cpath d='M-26-24h22c4 0 4 4 4 4v44c0-4-4-4-4-4h-22zM26-24H4c-4 0-4 4-4 4v44c0-4 4-4 4-4h22z' fill='none' stroke='%23d9b36c' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=20261128b">
+  <link rel="stylesheet" href="assets/ferramentas.css?v=20261113a">
+  <script src="assets/site.js?v=20261111a" defer></script>
+  <style>
+    .livro > div, .livro p, .livro a { min-width: 0; overflow-wrap: anywhere; }
+    .estante { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); }
+    .livro { display: grid; grid-template-columns: 92px 1fr; gap: 18px; padding: 20px; border: 1px solid var(--linha); border-radius: var(--raio); background: rgba(var(--claro-rgb), .02); transition: border-color .35s, transform .45s var(--ease), box-shadow .45s; min-width: 0; }
+    .livro:hover { border-color: rgba(217, 179, 108, .4); transform: translateY(-4px); box-shadow: 0 26px 60px -32px rgba(var(--sombra-rgb), .95); }
+    .capa-livro { aspect-ratio: 2 / 3; border-radius: 4px 8px 8px 4px; padding: 10px 8px; display: grid; align-content: space-between; color: #f6e2ae; font-family: var(--serif); box-shadow: inset 6px 0 0 rgba(var(--sombra-rgb), .35), 0 12px 24px -10px rgba(var(--sombra-rgb), .9); position: relative; overflow: hidden; }
+    .capa-livro b { font-size: .86rem; line-height: 1.05; font-weight: 600; overflow-wrap: anywhere; }
+    .capa-livro span { font: 500 .55rem var(--mono); letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
+    .capa-livro::after { content: ""; position: absolute; inset: 6px; border: 1px solid rgba(246, 226, 174, .35); border-radius: 3px; pointer-events: none; }
+    .livro h3 { font-family: var(--serif); font-size: 1.45rem; margin: 0; line-height: 1.05; overflow-wrap: anywhere; }
+    .livro .sub { font: 500 .66rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ouro); }
+    .livro p { margin: 6px 0 0; color: var(--tinta-2); font-size: .9rem; }
+    .livro .baixar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .livro .baixar a { font-size: .78rem; padding: 8px 12px; border-radius: 99px; border: 1px solid var(--linha-forte); text-decoration: none; transition: border-color .2s, background .2s, color .2s; }
+    .livro .baixar a:hover { border-color: var(--ouro); background: rgba(217, 179, 108, .1); color: var(--ouro-claro); }
+    .livro .baixar a.pdf { background: var(--grad-ouro); background-size: 200% 100%; color: #140e04; border-color: transparent; font-weight: 600; }
+    .filtros-bib { display: grid; gap: 12px; grid-template-columns: minmax(0, 560px); align-items: end; margin-bottom: 18px; }
+    .filtro-linha { display: flex; align-items: center; gap: 8px 14px; margin-bottom: 12px; min-width: 0; }
+    .filtro-linha .filtro-rotulo { flex: none; min-width: 64px; font: 500 .72rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--tinta-2); }
+    .filtro-linha .pilulas { gap: 8px; min-width: 0; }
+    .filtro-linha .pilulas button small { color: var(--apagado); font-size: .78em; }
+    .linguas { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+    .linguas > * { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 30px; padding: 0 10px; border-radius: 99px; font: 500 .7rem var(--mono); letter-spacing: .1em; text-decoration: none; }
+    .linguas button { border: 1px solid var(--linha-forte); background: transparent; color: var(--tinta); cursor: pointer; transition: border-color .2s, background .2s, color .2s; }
+    .linguas button:hover, .linguas button:focus-visible { border-color: var(--ouro); color: var(--ouro-claro); background: rgba(217, 179, 108, .1); }
+    .linguas button[aria-pressed="true"], .linguas span { background: rgba(217, 179, 108, .16); border: 1px solid var(--ouro); color: var(--ouro-claro); }
+    .livro.realce { border-color: var(--ouro); box-shadow: 0 0 0 2px rgba(217, 179, 108, .35); }
+    .livro .outros { font-size: .76rem; color: var(--tinta-2); margin-top: 10px; }
+    .livro .outros a { color: var(--tinta-2); text-underline-offset: 3px; }
+    .livro .outros a:hover { color: var(--ouro-claro); }
+    .ancora { scroll-margin-top: 90px; }
+    @media (pointer: coarse) { .linguas > * { min-height: 44px; min-width: 48px; } }
+    img.capa-livro { padding: 0; width: 100%; height: auto; object-fit: cover; background: #111; display: block; }
+    .pacotes { display: grid; gap: 18px; }
+    .pacote { border: 1px solid var(--linha); border-radius: var(--raio); background: rgba(var(--claro-rgb), .02); min-width: 0; scroll-margin-top: 90px; }
+    .pacote[open] { border-color: rgba(217, 179, 108, .45); }
+    .pacote > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 132px 1fr; gap: 20px; padding: 20px; align-items: center; }
+    .pacote > summary::-webkit-details-marker { display: none; }
+    .leque { position: relative; height: 128px; }
+    .leque img, .leque i { position: absolute; top: 0; width: 76px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 3px 6px 6px 3px; box-shadow: 0 10px 22px -8px rgba(var(--sombra-rgb), .95); background: #1a1712; }
+    .leque > :nth-child(1) { left: 0; transform: rotate(-8deg); }
+    .leque > :nth-child(2) { left: 26px; transform: rotate(-1deg); z-index: 1; }
+    .leque > :nth-child(3) { left: 52px; transform: rotate(7deg); z-index: 2; }
+    .pacote h3 { font-family: var(--serif); font-size: 1.6rem; margin: 4px 0 0; line-height: 1.05; overflow-wrap: anywhere; }
+    .pacote .sub { font: 500 .66rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ouro); }
+    .pacote summary p { margin: 6px 0 0; color: var(--tinta-2); font-size: .92rem; }
+    .pacote .abrir { display: inline-block; margin-top: 10px; font-size: .8rem; color: var(--ouro-claro); }
+    .pacote[open] .abrir { display: none; }
+    .pacote-corpo { padding: 0 20px 20px; min-width: 0; }
+    .acoes-pacote { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 16px; }
+    .pacote .linguas { margin: 0 0 12px; }
+    .outra-lingua { font-size: .8rem; color: var(--tinta-2); margin: -6px 0 14px; }
+    .ordem .em-outra { font: 500 .62rem var(--mono); letter-spacing: .08em; color: var(--apagado); align-self: center; }
+    .botao-zip { display: inline-flex; gap: 8px; align-items: center; padding: 12px 18px; border-radius: 99px; background: var(--grad-ouro); background-size: 200% 100%; color: #140e04; font-weight: 600; text-decoration: none; font-size: .9rem; }
+    .botao-zip.botao-zip-claro { background: none; border: 1px solid var(--linha-forte); color: var(--tinta); font-weight: 500; }
+    .botao-zip.botao-zip-claro:hover { border-color: var(--ouro); color: var(--ouro-claro); }
+    .ordem { list-style: none; margin: 0; padding: 0; counter-reset: passo; display: grid; gap: 10px; }
+    .ordem > li { display: grid; grid-template-columns: 46px 1fr; gap: 14px; padding: 12px; border: 1px solid var(--linha); border-radius: 10px; min-width: 0; }
+    .ordem .mini { width: 46px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 2px 4px 4px 2px; background: #1a1712; display: block; }
+    .ordem .mini-texto { display: grid; place-items: center; font: 600 .62rem var(--mono); color: var(--ouro); border: 1px solid var(--linha-forte); }
+    .ordem p { margin: 0; font-size: .9rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+    .ordem .baixar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .ordem .baixar a { font-size: .74rem; padding: 6px 10px; border-radius: 99px; border: 1px solid var(--linha-forte); text-decoration: none; overflow-wrap: anywhere; }
+    .ordem .baixar a:hover { border-color: var(--ouro); color: var(--ouro-claro); }
+    .fontes-pacote { margin-top: 14px; }
+    .fontes-pacote li { font-size: .8rem; color: var(--tinta-2); overflow-wrap: anywhere; margin-top: 4px; }
+    @media (max-width: 700px) {
+      .filtros-bib { grid-template-columns: 1fr; } .livro { grid-template-columns: 70px 1fr; padding: 16px; gap: 14px; }
+      .filtro-linha { gap: 10px; } .filtro-linha .filtro-rotulo { min-width: 56px; }
+      .filtro-linha .pilulas { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 6px; margin: -6px; } .filtro-linha .pilulas button { flex: none; }
+      .pacote > summary { grid-template-columns: 1fr; gap: 8px; padding: 16px; } .leque { height: 96px; } .leque img, .leque i { width: 58px; }
+      .pacote-corpo { padding: 0 12px 16px; } .ordem > li { grid-template-columns: 38px 1fr; gap: 10px; padding: 10px; } .ordem .mini { width: 38px; }
+      .botao-zip { width: 100%; justify-content: center; }
+    }
+  </style>
+  <!-- seo -->
+  <link rel="canonical" href="https://thelema.wiki/biblioteca.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="thelema.wiki">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Biblioteca: livros de Crowley e do ocultismo em domínio público para baixar">
+  <meta property="og:description" content="Livros de Aleister Crowley e clássicos do ocultismo em domínio público no Brasil, para baixar de graça e legalmente: edições originais em PDF, EPUB e texto, com explicação de cada obra em português.">
+  <meta property="og:url" content="https://thelema.wiki/biblioteca.html">
+  <meta property="og:image" content="https://thelema.wiki/img/web/aleister-crowley-2-700.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "thelema.wiki", "item": "https://thelema.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Biblioteca: livros de Crowley e do ocultismo em domínio público para baixar", "item": "https://thelema.wiki/biblioteca.html"}]}</script>
+  <!-- /seo -->
+</head>
+<body>
+  <!-- casca:topo -->
+  <link rel="stylesheet" href="assets/casca.css?v=20261128c">
+  <script src="assets/casca.js?v=20261128c" defer></script>
+  <script>try{var q=/[?&]tema=(claro|escuro)/.exec(location.search);var t=q?q[1]:localStorage.getItem('thelema.tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='claro';if(t==='claro')document.documentElement.setAttribute('data-tema','claro');}catch(e){}</script>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progresso" aria-hidden="true"></div>
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="marca" href="index.html" aria-label="thelema.wiki, início"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+      <nav class="nav" aria-label="Menu principal">
+        <div class="nav-grupo">
+          <a class="nav-g" href="ferramentas.html">Ferramentas</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ferramentas" aria-label="Ferramentas: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub nav-mega" id="sub-ferramentas">
+            <li class="mega-grupo"><p class="sub-titulo" id="m-arvore">Árvore da Vida e Cabala</p><ul aria-labelledby="m-arvore"><li><a href="777.html">Árvore da Vida</a></li><li><a href="ferramenta_gematria.html">Gematria</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-taro">Tarô</p><ul aria-labelledby="m-taro"><li><a href="oraculo.html">Oráculo de Thoth</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-rituais">Rituais</p><ul aria-labelledby="m-rituais"><li><a href="ritual.html">Ritual do Pentagrama</a></li><li><a href="ritual-resh.html">Liber Resh</a></li><li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li><li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-dia">Dia mágico e astrologia</p><ul aria-labelledby="m-dia"><li><a href="agora.html">O dia mágico, agora</a></li><li><a href="data-magica.html">Data mágica</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-pratica">Prática</p><ul aria-labelledby="m-pratica"><li><a href="silencio.html">Silêncio e diário</a></li><li><a href="sigilo.html">Gerador de sigilos</a></li><li><a href="pratica.html">Cronômetro de prática</a></li></ul></li>
+            <li class="mega-mais"><ul><li><a href="artigos.html">Rituais e artigos em texto</a></li><li><a href="ferramentas.html">Todas as ferramentas</a></li></ul></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="historia.html">História</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-historia" aria-label="História: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-historia">
+            <li><a href="historia.html">A história no Brasil</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelemitas.html">Thelemitas</a></li>
+            <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+            <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="mapa.html">Ordens</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ordens" aria-label="Ordens: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-ordens">
+            <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+            <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+            <li><a href="oto.html">O.T.O. no Brasil</a></li>
+            <li><a href="mapa.html">Mapa das ordens</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g atual" href="textos.html">Livros</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-livros" aria-label="Livros: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-livros">
+            <li><a href="textos.html">Livros sagrados</a></li>
+            <li><a href="biblioteca.html" aria-current="page">Biblioteca</a></li>
+            <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+            <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
+            <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
+            <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+          </ul>
+        </div>
+        <a class="nav-d" href="espelhos.html">Espelhos</a>
+      </nav>
+      <button class="busca-botao" type="button" aria-expanded="false" aria-controls="busca-painel" aria-label="Buscar no site"><svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar</span></button>
+      <button class="tema-botao" type="button" aria-label="Mudar para o tema claro" title="Tema claro ou escuro"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="gaveta"><i aria-hidden="true"></i>Menu</button>
+    </div>
+    <div class="busca-painel" id="busca-painel" hidden>
+      <div class="busca-campo">
+        <svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="sr" for="busca-site">Buscar no site</label>
+        <input id="busca-site" type="search" placeholder="Motta, Liber AL, Nuit, Rio de Janeiro…" autocomplete="off" spellcheck="false" enterkeyhint="go"
+               role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list">
+        <button class="busca-fecha" type="button" aria-label="Fechar a busca">Fechar</button>
+      </div>
+      <p class="busca-estado" id="busca-estado" aria-live="polite"></p>
+      <div class="busca-lista" id="busca-lista" role="listbox" aria-label="Resultados da busca"></div>
+    </div>
+  </header>
+  <div class="gaveta" id="gaveta" aria-hidden="true">
+    <div class="gaveta-destaques" role="group" aria-label="Atalhos">
+      <a href="index.html">Início</a>
+      <a href="ferramentas.html">Ferramentas</a>
+      <a href="o-que-e-thelema.html">O que é Thelema</a>
+      <a href="espelhos.html">Espelhos</a>
+    </div>
+    <div class="gaveta-grupos">
+      <section>
+        <h2>Ferramentas</h2>
+        <ul>
+          <li class="sub-titulo">Árvore da Vida e Cabala</li>
+          <li><a href="777.html">Árvore da Vida</a></li>
+          <li><a href="ferramenta_gematria.html">Gematria</a></li>
+          <li class="sub-titulo">Tarô</li>
+          <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+          <li class="sub-titulo">Rituais</li>
+          <li><a href="ritual.html">Ritual do Pentagrama</a></li>
+          <li><a href="ritual-resh.html">Liber Resh</a></li>
+          <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
+          <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+          <li class="sub-titulo">Dia mágico e astrologia</li>
+          <li><a href="agora.html">O dia mágico, agora</a></li>
+          <li><a href="data-magica.html">Data mágica</a></li>
+          <li class="sub-titulo">Prática</li>
+          <li><a href="silencio.html">Silêncio e diário</a></li>
+          <li><a href="sigilo.html">Gerador de sigilos</a></li>
+          <li><a href="pratica.html">Cronômetro de prática</a></li>
+          <li class="sub-titulo">Mais</li>
+          <li><a href="artigos.html">Rituais e artigos em texto</a></li>
+          <li><a href="ferramentas.html">Todas as ferramentas</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>História</h2>
+        <ul>
+          <li><a href="historia.html">A história no Brasil</a></li>
+          <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li><a href="thelemitas.html">Thelemitas</a></li>
+          <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+          <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Ordens</h2>
+        <ul>
+          <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+          <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+          <li><a href="oto.html">O.T.O. no Brasil</a></li>
+          <li><a href="mapa.html">Mapa das ordens</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Livros</h2>
+        <ul>
+          <li><a href="textos.html">Livros sagrados</a></li>
+          <li><a href="biblioteca.html" aria-current="page">Biblioteca</a></li>
+          <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+          <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
+          <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
+          <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+        </ul>
+      </section>
+    </div>
+    <p>thelema.wiki — Thelema em português, com fonte.</p>
+  </div>
+  <nav class="barra-cel" aria-label="Atalhos">
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Início</a>
+    <a href="ferramentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14.2 9.8 20.5 12 14.2 14.2 12 20.5 9.8 14.2 3.5 12 9.8 9.8Z"/></svg>Ferramentas</a>
+    <a href="historia.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>História</a>
+    <a href="textos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>Livros</a>
+    <button type="button" onclick="document.querySelector('.menu-botao').click()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Mais</button>
+  </nav>
+  <nav class="migalha" aria-label="Você está em">
+    <ol class="caixa"><li><a href="index.html">Início</a></li><li><a href="textos.html">Livros</a></li><li><span aria-current="page">Biblioteca</span></li></ol>
+  </nav>
+  <!-- /casca:topo -->
+  <main id="conteudo">
+    <section class="abertura">
+      <div class="caixa">
+        <h1 class="sr">A <em>biblioteca</em> do thelemita</h1>
+      </div>
+    </section>
+    <section class="caixa" style="padding-bottom:40px" aria-labelledby="titulo-baixar-tudo" id="baixar-tudo">
+      <span class="passo-num">Sem escolher</span>
+      <h2 id="titulo-baixar-tudo" style="margin-top:6px">Baixar tudo de uma vez</h2>
+      <p class="ajuda" style="max-width:62ch">Todos os PDFs daqui num .zip, com um LEIA-ME que diz o que é cada arquivo, a fonte e a autorização das traduções. Tudo junto passaria de 500 MB, por isso vai separado por língua; o inglês, em duas partes.</p>
+      <div class="acoes-pacote" id="lista-baixar-tudo"></div>
+    </section>
+    <section class="caixa" style="padding-bottom:48px" aria-labelledby="titulo-pacotes">
+      <span class="passo-num">Por onde começar</span>
+      <h2 id="titulo-pacotes" style="margin-top:6px">Pacotes de leitura</h2>
+      <p class="ajuda" style="max-width:62ch">Caminhos prontos, com a ordem de leitura e uma linha sobre por que ler cada livro. Baixe o pacote inteiro num .zip, em português ou em inglês, ou um livro de cada vez. As traduções em português trazem o nome de quem traduziu e onde foram publicadas.</p>
+      <div class="pacotes" id="pacotes"></div>
+    </section>
+    <section class="caixa" style="padding-bottom:40px" aria-labelledby="titulo-estante">
+      <span class="passo-num">Todos os livros</span>
+      <h2 id="titulo-estante" style="margin:6px 0 16px">A estante</h2>
+      <div class="filtros-bib">
+        <div class="campo" style="margin:0"><label for="busca-bib">Buscar</label><input id="busca-bib" type="search" placeholder="Book of Lies, tarô, yoga, Equinox…"></div>
+      </div>
+      <div class="filtro-linha"><span class="filtro-rotulo" id="rotulo-lingua">Língua</span><div class="pilulas" id="linguas" role="group" aria-labelledby="rotulo-lingua"></div></div>
+      <div class="filtro-linha" style="margin-bottom:22px"><span class="filtro-rotulo" id="rotulo-cat">Assunto</span><div class="pilulas" id="cats" role="group" aria-labelledby="rotulo-cat"></div></div>
+      <p class="nota-pe" id="contagem" aria-live="polite"></p>
+      <div class="estante" id="estante"></div>
+    </section>
+    <section class="caixa" style="padding-bottom:80px">
+      <div class="painel">
+        <span class="passo-num">Por que não está aqui?</span>
+        <h2>Livros que ainda têm direito autoral</h2>
+        <p class="ajuda">Edições modernas com notas novas, traduções de outras pessoas (inclusive as de Marcelo Motta, que morreu em 1987) e autores que morreram há menos de 70 anos ainda são protegidos. Compre essas edições: elas sustentam quem traduz e publica Thelema no Brasil.</p>
+        <ul class="lista-fatos" id="evitados"></ul>
+      </div>
+    </section>
+  </main>
+  <!-- casca:rodape -->
+  <footer class="rodape">
+    <div class="caixa">
+      <p class="rodape-grande" aria-hidden="true">93 · 93/93</p>
+      <div class="rodape-colunas">
+        <div>
+          <a class="marca" href="index.html"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+          <p style="margin-top:16px">Um guia independente sobre a história de Thelema no Brasil. Não fala em nome de nenhuma ordem. Cada fato tem fonte.</p>
+        </div>
+        <div>
+          <h4>Comece aqui</h4>
+          <ul>
+            <li><a href="o-que-e-thelema.html">O que é Thelema</a></li>
+            <li><a href="como-entrar-na-aa.html">Como entrar na A∴A∴</a></li>
+            <li><a href="o-que-e-oto.html">O que é a O.T.O.</a></li>
+            <li><a href="onde-tem-oto.html">Onde tem O.T.O. no Brasil</a></li>
+            <li><a href="glossario.html">Glossário</a></li>
+            <li><a href="fontes.html">Fontes e créditos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>História e ordens</h4>
+          <ul>
+            <li><a href="historia.html">A história de Thelema no Brasil</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelemitas.html">Thelemitas brasileiros</a></li>
+            <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+            <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+            <li><a href="espelhos.html">Espelhos de sites thelêmicos</a></li>
+            <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+            <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+            <li><a href="oto.html">O.T.O. no Brasil</a></li>
+            <li><a href="mapa.html">Mapa das ordens</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Livros</h4>
+          <ul>
+            <li><a href="textos.html">Livros sagrados (inglês e português)</a></li>
+            <li><a href="baixar-livro-da-lei.html">Baixar o Livro da Lei</a></li>
+            <li><a href="biblioteca.html">Biblioteca para baixar</a></li>
+            <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+            <li><a href="textos.html#baixar">Baixar tudo de uma vez</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ferramentas</h4>
+          <ul>
+            <li><a href="777.html">Árvore da Vida</a></li>
+            <li><a href="ferramenta_gematria.html">Gematria</a></li>
+            <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+            <li><a href="ritual.html">Ritual do Pentagrama</a></li>
+            <li><a href="ritual-resh.html">Liber Resh</a></li>
+            <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
+            <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+            <li><a href="agora.html">O dia mágico, agora</a></li>
+            <li><a href="data-magica.html">Data mágica</a></li>
+            <li><a href="silencio.html">Silêncio e diário</a></li>
+            <li><a href="sigilo.html">Gerador de sigilos</a></li>
+            <li><a href="pratica.html">Cronômetro de prática</a></li>
+            <li><a href="artigos.html">Rituais e artigos em texto</a></li>
+            <li><a href="ferramentas.html">Todas as ferramentas</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-base">
+        <span>Fotos: créditos e licenças em cada imagem</span>
+        <a href="#conteudo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+  <!-- /casca:rodape -->
+  <script>
+  (function () {
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
+    function semAcento(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+    var CAPAS = { thelema: ['#3b0f12', '#7a1c1c'], magia: ['#141b3a', '#2c3c7a'], yoga: ['#0f2b22', '#1f5a46'], tarot: ['#2b1240', '#5b2a82'], poesia: ['#2a2410', '#6b5a1c'], romance: ['#2a1414', '#5a2a2a'], cabala: ['#10242b', '#22525e'], relacionados: ['#1f1f24', '#3b3b46'] };
+    var NOMES = { thelema: 'Thelema', magia: 'Magia', yoga: 'Yoga', tarot: 'Tarô', poesia: 'Poesia', romance: 'Romances', cabala: 'Cabala', relacionados: 'Clássicos relacionados' };
+    var LINGUAS = { pt: 'Português', en: 'Inglês', fr: 'Francês', es: 'Espanhol', de: 'Alemão', it: 'Italiano', la: 'Latim' };
+    var ORDEM_LINGUA = ['pt', 'en', 'fr', 'es', 'de', 'it', 'la'];
+    var PREF = 'thelema.biblioteca.lingua';
+    var B = [], OBRAS = [], porId = {}, obraDe = {}, escolha = {}, cat = '', lingua = '';
+    function nomeLingua(c) { return LINGUAS[c] || c; }
+    function temLingua(l) { return /^[a-z]{2}$/.test(l.idioma || ''); }
+    function porLingua(a, b) { var x = ORDEM_LINGUA.indexOf(a), y = ORDEM_LINGUA.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y) || (a < b ? -1 : 1); }
+    function lePref() { try { return localStorage.getItem(PREF) || ''; } catch (e) { return ''; } }
+    function gravaPref(v) { try { localStorage.setItem(PREF, v); } catch (e) {} }
+    // mesma obra em línguas diferentes: campo "obra" de pesquisa/biblioteca.json; sem ele, "livro" e "livro-pt" contam juntos
+    function chaveObra(l) { return temLingua(l) ? (l.obra || String(l.id).replace(/-pt$/, '')) : l.id; }
+    function agrupa() {
+      var m = {}; OBRAS = []; obraDe = {};
+      B.forEach(function (l) {
+        var k = chaveObra(l);
+        if (!m[k]) { m[k] = { chave: k, ed: [] }; OBRAS.push(m[k]); }
+        m[k].ed.push(l); obraDe[l.id] = m[k];
+      });
+      OBRAS.forEach(function (o) { o.ed.sort(function (a, b) { return porLingua(a.idioma, b.idioma); }); });
+    }
+    function naLingua(o, lg) { for (var i = 0; i < o.ed.length; i++) if (o.ed[i].idioma === lg) return o.ed[i]; return null; }
+    // edição mostrada no cartão: a escolhida; senão a da língua preferida; senão português; senão a primeira
+    function edicao(o) { return porId[escolha[o.chave]] || naLingua(o, lePref()) || naLingua(o, 'pt') || o.ed[0]; }
+    function seguro(u) { return /^https:\/\//.test(u || '') ? u : null; }
+    function site(u) { return String(u).replace(/^https:\/\/(www\.)?/, '').split('/')[0]; }
+    function capa(l, c) {
+      if (l.capa) return '<img class="capa-livro" src="' + esc(l.capa) + '" alt="Capa de ' + esc(l.titulo) + '" loading="lazy" width="260" height="390">';
+      return '<div class="capa-livro" style="background:linear-gradient(160deg,' + c[1] + ',' + c[0] + ')"><span>' + esc(l.ano_edicao || '') + '</span><b>' + esc(l.titulo) + '</b><span>' + esc((l.autor || '').split(' ').slice(-1)[0]) + '</span></div>';
+    }
+    function ehPdf(a) { return /^pdf/i.test(a.formato || ''); }
+    function tam(a) { return a.tamanho ? ' · ' + String(a.tamanho).replace('.', ',') : ''; }
+    // os botões grandes: os PDFs daqui (um livro em dois volumes tem dois); sem PDF daqui, o PDF do site de origem
+    function principais(l) {
+      var arqs = l.arquivos || [];
+      var daqui = arqs.filter(function (a) { return a.local && ehPdf(a) && !a.alternativo; });
+      var fora = arqs.filter(function (a) { return !a.local && ehPdf(a) && seguro(a.url); });
+      // sem PDF nenhum (as imagens do tarô): o arquivo daqui, no formato que tiver
+      return daqui.length ? daqui : fora.length ? fora : arqs.filter(function (a) { return a.local; }).slice(0, 1);
+    }
+    function botao(a, classe) {
+      var rot = 'Baixar ' + (ehPdf(a) ? 'PDF' : a.formato) + (a.rotulo ? ' (' + a.rotulo + ')' : '') + tam(a);
+      if (a.local) return '<a class="' + classe + '" href="' + esc(a.local) + '" download' + (ehPdf(a) ? '' : '="' + esc(String(a.formato).toLowerCase() === 'jpeg' ? a.local.split('/').pop().replace(/\.bin$/, '.jpg') : a.local.split('/').pop()) + '"') + ' title="' + esc(a.origem || '') + '">' + esc(rot) + '</a>';
+      return '<a class="' + classe + '" href="' + esc(a.url) + '" rel="noopener" target="_blank" title="Abre no ' + esc(site(a.url)) + ' · ' + esc(a.origem || '') + '">' + esc(rot) + ' ↗</a>';
+    }
+    // o resto, discreto: EPUB, TXT, DjVu, o scan grande, a outra cópia
+    function outros(l, prin) {
+      var vistos = {}, lista = (l.arquivos || []).filter(function (a) {
+        if (prin.indexOf(a) >= 0) return false;
+        var f = (a.formato || '').toUpperCase() + (a.rotulo || '');
+        if (a.local) { vistos[f] = 1; return true; }
+        if (!seguro(a.url) || vistos[f]) return false;
+        vistos[f] = 1; return true;
+      });
+      if (!lista.length) return '';
+      return '<p class="outros">Outros formatos: ' + lista.map(function (a) {
+        var rot = esc(a.formato) + (a.rotulo ? ' ' + esc(a.rotulo) : '') + esc(tam(a));
+        return a.local ? '<a href="' + esc(a.local) + '" download title="' + esc(a.origem || '') + '">' + rot + '</a>'
+          : '<a href="' + esc(a.url) + '" rel="noopener" target="_blank" title="Abre no ' + esc(site(a.url)) + ' · ' + esc(a.origem || '') + '">' + rot + ' ↗</a>';
+      }).join(' · ') + '</p>';
+    }
+    function seletor(o, l, rotulo) {
+      if (!temLingua(l)) return '';
+      if (o.ed.length < 2) return '<div class="linguas"><span title="Edição em ' + esc(nomeLingua(l.idioma).toLowerCase()) + '">' + esc(l.idioma.toUpperCase()) + '</span></div>';
+      return '<div class="linguas" role="group" aria-label="' + rotulo + '">' + o.ed.map(function (x) {
+        return '<button type="button" data-ed="' + esc(x.id) + '" aria-pressed="' + (x === l) + '" title="Edição em ' + esc(nomeLingua(x.idioma).toLowerCase()) + '">' + esc(String(x.idioma).toUpperCase()) + '</button>';
+      }).join('') + '</div>';
+    }
+    function miolo(o) {
+      var l = edicao(o), c = CAPAS[l.categoria] || CAPAS.relacionados, prin = principais(l);
+      var ancoras = o.ed.map(function (x) { return '<span class="ancora" id="livro-' + esc(x.id) + '"></span>'; }).join('');
+      var original = l.titulo_pt && l.titulo_pt !== l.titulo ? esc(l.titulo) + ' · ' : '';
+      return capa(l, c) +
+        '<div style="min-width:0">' + ancoras + seletor(o, l, 'Língua da edição') + '<span class="sub">' + esc(NOMES[l.categoria] || l.categoria) + '</span><h3>' + esc(l.titulo_pt || l.titulo) + '</h3>' +
+        '<p class="nota-pe" style="margin:2px 0 0">' + original + esc(l.autor) + (l.ano_edicao ? ' · ' + esc(l.ano_edicao) : '') + '</p>' +
+        '<p>' + esc(l.descricao) + '</p>' + (l.fonte ? '<p class="nota-pe" style="margin-top:6px"><strong>Fonte:</strong> ' + esc(l.fonte) + (seguro(l.pagina) ? ' · <a href="' + esc(l.pagina) + '" rel="noopener" target="_blank">' + esc(l.pagina.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) + ' ↗</a>' : '') + '</p>' : '') +
+        (l.dominio_publico ? '<details class="mais" style="margin-top:6px"><summary>' + (l.autorizacao ? 'Direitos e autorização' : 'Por que é livre') + '</summary><p class="nota-pe">' + esc(l.dominio_publico) + '</p>' + (l.autorizacao ? '<p class="nota-pe"><strong>Autorização:</strong> ' + esc(l.autorizacao) + '</p>' : '') + '</details>' : '') +
+        '<div class="baixar">' + prin.map(function (a) { return botao(a, 'pdf'); }).join('') + (seguro(l.pagina) ? '<a href="' + esc(l.pagina) + '" rel="noopener" target="_blank">Página do livro ↗</a>' : '') + '</div>' +
+        outros(l, prin) + '</div>';
+    }
+    function marcaChips(id, valor, attr) { Array.prototype.forEach.call(document.getElementById(id).children, function (x) { x.setAttribute('aria-pressed', String(x.dataset[attr] === valor)); }); }
+    // leva até o cartão da obra, já na língua daquela edição (limpa os filtros antes, porque ele pode estar escondido)
+    function mostraLivro(id) {
+      var o = obraDe[id]; if (!o) return;
+      escolha[o.chave] = id;
+      cat = ''; lingua = ''; document.getElementById('busca-bib').value = '';
+      marcaChips('cats', '', 'cat'); marcaChips('linguas', '', 'lingua');
+      desenha();
+      var el = document.getElementById('obra-' + o.chave); if (!el) return;
+      el.scrollIntoView({ block: 'start' });
+      setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 400); // as capas acima podem mudar a altura ao carregar
+      el.classList.add('realce'); setTimeout(function () { el.classList.remove('realce'); }, 2400);
+    }
+    // endereços: #livro-<edição> (os antigos), #<edição> e #obra-<obra>
+    function doEndereco() {
+      var h = decodeURIComponent(location.hash.slice(1)); if (!h) return;
+      var id = h.replace(/^livro-/, '');
+      if (porId[id]) return mostraLivro(id);
+      var o = OBRAS.filter(function (x) { return x.chave === h.replace(/^obra-/, ''); })[0];
+      if (o) mostraLivro(edicao(o).id);
+    }
+    function pacotes(lista) {
+      var box = document.getElementById('pacotes');
+      box.innerHTML = '';
+      lista.forEach(function (p) {
+        var capas = [];
+        p.itens.forEach(function (it) { (it.livros || []).forEach(function (id) { var l = porId[id]; if (l && l.capa && capas.length < 3 && capas.indexOf(l.capa) < 0) capas.push(l.capa); }); });
+        var linguas = p.zips ? Object.keys(p.zips).sort(porLingua) : [];
+        var el = document.createElement('details'); el.className = 'pacote'; el.id = 'pacote-' + p.id;
+        el.innerHTML = '<summary><div class="leque" aria-hidden="true">' + (capas.length ? capas.map(function (c) { return '<img src="' + esc(c) + '" alt="" width="260" height="390">'; }).join('') : '<i></i><i></i><i></i>') + '</div>' +
+          '<div style="min-width:0"><span class="sub">' + p.itens.length + ' passos' + (linguas.length ? ' · ' + linguas.join(' · ').toUpperCase() : '') + '</span><h3>' + esc(p.titulo) + '</h3><p>' + esc(p.resumo) + '</p><span class="abrir">Ver a ordem de leitura ↓</span></div></summary>' +
+          '<div class="pacote-corpo"></div>';
+        var corpo = el.querySelector('.pacote-corpo');
+        var lg = linguas.indexOf(lePref()) >= 0 ? lePref() : linguas.indexOf('pt') >= 0 ? 'pt' : linguas[0];
+        function monta() {
+          var z = lg ? p.zips[lg] : p.zip;
+          var itens = p.itens.map(function (it) {
+            // cada obra do passo uma vez, na edição que vai no .zip desta língua
+            var vistos = [], ls = [];
+            (it.livros || []).forEach(function (id) {
+              var o = obraDe[id]; if (!o || vistos.indexOf(o) >= 0) return; vistos.push(o);
+              ls.push(lg && z.livros && porId[z.livros[o.chave]] || porId[id]);
+            });
+            var mini = ls.length && ls[0].capa ? '<img class="mini" src="' + esc(ls[0].capa) + '" alt="" loading="lazy" width="46" height="69">'
+              : '<span class="mini mini-texto" aria-hidden="true">' + (it.texto ? 'LER' : it.pagina ? 'SITE' : '—') + '</span>';
+            var links = ls.map(function (l) {
+              return '<a href="#livro-' + esc(l.id) + '" data-livro="' + esc(l.id) + '" style="border-style:dashed">' + esc(l.titulo_pt || l.titulo) + '</a>' +
+                principais(l).map(function (a) { return botao(a, ''); }).join('') +
+                (lg && l.idioma !== lg && temLingua(l) ? '<span class="em-outra">em ' + esc(nomeLingua(l.idioma).toLowerCase()) + '</span>' : !lg && temLingua(l) && l.idioma !== 'en' ? '<span class="em-outra">em ' + esc(nomeLingua(l.idioma).toLowerCase()) + '</span>' : '');
+            }).join('');
+            if (it.pagina_externa && seguro(it.pagina_externa.url)) links += '<a href="' + esc(it.pagina_externa.url) + '" rel="noopener" target="_blank">' + esc(it.pagina_externa.titulo) + ' ↗</a>';
+            var fontes = ls.filter(function (l) { return l.fonte; }).map(function (l) { return '<p class="nota-pe" style="margin-top:4px"><strong>' + esc(l.titulo_pt || l.titulo) + ':</strong> ' + esc(l.fonte) + '</p>'; }).join('');
+            if (it.texto) links += '<a href="texto-' + esc(it.texto) + '.html">Ler no site: ' + esc(it.titulo || it.texto) + '</a>';
+            if (it.pagina) links += '<a href="' + esc(it.pagina) + '">' + esc(it.titulo && !it.sem_arquivo ? it.titulo : 'Abrir no site') + '</a>';
+            return '<li>' + mini + '<div style="min-width:0"><p>' + esc(it.por_que) + '</p>' + (it.sem_arquivo ? '<p class="nota-pe" style="margin-top:4px">' + esc(it.sem_arquivo) + '</p>' : '') + fontes +
+              (it.zip === false && ls.length ? '<p class="nota-pe" style="margin-top:4px">Fica fora do .zip: só o link.</p>' : '') + '<div class="baixar">' + links + '</div></div></li>';
+          }).join('');
+          var seletorPac = linguas.length > 1 ? '<div class="linguas" role="group" aria-label="Língua do pacote">' + linguas.map(function (x) {
+            return '<button type="button" data-lg="' + x + '" aria-pressed="' + (x === lg) + '" title="Pacote em ' + esc(nomeLingua(x).toLowerCase()) + '">' + x.toUpperCase() + '</button>';
+          }).join('') + '</div>' : '';
+          corpo.innerHTML = seletorPac + (z ? '<div class="acoes-pacote"><a class="botao-zip" href="' + esc(z.local) + '" download>Baixar o pacote completo (' + (lg ? lg.toUpperCase() + ' · ' : '') + esc(z.tamanho) + ')</a><span class="nota-pe">' + z.arquivos + ' PDFs num .zip, com a ordem de leitura</span></div>' : '') +
+            (lg && z.outra_lingua ? Object.keys(z.outra_lingua).map(function (x) { return '<p class="outra-lingua">Sem edição em ' + esc(nomeLingua(lg).toLowerCase()) + ' aqui, vão em ' + esc(nomeLingua(x).toLowerCase()) + ': ' + esc(z.outra_lingua[x].join('; ')) + '.</p>'; }).join('') : '') +
+            '<ol class="ordem">' + itens + '</ol>' +
+            (p.fontes && p.fontes.length ? '<details class="mais fontes-pacote"><summary>Fontes desta lista</summary><ul>' + p.fontes.map(function (f) { return '<li>' + (seguro(f.url) ? '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">' + esc(f.titulo) + ' ↗</a>' : esc(f.titulo)) + '</li>'; }).join('') + '</ul></details>' : '');
+        }
+        monta();
+        corpo.addEventListener('click', function (e) {
+          var b = e.target.closest('button[data-lg]'); if (!b) return;
+          lg = b.dataset.lg; gravaPref(lg); monta();
+          var novo = corpo.querySelector('button[data-lg="' + lg + '"]'); if (novo) novo.focus();
+        });
+        box.appendChild(el);
+      });
+      box.addEventListener('click', function (e) {
+        var a = e.target.closest('a[data-livro]'); if (!a) return;
+        // o livro pode estar escondido por um filtro: mostraLivro limpa os filtros antes de rolar até ele
+        e.preventDefault(); history.pushState(null, '', '#livro-' + a.dataset.livro); mostraLivro(a.dataset.livro);
+      });
+      var alvo = location.hash && document.getElementById(location.hash.slice(1));
+      if (alvo && alvo.tagName === 'DETAILS') { alvo.open = true; if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; requestAnimationFrame(function () { alvo.scrollIntoView(); }); }
+    }
+    function desenha() {
+      var q = semAcento(document.getElementById('busca-bib').value.trim());
+      var lista = OBRAS.filter(function (o) {
+        return (!cat || o.ed.some(function (l) { return l.categoria === cat; })) && (!lingua || naLingua(o, lingua)) &&
+          (!q || o.ed.some(function (l) { return semAcento([l.titulo, l.titulo_pt, l.autor, l.descricao].join(' ')).indexOf(q) >= 0; }));
+      });
+      document.getElementById('contagem').textContent = lista.length + ' livro' + (lista.length === 1 ? '' : 's');
+      var g = document.getElementById('estante'); g.innerHTML = '';
+      lista.forEach(function (o) {
+        var el = document.createElement('article'); el.className = 'livro'; el.id = 'obra-' + o.chave;
+        el.innerHTML = miolo(o);
+        g.appendChild(el);
+      });
+    }
+    fetch('assets/biblioteca.json').then(function (r) { return r.json(); }).then(function (d) {
+      B = d.livros; B.forEach(function (l) { porId[l.id] = l; }); agrupa();
+      var tot = document.getElementById('total'); if (tot) tot.textContent = OBRAS.length;
+      var usados = {}; OBRAS.forEach(function (o) { usados[o.ed[0].categoria] = (usados[o.ed[0].categoria] || 0) + 1; });
+      var box = document.getElementById('cats');
+      [''].concat(Object.keys(NOMES).filter(function (k) { return usados[k]; })).forEach(function (k) {
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = k ? NOMES[k] + ' (' + usados[k] + ')' : 'Tudo'; b.setAttribute('aria-pressed', String(k === cat)); b.dataset.cat = k;
+        b.addEventListener('click', function () { cat = k; marcaChips('cats', k, 'cat'); desenha(); });
+        box.appendChild(b);
+      });
+      // filtro por língua: só as línguas que existem; conta as obras que têm edição nela
+      var porIdioma = {}; OBRAS.forEach(function (o) { var vistas = {}; o.ed.forEach(function (l) { if (temLingua(l) && !vistas[l.idioma]) { vistas[l.idioma] = 1; porIdioma[l.idioma] = (porIdioma[l.idioma] || 0) + 1; } }); });
+      var cx = document.getElementById('linguas');
+      [''].concat(Object.keys(porIdioma).sort(porLingua)).forEach(function (k) {
+        var b = document.createElement('button'); b.type = 'button'; b.dataset.lingua = k; b.setAttribute('aria-pressed', String(k === lingua));
+        b.innerHTML = k ? esc(nomeLingua(k)) + ' <small>(' + porIdioma[k] + ')</small>' : 'Todas';
+        b.addEventListener('click', function () {
+          lingua = k; marcaChips('linguas', k, 'lingua');
+          // a obra aparece já na edição dessa língua
+          if (k) OBRAS.forEach(function (o) { var l = naLingua(o, k); if (l) escolha[o.chave] = l.id; });
+          desenha();
+        });
+        cx.appendChild(b);
+      });
+      desenha();
+      pacotes(d.pacotes || []);
+      document.getElementById('lista-baixar-tudo').innerHTML = (d.baixar_tudo || []).map(function (z) {
+        return '<a class="' + (z.id === 'tudo-portugues' ? 'botao-zip' : 'botao-zip botao-zip-claro') + '" href="' + esc(z.local) + '" download>' + esc(z.titulo) + ' (' + esc(z.tamanho) + ')</a>';
+      }).join('');
+      if (!(d.baixar_tudo || []).length) document.getElementById('baixar-tudo').hidden = true;
+      doEndereco();
+      document.getElementById('evitados').innerHTML = (d.evitados || []).map(function (e) { return '<li><b>©</b><span><strong>' + esc(e.titulo) + '</strong> — ' + esc(e.por_que) + '</span></li>'; }).join('');
+    }).catch(function () { document.getElementById('estante').innerHTML = '<p>A biblioteca está sendo montada.</p>'; });
+    document.getElementById('busca-bib').addEventListener('input', desenha);
+    window.addEventListener('hashchange', doEndereco);
+    window.addEventListener('popstate', doEndereco);
+    // trocar a língua no próprio cartão: muda capa, título, edição e botões; a escolha fica lembrada
+    document.getElementById('estante').addEventListener('click', function (e) {
+      var b = e.target.closest('.linguas button[data-ed]'); if (!b) return;
+      var o = obraDe[b.dataset.ed], el = b.closest('.livro'); if (!o || !el) return;
+      escolha[o.chave] = b.dataset.ed; gravaPref(porId[b.dataset.ed].idioma);
+      el.innerHTML = miolo(o);
+      var novo = el.querySelector('button[data-ed="' + b.dataset.ed + '"]'); if (novo) novo.focus();
+    });
+  })();
+  </script>
+</body>
+</html>

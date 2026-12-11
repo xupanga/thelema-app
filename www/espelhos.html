@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Espelhos de preservação: sites thelêmicos guardados | thelema.wiki</title>
+  <meta name="description" content="Cópias de preservação de sites thelêmicos que podem sumir: o site de Bill Heidrick, um fórum brasileiro de magia e outros arquivos, com data da cópia, dono e estado do original.">
+  <meta name="theme-color" content="#050506">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' rx='22' fill='%23050506'/%3E%3Cpath d='M0-30L26 15H-26Z M0 30L-26-15H26Z' fill='none' stroke='%23d9b36c' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=20261128b">
+  <link rel="stylesheet" href="assets/ferramentas.css?v=20261113a">
+  <script src="assets/site.js?v=20261111a" defer></script>
+  <style>
+    .espelhos-barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin: 0 0 20px; }
+    .espelhos-barra label { display: flex; align-items: center; gap: 10px; flex: 1 1 260px; max-width: 420px; font: 500 .68rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--tinta-2); }
+    .espelhos-barra input { flex: 1; min-width: 0; min-height: 44px; padding: 10px 14px; border-radius: 99px; border: 1px solid var(--linha-forte); background: rgba(var(--claro-rgb), .03); color: var(--tinta); font: 400 .95rem var(--sans); letter-spacing: 0; text-transform: none; }
+    .espelhos-barra input:focus { outline: none; border-color: var(--ouro); box-shadow: 0 0 0 3px rgba(217, 179, 108, .2); }
+    .espelhos-barra output { font: 500 .7rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ouro); }
+    .espelhos { display: grid; gap: 16px; align-items: start; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+    @media (min-width: 420px) and (max-width: 560px) { .espelhos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+    .espelho { display: flex; flex-direction: column; border: 1px solid var(--linha); border-radius: 14px; background: rgba(var(--claro-rgb), .02); min-width: 0; overflow: hidden; transition: border-color .3s, transform .4s var(--ease); }
+    .espelho:hover { border-color: rgba(217, 179, 108, .4); transform: translateY(-2px); }
+    .espelho:target { border-color: var(--ouro); box-shadow: 0 0 0 2px rgba(217, 179, 108, .25); }
+    .espelho { scroll-margin-top: 110px; }
+    .espelho.realce { animation: espelho-realce 2.4s var(--ease, ease) 1; }
+    @keyframes espelho-realce { 0%, 35% { border-color: var(--ouro); box-shadow: 0 0 0 4px rgba(217, 179, 108, .45), 0 0 28px rgba(217, 179, 108, .3); } 100% { box-shadow: 0 0 0 2px rgba(217, 179, 108, .25); } }
+    @media (prefers-reduced-motion: reduce) { .espelho.realce { animation: none; } }
+    .espelho .print { display: block; aspect-ratio: 16 / 10; background: rgba(var(--claro-rgb), .05); border-bottom: 1px solid var(--linha); overflow: hidden; }
+    .espelho .print img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .espelho .corpo { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; }
+    .espelho .sub { font: 500 .62rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ouro); overflow-wrap: anywhere; }
+    .espelho h3 { font-family: var(--serif); font-size: 1.3rem; margin: 0; line-height: 1.1; overflow-wrap: anywhere; }
+    .espelho .linha { margin: 0; color: var(--tinta-2); font-size: .82rem; }
+    .espelho .abrir { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px; padding: 10px 18px; border-radius: 99px; background: var(--grad-ouro); background-size: 200% 100%; color: var(--sobre-ouro, #140e04); font-weight: 600; font-size: .86rem; text-decoration: none; }
+    .espelho .abrir:hover { filter: brightness(1.08); }
+    .espelho .abrir:focus-visible, .espelho summary:focus-visible, .espelho .acoes a:focus-visible { outline: 2px solid var(--ouro); outline-offset: 2px; }
+    .espelho details { margin-top: 4px; border-top: 1px solid var(--linha); }
+    .espelho summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-size: .84rem; color: var(--tinta-2); list-style: none; }
+    .espelho summary::-webkit-details-marker { display: none; }
+    .espelho summary::before { content: "+"; display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 8px; border: 1px solid var(--linha-forte); border-radius: 50%; color: var(--ouro); font: 500 .8rem/1 var(--mono); }
+    .espelho details[open] summary::before { content: "−"; }
+    .espelho summary:hover { color: var(--tinta); }
+    .espelho details p { margin: 4px 0 0; color: var(--tinta-2); font-size: .86rem; }
+    .espelho dl { display: grid; grid-template-columns: 1fr; gap: 2px; margin: 12px 0 0; font-size: .82rem; }
+    .espelho dt { font: 500 .6rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--apagado); padding-top: 8px; }
+    .espelho dd { margin: 0; color: var(--tinta-2); overflow-wrap: anywhere; }
+    .espelho .acoes { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+    .espelho .acoes a { display: inline-flex; align-items: center; min-height: 44px; font-size: .8rem; padding: 8px 14px; border-radius: 99px; border: 1px solid var(--linha-forte); text-decoration: none; transition: border-color .2s, background .2s; }
+    .espelho .acoes a:hover { border-color: var(--ouro); background: rgba(217, 179, 108, .1); }
+    .espelhos-vazio { color: var(--tinta-2); }
+    .selo { display: inline-block; margin-top: 14px; font: 500 .62rem var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 99px; border: 1px solid var(--linha-forte); color: var(--ouro); }
+  </style>
+  <!-- seo -->
+  <link rel="canonical" href="https://thelema.wiki/espelhos.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="thelema.wiki">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Espelhos de preservação: sites thelêmicos guardados">
+  <meta property="og:description" content="Cópias de preservação de sites thelêmicos que podem sumir: o site de Bill Heidrick, um fórum brasileiro de magia e outros arquivos, com data da cópia, dono e estado do original.">
+  <meta property="og:url" content="https://thelema.wiki/espelhos.html">
+  <meta property="og:image" content="https://thelema.wiki/img/web/aleister-crowley-2-700.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "thelema.wiki", "item": "https://thelema.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Espelhos de preservação: sites thelêmicos guardados", "item": "https://thelema.wiki/espelhos.html"}]}</script>
+  <!-- /seo -->
+</head>
+<body>
+  <!-- casca:topo -->
+  <link rel="stylesheet" href="assets/casca.css?v=20261128c">
+  <script src="assets/casca.js?v=20261128c" defer></script>
+  <script>try{var q=/[?&]tema=(claro|escuro)/.exec(location.search);var t=q?q[1]:localStorage.getItem('thelema.tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='claro';if(t==='claro')document.documentElement.setAttribute('data-tema','claro');}catch(e){}</script>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progresso" aria-hidden="true"></div>
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="marca" href="index.html" aria-label="thelema.wiki, início"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+      <nav class="nav" aria-label="Menu principal">
+        <div class="nav-grupo">
+          <a class="nav-g" href="ferramentas.html">Ferramentas</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ferramentas" aria-label="Ferramentas: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub nav-mega" id="sub-ferramentas">
+            <li class="mega-grupo"><p class="sub-titulo" id="m-arvore">Árvore da Vida e Cabala</p><ul aria-labelledby="m-arvore"><li><a href="777.html">Árvore da Vida</a></li><li><a href="ferramenta_gematria.html">Gematria</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-taro">Tarô</p><ul aria-labelledby="m-taro"><li><a href="oraculo.html">Oráculo de Thoth</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-rituais">Rituais</p><ul aria-labelledby="m-rituais"><li><a href="ritual.html">Ritual do Pentagrama</a></li><li><a href="ritual-resh.html">Liber Resh</a></li><li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li><li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-dia">Dia mágico e astrologia</p><ul aria-labelledby="m-dia"><li><a href="agora.html">O dia mágico, agora</a></li><li><a href="data-magica.html">Data mágica</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-pratica">Prática</p><ul aria-labelledby="m-pratica"><li><a href="silencio.html">Silêncio e diário</a></li><li><a href="sigilo.html">Gerador de sigilos</a></li><li><a href="pratica.html">Cronômetro de prática</a></li></ul></li>
+            <li class="mega-mais"><ul><li><a href="artigos.html">Rituais e artigos em texto</a></li><li><a href="ferramentas.html">Todas as ferramentas</a></li></ul></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="historia.html">História</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-historia" aria-label="História: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-historia">
+            <li><a href="historia.html">A história no Brasil</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelemitas.html">Thelemitas</a></li>
+            <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+            <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="mapa.html">Ordens</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ordens" aria-label="Ordens: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-ordens">
+            <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+            <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+            <li><a href="oto.html">O.T.O. no Brasil</a></li>
+            <li><a href="mapa.html">Mapa das ordens</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="textos.html">Livros</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-livros" aria-label="Livros: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-livros">
+            <li><a href="textos.html">Livros sagrados</a></li>
+            <li><a href="biblioteca.html">Biblioteca</a></li>
+            <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+            <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
+            <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
+            <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+          </ul>
+        </div>
+        <a class="nav-d" href="espelhos.html" aria-current="page">Espelhos</a>
+      </nav>
+      <button class="busca-botao" type="button" aria-expanded="false" aria-controls="busca-painel" aria-label="Buscar no site"><svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar</span></button>
+      <button class="tema-botao" type="button" aria-label="Mudar para o tema claro" title="Tema claro ou escuro"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="gaveta"><i aria-hidden="true"></i>Menu</button>
+    </div>
+    <div class="busca-painel" id="busca-painel" hidden>
+      <div class="busca-campo">
+        <svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="sr" for="busca-site">Buscar no site</label>
+        <input id="busca-site" type="search" placeholder="Motta, Liber AL, Nuit, Rio de Janeiro…" autocomplete="off" spellcheck="false" enterkeyhint="go"
+               role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list">
+        <button class="busca-fecha" type="button" aria-label="Fechar a busca">Fechar</button>
+      </div>
+      <p class="busca-estado" id="busca-estado" aria-live="polite"></p>
+      <div class="busca-lista" id="busca-lista" role="listbox" aria-label="Resultados da busca"></div>
+    </div>
+  </header>
+  <div class="gaveta" id="gaveta" aria-hidden="true">
+    <div class="gaveta-destaques" role="group" aria-label="Atalhos">
+      <a href="index.html">Início</a>
+      <a href="ferramentas.html">Ferramentas</a>
+      <a href="o-que-e-thelema.html">O que é Thelema</a>
+      <a href="espelhos.html" aria-current="page">Espelhos</a>
+    </div>
+    <div class="gaveta-grupos">
+      <section>
+        <h2>Ferramentas</h2>
+        <ul>
+          <li class="sub-titulo">Árvore da Vida e Cabala</li>
+          <li><a href="777.html">Árvore da Vida</a></li>
+          <li><a href="ferramenta_gematria.html">Gematria</a></li>
+          <li class="sub-titulo">Tarô</li>
+          <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+          <li class="sub-titulo">Rituais</li>
+          <li><a href="ritual.html">Ritual do Pentagrama</a></li>
+          <li><a href="ritual-resh.html">Liber Resh</a></li>
+          <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
+          <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+          <li class="sub-titulo">Dia mágico e astrologia</li>
+          <li><a href="agora.html">O dia mágico, agora</a></li>
+          <li><a href="data-magica.html">Data mágica</a></li>
+          <li class="sub-titulo">Prática</li>
+          <li><a href="silencio.html">Silêncio e diário</a></li>
+          <li><a href="sigilo.html">Gerador de sigilos</a></li>
+          <li><a href="pratica.html">Cronômetro de prática</a></li>
+          <li class="sub-titulo">Mais</li>
+          <li><a href="artigos.html">Rituais e artigos em texto</a></li>
+          <li><a href="ferramentas.html">Todas as ferramentas</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>História</h2>
+        <ul>
+          <li><a href="historia.html">A história no Brasil</a></li>
+          <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li><a href="thelemitas.html">Thelemitas</a></li>
+          <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+          <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Ordens</h2>
+        <ul>
+          <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+          <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+          <li><a href="oto.html">O.T.O. no Brasil</a></li>
+          <li><a href="mapa.html">Mapa das ordens</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Livros</h2>
+        <ul>
+          <li><a href="textos.html">Livros sagrados</a></li>
+          <li><a href="biblioteca.html">Biblioteca</a></li>
+          <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+          <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
+          <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
+          <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+        </ul>
+      </section>
+    </div>
+    <p>thelema.wiki — Thelema em português, com fonte.</p>
+  </div>
+  <nav class="barra-cel" aria-label="Atalhos">
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Início</a>
+    <a href="ferramentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14.2 9.8 20.5 12 14.2 14.2 12 20.5 9.8 14.2 3.5 12 9.8 9.8Z"/></svg>Ferramentas</a>
+    <a href="historia.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>História</a>
+    <a href="textos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>Livros</a>
+    <button type="button" onclick="document.querySelector('.menu-botao').click()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Mais</button>
+  </nav>
+  <nav class="migalha" aria-label="Você está em">
+    <ol class="caixa"><li><a href="index.html">Início</a></li><li><span aria-current="page">Espelhos de preservação</span></li></ol>
+  </nav>
+  <!-- /casca:topo -->
+  <main id="conteudo">
+    <section class="abertura">
+      <div class="caixa">
+        <h1 class="sr">Espelhos de <em>preservação</em></h1>
+        <p class="lead">Cópias de sites thelêmicos que podem sumir da internet.</p>
+      </div>
+    </section>
+
+    <section class="caixa" style="padding-bottom:40px">
+      <div class="espelhos-barra">
+        <label for="busca-espelho">Buscar <input type="search" id="busca-espelho" placeholder="nome do site ou endereço" autocomplete="off"></label>
+        <output id="contagem" for="busca-espelho" aria-live="polite"></output>
+      </div>
+      <div class="espelhos" id="lista"></div>
+      <p class="espelhos-vazio" id="vazio" hidden>Nenhum espelho com esse nome.</p>
+    </section>
+
+    <section class="caixa" style="padding-bottom:80px">
+      <div class="painel">
+        <span class="passo-num">Critérios</span>
+        <h2>Como os espelhos são feitos</h2>
+        <ul class="lista-fatos">
+          <li><b>1</b><span>As cópias foram feitas com HTTrack, entre 2023 e 2025. A data de cada uma vem dos próprios arquivos.</span></li>
+          <li><b>2</b><span>Antes de copiar, são conferidos o robots.txt e os avisos de direitos de cada site. O que o robots.txt bloqueia (perfis, painéis, páginas de login) fica de fora. Um site que peça para não ser copiado não é espelhado.</span></li>
+          <li><b>3</b><span>Os espelhos não aparecem em buscadores (noindex) e cada página aponta para o original como endereço oficial.</span></li>
+          <li><b>4</b><span>Vários destes sites trazem textos de Crowley, cujos direitos a O.T.O. reivindica, ou textos com copyright do próprio autor. O aviso de cada um está no cartão do site.</span></li>
+          <li><b>5</b><span>Se você é dono de um destes sites e quer a cópia retirada ou corrigida, ela é retirada ou corrigida a pedido.</span></li>
+        </ul>
+        <h2 style="margin-top:28px">Sites que ficaram sem espelho</h2>
+        <p class="ajuda">Alguns sites thelêmicos também foram baixados, mas não viraram espelho. Cada um tem o motivo ao lado.</p>
+        <ul class="lista-fatos" id="fora"></ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- casca:rodape -->
+  <footer class="rodape">
+    <div class="caixa">
+      <p class="rodape-grande" aria-hidden="true">93 · 93/93</p>
+      <div class="rodape-colunas">
+        <div>
+          <a class="marca" href="index.html"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+          <p style="margin-top:16px">Um guia independente sobre a história de Thelema no Brasil. Não fala em nome de nenhuma ordem. Cada fato tem fonte.</p>
+        </div>
+        <div>
+          <h4>Comece aqui</h4>
+          <ul>
+            <li><a href="o-que-e-thelema.html">O que é Thelema</a></li>
+            <li><a href="como-entrar-na-aa.html">Como entrar na A∴A∴</a></li>
+            <li><a href="o-que-e-oto.html">O que é a O.T.O.</a></li>
+            <li><a href="onde-tem-oto.html">Onde tem O.T.O. no Brasil</a></li>
+            <li><a href="glossario.html">Glossário</a></li>
+            <li><a href="fontes.html">Fontes e créditos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>História e ordens</h4>
+          <ul>
+            <li><a href="historia.html">A história de Thelema no Brasil</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelemitas.html">Thelemitas brasileiros</a></li>
+            <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+            <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+            <li><a href="espelhos.html">Espelhos de sites thelêmicos</a></li>
+            <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+            <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+            <li><a href="oto.html">O.T.O. no Brasil</a></li>
+            <li><a href="mapa.html">Mapa das ordens</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Livros</h4>
+          <ul>
+            <li><a href="textos.html">Livros sagrados (inglês e português)</a></li>
+            <li><a href="baixar-livro-da-lei.html">Baixar o Livro da Lei</a></li>
+            <li><a href="biblioteca.html">Biblioteca para baixar</a></li>
+            <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+            <li><a href="textos.html#baixar">Baixar tudo de uma vez</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ferramentas</h4>
+          <ul>
+            <li><a href="777.html">Árvore da Vida</a></li>
+            <li><a href="ferramenta_gematria.html">Gematria</a></li>
+            <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+            <li><a href="ritual.html">Ritual do Pentagrama</a></li>
+            <li><a href="ritual-resh.html">Liber Resh</a></li>
+            <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
+            <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+            <li><a href="agora.html">O dia mágico, agora</a></li>
+            <li><a href="data-magica.html">Data mágica</a></li>
+            <li><a href="silencio.html">Silêncio e diário</a></li>
+            <li><a href="sigilo.html">Gerador de sigilos</a></li>
+            <li><a href="pratica.html">Cronômetro de prática</a></li>
+            <li><a href="artigos.html">Rituais e artigos em texto</a></li>
+            <li><a href="ferramentas.html">Todas as ferramentas</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-base">
+        <span>Fotos: créditos e licenças em cada imagem</span>
+        <a href="#conteudo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+  <!-- /casca:rodape -->
+  <script>
+  (function () {
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
+    function data(iso) { if (!iso) return 'data não registrada'; var p = iso.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
+    function tamanho(mb) { return mb == null ? '' : (mb >= 1000 ? (mb / 1000).toFixed(1).replace('.', ',') + ' GB' : Math.round(mb) + ' MB'); }
+    function num(n) { return Number(n).toLocaleString('pt-BR'); }
+    function semAcento(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+    fetch('assets/espelhos.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+      var abertos = d.sites.filter(function (s) { return s.publicar === 'sim'; });
+      var guardados = d.sites.filter(function (s) { return s.publicar !== 'sim'; });
+      var tot = document.getElementById('total'); if (tot) tot.textContent = d.sites.length;
+      var lista = document.getElementById('lista');
+      lista.innerHTML = abertos.map(function (s) {
+        var wb = 'https://web.archive.org/web/*/' + s.url;
+        var ano = s.copia_feita_em ? s.copia_feita_em.slice(0, 4) : '';
+        var linha = 'Cópia de ' + data(s.copia_feita_em) + (s.paginas ? ' · ' + num(s.paginas) + (s.paginas === 1 ? ' página' : ' páginas') : '');
+        return '<article class="espelho" id="' + esc(s.dominio) + '" data-busca="' + esc(semAcento(s.titulo + ' ' + s.dominio + ' ' + s.autor)) + '">' +
+          (s.print ? '<div class="print"><img src="' + esc(s.print) + '" alt="' + esc('Página inicial de ' + s.titulo + (ano ? ' (cópia de ' + ano + ')' : '')) + '" width="640" height="400" loading="lazy" decoding="async"></div>' : '') +
+          '<div class="corpo"><span class="sub">' + esc(s.dominio) + '</span><h3>' + esc(s.titulo) + '</h3>' +
+          '<p class="linha">' + linha + '</p>' +
+          (s.inicio ? '<a class="abrir" href="' + esc(s.inicio) + '">Abrir cópia</a>' : '') +
+          '<details><summary>Mais detalhes</summary>' +
+          '<p>' + esc(s.descricao) + '</p><dl>' +
+          '<dt>Dono</dt><dd>' + esc(s.autor) + '</dd>' +
+          '<dt>Cópia</dt><dd>' + data(s.copia_feita_em) + (s.paginas ? ' · ' + num(s.paginas) + ' páginas · ' + tamanho(s.tamanho_mb) : '') + '</dd>' +
+          '<dt>Original</dt><dd>' + esc(s.estado_original) + '</dd>' +
+          '<dt>Direitos</dt><dd>' + esc(s.direitos) + '</dd>' +
+          '<dt>Robôs</dt><dd>' + esc(s.robots) + '</dd></dl>' +
+          '<div class="acoes"><a href="' + esc(s.url) + '" rel="noopener">Site original</a><a href="' + esc(wb) + '" rel="noopener">Wayback Machine</a></div>' +
+          '</details></div></article>';
+      }).join('');
+      var cont = document.getElementById('contagem'), vazio = document.getElementById('vazio'), busca = document.getElementById('busca-espelho');
+      var cartoes = [].slice.call(lista.querySelectorAll('.espelho'));
+      function filtra() {
+        var q = semAcento(busca.value.trim()), n = 0;
+        cartoes.forEach(function (c) { var ok = !q || c.getAttribute('data-busca').indexOf(q) >= 0; c.hidden = !ok; if (ok) n++; });
+        cont.textContent = q ? n + ' de ' + cartoes.length + ' sites' : cartoes.length + ' sites guardados';
+        vazio.hidden = n > 0;
+      }
+      busca.addEventListener('input', filtra);
+      filtra();
+      // vindo da faixa de um espelho ("Todos os espelhos" leva a espelhos.html#dominio): rola até o cartão e o destaca
+      var lembrar = 'thelema.espelhos.rolagem';
+      if (location.hash) {
+        var alvo = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (alvo) {
+          alvo.scrollIntoView({ block: 'center', behavior: 'instant' });  // sem animar: o cartão é que pisca
+          alvo.classList.remove('realce'); void alvo.offsetWidth; alvo.classList.add('realce');
+          alvo.addEventListener('animationend', function () { alvo.classList.remove('realce'); }, { once: true });
+        }
+      } else {
+        // voltando de um espelho pelo histórico: os cartões chegam depois do load, então a rolagem é refeita aqui
+        try {
+          var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+          var y = sessionStorage.getItem(lembrar);
+          if (nav && nav.type === 'back_forward' && y) window.scrollTo({ top: +y, behavior: 'instant' });
+        } catch (e) { /* sem sessionStorage */ }
+      }
+      window.addEventListener('pagehide', function () { try { sessionStorage.setItem(lembrar, String(Math.round(window.scrollY))); } catch (e) { /* nada */ } });
+      document.getElementById('fora').innerHTML = guardados.map(function (s) {
+        return '<li><b>◇</b><span><strong>' + esc(s.titulo) + '</strong> (' + esc(s.dominio) + '), de ' + esc(s.autor) + '. Cópia de ' + data(s.copia_feita_em) +
+          (s.paginas ? ', ' + s.paginas + ' páginas' : '') + '. ' + esc(s.direitos) + ' <a href="' + esc(s.url) + '" rel="noopener">Original</a> · <a href="https://web.archive.org/web/*/' + esc(s.url) + '" rel="noopener">Wayback</a></span></li>';
+      }).concat((d.fora || []).map(function (f) {
+        return '<li><b>–</b><span><strong>' + esc(f.dominio) + '</strong>: ' + esc(f.motivo) + '</span></li>';
+      })).join('');
+    });
+  })();
+  </script>
+</body>
+</html>

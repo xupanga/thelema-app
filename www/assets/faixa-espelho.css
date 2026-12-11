@@ -1,0 +1,172 @@
+/* Faixa dos espelhos de preservação: estilos da faixa montada por assets/faixa-espelho.js.
+   Tudo preso a #faixa-preservacao.fp (a classe só existe depois do script): nada aqui vale para o site espelhado,
+   e sem script a faixa simples gravada pelo ferramentas/espelhar.py continua com os estilos dela. */
+#faixa-preservacao.fp,
+#faixa-preservacao.fp :is(div, span, a, button, p, b, i) {
+  all: initial;
+  box-sizing: border-box;
+}
+#faixa-preservacao.fp {
+  display: block;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 2147483647;
+  background: #0b0b0b;
+  color: #e8dcc0;
+  border-bottom: 1px solid #c9a24a;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .45);
+  font: 13px/1.3 Georgia, "Times New Roman", serif;
+  text-align: left;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+#faixa-preservacao.fp.fp-fixa { position: fixed; top: 0; left: 0; right: 0; }
+#faixa-preservacao.fp.fp-quadro { position: static; box-shadow: none; }
+#faixa-preservacao.fp .fp-linha {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 4px;
+  padding: 5px 10px;
+  min-width: 0;
+}
+#faixa-preservacao.fp .fp-grupo {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+}
+#faixa-preservacao.fp .fp-grupo[hidden] { display: none; }
+#faixa-preservacao.fp .fp-b {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: none;
+  min-height: 32px;
+  padding: 0 10px;
+  border: 1px solid rgba(201, 162, 74, .55);
+  border-radius: 99px;
+  background: transparent;
+  color: #e8dcc0;
+  font: 600 13px/1 Georgia, "Times New Roman", serif;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+#faixa-preservacao.fp .fp-b:hover { background: rgba(201, 162, 74, .16); border-color: #c9a24a; color: #fff6df; }
+#faixa-preservacao.fp .fp-b:focus-visible,
+#faixa-preservacao.fp .fp-l:focus-visible { outline: 2px solid #e9c66f; outline-offset: 2px; }
+#faixa-preservacao.fp .fp-b:disabled,
+#faixa-preservacao.fp .fp-b[aria-disabled="true"] { opacity: .35; cursor: default; background: transparent; border-color: rgba(201, 162, 74, .55); color: #e8dcc0; }
+#faixa-preservacao.fp .fp-site { background: #c9a24a; border-color: #c9a24a; color: #140e04; }
+#faixa-preservacao.fp .fp-site:hover { background: #e0bb63; color: #140e04; }
+#faixa-preservacao.fp svg {
+  display: block;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+#faixa-preservacao.fp .fp-t { display: inline; font: inherit; color: inherit; }
+#faixa-preservacao.fp .fp-rotulo {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #bfb49c;
+  font: 12px/1.3 Georgia, "Times New Roman", serif;
+  text-align: right;
+}
+#faixa-preservacao.fp .fp-rotulo b { font: 600 12px/1.3 Georgia, "Times New Roman", serif; color: #c9a24a; white-space: nowrap; }
+#faixa-preservacao.fp .fp-rotulo i { font: italic 12px/1.3 Georgia, "Times New Roman", serif; color: #bfb49c; white-space: nowrap; }
+#faixa-preservacao.fp .fp-mais { position: relative; }
+#faixa-preservacao.fp .fp-mais svg { transition: transform .2s; }
+#faixa-preservacao.fp.fp-aberta .fp-mais { background: rgba(201, 162, 74, .2); border-color: #c9a24a; }
+#faixa-preservacao.fp.fp-aberta .fp-mais svg { transform: rotate(180deg); }
+#faixa-preservacao.fp .fp-mais svg + svg { display: none; }
+#faixa-preservacao.fp .fp-selo { display: none; }
+
+/* painel "Mais": por cima da página (não empurra o site); na variante de quadros, dentro do quadro (que cresce) */
+#faixa-preservacao.fp .fp-painel {
+  display: block;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: min(560px, 100%);
+  max-height: 70vh;
+  overflow: auto;
+  padding: 12px 14px 14px;
+  background: #0b0b0b;
+  border: 1px solid #c9a24a;
+  border-top: 0;
+  border-radius: 0 0 0 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .5);
+  color: #e8dcc0;
+  font: 13px/1.45 Georgia, "Times New Roman", serif;
+}
+#faixa-preservacao.fp .fp-painel[hidden] { display: none; }
+#faixa-preservacao.fp.fp-quadro .fp-painel { position: static; width: auto; max-height: none; border: 0; border-top: 1px solid rgba(201, 162, 74, .35); border-radius: 0; box-shadow: none; }
+#faixa-preservacao.fp .fp-nota { display: block; margin: 0 0 10px; color: #d6caae; font: 13px/1.5 Georgia, "Times New Roman", serif; }
+#faixa-preservacao.fp .fp-nota b { font: 600 13px/1.5 Georgia, "Times New Roman", serif; color: #c9a24a; }
+#faixa-preservacao.fp .fp-sub { display: block; margin: 12px 0 6px; color: #bfb49c; font: 11px/1.3 Georgia, "Times New Roman", serif; letter-spacing: .08em; text-transform: uppercase; }
+#faixa-preservacao.fp .fp-links { display: flex; flex-wrap: wrap; gap: 6px; }
+#faixa-preservacao.fp .fp-l {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid rgba(201, 162, 74, .55);
+  border-radius: 99px;
+  color: #e8dcc0;
+  font: 600 13px/1 Georgia, "Times New Roman", serif;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+#faixa-preservacao.fp .fp-l:hover { background: rgba(201, 162, 74, .16); border-color: #c9a24a; }
+#faixa-preservacao.fp .fp-l-site { display: none; background: #c9a24a; color: #140e04; border-color: #c9a24a; }
+
+/* telas médias: voltar, avançar e os vizinhos só com ícone (o nome fica no rótulo acessível e na dica) */
+@media (max-width: 1440px) {
+  #faixa-preservacao.fp :is(.fp-voltar, .fp-avancar, .fp-anterior, .fp-proximo) .fp-t { display: none; }
+  #faixa-preservacao.fp :is(.fp-voltar, .fp-avancar, .fp-anterior, .fp-proximo) { width: 34px; padding: 0; }
+}
+@media (max-width: 860px) {
+  #faixa-preservacao.fp .fp-site .fp-t { display: none; }
+  #faixa-preservacao.fp .fp-site { width: 34px; padding: 0; }
+}
+
+/* celular (classe fp-cel, posta pelo script quando a tela é estreita, também em página antiga sem viewport, que o
+   celular mostra com 980 px: aí a faixa ganha zoom para os botões terem 44 px de verdade): uma fileira de ícones e,
+   embaixo, o aviso numa linha */
+#faixa-preservacao.fp.fp-cel .fp-linha { flex-wrap: wrap; justify-content: space-between; gap: 2px; padding: 4px 6px 3px; }
+#faixa-preservacao.fp.fp-cel .fp-grupo { gap: 2px; }
+#faixa-preservacao.fp.fp-cel .fp-b { width: 44px; min-height: 44px; height: 44px; padding: 0; border-color: transparent; }
+#faixa-preservacao.fp.fp-cel .fp-b .fp-t { display: none; }
+#faixa-preservacao.fp.fp-cel .fp-b svg { width: 20px; height: 20px; }
+#faixa-preservacao.fp.fp-cel .fp-site { display: none; }
+#faixa-preservacao.fp.fp-cel .fp-l-site { display: inline-flex; }
+#faixa-preservacao.fp.fp-cel .fp-rotulo { order: 10; flex: 1 1 100%; padding: 0 4px 1px; text-align: center; font-size: 11px; }
+#faixa-preservacao.fp.fp-cel .fp-rotulo b, #faixa-preservacao.fp.fp-cel .fp-rotulo i { font-size: 11px; }
+#faixa-preservacao.fp.fp-cel .fp-mais svg { display: none; }
+#faixa-preservacao.fp.fp-cel .fp-mais svg + svg { display: block; }
+#faixa-preservacao.fp.fp-cel .fp-selo { display: block; position: absolute; top: 5px; right: 3px; min-width: 15px; height: 15px; padding: 0 3px; border-radius: 99px; background: #c9a24a; color: #140e04; font: 700 10px/15px Georgia, serif; text-align: center; }
+#faixa-preservacao.fp.fp-cel .fp-painel { width: 100%; border-radius: 0; border-left: 0; border-right: 0; }
+#faixa-preservacao.fp.fp-cel .fp-l { min-height: 44px; }
+@media (prefers-reduced-motion: reduce) {
+  #faixa-preservacao.fp .fp-b, #faixa-preservacao.fp .fp-mais svg { transition: none; }
+}
+@media print { #faixa-preservacao.fp { display: none; } }

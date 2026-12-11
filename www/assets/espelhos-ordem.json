@@ -1,0 +1,154 @@
+{
+ "sites": [
+  {
+   "dominio": "billheidrick.com",
+   "titulo": "Bill Heidrick's Cross References",
+   "inicio": "espelhos/billheidrick.com/index.htm"
+  },
+  {
+   "dominio": "archives.bapho.net",
+   "titulo": "An Ordo Templi Orientis Archives Catalog",
+   "inicio": "espelhos/archives.bapho.net/index.html"
+  },
+  {
+   "dominio": "tarrdaniel.com",
+   "titulo": "Thelemagick (Daniel Tarr)",
+   "inicio": "espelhos/tarrdaniel.com/documents/Thelemagick/thelemagick_table_of_contents.html.htm"
+  },
+  {
+   "dominio": "thelema101.com",
+   "titulo": "Thelema 101",
+   "inicio": "espelhos/thelema101.com/index.html"
+  },
+  {
+   "dominio": "magick.forumeiros.com",
+   "titulo": "Magick Forum",
+   "inicio": "espelhos/magick.forumeiros.com/index.html"
+  },
+  {
+   "dominio": "euclydeslacerda.org",
+   "titulo": "Euclydes Lacerda de Almeida – Memórias & Reflexões",
+   "inicio": "espelhos/euclydeslacerda.org/index.html"
+  },
+  {
+   "dominio": "opussolis.com.br",
+   "titulo": "Acampamento Opus Solis (O.T.O.)",
+   "inicio": "espelhos/opussolis.com.br/index.html"
+  },
+  {
+   "dominio": "geocities-cienciashermeticas",
+   "titulo": "cienciashermeticas (GeoCities)",
+   "inicio": "espelhos/geocities-cienciashermeticas/cienciashermeticas/inicial.htm"
+  },
+  {
+   "dominio": "geocities-templodosaber",
+   "titulo": "Templo do Saber",
+   "inicio": "espelhos/geocities-templodosaber/templodosaber/index.html"
+  },
+  {
+   "dominio": "astrumargenteum-argentina.com",
+   "titulo": "Abadía de la Serpiente Escarlata (Astrum Argenteum Argentina)",
+   "inicio": "espelhos/astrumargenteum-argentina.com/index.html"
+  },
+  {
+   "dominio": "aleistercrowley.com.br",
+   "titulo": "Aleister Crowley - Portal da Besta 666",
+   "inicio": "espelhos/aleistercrowley.com.br/index.php/index.html"
+  },
+  {
+   "dominio": "astrumargentum.org.br-antigo",
+   "titulo": "ASTRVM ARGENTVM / Fraternitatis A∴A∴ (astrumargentum.org.br, versão antiga)",
+   "inicio": "espelhos/astrumargentum.org.br-antigo/aa.htm"
+  },
+  {
+   "dominio": "yahoo-otobrasil",
+   "titulo": "otobrasil · Ordo Templi Orientis (Repr. Brasileira)",
+   "inicio": "espelhos/yahoo-otobrasil/group/otobrasil/index.html"
+  },
+  {
+   "dominio": "yahoo-666_freedom",
+   "titulo": "666_freedom · 666 Freedom",
+   "inicio": "espelhos/yahoo-666_freedom/group/666_freedom/index.html"
+  },
+  {
+   "dominio": "yahoo-Aleister_Crowley",
+   "titulo": "Aleister_Crowley · ALEISTER CROWLEY MAGIA",
+   "inicio": "espelhos/yahoo-Aleister_Crowley/group/Aleister_Crowley/index.html"
+  },
+  {
+   "dominio": "yahoo-OTO_Antiquabrasil",
+   "titulo": "OTO_Antiquabrasil · Ordo Templi Orientis Antiqua & La Couleuvre Noire",
+   "inicio": "espelhos/yahoo-OTO_Antiquabrasil/group/OTO_Antiquabrasil/index.html"
+  },
+  {
+   "dominio": "yahoo-Thelema-Br",
+   "titulo": "Thelema-Br · Fórum Brasileiro sobre a Lei de Thelema",
+   "inicio": "espelhos/yahoo-Thelema-Br/group/Thelema-Br/index.html"
+  },
+  {
+   "dominio": "yahoo-Thelema",
+   "titulo": "Thelema (Yahoo Grupos)",
+   "inicio": "espelhos/yahoo-Thelema/group/Thelema/index.html"
+  },
+  {
+   "dominio": "yahoo-astrumargentumbrasil",
+   "titulo": "astrumargentumbrasil · ASTRVM ARGENTVM no Brasil",
+   "inicio": "espelhos/yahoo-astrumargentumbrasil/group/astrumargentumbrasil/index.html"
+  },
+  {
+   "dominio": "yahoo-Thelema-RS",
+   "titulo": "Thelema-RS · Thelema Rio Grande do Sul",
+   "inicio": "espelhos/yahoo-Thelema-RS/neo/groups/Thelema-RS/info/index.html"
+  },
+  {
+   "dominio": "93.kalou.net",
+   "titulo": "Oasis Garunna (O.T.O. Bordeaux)",
+   "inicio": "espelhos/93.kalou.net/index.html"
+  },
+  {
+   "dominio": "nitcult.com.br-sct",
+   "titulo": "Sagrado Círculo de Thelema (SCT)",
+   "inicio": "espelhos/nitcult.com.br-sct/SCTgeral.htm"
+  },
+  {
+   "dominio": "nuit.org-thelema",
+   "titulo": "Thelema Lodge (nuit.org/thelema)",
+   "inicio": "espelhos/nuit.org-thelema/thelema/showpage.cgi/index@dir=thelHex&page=home.html"
+  },
+  {
+   "dominio": "babalon.net",
+   "titulo": "Babalon.net",
+   "inicio": "espelhos/babalon.net/index.html"
+  },
+  {
+   "dominio": "ordoaa.com.br",
+   "titulo": "ASTRVM ARGENTVM (ordoaa.com.br)",
+   "inicio": "espelhos/ordoaa.com.br/index.html"
+  },
+  {
+   "dominio": "keepsilence.org",
+   "titulo": "Keep Silence",
+   "inicio": "espelhos/keepsilence.org/index.html"
+  },
+  {
+   "dominio": "ordotempliorientisbrasil.org",
+   "titulo": "Ordo Templi Orientis, Representação Brasileira",
+   "inicio": "espelhos/ordotempliorientisbrasil.org/index.html"
+  },
+  {
+   "dominio": "lashtal.com",
+   "titulo": "LAShTAL.COM — Encyclopedia Thelemica",
+   "inicio": "espelhos/lashtal.com/wiki/Main_Page/index.html"
+  },
+  {
+   "dominio": "www.thelemistas.org",
+   "titulo": "Thelemistas",
+   "inicio": "espelhos/www.thelemistas.org/en/index.html"
+  },
+  {
+   "dominio": "crowleycare.online",
+   "titulo": "Caretakers of Thelema",
+   "inicio": "espelhos/crowleycare.online/index.html"
+  }
+ ]
+}

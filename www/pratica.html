@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cronômetro de prática: ásana, pranayama, dharana e registro mágico | thelema.wiki</title>
+  <meta name="description" content="Cronômetro para a prática diária do Liber E e do Book 4 de Crowley: ásana, pranayama com respiração guiada, dharana com contador de quebras, Resh e ritual. Com sino, tela acesa e registro mágico no seu aparelho.">
+  <meta name="theme-color" content="#050506">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' rx='22' fill='%23050506'/%3E%3Ccircle r='22' fill='%23d9b36c'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=20261128b">
+  <link rel="stylesheet" href="assets/ferramentas.css?v=20261113a">
+  <script src="assets/site.js?v=20261111a" defer></script>
+  <script src="assets/pratica.js?v=20261211a" defer></script>
+  <style>
+    main [hidden] { display: none !important; }
+    #relogio-painel, #registro-novo, #historico { scroll-margin-top: 84px; }
+    .como-usar { border: 1px solid var(--linha); border-radius: var(--raio); padding: 4px 18px; background: rgba(var(--claro-rgb), .02); }
+    .como-usar > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--ouro); font-weight: 500; }
+    .como-usar ol { margin: 0 0 14px; padding-left: 1.3em; display: grid; gap: 6px; color: var(--tinta-2); }
+    .como-usar p { margin: 0 0 14px; color: var(--apagado); font-size: .92rem; }
+
+    .pratica-grade { display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+    .pratica-grade > * { min-width: 0; }
+    .pratica-grade .painel + .painel { margin-top: 0; }
+    @media (min-width: 980px) {
+      .pratica-grade { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+      .p-relogio { position: sticky; top: 96px; }
+    }
+    .bloco + .bloco { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--linha); }
+    .bloco > .passo-num { display: block; margin-bottom: 12px; }
+    .dica { color: var(--tinta-2); font-size: .93rem; margin: 12px 0 0; }
+    .dica a { color: var(--ouro-claro); }
+    .pilulas.miudas button { padding: 10px 14px; min-width: 52px; font-variant-numeric: lining-nums tabular-nums; }
+    .campo-linha { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+    .campo-linha .campo { margin: 12px 0 0; flex: 1 1 110px; min-width: 0; }
+    .ritmo-campos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .ritmo-campos .campo { margin: 12px 0 0; }
+    .ritmo-campos .campo label { font-size: .62rem; letter-spacing: .08em; }
+    .ritmo-campos input { padding: 10px 8px; text-align: center; }
+    .check { display: flex; gap: 12px; align-items: center; min-height: 44px; cursor: pointer; color: var(--tinta-2); border-radius: 10px; padding: 0 8px; margin: 0 -8px; transition: background .2s, color .2s; }
+    .check:hover { background: rgba(217, 179, 108, .06); color: var(--tinta); }
+    .check input { width: 20px; height: 20px; accent-color: var(--ouro); flex: none; cursor: pointer; }
+    .check input:focus-visible { outline: 2px solid var(--ouro-claro); outline-offset: 3px; }
+    .check small { color: var(--apagado); }
+
+    main .botao { min-height: 44px; justify-content: center; }
+    .pilulas button:disabled, .ritmo-campos input:disabled { opacity: .45; cursor: not-allowed; }
+    main .botao:focus-visible { outline: 2px solid var(--ouro-claro); outline-offset: 3px; }
+
+    /* ---------- relógio ---------- */
+    .p-relogio { text-align: center; }
+    .p-relogio .passo-num { display: block; }
+    .anel { position: relative; width: min(360px, 78vw); aspect-ratio: 1; margin: 18px auto 6px; display: grid; place-items: center; }
+    .anel svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+    .anel .trilho { stroke: var(--linha-forte); }
+    .anel .prog { stroke: var(--ouro); stroke-linecap: round; transition: stroke-dashoffset .3s linear; }
+    .folego { position: absolute; inset: 12%; border-radius: 50%; background: radial-gradient(circle, rgba(246, 226, 174, .28), rgba(217, 179, 108, .08) 60%, transparent 72%); transform: scale(var(--s, .55)); opacity: 0; transition: opacity .6s; pointer-events: none; }
+    .com-folego .folego { opacity: 1; }
+    .mostrador { position: relative; font-family: var(--serif); font-weight: 600; font-size: min(5rem, 17vw); line-height: 1; font-variant-numeric: lining-nums tabular-nums; letter-spacing: -.02em; }
+    .mostrador.longo { font-size: min(4rem, 13.5vw); }
+    .modo-rotulo { position: absolute; left: 0; right: 0; bottom: 24%; font: 500 .66rem var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--apagado); }
+    .fase { min-height: 4.6rem; margin: 6px 0 4px; }
+    .fase b { display: block; font-family: var(--serif); font-size: clamp(2rem, 1.5rem + 2vw, 2.8rem); line-height: 1.05; color: var(--ouro-claro); }
+    .fase span { color: var(--apagado); font-size: .88rem; }
+    .barra-fase { height: 4px; max-width: 320px; margin: 10px auto 0; border-radius: 99px; background: var(--linha); overflow: hidden; }
+    .barra-fase i { display: block; height: 100%; background: var(--grad-ouro); transform-origin: left; transform: scaleX(var(--p, 0)); }
+    .controles { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 18px; }
+    .controles .botao { min-height: 56px; min-width: 150px; font-size: 1rem; }
+    .bt-quebra {
+      display: grid; place-items: center; gap: 2px; width: 100%; max-width: 420px; min-height: 104px; margin: 20px auto 0; padding: 14px;
+      border-radius: 22px; border: 1px dashed rgba(217, 179, 108, .55); background: rgba(217, 179, 108, .05); color: var(--tinta);
+      cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none;
+      transition: background .2s, border-color .2s, transform .15s var(--ease);
+    }
+    .bt-quebra b { font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--ouro-claro); font-variant-numeric: lining-nums tabular-nums; }
+    .bt-quebra span { font: 500 .7rem var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-2); }
+    .bt-quebra:hover { background: rgba(217, 179, 108, .1); border-color: var(--ouro); border-style: solid; }
+    .bt-quebra:focus-visible { outline: 2px solid var(--ouro-claro); outline-offset: 3px; }
+    .bt-quebra:active { transform: scale(.97); background: rgba(217, 179, 108, .18); }
+    .bt-quebra.pulsa b { animation: pulsa .35s var(--ease); }
+    @keyframes pulsa { 50% { transform: scale(1.25); } }
+    .bt-desfaz { margin-top: 6px; background: none; border: 0; color: var(--apagado); font-size: .82rem; min-height: 44px; padding: 0 12px; cursor: pointer; border-radius: 10px; transition: color .2s, background .2s; }
+    .bt-desfaz:hover, .bt-desfaz:focus-visible { color: var(--ouro-claro); background: rgba(217, 179, 108, .06); outline: none; }
+    .estado { min-height: 1.4em; margin: 14px 0 0; }
+
+    /* ---------- registro ---------- */
+    #registro-novo { margin-top: 22px; border-color: rgba(217, 179, 108, .45); }
+    #registro-novo h2:focus { outline: none; }
+    .grade-form { display: grid; gap: 0 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+    .grupo-nota { margin: 14px 0; border: 0; padding: 0; }
+    .grupo-nota legend { font: 500 .72rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--tinta-2); margin-bottom: 8px; padding: 0; }
+    .grupo-nota .pilulas button { min-width: 48px; }
+
+    .historico-topo { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; justify-content: space-between; }
+    .historico-topo h2 { margin: 0; }
+    .lista-fatos.totais { margin-top: 18px; }
+    .lista-fatos.totais li { grid-template-columns: 92px 1fr; align-items: baseline; }
+    .registros { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; }
+    .registros li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: start; padding: 14px; border: 1px solid var(--linha); border-radius: 14px; transition: border-color .25s, background .25s; }
+    .registros li:hover { border-color: rgba(217, 179, 108, .35); background: rgba(217, 179, 108, .04); }
+    .registros .r-titulo { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; line-height: 1.15; }
+    .registros .r-meta { font: 400 .74rem var(--mono); color: var(--apagado); letter-spacing: .04em; margin-top: 2px; }
+    .registros p { margin: 6px 0 0; color: var(--tinta-2); font-size: .92rem; overflow-wrap: anywhere; }
+    .estrelas { color: var(--ouro); letter-spacing: .1em; }
+    .bt-apaga { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--linha-forte); background: none; color: var(--apagado); cursor: pointer; font-size: 1rem; transition: border-color .2s, color .2s, background .2s, transform .15s var(--ease); }
+    .bt-apaga:hover, .bt-apaga:focus-visible { border-color: var(--brasa); color: var(--brasa); background: rgba(224, 135, 74, .08); outline: none; }
+    .bt-apaga:active { transform: scale(.92); }
+    .vazio-reg { color: var(--apagado); margin: 18px 0 0; }
+
+    @media (hover: none) { #quebra-ajuda { display: none; } }
+    @media (max-width: 420px) {
+      .controles .botao { flex: 1 1 130px; min-width: 0; }
+      .ritmo-campos { gap: 6px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .folego { transform: scale(.8) !important; transition: none; }
+      .anel .prog, .bt-quebra, .check, .bt-apaga, .registros li { transition: none; }
+      .bt-quebra.pulsa b { animation: none; }
+      .bt-quebra:active, .bt-apaga:active { transform: none; }
+    }
+  </style>
+  <!-- seo -->
+  <link rel="canonical" href="https://thelema.wiki/pratica.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="thelema.wiki">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Cronômetro de prática: ásana, pranayama, dharana e registro mágico">
+  <meta property="og:description" content="Cronômetro para a prática diária do Liber E e do Book 4 de Crowley: ásana, pranayama com respiração guiada, dharana com contador de quebras, Resh e ritual. Com sino, tela acesa e registro mágico no seu aparelho.">
+  <meta property="og:url" content="https://thelema.wiki/pratica.html">
+  <meta property="og:image" content="https://thelema.wiki/img/web/aleister-crowley-2-700.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "thelema.wiki", "item": "https://thelema.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Cronômetro de prática: ásana, pranayama, dharana e registro mágico", "item": "https://thelema.wiki/pratica.html"}]}</script>
+  <!-- /seo -->
+</head>
+<body class="pg-ferramenta">
+  <!-- casca:topo -->
+  <link rel="stylesheet" href="assets/casca.css?v=20261128c">
+  <script src="assets/casca.js?v=20261128c" defer></script>
+  <script>try{var q=/[?&]tema=(claro|escuro)/.exec(location.search);var t=q?q[1]:localStorage.getItem('thelema.tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='claro';if(t==='claro')document.documentElement.setAttribute('data-tema','claro');}catch(e){}</script>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progresso" aria-hidden="true"></div>
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="marca" href="index.html" aria-label="thelema.wiki, início"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+      <nav class="nav" aria-label="Menu principal">
+        <div class="nav-grupo">
+          <a class="nav-g atual" href="ferramentas.html">Ferramentas</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ferramentas" aria-label="Ferramentas: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub nav-mega" id="sub-ferramentas">
+            <li class="mega-grupo"><p class="sub-titulo" id="m-arvore">Árvore da Vida e Cabala</p><ul aria-labelledby="m-arvore"><li><a href="777.html">Árvore da Vida</a></li><li><a href="ferramenta_gematria.html">Gematria</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-taro">Tarô</p><ul aria-labelledby="m-taro"><li><a href="oraculo.html">Oráculo de Thoth</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-rituais">Rituais</p><ul aria-labelledby="m-rituais"><li><a href="ritual.html">Ritual do Pentagrama</a></li><li><a href="ritual-resh.html">Liber Resh</a></li><li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li><li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-dia">Dia mágico e astrologia</p><ul aria-labelledby="m-dia"><li><a href="agora.html">O dia mágico, agora</a></li><li><a href="data-magica.html">Data mágica</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-pratica">Prática</p><ul aria-labelledby="m-pratica"><li><a href="silencio.html">Silêncio e diário</a></li><li><a href="sigilo.html">Gerador de sigilos</a></li><li><a href="pratica.html" aria-current="page">Cronômetro de prática</a></li></ul></li>
+            <li class="mega-mais"><ul><li><a href="artigos.html">Rituais e artigos em texto</a></li><li><a href="ferramentas.html">Todas as ferramentas</a></li></ul></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="historia.html">História</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-historia" aria-label="História: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-historia">
+            <li><a href="historia.html">A história no Brasil</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelemitas.html">Thelemitas</a></li>
+            <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+            <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="mapa.html">Ordens</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ordens" aria-label="Ordens: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-ordens">
+            <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+            <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+            <li><a href="oto.html">O.T.O. no Brasil</a></li>
+            <li><a href="mapa.html">Mapa das ordens</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="textos.html">Livros</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-livros" aria-label="Livros: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-livros">
+            <li><a href="textos.html">Livros sagrados</a></li>
+            <li><a href="biblioteca.html">Biblioteca</a></li>
+            <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+            <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
+            <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
+            <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+          </ul>
+        </div>
+        <a class="nav-d" href="espelhos.html">Espelhos</a>
+      </nav>
+      <button class="busca-botao" type="button" aria-expanded="false" aria-controls="busca-painel" aria-label="Buscar no site"><svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar</span></button>
+      <button class="tema-botao" type="button" aria-label="Mudar para o tema claro" title="Tema claro ou escuro"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="gaveta"><i aria-hidden="true"></i>Menu</button>
+    </div>
+    <div class="busca-painel" id="busca-painel" hidden>
+      <div class="busca-campo">
+        <svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="sr" for="busca-site">Buscar no site</label>
+        <input id="busca-site" type="search" placeholder="Motta, Liber AL, Nuit, Rio de Janeiro…" autocomplete="off" spellcheck="false" enterkeyhint="go"
+               role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list">
+        <button class="busca-fecha" type="button" aria-label="Fechar a busca">Fechar</button>
+      </div>
+      <p class="busca-estado" id="busca-estado" aria-live="polite"></p>
+      <div class="busca-lista" id="busca-lista" role="listbox" aria-label="Resultados da busca"></div>
+    </div>
+  </header>
+  <div class="gaveta" id="gaveta" aria-hidden="true">
+    <div class="gaveta-destaques" role="group" aria-label="Atalhos">
+      <a href="index.html">Início</a>
+      <a href="ferramentas.html">Ferramentas</a>
+      <a href="o-que-e-thelema.html">O que é Thelema</a>
+      <a href="espelhos.html">Espelhos</a>
+    </div>
+    <div class="gaveta-grupos">
+      <section>
+        <h2>Ferramentas</h2>
+        <ul>
+          <li class="sub-titulo">Árvore da Vida e Cabala</li>
+          <li><a href="777.html">Árvore da Vida</a></li>
+          <li><a href="ferramenta_gematria.html">Gematria</a></li>
+          <li class="sub-titulo">Tarô</li>
+          <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+          <li class="sub-titulo">Rituais</li>
+          <li><a href="ritual.html">Ritual do Pentagrama</a></li>
+          <li><a href="ritual-resh.html">Liber Resh</a></li>
+          <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
+          <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+          <li class="sub-titulo">Dia mágico e astrologia</li>
+          <li><a href="agora.html">O dia mágico, agora</a></li>
+          <li><a href="data-magica.html">Data mágica</a></li>
+          <li class="sub-titulo">Prática</li>
+          <li><a href="silencio.html">Silêncio e diário</a></li>
+          <li><a href="sigilo.html">Gerador de sigilos</a></li>
+          <li><a href="pratica.html" aria-current="page">Cronômetro de prática</a></li>
+          <li class="sub-titulo">Mais</li>
+          <li><a href="artigos.html">Rituais e artigos em texto</a></li>
+          <li><a href="ferramentas.html">Todas as ferramentas</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>História</h2>
+        <ul>
+          <li><a href="historia.html">A história no Brasil</a></li>
+          <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li><a href="thelemitas.html">Thelemitas</a></li>
+          <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+          <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Ordens</h2>
+        <ul>
+          <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+          <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+          <li><a href="oto.html">O.T.O. no Brasil</a></li>
+          <li><a href="mapa.html">Mapa das ordens</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Livros</h2>
+        <ul>
+          <li><a href="textos.html">Livros sagrados</a></li>
+          <li><a href="biblioteca.html">Biblioteca</a></li>
+          <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+          <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
+          <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
+          <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+        </ul>
+      </section>
+    </div>
+    <p>thelema.wiki — Thelema em português, com fonte.</p>
+  </div>
+  <nav class="barra-cel" aria-label="Atalhos">
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Início</a>
+    <a href="ferramentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14.2 9.8 20.5 12 14.2 14.2 12 20.5 9.8 14.2 3.5 12 9.8 9.8Z"/></svg>Ferramentas</a>
+    <a href="historia.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>História</a>
+    <a href="textos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>Livros</a>
+    <button type="button" onclick="document.querySelector('.menu-botao').click()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Mais</button>
+  </nav>
+  <nav class="migalha" aria-label="Você está em">
+    <ol class="caixa"><li><a href="index.html">Início</a></li><li><a href="ferramentas.html">Ferramentas</a></li><li><span aria-current="page">Cronômetro de prática</span></li></ol>
+  </nav>
+  <!-- /casca:topo -->
+
+  <main id="conteudo">
+    <section class="abertura">
+      <div class="caixa">
+        <h1 class="sr">Cronômetro de <em>prática</em></h1>
+      </div>
+    </section>
+
+    <section class="caixa" style="padding-bottom:80px">
+      <div class="pratica-grade">
+        <div class="painel p-ajustes">
+          <div class="bloco">
+            <span class="passo-num" id="rot-pratica">Prática</span>
+            <div class="pilulas" id="praticas" role="group" aria-labelledby="rot-pratica"></div>
+            <p class="dica" id="dica-pratica" aria-live="polite"></p>
+          </div>
+
+          <div class="bloco">
+            <span class="passo-num" id="rot-modo">Tempo</span>
+            <div class="pilulas" id="modos" role="group" aria-labelledby="rot-modo">
+              <button type="button" data-modo="regressivo" aria-pressed="true">Contagem regressiva</button>
+              <button type="button" data-modo="progressivo" aria-pressed="false">Cronômetro livre (sem fim)</button>
+            </div>
+            <div id="grupo-duracao">
+              <div class="pilulas miudas" id="duracoes" role="group" aria-label="Duração em minutos" style="margin-top:12px"></div>
+              <div class="campo" id="campo-outro" hidden style="max-width:220px">
+                <label for="minutos-outro">Minutos</label>
+                <input type="number" id="minutos-outro" min="1" max="600" step="1" inputmode="numeric" value="25">
+              </div>
+            </div>
+          </div>
+
+          <div class="bloco" id="bloco-ritmo" hidden>
+            <span class="passo-num" id="rot-ritmo">Ritmo do pranayama (segundos)</span>
+            <div class="pilulas miudas" id="ritmos" role="group" aria-labelledby="rot-ritmo"></div>
+            <div class="ritmo-campos">
+              <div class="campo"><label for="r-in">Inspire</label><input type="number" id="r-in" min="0" max="120" step="1" inputmode="numeric"></div>
+              <div class="campo"><label for="r-h1">Segure</label><input type="number" id="r-h1" min="0" max="120" step="1" inputmode="numeric"></div>
+              <div class="campo"><label for="r-ex">Expire</label><input type="number" id="r-ex" min="0" max="120" step="1" inputmode="numeric"></div>
+              <div class="campo"><label for="r-h2">Vazio</label><input type="number" id="r-h2" min="0" max="120" step="1" inputmode="numeric"></div>
+            </div>
+            <label class="check"><input type="checkbox" id="op-voz"> Falar “Inspire, Segure, Expire” em voz alta</label>
+          </div>
+
+          <div class="bloco">
+            <span class="passo-num">Sons e avisos (opcional)</span>
+            <div class="campo" style="margin-top:0">
+              <label for="op-intervalo">Tocar o sino no meio da prática</label>
+              <select id="op-intervalo">
+                <option value="0">Desligado</option>
+                <option value="1">A cada 1 minuto</option>
+                <option value="2">A cada 2 minutos</option>
+                <option value="5">A cada 5 minutos</option>
+                <option value="10">A cada 10 minutos</option>
+                <option value="15">A cada 15 minutos</option>
+              </select>
+            </div>
+            <label class="check"><input type="checkbox" id="op-som" checked> Sino no começo e no fim</label>
+            <label class="check"><input type="checkbox" id="op-vibra" checked> Vibrar no fim <small id="sem-vibra"></small></label>
+          </div>
+        </div>
+
+        <div class="painel p-relogio" id="relogio-painel">
+          <span class="passo-num" id="titulo-relogio">Ásana</span>
+          <div class="anel" id="anel">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="trilho" cx="60" cy="60" r="56" fill="none" stroke-width="1.5"/>
+              <circle class="prog" id="anel-prog" cx="60" cy="60" r="56" fill="none" stroke-width="3" stroke-dasharray="351.86" stroke-dashoffset="351.86"/>
+            </svg>
+            <div class="folego" id="folego" aria-hidden="true"></div>
+            <div class="mostrador" id="mostrador" role="timer" aria-live="off" aria-atomic="true">15:00</div>
+            <span class="modo-rotulo" id="modo-rotulo">restante</span>
+          </div>
+          <div class="fase" id="fase" aria-live="polite" hidden>
+            <b id="fase-nome">Inspire</b>
+            <span id="fase-info"></span>
+            <div class="barra-fase" aria-hidden="true"><i id="fase-barra"></i></div>
+          </div>
+          <div class="controles">
+            <button class="botao cheio" type="button" id="bt-inicia">Iniciar</button>
+            <button class="botao" type="button" id="bt-para" disabled>Parar</button>
+          </div>
+          <div id="area-quebra" hidden>
+            <button class="bt-quebra" type="button" id="bt-quebra" aria-describedby="quebra-ajuda"><b id="n-quebras">0</b><span>Quebra · a mente fugiu</span></button>
+            <button class="bt-desfaz" type="button" id="bt-desfaz">Desfazer última quebra</button>
+            <p class="nota-pe" id="quebra-ajuda" style="margin:4px 0 0">Atalho no teclado: Q. Espaço inicia e pausa.</p>
+          </div>
+          <p class="nota-pe estado" id="estado" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <form class="painel" id="registro-novo" hidden>
+        <span class="passo-num">Registro mágico</span>
+        <h2 id="registro-titulo" tabindex="-1">Registro desta prática</h2>
+        <div class="grade-form">
+          <div class="campo"><label for="f-quando">Data e hora</label><input type="datetime-local" id="f-quando" required></div>
+          <div class="campo"><label for="f-pratica">Prática</label><select id="f-pratica"></select></div>
+          <div class="campo"><label for="f-min">Duração (minutos)</label><input type="number" id="f-min" min="0" max="1440" step="any" inputmode="decimal" required></div>
+          <div class="campo"><label for="f-quebras">Quebras</label><input type="number" id="f-quebras" min="0" max="9999" step="1" inputmode="numeric"></div>
+        </div>
+        <div class="campo"><label for="f-postura">Postura</label><input type="text" id="f-postura" maxlength="120" placeholder="Ex.: o Deus, o Dragão, o Íbis, o Trovão" list="posturas" autocomplete="off"></div>
+        <datalist id="posturas"><option value="O Deus"><option value="O Dragão"><option value="O Íbis"><option value="O Trovão"><option value="Sentado numa cadeira"><option value="Em pé"></datalist>
+        <fieldset class="grupo-nota">
+          <legend>Como foi (1 a 5)</legend>
+          <div class="pilulas miudas" id="f-nota"></div>
+        </fieldset>
+        <div class="campo"><label for="f-obs">Observações e resultados</label><textarea id="f-obs" maxlength="4000" placeholder="Condições, sensações, o que surgiu, o que atrapalhou."></textarea></div>
+        <div class="linha-botoes">
+          <button class="botao cheio" type="submit">Salvar no registro</button>
+          <button class="botao peq" type="button" id="bt-descarta">Descartar</button>
+        </div>
+      </form>
+
+      <div class="painel" id="historico" style="margin-top:22px">
+        <div class="historico-topo">
+          <div>
+            <span class="passo-num">Seu histórico</span>
+            <h2>Registro de prática</h2>
+          </div>
+          <div class="linha-botoes" style="margin:0">
+            <button class="botao peq" type="button" id="bt-json">Exportar JSON</button>
+            <button class="botao peq" type="button" id="bt-txt">Exportar texto</button>
+          </div>
+        </div>
+        <ul class="lista-fatos totais" id="totais"></ul>
+        <ul class="registros" id="registros"></ul>
+        <p class="nota-pe" id="aviso-armazena" style="margin-top:16px">O registro fica guardado só neste aparelho. Os botões Exportar salvam uma cópia.</p>
+      </div>
+
+      <p class="aviso" style="margin-top:22px">Fonte: o <cite>Liber E vel Exercitiorum</cite> (The Equinox, vol. I, n.º 1, 1909) manda manter um registro escrito de cada exercício, com a data, a hora, a duração, a postura, as condições e os resultados. No Book 4 (1912), Crowley sugere contar as quebras da concentração no dharana para medir o progresso. Os textos estão na <a href="biblioteca.html">biblioteca</a>.</p>
+    </section>
+  </main>
+
+  <!-- casca:rodape -->
+  <footer class="rodape">
+    <div class="caixa">
+      <p class="rodape-grande" aria-hidden="true">93 · 93/93</p>
+      <div class="rodape-colunas">
+        <div>
+          <a class="marca" href="index.html"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+          <p style="margin-top:16px">Um guia independente sobre a história de Thelema no Brasil. Não fala em nome de nenhuma ordem. Cada fato tem fonte.</p>
+        </div>
+        <div>
+          <h4>Comece aqui</h4>
+          <ul>
+            <li><a href="o-que-e-thelema.html">O que é Thelema</a></li>
+            <li><a href="como-entrar-na-aa.html">Como entrar na A∴A∴</a></li>
+            <li><a href="o-que-e-oto.html">O que é a O.T.O.</a></li>
+            <li><a href="onde-tem-oto.html">Onde tem O.T.O. no Brasil</a></li>
+            <li><a href="glossario.html">Glossário</a></li>
+            <li><a href="fontes.html">Fontes e créditos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>História e ordens</h4>
+          <ul>
+            <li><a href="historia.html">A história de Thelema no Brasil</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelemitas.html">Thelemitas brasileiros</a></li>
+            <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+            <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+            <li><a href="espelhos.html">Espelhos de sites thelêmicos</a></li>
+            <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+            <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+            <li><a href="oto.html">O.T.O. no Brasil</a></li>
+            <li><a href="mapa.html">Mapa das ordens</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Livros</h4>
+          <ul>
+            <li><a href="textos.html">Livros sagrados (inglês e português)</a></li>
+            <li><a href="baixar-livro-da-lei.html">Baixar o Livro da Lei</a></li>
+            <li><a href="biblioteca.html">Biblioteca para baixar</a></li>
+            <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+            <li><a href="textos.html#baixar">Baixar tudo de uma vez</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ferramentas</h4>
+          <ul>
+            <li><a href="777.html">Árvore da Vida</a></li>
+            <li><a href="ferramenta_gematria.html">Gematria</a></li>
+            <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+            <li><a href="ritual.html">Ritual do Pentagrama</a></li>
+            <li><a href="ritual-resh.html">Liber Resh</a></li>
+            <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
+            <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+            <li><a href="agora.html">O dia mágico, agora</a></li>
+            <li><a href="data-magica.html">Data mágica</a></li>
+            <li><a href="silencio.html">Silêncio e diário</a></li>
+            <li><a href="sigilo.html">Gerador de sigilos</a></li>
+            <li><a href="pratica.html">Cronômetro de prática</a></li>
+            <li><a href="artigos.html">Rituais e artigos em texto</a></li>
+            <li><a href="ferramentas.html">Todas as ferramentas</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-base">
+        <span>Fotos: créditos e licenças em cada imagem</span>
+        <a href="#conteudo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+  <!-- /casca:rodape -->
+</body>
+</html>

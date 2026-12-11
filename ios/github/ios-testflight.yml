@@ -1,0 +1,62 @@
+# Monta o app Thelema Wiki para iPhone num Mac do GitHub e envia ao TestFlight.
+# Rodar: aba Actions > "iOS TestFlight" > Run workflow, ou empurrar para o ramo main.
+# Segredos do repositório: APP_STORE_CONNECT_PRIVATE_KEY (chave .p8 da API) e CERTIFICATE_PRIVATE_KEY (chave RSA do certificado).
+# A pasta www/ já vem pronta (montada a partir do site antes do push).
+name: iOS TestFlight
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+concurrency:
+  group: ios-testflight
+  cancel-in-progress: false
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      APP_STORE_CONNECT_KEY_IDENTIFIER: BPS8433S42
+      APP_STORE_CONNECT_ISSUER_ID: 5c17422b-d1a5-4e1f-849a-6fe9d53af714
+      APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.APP_STORE_CONNECT_PRIVATE_KEY }}
+      CERTIFICATE_PRIVATE_KEY: ${{ secrets.CERTIFICATE_PRIVATE_KEY }}
+      APP_STORE_APPLE_ID: "6845907540"
+      BUNDLE_ID: wiki.thelema.app
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Xcode mais novo
+        run: |
+          XC=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          sudo xcode-select -s "$XC"
+          xcodebuild -version
+      - name: Ferramentas
+        run: pip3 install --break-system-packages codemagic-cli-tools
+      - name: Dependências
+        run: npm ci
+      - name: Capacitor sync
+        run: npx cap sync ios
+      - name: Assinatura
+        run: |
+          keychain initialize
+          app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create
+          keychain add-certificates
+          xcode-project use-profiles
+      - name: Número da versão
+        run: |
+          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 0)
+          cd ios/App && agvtool new-version -all $((LATEST + 1))
+      - name: Compilar ipa
+        run: xcode-project build-ipa --project ios/App/App.xcodeproj --scheme App
+      - name: Enviar ao TestFlight
+        run: app-store-connect publish --path "$(ls build/ios/ipa/*.ipa | head -1)"
+      - name: Guardar ipa e registros
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: thelema-ios
+          path: |
+            build/ios/ipa/*.ipa
+            /tmp/xcodebuild_logs/*.log
+          if-no-files-found: ignore

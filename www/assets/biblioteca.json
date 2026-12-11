@@ -1,0 +1,3245 @@
+{
+ "_nota": "Critério: só entram edições publicadas em vida do autor (ou textos sem aparato editorial moderno) e traduções em domínio público. Base: Lei 9.610/98, art. 41 — vida + 70 anos, contados a partir de 1º de janeiro do ano seguinte à morte. Crowley (m. 1/12/1947) está em DP no Brasil desde 01/01/2018. Scans fotográficos de obras em DP não geram novo direito. Conferido em 2026-11-05: cada link foi testado por HTTP (200/206) e o tamanho vem do Content-Length. Exceção: 5 arquivos do Wikimedia Commons receberam 429 (limite de taxa) no reteste; a existência e o tamanho foram confirmados pela API do Commons (ver 'obs'). The Equinox é coletânea: os textos de Crowley estão em DP, mas há colaboradores ainda protegidos no Brasil (Fuller, Dunsany, Grimble, Prichard, Archer etc.; ver cada item). Recomendação: linkar o archive.org, não rehospedar os números inteiros. Os PDFs dos Equinox (keepsilence.org) têm 180–540 MB cada. Para o site, ofereça o EPUB/TXT como opção leve e avise o tamanho do PDF. Fontes: archive.org (API de metadados), Wikimedia Commons, Project Gutenberg, en/pt.wikisource. sacred-texts.com bloqueou o acesso (Cloudflare 403); dois textos dele entram via cópias no archive.org. HathiTrust não foi usado: muitos itens são 'pdus' (só EUA) e não abririam do Brasil. pt.wikisource 'Autor:Aleister Crowley' tem uma única obra: 'Hino a Pã' (trad. Pessoa, 1931). Atenção: os PDFs do archive.org enviados por usuários ('opensource') foram checados pelo texto OCR da primeira página (editora/ano/avisos de ©), não página por página. Isto não é parecer jurídico; para uso comercial, confirme com um advogado. Campo 'autorizacao': tradução moderna (fora do domínio público) hospedada porque o próprio arquivo traz licença escrita que permite copiar; o texto da licença vai citado. Arquivo com 'url': null é servido só daqui. Campo 'fonte': de onde veio a tradução ou a edição digital, mostrado na página. Em 05/11/2026 decidiu-se hospedar as traduções do Hadnu e o Konx Om Pax pt do Instituto Aleister Crowley, com a fonte de cada uma (ver 'autorizacao').",
+ "livros": [
+  {
+   "id": "equinox-i-1",
+   "titulo": "The Equinox, Vol. I, No. 1",
+   "titulo_pt": "O Equinócio, vol. I, nº 1",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1909,
+   "idioma": "en",
+   "descricao": "Edição original (março de 1909) da revista semestral de Crowley, órgão oficial da A∴A∴. Traz o 'Liber Librae', o 'Liber E' (exercícios básicos de ásana, pranayama e registro mágico), o início de 'O Templo do Rei Salomão' (a história ocultista do próprio Crowley) e, como suplemento, 'John St. John', o diário de um retiro mágico.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%201.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "307 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%201.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "440 KB",
+     "local": "livros/equinox-i-1-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%201_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "552 KB",
+     "local": "livros/equinox-i-1-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "815 KB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-1-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: 'O Templo do Rei Salomão' é em boa parte atribuído a J. F. C. Fuller (m. 1966, protegido até 01/01/2037). Frank Harris (m. 1931) e Victor Neuburg (m. 1940) já estão em DP. O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-1.jpg"
+  },
+  {
+   "id": "equinox-i-2",
+   "titulo": "The Equinox, Vol. I, No. 2",
+   "titulo_pt": "O Equinócio, vol. I, nº 2",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1909,
+   "idioma": "en",
+   "descricao": "Edição original (setembro de 1909) da revista semestral de Crowley, órgão oficial da A∴A∴. Traz o 'Liber O' (banimentos, Rituais do Pentagrama e viagem astral), 'The Herb Dangerous II' (a psicologia do haxixe, de Crowley como 'Oliver Haddo'), o livro II do 'Templo do Rei Salomão' e um manual de geomancia.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%202.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "343 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%202.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "467 KB",
+     "local": "livros/equinox-i-2-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%202_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "614 KB",
+     "local": "livros/equinox-i-2-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "1,1 MB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-2-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: 'O Templo do Rei Salomão' é em boa parte atribuído a J. F. C. Fuller (m. 1966, protegido até 01/01/2037). Também há texto de Lord Dunsany (m. 1957, DP só em 01/01/2028) e de George Raffalovich (m. 1958, DP em 01/01/2029). O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-2.jpg"
+  },
+  {
+   "id": "equinox-i-3",
+   "titulo": "The Equinox, Vol. I, No. 3",
+   "titulo_pt": "O Equinócio, vol. I, nº 3",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1910,
+   "idioma": "en",
+   "descricao": "Edição original (março de 1910) da revista semestral de Crowley, órgão oficial da A∴A∴. Número que levou Mathers a processar Crowley por publicar os rituais da Golden Dawn no 'Templo do Rei Salomão'. Traz o 'Liber XIII', o poema-diálogo 'AHA!', o 'Poema do Haxixe' de Baudelaire traduzido por Crowley e o suplemento 'Liber 963'.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%203.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "370 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%203.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "530 KB",
+     "local": "livros/equinox-i-3-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%203_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "740 KB",
+     "local": "livros/equinox-i-3-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "1,2 MB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-3-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: 'O Templo do Rei Salomão' é em boa parte atribuído a J. F. C. Fuller (m. 1966, protegido até 01/01/2037). Também há textos de Arthur Grimble (m. 1956, DP em 01/01/2027) e George Raffalovich (m. 1958). O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-3.jpg"
+  },
+  {
+   "id": "equinox-i-4",
+   "titulo": "The Equinox, Vol. I, No. 4",
+   "titulo_pt": "O Equinócio, vol. I, nº 4",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1910,
+   "idioma": "en",
+   "descricao": "Edição original (setembro de 1910) da revista semestral de Crowley, órgão oficial da A∴A∴. Traz o 'Liber III vel Jugorum' (disciplina da palavra, ação e pensamento), a quarta parte de 'The Herb Dangerous', mais capítulos do 'Templo do Rei Salomão' e a peça 'Mr. Todd'.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%204.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "387 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%204.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "554 KB",
+     "local": "livros/equinox-i-4-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%204_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "690 KB",
+     "local": "livros/equinox-i-4-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "987 KB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-4-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: 'O Templo do Rei Salomão' é em boa parte atribuído a J. F. C. Fuller (m. 1966, protegido até 01/01/2037). Também há texto de George Raffalovich (m. 1958). O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-4.jpg"
+  },
+  {
+   "id": "equinox-i-5",
+   "titulo": "The Equinox, Vol. I, No. 5",
+   "titulo_pt": "O Equinócio, vol. I, nº 5",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1911,
+   "idioma": "en",
+   "descricao": "Edição original (março de 1911) da revista semestral de Crowley, órgão oficial da A∴A∴. Traz como suplemento 'The Vision and the Voice' (Liber 418), as visões enoquianas de Crowley na Argélia em 1909, centrais para a doutrina do Abismo. Inclui também o 'Liber HHH' e 'The Training of the Mind', de Allan Bennett (Ananda Metteya).",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%205.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "294 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%205.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "434 KB",
+     "local": "livros/equinox-i-5-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%205_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "597 KB",
+     "local": "livros/equinox-i-5-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "859 KB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-5-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: 'O Templo do Rei Salomão' é em boa parte atribuído a J. F. C. Fuller (m. 1966, protegido até 01/01/2037). Também há texto de Ethel Archer (m. c. 1961). Allan Bennett (m. 1923) e Neuburg já estão em DP. O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-5.jpg"
+  },
+  {
+   "id": "equinox-i-6",
+   "titulo": "The Equinox, Vol. I, No. 6",
+   "titulo_pt": "O Equinócio, vol. I, nº 6",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1911,
+   "idioma": "en",
+   "descricao": "Edição original (setembro de 1911) da revista semestral de Crowley, órgão oficial da A∴A∴. Traz vários livros sagrados e instruções da A∴A∴: Liber Porta Lucis (X), Turris (XVI), Tzaddi (XC), Cheth (CLVI), Resh (CC) e A'ash (CCCLXX). O suplemento é o texto dos 'Rites of Eleusis', encenados em Londres em 1910.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%206.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "178 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%206.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "306 KB",
+     "local": "livros/equinox-i-6-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%206_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "366 KB",
+     "local": "livros/equinox-i-6-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "582 KB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-6-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: Há poemas e contos de Ethel Archer (m. c. 1961) e de autores com data de morte não verificada (Martial Nay, E. Whineray). John Yarker (m. 1913) e Neuburg já estão em DP. O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-6.jpg"
+  },
+  {
+   "id": "equinox-i-7",
+   "titulo": "The Equinox, Vol. I, No. 7",
+   "titulo_pt": "O Equinócio, vol. I, nº 7",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1912,
+   "idioma": "en",
+   "descricao": "Edição original (março de 1912) da revista semestral de Crowley, órgão oficial da A∴A∴. Número só de instruções: Liber B vel Magi, Liber Stellae Rubeae, Liber Astarte, Liber Tau, Liber Os Abysmi, Liber Had, Liber Viarum Viae, Liber Thisharb e outros, mais o resumo de Crowley do sistema enoquiano de Dee e Kelly.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%207.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "341 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%207.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "479 KB",
+     "local": "livros/equinox-i-7-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%207_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "581 KB",
+     "local": "livros/equinox-i-7-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "876 KB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-7-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: Há textos de Katharine Susannah Prichard (m. 1969, protegido até 01/01/2040), Meredith Starr (m. 1976) e Ethel Archer (m. c. 1961), além da continuação do 'Templo do Rei Salomão' (Fuller, parcial). O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-7.jpg"
+  },
+  {
+   "id": "equinox-i-8",
+   "titulo": "The Equinox, Vol. I, No. 8",
+   "titulo_pt": "O Equinócio, vol. I, nº 8",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1912,
+   "idioma": "en",
+   "descricao": "Edição original (setembro de 1912) da revista semestral de Crowley, órgão oficial da A∴A∴. Traz a segunda parte do material enoquiano (as 48 Chamadas), 'A Description of the Cards of the Tarot' (base do que viria a ser o Livro de Thoth) e mais capítulos do 'Templo do Rei Salomão', além de contos de Crowley.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%208.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "288 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%208.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "447 KB",
+     "local": "livros/equinox-i-8-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%208_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "515 KB",
+     "local": "livros/equinox-i-8-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "957 KB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-8-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: A maior parte é de Crowley; há textos de Leila Waddell (m. 1932) e Mary d'Este Sturges (m. 1931), já em DP, e de Neuburg (DP). A autoria de alguns contos sem assinatura não foi verificada. O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-8.jpg"
+  },
+  {
+   "id": "equinox-i-9",
+   "titulo": "The Equinox, Vol. I, No. 9",
+   "titulo_pt": "O Equinócio, vol. I, nº 9",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1913,
+   "idioma": "en",
+   "descricao": "Edição original (março de 1913) da revista semestral de Crowley, órgão oficial da A∴A∴. Traz o ensaio 'Energized Enthusiasm' (Liber 811), sobre a ligação entre êxtase, arte e sexualidade, a 'Evocação de Bartzabel, espírito de Marte' e o conto 'The Testament of Magdalen Blair'.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%209.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "280 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%209.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "390 KB",
+     "local": "livros/equinox-i-9-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%209_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "495 KB",
+     "local": "livros/equinox-i-9-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "737 KB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-9-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: Há textos de Arthur Grimble (m. 1956, DP em 01/01/2027) e Ethel Archer (m. c. 1961). O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-9.jpg"
+  },
+  {
+   "id": "equinox-i-10",
+   "titulo": "The Equinox, Vol. I, No. 10",
+   "titulo_pt": "O Equinócio, vol. I, nº 10",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1913,
+   "idioma": "en",
+   "descricao": "Edição original (setembro de 1913) da revista semestral de Crowley, órgão oficial da A∴A∴. Encerra o vol. I antes de cinco anos de 'silêncio'. Republica o 'Liber L vel Legis' (Livro da Lei), traz o 'Syllabus' das instruções oficiais da A∴A∴, a conclusão do 'Templo do Rei Salomão' e, como suplemento, 'A Chave dos Mistérios' de Éliphas Lévi traduzida por Crowley.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%2010.pdf",
+     "origem": "archive.org — scan em alta resolução da edição original (projeto keepsilence.org)",
+     "tamanho": "541 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%2010.epub",
+     "origem": "archive.org — EPUB gerado por OCR do mesmo scan",
+     "tamanho": "670 KB",
+     "local": "livros/equinox-i-10-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%2010_djvu.txt",
+     "origem": "archive.org — texto OCR do mesmo scan",
+     "tamanho": "875 KB",
+     "local": "livros/equinox-i-10-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "1,4 MB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/equinox-i-10-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: Há textos de Arthur Grimble (m. 1956, DP em 01/01/2027) e Ethel Archer (m. c. 1961); Neuburg (m. 1940) já está em DP. O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-i-10.jpg"
+  },
+  {
+   "id": "equinox-iii-1",
+   "titulo": "The Equinox, Vol. III, No. 1 (The Blue Equinox)",
+   "titulo_pt": "O Equinócio Azul (vol. III, nº 1)",
+   "autor": "Aleister Crowley (ed.)",
+   "ano_edicao": 1919,
+   "idioma": "en",
+   "descricao": "Publicado em Detroit em 1919, abre o 'terceiro volume' já como órgão também da O.T.O. Traz o 'Hino a Pã', o 'Liber XV' (Missa Gnóstica), o 'Liber II', o 'Liber LXV', o 'Liber CL' (De Lege Libellum) e o suplemento 'Liber LXXI' (A Voz do Silêncio, de Blavatsky, comentado).",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%203%2C%20No.%201.pdf",
+     "origem": "archive.org — scan da edição original de 1919 (Universal Publishing Co., Detroit)",
+     "tamanho": "77 MB",
+     "rotulo": "escaneado, alta resolução"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%203%2C%20No.%201_text.pdf",
+     "origem": "archive.org — versão compacta do mesmo scan com texto pesquisável",
+     "tamanho": "21 MB",
+     "local": "livros/equinox-iii-1-2.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%203%2C%20No.%201.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "546 KB",
+     "local": "livros/equinox-iii-1-3.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Os textos do próprio Crowley (inclusive sob pseudônimos como Oliver Haddo, A. Quiller Jr., Francis Bendick e Perdurabo) estão em domínio público no Brasil desde 01/01/2018 (Crowley m. 1947). MAS cada número é uma coletânea com textos de terceiros, e alguns ainda estão protegidos no Brasil: o frontispício é um retrato pintado por Leon Engers Kennedy (m. 1970, protegido até 01/01/2041), e há contribuições de terceiros; Frater Achad (C. S. Jones, m. 1950) já está em DP. O scan fotográfico não gera novo direito. Recomendação: linkar para o item do archive.org em vez de hospedar o número inteiro no site, ou hospedar só as seções de autoria de Crowley.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/equinox-iii-1.jpg"
+  },
+  {
+   "id": "collected-works-i",
+   "titulo": "The Works of Aleister Crowley, Vol. I",
+   "titulo_pt": "Obras de Aleister Crowley, vol. I",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1905,
+   "idioma": "en",
+   "descricao": "'Travellers' Edition' da obra reunida, publicada pela Society for the Propagation of Religious Truth (Foyers). Reúne a poesia e os dramas de juventude (Aceldama, The Tale of Archais, Songs of the Spirit, Jephthah, The Mother's Tragedy etc.), com prefácio e notas do editor (atribuídos a Ivor Back).",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20I.pdf",
+     "origem": "archive.org — scan da edição original (SPRT, Foyers, 1905)",
+     "tamanho": "284 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20I.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "1.6 MB",
+     "local": "livros/collected-works-i-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20I_djvu.txt",
+     "origem": "archive.org — texto OCR",
+     "tamanho": "758 KB",
+     "local": "livros/collected-works-i-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "1,0 MB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/collected-works-i-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/the-collected-works-of-aleister-crowley-complete",
+   "dominio_publico": "Crowley morreu em 1947: domínio público no Brasil desde 01/01/2018. O prefácio e as notas do 'editor' são atribuídos a Ivor Back (m. 1951), em DP no Brasil desde 01/01/2022. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/collected-works-i.jpg"
+  },
+  {
+   "id": "collected-works-ii",
+   "titulo": "The Works of Aleister Crowley, Vol. II",
+   "titulo_pt": "Obras de Aleister Crowley, vol. II",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1906,
+   "idioma": "en",
+   "descricao": "'Travellers' Edition' da obra reunida, publicada pela Society for the Propagation of Religious Truth (Foyers). Contém Tannhäuser, The Sword of Song, Berashith, Orpheus (trechos) e Oracles, entre outros. Mostra a passagem do jovem poeta para o místico que lia Budismo e Cabala.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20II.pdf",
+     "origem": "archive.org — scan da edição original (SPRT, Foyers, 1906)",
+     "tamanho": "331 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20II.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "1.4 MB",
+     "local": "livros/collected-works-ii-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20II_djvu.txt",
+     "origem": "archive.org — texto OCR",
+     "tamanho": "855 KB",
+     "local": "livros/collected-works-ii-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "1,1 MB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/collected-works-ii-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/the-collected-works-of-aleister-crowley-complete",
+   "dominio_publico": "Crowley morreu em 1947: domínio público no Brasil desde 01/01/2018. O prefácio e as notas do 'editor' são atribuídos a Ivor Back (m. 1951), em DP no Brasil desde 01/01/2022. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/collected-works-ii.jpg"
+  },
+  {
+   "id": "collected-works-iii",
+   "titulo": "The Works of Aleister Crowley, Vol. III",
+   "titulo_pt": "Obras de Aleister Crowley, vol. III",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1907,
+   "idioma": "en",
+   "descricao": "'Travellers' Edition' da obra reunida, publicada pela Society for the Propagation of Religious Truth (Foyers). Inclui The Star and the Garter, Why Jesus Wept, Rosa Mundi, Gargoyles e mais poemas e ensaios. Fecha a fase 'decadentista' anterior ao Livro da Lei e à A∴A∴.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20III.pdf",
+     "origem": "archive.org — scan da edição original (SPRT, Foyers, 1907)",
+     "tamanho": "268 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20III.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "1.5 MB",
+     "local": "livros/collected-works-iii-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/the-collected-works-of-aleister-crowley-complete/The%20Collected%20Works%20of%20Aleister%20Crowley%20-%20Volume%20III_djvu.txt",
+     "origem": "archive.org — texto OCR",
+     "tamanho": "686 KB",
+     "local": "livros/collected-works-iii-3.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB do archive.org: só o texto do OCR, sem as imagens; o scan fica no link de origem",
+     "tamanho": "968 KB",
+     "convertido_de": 1,
+     "rotulo": "só texto",
+     "local": "livros/collected-works-iii-4.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/the-collected-works-of-aleister-crowley-complete",
+   "dominio_publico": "Crowley morreu em 1947: domínio público no Brasil desde 01/01/2018. O prefácio e as notas do 'editor' são atribuídos a Ivor Back (m. 1951), em DP no Brasil desde 01/01/2022. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/collected-works-iii.jpg"
+  },
+  {
+   "id": "book-four",
+   "titulo": "Book Four (Parts I–II)",
+   "titulo_pt": "Livro Quatro (partes I e II)",
+   "autor": "Aleister Crowley e Soror Virakam (Mary d'Este Sturges)",
+   "ano_edicao": 1913,
+   "idioma": "en",
+   "descricao": "Primeiras partes do 'Liber ABA': a parte I trata de meditação e ioga em linguagem direta, a parte II explica as armas e o templo do mago. Edição original da Wieland & Co.; a parte III é 'Magick in Theory and Practice' (1929).",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/bookfour00crow/bookfour00crow.pdf",
+     "origem": "archive.org — scan da edição original de 1912–13 (California Digital Library)",
+     "tamanho": "6.5 MB",
+     "local": "livros/book-four-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/bookfour00crow/bookfour00crow.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "4.6 MB",
+     "local": "livros/book-four-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/bookfour00crow/bookfour00crow_djvu.txt",
+     "origem": "archive.org — texto OCR",
+     "tamanho": "194 KB",
+     "local": "livros/book-four-3.txt"
+    }
+   ],
+   "pagina": "https://archive.org/details/bookfour00crow",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Coautora Mary d'Este Sturges morreu em 1931 (DP). Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/book-four.jpg"
+  },
+  {
+   "id": "magick-teoria-e-pratica-pt",
+   "obra": "magick-in-theory-and-practice",
+   "titulo": "Magick in Theory and Practice",
+   "titulo_pt": "Magick em Teoria e Prática",
+   "autor": "Aleister Crowley (The Master Therion); tradução: thelema.wiki",
+   "ano_edicao": 2026,
+   "idioma": "pt",
+   "categoria": "magia",
+   "descricao": "O tratado de Crowley sobre Magick, inteiro em português: os 22 capítulos (0 a XXI), o Hino a Pã e os sete apêndices, com o Liber Samekh, as tabelas de correspondências, a Missa Gnóstica, o Liber O e os outros rituais e instruções. É a Parte III do Livro 4. Tradução feita aqui, do texto de 1929.",
+   "fonte": "Tradução do thelema.wiki, feita do texto da primeira edição (Paris, Lecram Press, 1929), comparado por programa com o OCR do exemplar digitalizado pela Wellcome Collection",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "local": "livros/magick-teoria-e-pratica-pt.pdf",
+     "origem": "Tradução do thelema.wiki (PDF montado aqui, com índice e notas clicáveis)",
+     "tamanho": "2,9 MB"
+    },
+    {
+     "formato": "EPUB",
+     "url": null,
+     "local": "livros/magick-teoria-e-pratica-pt.epub",
+     "origem": "Tradução do thelema.wiki (EPUB montado aqui)",
+     "tamanho": "1,7 MB"
+    }
+   ],
+   "pagina": "https://wellcomecollection.org/works?query=b29825064",
+   "dominio_publico": "O texto de Crowley (m. 1947) está em domínio público no Brasil desde 01/01/2018. A tradução é do próprio thelema.wiki.",
+   "conferido": "2026-11-26"
+  },
+  {
+   "id": "book-of-lies",
+   "titulo": "The Book of Lies (Liber CCCXXXIII)",
+   "titulo_pt": "O Livro das Mentiras",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1913,
+   "idioma": "en",
+   "descricao": "93 capítulos curtíssimos — poemas, koans, rituais e piadas cabalísticas — escritos como 'mentiras' que apontam para a verdade. É um dos livros mais citados de Crowley e uma boa porta de entrada para o seu humor e o seu misticismo.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/bookoflies0000unse_o9x3/bookoflies0000unse_o9x3.pdf",
+     "origem": "archive.org — scan de um fac-símile da edição de 1913 (Wieland & Co.), reimpressão sob demanda sem notas novas",
+     "tamanho": "3.6 MB",
+     "local": "livros/book-of-lies-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/bookoflies0000unse_o9x3/bookoflies0000unse_o9x3.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "2.5 MB",
+     "local": "livros/book-of-lies-2.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/bookoflies0000unse_o9x3",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. O fac-símile só reproduz o texto de 1913, sem comentário (o comentário de 1952 não está incluído).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/book-of-lies.jpg"
+  },
+  {
+   "id": "konx-om-pax",
+   "obra": "konx-om-pax",
+   "titulo": "Konx Om Pax: Essays in Light",
+   "titulo_pt": "Konx Om Pax: ensaios na luz",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1907,
+   "idioma": "en",
+   "descricao": "Coletânea de quatro textos que misturam humor e iniciação: o conto de fadas cabalístico 'The Wake World', o diálogo 'Thien Tao', a peça satírica 'Ali Sloper' e 'The Stone of the Philosophers'. Scan da primeira edição (segunda tiragem).",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Konx_Om_Pax.pdf",
+     "origem": "Wikimedia Commons — scan da 1ª edição (1907)",
+     "tamanho": "153 MB",
+     "rotulo": "escaneado, 1907"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Edição eletrônica da Celephaïs Press (2003, revista em 2018), que se declara em domínio público",
+     "tamanho": "1,1 MB",
+     "local": "livros/konx-om-pax-2.pdf"
+    }
+   ],
+   "pagina": "https://commons.wikimedia.org/wiki/File:Konx_Om_Pax.pdf",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral. A cópia em texto da Celephaïs Press traz a dedicação expressa 'This work is in the public domain' (é isso que a separa das edições da 777 e da Goetia da mesma editora, que têm notas de Frater T.S. sem essa dedicação).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/konx-om-pax.jpg"
+  },
+  {
+   "id": "liber-legis-1909",
+   "titulo": "Liber L vel Legis (em ΘΕΛΗΜΑ, vol. I)",
+   "titulo_pt": "O Livro da Lei (edição de 1909)",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1909,
+   "idioma": "en",
+   "descricao": "Primeira publicação do Livro da Lei, dentro dos três volumes de 'ΘΕΛΗΜΑ' (1909), quando ainda se chamava 'Liber L'. O texto central de Thelema: 'Faze o que tu queres há de ser o todo da Lei'.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Liber_L_-_The_Book_of_the_Law.pdf",
+     "origem": "Wikimedia Commons — scan do Liber L como publicado em ΘΕΛΗΜΑ (1909)",
+     "tamanho": "25 MB",
+     "local": "livros/liber-legis-1909-1.pdf"
+    },
+    {
+     "formato": "DjVu",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Thelema_1909_%28Volume_I%29.djvu",
+     "origem": "Wikimedia Commons — scan do vol. I de ΘΕΛΗΜΑ (1909)",
+     "tamanho": "6.4 MB",
+     "obs": "Arquivo confirmado pela API do Wikimedia Commons em 2026-11-05; o teste HTTP direto recebeu 429 (limite de requisições), não erro de link.",
+     "local": "livros/liber-legis-1909-2.djvu"
+    }
+   ],
+   "pagina": "https://en.wikisource.org/wiki/Liber_AL_vel_Legis",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. A recepção do texto (1904) é atribuída a Aiwass; juridicamente, autoria de Crowley. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/liber-legis-1909.jpg"
+  },
+  {
+   "id": "goetia-1904",
+   "obra": "goetia",
+   "titulo": "The Book of the Goetia of Solomon the King",
+   "titulo_pt": "A Goécia (Livro da Goécia do Rei Salomão)",
+   "autor": "S. L. MacGregor Mathers (trad.) e Aleister Crowley (ed.)",
+   "ano_edicao": 1904,
+   "idioma": "en",
+   "descricao": "Primeiro livro da 'Lemegeton', com os 72 espíritos e seus selos, traduzido por Mathers e publicado por Crowley em Boleskine com a 'Invocação Preliminar' (depois Liber Samekh). Edição histórica da magia cerimonial moderna.",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "DjVu",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/The_Book_of_the_Goetia_%28Mathers-Crowley%2C_1904%29.djvu",
+     "origem": "Wikimedia Commons — scan da edição de 1904 (SPRT, Foyers)",
+     "tamanho": "9.9 MB",
+     "obs": "Arquivo confirmado pela API do Wikimedia Commons em 2026-11-05; o teste HTTP direto recebeu 429 (limite de requisições), não erro de link.",
+     "local": "livros/goetia-1904-1.djvu"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do DjVu (Wikimedia Commons — scan da edição de 1904 (SPRT, Foyers))",
+     "tamanho": "17,0 MB",
+     "convertido_de": 0,
+     "local": "livros/goetia-1904-2.pdf"
+    }
+   ],
+   "pagina": "https://commons.wikimedia.org/wiki/File:The_Book_of_the_Goetia_(Mathers-Crowley,_1904).djvu",
+   "dominio_publico": "Crowley (m. 1947) e Mathers (m. 1918): ambos em domínio público no Brasil. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/goetia-1904.jpg"
+  },
+  {
+   "id": "diary-drug-fiend",
+   "titulo": "The Diary of a Drug Fiend",
+   "titulo_pt": "O Diário de um Viciado",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1922,
+   "idioma": "en",
+   "descricao": "Romance sobre um casal que afunda na cocaína e na heroína e é salvo pelo 'Rei Lamus' (Crowley) na Abadia de Thelema. É a apresentação mais acessível da ideia de Vontade Verdadeira.",
+   "categoria": "romance",
+   "arquivos": [
+    {
+     "formato": "DjVu",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/The_diary_of_a_drug_fiend_by_Aleister_Crowley_%281922%29.djvu",
+     "origem": "Wikimedia Commons — scan da 1ª edição (Collins, Londres, 1922)",
+     "tamanho": "86 MB",
+     "obs": "Arquivo confirmado pela API do Wikimedia Commons em 2026-11-05; o teste HTTP direto recebeu 429 (limite de requisições), não erro de link."
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do DjVu (Wikimedia Commons — scan da 1ª edição (Collins, Londres, 1922)); com o texto do OCR escondido para a busca",
+     "tamanho": "15,4 MB",
+     "convertido_de": 0,
+     "local": "livros/diary-drug-fiend-2.pdf"
+    }
+   ],
+   "pagina": "https://commons.wikimedia.org/wiki/File:The_diary_of_a_drug_fiend_by_Aleister_Crowley_(1922).djvu",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/diary-drug-fiend.jpg"
+  },
+  {
+   "id": "confessions-1",
+   "titulo": "The Confessions of Aleister Crowley, Vol. I",
+   "titulo_pt": "As Confissões de Aleister Crowley, vol. I",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1929,
+   "idioma": "en",
+   "descricao": "Primeiro volume da 'autohagiografia' na edição original da Mandrake Press (1929): infância, Cambridge, alpinismo e Golden Dawn. Só os dois primeiros volumes saíram em vida; esta é a versão sem os cortes e notas de Symonds e Grant (1969).",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/in.ernet.dli.2015.172571/2015.172571.The-Confessions-Of-Aleister-Crowley-vol-I_text.pdf",
+     "origem": "archive.org — scan da edição Mandrake Press 1929 (Digital Library of India)",
+     "tamanho": "35 MB",
+     "local": "livros/confessions-1-1.pdf"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/in.ernet.dli.2015.172571/2015.172571.The-Confessions-Of-Aleister-Crowley-vol-I.pdf",
+     "origem": "archive.org — mesmo scan, PDF só imagem",
+     "tamanho": "32 MB",
+     "rotulo": "só imagem",
+     "alternativo": true,
+     "local": "livros/confessions-1-2.pdf"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://archive.org/download/in.ernet.dli.2015.172571/2015.172571.The-Confessions-Of-Aleister-Crowley-vol-I_djvu.txt",
+     "origem": "archive.org — texto OCR",
+     "tamanho": "481 KB",
+     "local": "livros/confessions-1-3.txt"
+    }
+   ],
+   "pagina": "https://archive.org/details/in.ernet.dli.2015.172571",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/confessions-1.jpg"
+  },
+  {
+   "id": "khing-kang-king",
+   "titulo": "Khing Kang King (Liber XXI)",
+   "titulo_pt": "Khing Kang King: o Clássico da Pureza",
+   "autor": "Aleister Crowley (versão)",
+   "ano_edicao": 1939,
+   "idioma": "en",
+   "descricao": "Versão em verso de Crowley do 'Clássico da Pureza' taoísta, impressa em edição particular em 1939. Mostra a leitura thelêmica do Tao, complementar ao seu Tao Teh King.",
+   "categoria": "yoga",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/khing-kang-king/Khing%20Kang%20King_text.pdf",
+     "origem": "archive.org — scan da impressão privada de 1939 (versão compacta pesquisável)",
+     "tamanho": "1.1 MB",
+     "local": "livros/khing-kang-king-1.pdf"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/khing-kang-king/Khing%20Kang%20King.pdf",
+     "origem": "archive.org — mesmo scan, alta resolução",
+     "tamanho": "21 MB",
+     "rotulo": "alta resolução",
+     "alternativo": true,
+     "local": "livros/khing-kang-king-2.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/khing-kang-king",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/khing-kang-king.jpg"
+  },
+  {
+   "id": "law-of-liberty",
+   "titulo": "The Law of Liberty (Liber DCCCXXXVII)",
+   "titulo_pt": "A Lei da Liberdade",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1917,
+   "idioma": "en",
+   "descricao": "Ensaio curto em que Crowley explica que a Lei de Thelema é uma lei de liberdade e de alegria, não de licenciosidade. Ótimo texto introdutório.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "DjVu",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_Law_of_Liberty.djvu",
+     "origem": "Wikimedia Commons — scan do folheto (c. 1917)",
+     "tamanho": "318 KB",
+     "local": "livros/law-of-liberty-1.djvu"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do DjVu (Wikimedia Commons — scan do folheto (c. 1917))",
+     "tamanho": "740 KB",
+     "convertido_de": 0,
+     "local": "livros/law-of-liberty-2.pdf"
+    }
+   ],
+   "pagina": "https://en.wikisource.org/wiki/The_Law_of_Liberty",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/law-of-liberty.jpg"
+  },
+  {
+   "id": "tannhauser",
+   "titulo": "Tannhäuser: A Story of All Time",
+   "titulo_pt": "Tannhäuser: uma história de todos os tempos",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1907,
+   "idioma": "en",
+   "descricao": "Drama em verso sobre o cavaleiro que se perde no monte de Vênus e busca a redenção, escrito em 1900. Crowley o via como alegoria da iniciação.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/tannhauserstory00crow/tannhauserstory00crow.pdf",
+     "origem": "archive.org — scan da edição de 1907 (SPRT; California Digital Library)",
+     "tamanho": "4.4 MB",
+     "local": "livros/tannhauser-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/70261.epub3.images",
+     "origem": "Project Gutenberg — texto revisado (#70261)",
+     "tamanho": "337 KB",
+     "local": "livros/tannhauser-2.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://www.gutenberg.org/ebooks/70261.txt.utf-8",
+     "origem": "Project Gutenberg — texto puro",
+     "tamanho": "152 KB",
+     "local": "livros/tannhauser-3.txt"
+    }
+   ],
+   "pagina": "https://www.gutenberg.org/ebooks/70261",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/tannhauser.jpg"
+  },
+  {
+   "id": "alice-adultery",
+   "titulo": "Alice: An Adultery",
+   "titulo_pt": "Alice: um adultério",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1903,
+   "idioma": "en",
+   "descricao": "Ciclo de 50 poemas de amor, um por dia, sobre um caso com uma mulher casada no Havaí em 1901. Mostra o Crowley lírico, antes da magia tomar o centro.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/aliceadultery00crowiala/aliceadultery00crowiala.pdf",
+     "origem": "archive.org — scan (fotocópia) da edição da SPRT, Inverness; o catálogo da biblioteca data o exemplar de 1905 (a 1ª edição é de 1903) — California Digital Library",
+     "tamanho": "3.0 MB",
+     "local": "livros/alice-adultery-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/aliceadultery00crowiala/aliceadultery00crowiala.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "1.3 MB",
+     "local": "livros/alice-adultery-2.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/aliceadultery00crowiala",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/alice-adultery.jpg"
+  },
+  {
+   "id": "argonauts",
+   "titulo": "The Argonauts",
+   "titulo_pt": "Os Argonautas",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1904,
+   "idioma": "en",
+   "descricao": "Drama lírico em cinco atos sobre Jasão e o Velocino de Ouro, lido como jornada iniciática. Impresso pela Chiswick Press para a SPRT.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/argonauts00presgoog/argonauts00presgoog.pdf",
+     "origem": "archive.org — scan Google da edição de 1904 (Biblioteca de Harvard)",
+     "tamanho": "907 KB",
+     "local": "livros/argonauts-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/argonauts00presgoog/argonauts00presgoog.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "200 KB",
+     "local": "livros/argonauts-2.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/argonauts00presgoog",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/argonauts.jpg"
+  },
+  {
+   "id": "in-residence",
+   "titulo": "In Residence: The Don's Guide to Cambridge",
+   "titulo_pt": "Em residência: o guia do professor para Cambridge",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1904,
+   "idioma": "en",
+   "descricao": "Poemas satíricos sobre a vida universitária em Cambridge, onde Crowley estudou. Lado humorístico e pouco conhecido do autor.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/In_Residence_The_Don%27s_Guide_to_Cambridge%2C_by_Aleister_Crowley_%281904%29.pdf",
+     "origem": "Wikimedia Commons — scan da edição de 1904",
+     "tamanho": "2.2 MB",
+     "local": "livros/in-residence-1.pdf"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/inresidencedons00crowgoog/inresidencedons00crowgoog.pdf",
+     "origem": "archive.org — scan Google (Harvard)",
+     "tamanho": "904 KB",
+     "rotulo": "outro scan",
+     "alternativo": true,
+     "local": "livros/in-residence-2.pdf"
+    }
+   ],
+   "pagina": "https://en.wikisource.org/wiki/In_Residence",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/in-residence.jpg"
+  },
+  {
+   "id": "star-and-garter",
+   "titulo": "The Star and the Garter",
+   "titulo_pt": "A Estrela e a Liga",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1904,
+   "idioma": "en",
+   "descricao": "Poema longo sobre amor sagrado e profano, publicado em 'edição popular' em Boleskine. Antecipa símbolos que voltariam em Thelema.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/1904-crowley-the-star-and-garter/1904__crowley___the_star_and_garter.pdf",
+     "origem": "archive.org — scan Google da edição de 1904 (Biblioteca de Princeton)",
+     "tamanho": "4.6 MB",
+     "local": "livros/star-and-garter-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/1904-crowley-the-star-and-garter",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/star-and-garter.jpg"
+  },
+  {
+   "id": "orpheus-2",
+   "titulo": "Orpheus: A Lyrical Legend, Vol. II",
+   "titulo_pt": "Orfeu: uma lenda lírica, vol. II",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1905,
+   "idioma": "en",
+   "descricao": "Segundo volume do poema épico-lírico sobre Orfeu, com a descida ao Hades e invocações aos deuses gregos. Contém algumas das invocações mais citadas por thelemitas.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/1905-crowley-orpheus/1905__crowley___orpheus.pdf",
+     "origem": "archive.org — scan Google da edição de 1905 (Universidade de Michigan)",
+     "tamanho": "4.2 MB",
+     "local": "livros/orpheus-2-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/1905-crowley-orpheus",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/orpheus-2.jpg"
+  },
+  {
+   "id": "gargoyles",
+   "titulo": "Gargoyles: Being Strangely Wrought Images of Life and Death",
+   "titulo_pt": "Gárgulas",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1906,
+   "idioma": "en",
+   "descricao": "Coletânea de poemas curtos sobre vida, morte, amor e misticismo. Publicada pela SPRT em Foyers.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/1906-crowley-gargoyles/1906__crowley___gargoyles.pdf",
+     "origem": "archive.org — scan da edição de 1906",
+     "tamanho": "2.5 MB",
+     "local": "livros/gargoyles-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/1906-crowley-gargoyles",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/gargoyles.jpg"
+  },
+  {
+   "id": "god-eater",
+   "titulo": "The God-Eater: A Tragedy of Satire",
+   "titulo_pt": "O Devorador de Deuses",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1903,
+   "idioma": "en",
+   "descricao": "Tragédia satírica em verso sobre sacrifício e religião. Publicada por Watts & Co., Londres.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/1903-crowley-the-god-eater/1903__crowley___the_god-eater.pdf",
+     "origem": "archive.org — scan Google da edição de 1903",
+     "tamanho": "1.2 MB",
+     "local": "livros/god-eater-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/1903-crowley-the-god-eater",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/god-eater.jpg"
+  },
+  {
+   "id": "clouds-without-water",
+   "titulo": "Clouds without Water",
+   "titulo_pt": "Nuvens sem Água",
+   "autor": "Aleister Crowley (como Rev. C. Verey)",
+   "ano_edicao": 1909,
+   "idioma": "en",
+   "descricao": "Sequência de poemas eróticos e místicos sobre um caso amoroso, publicada com o pseudônimo de um clérigo fictício. Uma das obras poéticas mais fortes de Crowley.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "DjVu",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Clouds_without_Water_%28Crowley%2C_1909%29.djvu",
+     "origem": "Wikimedia Commons — scan da edição de 1909",
+     "tamanho": "1.7 MB",
+     "obs": "Arquivo confirmado pela API do Wikimedia Commons em 2026-11-05; o teste HTTP direto recebeu 429 (limite de requisições), não erro de link.",
+     "local": "livros/clouds-without-water-1.djvu"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do DjVu (Wikimedia Commons — scan da edição de 1909)",
+     "tamanho": "2,4 MB",
+     "convertido_de": 0,
+     "local": "livros/clouds-without-water-2.pdf"
+    }
+   ],
+   "pagina": "https://en.wikisource.org/wiki/Clouds_without_Water",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05"
+  },
+  {
+   "id": "household-gods",
+   "titulo": "Household Gods: A Comedy",
+   "titulo_pt": "Deuses do Lar: uma comédia",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1912,
+   "idioma": "en",
+   "descricao": "Peça curta em verso, impressa em edição particular em 1912. Leitura leve que mostra o Crowley dramaturgo.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "TXT",
+     "url": "https://www.gutenberg.org/ebooks/14040.txt.utf-8",
+     "origem": "Project Gutenberg — texto (#14040)",
+     "tamanho": "43 KB",
+     "local": "livros/household-gods-1.txt"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/14040.epub3.images",
+     "origem": "Project Gutenberg — EPUB",
+     "tamanho": "89 KB",
+     "local": "livros/household-gods-2.epub"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB (Project Gutenberg — EPUB)",
+     "tamanho": "210 KB",
+     "convertido_de": 1,
+     "local": "livros/household-gods-3.pdf"
+    }
+   ],
+   "pagina": "https://www.gutenberg.org/ebooks/14040",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/household-gods.jpg"
+  },
+  {
+   "id": "stratagem",
+   "titulo": "The Stratagem and Other Stories",
+   "titulo_pt": "O Estratagema e outros contos",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1929,
+   "idioma": "en",
+   "descricao": "Coletânea de contos publicada pela Mandrake Press em 1929. Mostra a ficção curta de Crowley, entre o humor e o mistério.",
+   "categoria": "romance",
+   "arquivos": [
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/79738.epub3.images",
+     "origem": "Project Gutenberg — texto revisado (#79738)",
+     "tamanho": "300 KB",
+     "local": "livros/stratagem-1.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://www.gutenberg.org/ebooks/79738.txt.utf-8",
+     "origem": "Project Gutenberg — texto puro",
+     "tamanho": "119 KB",
+     "local": "livros/stratagem-2.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB (Project Gutenberg — texto revisado (#79738))",
+     "tamanho": "1,2 MB",
+     "convertido_de": 0,
+     "local": "livros/stratagem-3.pdf"
+    }
+   ],
+   "pagina": "https://www.gutenberg.org/ebooks/79738",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/stratagem.jpg"
+  },
+  {
+   "id": "simon-iff",
+   "titulo": "The Scrutinies of Simon Iff (pts. 1–6)",
+   "titulo_pt": "As Investigações de Simon Iff",
+   "autor": "Aleister Crowley (como Edward Kelly)",
+   "ano_edicao": 1917,
+   "idioma": "en",
+   "descricao": "Contos policiais com o detetive-mago Simon Iff, publicados na revista 'The International' (Nova York, 1917–18), de que Crowley era editor. O detetive resolve crimes entendendo a 'vontade verdadeira' das pessoas.",
+   "categoria": "romance",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/thescrutiniesofsimoniff191718pts16/The%20Scrutinies%20of%20Simon%20Iff%20%281917_18%29%20pts1-6%20.pdf",
+     "origem": "archive.org — scans das páginas originais de The International (1917–18)",
+     "tamanho": "14 MB",
+     "local": "livros/simon-iff-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/thescrutiniesofsimoniff191718pts16",
+   "dominio_publico": "Aleister Crowley morreu em 1947; no Brasil (Lei 9.610/98, art. 41: vida + 70 anos) a obra está em domínio público desde 01/01/2018. Edição publicada em vida do autor, sem aparato editorial moderno. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/simon-iff.jpg"
+  },
+  {
+   "id": "hino-a-pa",
+   "titulo": "Hino a Pã (Hymn to Pan)",
+   "titulo_pt": "Hino a Pã",
+   "autor": "Aleister Crowley; tradução de Fernando Pessoa",
+   "ano_edicao": 1931,
+   "idioma": "pt",
+   "descricao": "O poema de abertura de 'Magick in Theory and Practice', traduzido por Fernando Pessoa e publicado na revista Presença em 1931, logo após o encontro dos dois em Lisboa. É o texto de Crowley mais importante em português.",
+   "categoria": "poesia",
+   "arquivos": [
+    {
+     "formato": "HTML",
+     "url": "https://pt.wikisource.org/wiki/Hino_a_P%C3%A3",
+     "origem": "pt.wikisource — texto da tradução de 1931",
+     "tamanho": "60 KB",
+     "local": "livros/hino-a-pa-1.html"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://ws-export.wmcloud.org/?lang=pt&page=Hino_a_P%C3%A3&format=epub",
+     "origem": "pt.wikisource — exportação EPUB (WS Export)",
+     "tamanho": "19 KB",
+     "local": "livros/hino-a-pa-2.epub"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB (pt.wikisource — exportação EPUB (WS Export))",
+     "tamanho": "146 KB",
+     "convertido_de": 1,
+     "local": "livros/hino-a-pa-3.pdf"
+    }
+   ],
+   "pagina": "https://pt.wikisource.org/wiki/Hino_a_P%C3%A3",
+   "dominio_publico": "Original de Crowley (m. 1947) e tradução de Fernando Pessoa (m. 1935): ambos em domínio público no Brasil.",
+   "conferido": "2026-11-05"
+  },
+  {
+   "id": "mensagem",
+   "titulo": "Mensagem",
+   "titulo_pt": "Mensagem",
+   "autor": "Fernando Pessoa",
+   "ano_edicao": 1934,
+   "idioma": "pt",
+   "descricao": "Único livro em português publicado por Pessoa em vida: 44 poemas sobre o destino esotérico de Portugal, cheios de símbolos rosacruzes e templários. Pessoa conheceu Crowley em 1930 e traduziu o 'Hino a Pã'.",
+   "categoria": "relacionados",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/a-mensagem/A%20MENSAGEM.pdf",
+     "origem": "archive.org — scan da 1ª edição (Parceria António Maria Pereira, Lisboa, 1934)",
+     "tamanho": "10 MB",
+     "local": "livros/mensagem-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/a-mensagem",
+   "dominio_publico": "Fernando Pessoa morreu em 1935: domínio público no Brasil desde 01/01/2006. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/mensagem.jpg"
+  },
+  {
+   "id": "pessoa-35-sonnets",
+   "titulo": "35 Sonnets",
+   "titulo_pt": "35 Sonetos",
+   "autor": "Fernando Pessoa",
+   "ano_edicao": 1918,
+   "idioma": "en",
+   "descricao": "Sonetos em inglês publicados por Pessoa em Lisboa em 1918, de tom metafísico e shakespeariano. Mostra o Pessoa que escrevia para leitores ingleses, como Crowley.",
+   "categoria": "relacionados",
+   "arquivos": [
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/19978.epub3.images",
+     "origem": "Project Gutenberg (#19978) — texto da edição de 1918",
+     "tamanho": "104 KB",
+     "local": "livros/pessoa-35-sonnets-1.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://www.gutenberg.org/ebooks/19978.txt.utf-8",
+     "origem": "Project Gutenberg — texto puro",
+     "tamanho": "43 KB",
+     "local": "livros/pessoa-35-sonnets-2.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB (Project Gutenberg (#19978) — texto da edição de 1918)",
+     "tamanho": "244 KB",
+     "convertido_de": 0,
+     "local": "livros/pessoa-35-sonnets-3.pdf"
+    }
+   ],
+   "pagina": "https://www.gutenberg.org/ebooks/19978",
+   "dominio_publico": "Fernando Pessoa morreu em 1935: domínio público no Brasil.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/pessoa-35-sonnets.jpg"
+  },
+  {
+   "id": "pessoa-english-poems",
+   "titulo": "English Poems I–II (com Antinous e Inscriptions)",
+   "titulo_pt": "Poemas Ingleses I–II",
+   "autor": "Fernando Pessoa",
+   "ano_edicao": 1921,
+   "idioma": "en",
+   "descricao": "Poemas em inglês publicados pela editora Olisipo de Pessoa em 1921, incluindo a versão revista de 'Antinous' e 'Inscriptions'.",
+   "categoria": "relacionados",
+   "arquivos": [
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/66039.epub3.images",
+     "origem": "Project Gutenberg (#66039) — vol. 1",
+     "tamanho": "185 KB",
+     "local": "livros/pessoa-english-poems-1.epub"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/66040.epub3.images",
+     "origem": "Project Gutenberg (#66040) — vol. 2",
+     "tamanho": "196 KB",
+     "local": "livros/pessoa-english-poems-2.epub"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB (Project Gutenberg (#66039) — vol. 1)",
+     "tamanho": "1,2 MB",
+     "convertido_de": 0,
+     "rotulo": "vol. 1",
+     "local": "livros/pessoa-english-poems-3.pdf"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB (Project Gutenberg (#66040) — vol. 2)",
+     "tamanho": "1,2 MB",
+     "convertido_de": 1,
+     "rotulo": "vol. 2",
+     "local": "livros/pessoa-english-poems-4.pdf"
+    }
+   ],
+   "pagina": "https://www.gutenberg.org/ebooks/66039",
+   "dominio_publico": "Fernando Pessoa morreu em 1935: domínio público no Brasil.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/pessoa-english-poems.jpg"
+  },
+  {
+   "id": "kabbalah-unveiled",
+   "titulo": "The Kabbalah Unveiled (Kabbala Denudata)",
+   "titulo_pt": "A Cabala Desvelada",
+   "autor": "S. L. MacGregor Mathers (trad.)",
+   "ano_edicao": 1887,
+   "idioma": "en",
+   "descricao": "Tradução de Mathers, a partir do latim de Knorr von Rosenroth, de três livros do Zohar, com longa introdução. Foi a base cabalística da Golden Dawn e de Crowley.",
+   "categoria": "cabala",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/b24884443/b24884443.pdf",
+     "origem": "archive.org — scan da 1ª edição (Redway, 1887; Wellcome Library)",
+     "tamanho": "25 MB",
+     "local": "livros/kabbalah-unveiled-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/b24884443/b24884443.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "6.9 MB",
+     "local": "livros/kabbalah-unveiled-2.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/b24884443",
+   "dominio_publico": "Mathers morreu em 1918: domínio público. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/kabbalah-unveiled.jpg"
+  },
+  {
+   "id": "key-of-solomon",
+   "titulo": "The Key of Solomon the King (Clavicula Salomonis)",
+   "titulo_pt": "A Chave de Salomão",
+   "autor": "S. L. MacGregor Mathers (trad.)",
+   "ano_edicao": 1889,
+   "idioma": "en",
+   "descricao": "O grimório mais famoso da Renascença, traduzido e editado por Mathers a partir de manuscritos do Museu Britânico. Referência para pentáculos, consagrações e instrumentos mágicos.",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/b24884431/b24884431.pdf",
+     "origem": "archive.org — scan da 1ª edição (Redway, 1889; Wellcome Library)",
+     "tamanho": "7.3 MB",
+     "local": "livros/key-of-solomon-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/b24884431/b24884431.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "12 MB",
+     "local": "livros/key-of-solomon-2.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/b24884431",
+   "dominio_publico": "Mathers morreu em 1918: domínio público. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/key-of-solomon.jpg"
+  },
+  {
+   "id": "dogme-rituel",
+   "obra": "dogme-rituel",
+   "titulo": "Dogme et rituel de la haute magie (2 vols.)",
+   "titulo_pt": "Dogma e Ritual da Alta Magia",
+   "autor": "Éliphas Lévi",
+   "ano_edicao": 1861,
+   "idioma": "fr",
+   "descricao": "A obra que fundou o ocultismo moderno: teoria da luz astral, do pentagrama e das correspondências entre Tarô e Cabala. Crowley se dizia reencarnação de Lévi.",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/dogmeetrituelde00lvgoog/dogmeetrituelde00lvgoog.pdf",
+     "origem": "archive.org — scan Google, 2ª ed. 1861, vol. 1 (Dogme)",
+     "tamanho": "8.4 MB",
+     "rotulo": "vol. 1",
+     "local": "livros/dogme-rituel-1.pdf"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/dogmeetrituelde01lvgoog/dogmeetrituelde01lvgoog.pdf",
+     "origem": "archive.org — scan Google, 1861, vol. 2 (Rituel)",
+     "tamanho": "13 MB",
+     "rotulo": "vol. 2",
+     "local": "livros/dogme-rituel-2.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/dogmeetrituelde00lvgoog",
+   "dominio_publico": "Éliphas Lévi morreu em 1875: domínio público. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/dogme-rituel.jpg"
+  },
+  {
+   "id": "transcendental-magic",
+   "obra": "dogme-rituel",
+   "titulo": "Transcendental Magic: Its Doctrine and Ritual",
+   "titulo_pt": "Magia Transcendental (Dogma e Ritual)",
+   "autor": "Éliphas Lévi; trad. A. E. Waite",
+   "ano_edicao": 1896,
+   "idioma": "en",
+   "descricao": "Primeira tradução inglesa do 'Dogma e Ritual', feita por Waite. Foi por esta edição que a Golden Dawn e Crowley leram Lévi.",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/transcendentalma00leviuoft/transcendentalma00leviuoft.pdf",
+     "origem": "archive.org — scan da 1ª edição (Redway, 1896; Univ. de Toronto)",
+     "tamanho": "23 MB",
+     "local": "livros/transcendental-magic-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/transcendentalma00leviuoft/transcendentalma00leviuoft.epub",
+     "origem": "archive.org — EPUB (OCR)",
+     "tamanho": "11 MB",
+     "local": "livros/transcendental-magic-2.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/transcendentalma00leviuoft",
+   "dominio_publico": "Lévi (m. 1875) e o tradutor Waite (m. 1942): domínio público no Brasil. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/transcendental-magic.jpg"
+  },
+  {
+   "id": "history-of-magic",
+   "titulo": "The History of Magic",
+   "titulo_pt": "História da Magia",
+   "autor": "Éliphas Lévi; trad. A. E. Waite",
+   "ano_edicao": 1913,
+   "idioma": "en",
+   "descricao": "Panorama da magia da Antiguidade ao século XIX, na tradução de Waite (Rider). Clássico que moldou a visão de Crowley sobre a tradição.",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/historyofmagicin00lv/historyofmagicin00lv.pdf",
+     "origem": "archive.org — scan da edição Rider (1922, reimpressão da de 1913)",
+     "tamanho": "51 MB",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/70033.epub3.images",
+     "origem": "Project Gutenberg (#70033)",
+     "tamanho": "5.7 MB",
+     "local": "livros/history-of-magic-2.epub"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB (Project Gutenberg (#70033))",
+     "tamanho": "8,7 MB",
+     "convertido_de": 1,
+     "local": "livros/history-of-magic-3.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/historyofmagicin00lv",
+   "dominio_publico": "Lévi (m. 1875) e Waite (m. 1942): domínio público no Brasil. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/history-of-magic.jpg"
+  },
+  {
+   "id": "agrippa-1651",
+   "titulo": "Three Books of Occult Philosophy",
+   "titulo_pt": "Três Livros de Filosofia Oculta",
+   "autor": "Heinrich Cornelius Agrippa; trad. J. F.",
+   "ano_edicao": 1651,
+   "idioma": "en",
+   "descricao": "A grande enciclopédia da magia renascentista: magia natural, celeste e cerimonial, tabelas de correspondências e quadrados mágicos. Fonte direta do '777' de Crowley.",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/bim_early-english-books-1641-1700_three-books-of-occult-ph_agrippa-henricus-cornel_1651/bim_early-english-books-1641-1700_three-books-of-occult-ph_agrippa-henricus-cornel_1651.pdf",
+     "origem": "archive.org — scan da 1ª edição inglesa (Londres, 1651)",
+     "tamanho": "345 MB",
+     "rotulo": "1651, escaneado"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/threebooksofoccu00agri/threebooksofoccu00agri.pdf",
+     "origem": "archive.org — edição Hahn & Whitehead, Chicago 1898 (Biblioteca do Congresso, coleção Houdini)",
+     "tamanho": "19 MB",
+     "rotulo": "ed. de 1898",
+     "local": "livros/agrippa-1651-2.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/bim_early-english-books-1641-1700_three-books-of-occult-ph_agrippa-henricus-cornel_1651",
+   "dominio_publico": "Agrippa morreu em 1535: domínio público. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/agrippa-1651.jpg"
+  },
+  {
+   "id": "pictorial-key-tarot",
+   "titulo": "The Pictorial Key to the Tarot",
+   "titulo_pt": "A Chave Ilustrada do Tarô",
+   "autor": "Arthur Edward Waite; ilustrações de Pamela Colman Smith",
+   "ano_edicao": 1911,
+   "idioma": "en",
+   "descricao": "O livro que acompanha o baralho Rider-Waite-Smith, com as 78 cartas ilustradas e seus significados. Base de quase todo o tarô moderno e contraponto ao Tarô de Thoth.",
+   "categoria": "tarot",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/The_Pictorial_Key_to_the_Tarot.pdf",
+     "origem": "Wikimedia Commons — scan de impressão da edição Rider (c. 1911–22)",
+     "tamanho": "77 MB",
+     "obs": "Arquivo confirmado pela API do Wikimedia Commons em 2026-11-05; o teste HTTP direto recebeu 429 (limite de requisições), não erro de link.",
+     "rotulo": "escaneado"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/A.EWaiteThePictorialKeyToTheTarot/A.%20E%20Waite%20-%20The%20Pictorial%20Key%20to%20the%20Tarot.pdf",
+     "origem": "archive.org — texto da edição de 1910 transcrito por sacred-texts.com",
+     "tamanho": "2.2 MB",
+     "local": "livros/pictorial-key-tarot-2.pdf"
+    }
+   ],
+   "pagina": "https://commons.wikimedia.org/wiki/File:The_Pictorial_Key_to_the_Tarot.pdf",
+   "dominio_publico": "Waite morreu em 1942 (DP desde 2013) e Pamela Colman Smith em 1951 (DP no Brasil desde 01/01/2022).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/pictorial-key-tarot.jpg"
+  },
+  {
+   "id": "rws-deck",
+   "titulo": "Rider-Waite-Smith Tarot (1909) — imagens das 78 cartas",
+   "titulo_pt": "Tarô Rider-Waite-Smith (imagens de 1909)",
+   "autor": "Pamela Colman Smith e A. E. Waite",
+   "ano_edicao": 1909,
+   "idioma": "n/a",
+   "descricao": "Scans das cartas da primeira edição ('Roses & Lilies') do baralho de Waite e Smith, uma por arquivo. Úteis para ilustrar o site e comparar com o Thoth.",
+   "categoria": "tarot",
+   "arquivos": [
+    {
+     "formato": "JPEG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/RWS1909_-_00_Fool.jpeg",
+     "origem": "Wikimedia Commons — exemplo (O Louco); as 78 estão na categoria",
+     "tamanho": "286 KB",
+     "local": "livros/rws-deck-1.bin"
+    }
+   ],
+   "pagina": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck_(Roses_%26_Lilies)",
+   "dominio_publico": "Pamela Colman Smith (m. 1951) e Waite (m. 1942): domínio público no Brasil desde 01/01/2022. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/rws-deck.jpg"
+  },
+  {
+   "id": "ceremonial-magic",
+   "titulo": "The Book of Ceremonial Magic",
+   "titulo_pt": "O Livro da Magia Cerimonial",
+   "autor": "Arthur Edward Waite",
+   "ano_edicao": 1911,
+   "idioma": "en",
+   "descricao": "Estudo crítico dos grimórios (Goécia, Grimorium Verum, Clavículas) com textos traduzidos. Waite foi rival de Crowley na Golden Dawn.",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/the-book-of-ceremonial-magic-1913/The%20Book%20of%20Ceremonial%20Magic%20%5B1913%5D.pdf",
+     "origem": "archive.org — transcrição da 2ª ed. (Londres, 1911/1913) feita por sacred-texts.com",
+     "tamanho": "4.7 MB",
+     "local": "livros/ceremonial-magic-1.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://archive.org/download/the-book-of-ceremonial-magic-1913/The%20Book%20of%20Ceremonial%20Magic%20%5B1913%5D.epub",
+     "origem": "archive.org — EPUB",
+     "tamanho": "3.1 MB",
+     "local": "livros/ceremonial-magic-2.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/the-book-of-ceremonial-magic-1913",
+   "dominio_publico": "Waite morreu em 1942: domínio público no Brasil desde 01/01/2013.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/ceremonial-magic.jpg"
+  },
+  {
+   "id": "brotherhood-rosy-cross",
+   "titulo": "The Brotherhood of the Rosy Cross",
+   "titulo_pt": "A Fraternidade da Rosa-Cruz",
+   "autor": "Arthur Edward Waite",
+   "ano_edicao": 1924,
+   "idioma": "en",
+   "descricao": "História documentada do rosacrucianismo, dos manifestos do século XVII às ordens modernas. Contexto para a Golden Dawn e a O.T.O.",
+   "categoria": "relacionados",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/RosyCross/rosy%20cross.pdf",
+     "origem": "archive.org — scan da edição de 1924 (Claremont School of Theology)",
+     "tamanho": "38 MB",
+     "local": "livros/brotherhood-rosy-cross-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/RosyCross",
+   "dominio_publico": "Waite morreu em 1942: domínio público no Brasil. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/brotherhood-rosy-cross.jpg"
+  },
+  {
+   "id": "hidden-church-graal",
+   "titulo": "The Hidden Church of the Holy Graal",
+   "titulo_pt": "A Igreja Oculta do Santo Graal",
+   "autor": "Arthur Edward Waite",
+   "ano_edicao": 1909,
+   "idioma": "en",
+   "descricao": "Estudo de Waite sobre as lendas do Graal como tradição iniciática cristã. Clássico do esoterismo do início do século XX.",
+   "categoria": "relacionados",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/hiddenchurchofho00waituoft/hiddenchurchofho00waituoft.pdf",
+     "origem": "archive.org — scan da edição de 1909 (Univ. de Toronto)",
+     "tamanho": "57 MB"
+    }
+   ],
+   "pagina": "https://archive.org/details/hiddenchurchofho00waituoft",
+   "dominio_publico": "Waite morreu em 1942: domínio público no Brasil. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/hidden-church-graal.jpg"
+  },
+  {
+   "id": "sepher-yetzirah",
+   "titulo": "Sepher Yetzirah: The Book of Formation",
+   "titulo_pt": "Sefer Ietsirá: o Livro da Formação",
+   "autor": "William Wynn Westcott (trad.)",
+   "ano_edicao": 1893,
+   "idioma": "en",
+   "descricao": "Tradução de Westcott, fundador da Golden Dawn, do texto cabalístico sobre as 10 sefirot e as 22 letras, com os '32 Caminhos da Sabedoria'. Base da Árvore da Vida usada por Crowley.",
+   "categoria": "cabala",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/sepheryetzirahb00rittgoog/sepheryetzirahb00rittgoog.pdf",
+     "origem": "archive.org — scan Google da 2ª ed. (1893; Univ. de Michigan)",
+     "tamanho": "1.7 MB",
+     "local": "livros/sepher-yetzirah-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/sepheryetzirahb00rittgoog",
+   "dominio_publico": "Westcott morreu em 1925: domínio público. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/sepher-yetzirah.jpg"
+  },
+  {
+   "id": "secret-doctrine",
+   "titulo": "The Secret Doctrine (vols. 1–2)",
+   "titulo_pt": "A Doutrina Secreta",
+   "autor": "Helena P. Blavatsky",
+   "ano_edicao": 1888,
+   "idioma": "en",
+   "descricao": "Obra-mestra da Teosofia sobre cosmogênese e antropogênese. Crowley a leu e a recomendou no currículo da A∴A∴.",
+   "categoria": "relacionados",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/secretdoctrinesy01blav/secretdoctrinesy01blav.pdf",
+     "origem": "archive.org — scan da 1ª edição (1888), vol. 1 (Princeton)",
+     "tamanho": "54 MB",
+     "rotulo": "vol. 1"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/secretdoctrinesy02blav/secretdoctrinesy02blav.pdf",
+     "origem": "archive.org — scan da 1ª edição (1888), vol. 2 (Princeton)",
+     "tamanho": "64 MB",
+     "rotulo": "vol. 2"
+    }
+   ],
+   "pagina": "https://archive.org/details/secretdoctrinesy01blav",
+   "dominio_publico": "Blavatsky morreu em 1891: domínio público. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/secret-doctrine.jpg"
+  },
+  {
+   "id": "the-magus",
+   "titulo": "The Magus, or Celestial Intelligencer",
+   "titulo_pt": "O Mago",
+   "autor": "Francis Barrett",
+   "ano_edicao": 1801,
+   "idioma": "en",
+   "descricao": "Compilação inglesa de magia natural, cabala e talismãs (muito de Agrippa), com gravuras de demônios e selos. Influente sobre a Golden Dawn.",
+   "categoria": "magia",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/b22006795/b22006795.pdf",
+     "origem": "archive.org — scan da 1ª edição (1801; Wellcome Library)",
+     "tamanho": "29 MB",
+     "local": "livros/the-magus-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/b22006795",
+   "dominio_publico": "Barrett morreu em c. 1830: domínio público. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/the-magus.jpg"
+  },
+  {
+   "id": "xxxi-hymns",
+   "titulo": "XXXI Hymns to the Star Goddess Who Is Not",
+   "titulo_pt": "XXXI Hinos à Deusa-Estrela que Não É",
+   "autor": "Frater Achad (Charles Stansfeld Jones)",
+   "ano_edicao": 1923,
+   "idioma": "en",
+   "descricao": "Hinos devocionais a Nuit escritos pelo 'filho mágico' de Crowley, a quem é dirigido o Liber Aleph. Um dos textos devocionais thelêmicos mais bonitos.",
+   "categoria": "thelema",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/xxxihymnstostarg00acha/xxxihymnstostarg00acha.pdf",
+     "origem": "archive.org — scan da edição de 1923 (Chicago; Biblioteca do Congresso)",
+     "tamanho": "1.9 MB",
+     "local": "livros/xxxi-hymns-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/xxxihymnstostarg00acha",
+   "dominio_publico": "Charles Stansfeld Jones morreu em 1950: domínio público no Brasil desde 01/01/2021. Scan fotográfico de obra em domínio público não gera novo direito autoral.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/xxxi-hymns.jpg"
+  },
+  {
+   "id": "curriculo-aa-1912",
+   "titulo": "Curriculum of A∴A∴ (The Equinox, Vol. I, No. 7)",
+   "titulo_pt": "O currículo do Estudante da A∴A∴ (1912)",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1912,
+   "idioma": "en",
+   "categoria": "thelema",
+   "descricao": "A página da Equinox de março de 1912 que criou o grau de Estudante: antes de ser Probacionista, a pessoa passa três meses lendo 13 obras e faz um exame sobre elas. É a lista que o Pacote Estudante segue, na mesma ordem.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Página escaneada de The Equinox I(7), 1912",
+     "tamanho": "190 KB",
+     "local": "livros/curriculo-aa-1912-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/crowley-equinox_202110",
+   "dominio_publico": "Texto de Crowley (m. 1947), em domínio público no Brasil desde 01/01/2018. Escaneamento fotográfico de obra em DP não gera direito novo. Conferido no texto OCR da Equinox I(7) no archive.org: 'must first pass three months as a Student of the Mysteries'.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/curriculo-aa-1912.jpg"
+  },
+  {
+   "id": "curriculo-aa-1919",
+   "titulo": "Curriculum of A∴A∴ (The Equinox, Vol. III, No. 1)",
+   "titulo_pt": "O currículo da A∴A∴ ampliado (1919)",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1919,
+   "idioma": "en",
+   "categoria": "thelema",
+   "descricao": "A versão ampliada do currículo, publicada na 'Equinox Azul' de 1919: cursos de leitura geral (Livro da Lei, Equinox, Livro Quatro, I Ching, Tao Te King, Upanishads, Gita) e listas por grau. Mostra como Crowley queria que o estudo fosse organizado.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Trecho escaneado de The Equinox III(1), 1919, pp. 18–38 (keepsilence.org)",
+     "tamanho": "3,4 MB",
+     "local": "livros/curriculo-aa-1919-1.pdf"
+    }
+   ],
+   "pagina": "https://keepsilence.org/the-equinox/",
+   "dominio_publico": "Texto de Crowley (m. 1947), em domínio público no Brasil desde 01/01/2018. O trecho tem só o currículo, sem textos de outros colaboradores da revista. O escaneamento não gera direito novo.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/curriculo-aa-1919.jpg"
+  },
+  {
+   "id": "raja-yoga",
+   "obra": "raja-yoga",
+   "titulo": "Raja Yoga",
+   "titulo_pt": "Raja Yoga",
+   "autor": "Swami Vivekananda",
+   "ano_edicao": 1896,
+   "idioma": "en",
+   "categoria": "yoga",
+   "descricao": "Aulas que Vivekananda deu em Nova York, seguidas dos Yoga Sutras de Patanjali comentados. É a porta de entrada clássica para concentração e meditação, e o 2º livro da lista do Estudante.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Edição eletrônica da Celephaïs Press (2003), que se declara em domínio público",
+     "tamanho": "650 KB",
+     "local": "livros/raja-yoga-1.pdf"
+    }
+   ],
+   "pagina": null,
+   "dominio_publico": "Vivekananda morreu em 1902: obra em domínio público. A edição eletrônica da Celephaïs Press traz no início 'This work is in the public domain'.",
+   "conferido": "2026-11-05",
+   "fonte": "Edição eletrônica da Celephaïs Press (Leeds, 2003)",
+   "capa": "img/capas/raja-yoga.jpg"
+  },
+  {
+   "id": "shiva-samhita",
+   "obra": "shiva-samhita",
+   "titulo": "The Esoteric Philosophy of the Tantras: Shiva Sanhita",
+   "titulo_pt": "Shiva Samhita",
+   "autor": "Srisa Chandra Vasu (trad.)",
+   "ano_edicao": 1887,
+   "idioma": "en",
+   "categoria": "yoga",
+   "descricao": "Tratado indiano sobre o corpo sutil, o prana e as posturas, na tradução inglesa de 1887. O 3º item da lista do Estudante (ele ou o Hatha Yoga Pradipika).",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Transcrição da edição de Calcutá, Heeralal Dhole, 1887",
+     "tamanho": "180 KB",
+     "local": "livros/shiva-samhita-1.pdf"
+    }
+   ],
+   "pagina": null,
+   "dominio_publico": "Texto sânscrito antigo; o tradutor Srisa Chandra Vasu morreu em 1918. Tradução em domínio público no Brasil.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/shiva-samhita.jpg"
+  },
+  {
+   "id": "shiva-samhita-pt",
+   "obra": "shiva-samhita",
+   "titulo": "A Shiva Samhita",
+   "titulo_pt": "A Shiva Samhita (em português)",
+   "autor": "Uma Yogini (trad.)",
+   "ano_edicao": 2010,
+   "idioma": "pt",
+   "categoria": "yoga",
+   "descricao": "Tradução brasileira (Rio de Janeiro, 2010) feita a partir da versão inglesa de Vasu, com glossário de termos em sânscrito. Leitura mais fácil para quem não lê inglês.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "PDF da tradutora (yogaestudoscomplementares.blogspot.com)",
+     "tamanho": "800 KB",
+     "local": "livros/shiva-samhita-pt-1.pdf"
+    }
+   ],
+   "pagina": "http://yogaestudoscomplementares.blogspot.com",
+   "dominio_publico": "Não está em domínio público: é uma tradução de 2010. Hospedada por autorização escrita no próprio arquivo (ver 'autorizacao').",
+   "autorizacao": "Prefácio da tradutora: 'Todo o texto pode ser divulgado nos diversos meios de comunicação, sem prejuízo de qualquer requisição de autoria'. O arquivo é servido sem alteração, com o crédito e o aviso da edição inglesa intactos.",
+   "conferido": "2026-11-05",
+   "fonte": "Tradução de 'Uma Yogini em seva ao Senhor Shiva' (Rio de Janeiro, abril de 2010), yogaestudoscomplementares.blogspot.com",
+   "capa": "img/capas/shiva-samhita-pt.jpg"
+  },
+  {
+   "id": "hatha-yoga-pradipika-pt",
+   "titulo": "Haṭhayoga Pradīpikā: Clara Luz sobre o Haṭhayoga",
+   "titulo_pt": "Hatha Yoga Pradipika (em português)",
+   "autor": "Svātmārāma; trad. e notas de Pedro Kupfer",
+   "ano_edicao": 2018,
+   "idioma": "pt",
+   "categoria": "yoga",
+   "descricao": "O manual clássico do hatha yoga (posturas, respiração, selos), com o sânscrito, a transliteração e notas em português. Alternativa ao Shiva Samhita no 3º item da lista do Estudante.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "PDF de Pedro Kupfer, 2ª edição, janeiro de 2018",
+     "tamanho": "14,9 MB",
+     "local": "livros/hatha-yoga-pradipika-pt-1.pdf"
+    }
+   ],
+   "pagina": null,
+   "dominio_publico": "Não está em domínio público: tradução e notas de Pedro Kupfer (2002/2018). Hospedada pela licença 'Copyfree' impressa no próprio livro (ver 'autorizacao'). O texto sânscrito e as ilustrações são de domínio público.",
+   "autorizacao": "Página 3 do PDF: 'Copyfree quer dizer que este trabalho é gratuito e pode ser reproduzido, porém não alterado.' O arquivo é servido como veio, sem alteração.",
+   "conferido": "2026-11-05",
+   "fonte": "Tradução e notas de Pedro Kupfer, 2ª edição (janeiro de 2018), revisão de Noêmia Soares",
+   "capa": "img/capas/hatha-yoga-pradipika-pt.jpg"
+  },
+  {
+   "id": "spiritual-guide",
+   "titulo": "The Spiritual Guide",
+   "titulo_pt": "O Guia Espiritual",
+   "autor": "Miguel de Molinos",
+   "ano_edicao": 1688,
+   "idioma": "en",
+   "categoria": "relacionados",
+   "descricao": "Manual de misticismo cristão do padre espanhol condenado pela Inquisição. Ensina o silêncio interior e a entrega total, e Crowley o pôs na lista do Estudante como exemplo da via mística.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Transcrição de Art D'Adamo (1997) da tradução inglesa de Londres, 1688",
+     "tamanho": "710 KB",
+     "local": "livros/spiritual-guide-1.pdf"
+    }
+   ],
+   "pagina": null,
+   "dominio_publico": "Molinos morreu em 1696; a tradução inglesa é de 1688. Tudo em domínio público.",
+   "conferido": "2026-11-05",
+   "fonte": "Transcrição de Art D'Adamo (1997) da tradução inglesa de 1688",
+   "capa": "img/capas/spiritual-guide.jpg"
+  },
+  {
+   "id": "abramelin",
+   "titulo": "The Book of the Sacred Magic of Abramelin the Mage",
+   "titulo_pt": "O Livro da Magia Sagrada de Abramelin, o Mago",
+   "autor": "S. L. MacGregor Mathers (trad.)",
+   "ano_edicao": 1900,
+   "idioma": "en",
+   "categoria": "magia",
+   "descricao": "O ritual de seis meses para alcançar o Conhecimento e Conversação do Sagrado Anjo Guardião, que Crowley tentou em Boleskine. Último livro da lista do Estudante.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Texto completo e sem alteração da 2ª edição (John M. Watkins, Londres, 1900), digitado por Benjamin Rowe (1998)",
+     "tamanho": "1,4 MB",
+     "local": "livros/abramelin-1.pdf"
+    }
+   ],
+   "pagina": "https://archive.org/details/sacred-magic-abramelin",
+   "dominio_publico": "Mathers morreu em 1918: tradução em domínio público no Brasil.",
+   "conferido": "2026-11-05",
+   "fonte": "Digitação de Benjamin Rowe (1998) da 2ª edição, John M. Watkins, 1900",
+   "capa": "img/capas/abramelin.jpg"
+  },
+  {
+   "id": "time",
+   "titulo": "Time",
+   "titulo_pt": "Tempo",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1906,
+   "idioma": "en",
+   "categoria": "yoga",
+   "descricao": "Diálogo entre um cético britânico e um místico indiano sobre o tempo e a meditação. Item 11 da lista do Estudante; separado aqui dos Collected Works para baixar só ele.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Trecho escaneado de The Collected Works of Aleister Crowley, vol. II (1906), pp. 267–282 (keepsilence.org)",
+     "tamanho": "3,1 MB",
+     "local": "livros/time-1.pdf"
+    }
+   ],
+   "pagina": "https://keepsilence.org/",
+   "dominio_publico": "Crowley (m. 1947): domínio público no Brasil desde 01/01/2018. O escaneamento não gera direito novo.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/time.jpg"
+  },
+  {
+   "id": "sword-of-song",
+   "titulo": "The Sword of Song",
+   "titulo_pt": "A Espada da Canção",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1906,
+   "idioma": "en",
+   "categoria": "poesia",
+   "descricao": "Poema longo e ensaios em que Crowley compara budismo, ceticismo e magia. Item 10 da lista do Estudante.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Trecho escaneado de The Collected Works of Aleister Crowley, vol. II (1906), pp. 140–211 (keepsilence.org)",
+     "tamanho": "10,3 MB",
+     "local": "livros/sword-of-song-1.pdf"
+    }
+   ],
+   "pagina": "https://keepsilence.org/",
+   "dominio_publico": "Crowley (m. 1947): domínio público no Brasil desde 01/01/2018. O escaneamento não gera direito novo.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/sword-of-song.jpg"
+  },
+  {
+   "id": "eleusis",
+   "obra": "eleusis",
+   "titulo": "Eleusis",
+   "titulo_pt": "Elêusis",
+   "autor": "Aleister Crowley",
+   "ano_edicao": 1907,
+   "idioma": "en",
+   "categoria": "thelema",
+   "descricao": "Ensaio irônico sobre religião e iniciação, com o diagrama que compara Abraão e Berkeley. Item 12 da lista do Estudante. Não confundir com os Ritos de Elêusis (1910).",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Trecho escaneado de The Collected Works of Aleister Crowley, vol. III (1907) (keepsilence.org)",
+     "tamanho": "1,2 MB",
+     "local": "livros/eleusis-1.pdf"
+    }
+   ],
+   "pagina": "https://keepsilence.org/",
+   "dominio_publico": "Crowley (m. 1947): domínio público no Brasil desde 01/01/2018. O escaneamento não gera direito novo.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/eleusis.jpg"
+  },
+  {
+   "id": "textos-taoismo",
+   "titulo": "The Texts of Taoism (Sacred Books of the East, vols. 39–40)",
+   "titulo_pt": "Tao Te King e Chuang Tzu (tradução de Legge)",
+   "autor": "James Legge (trad.)",
+   "ano_edicao": 1891,
+   "idioma": "en",
+   "categoria": "relacionados",
+   "descricao": "O Tao Te King e os escritos de Chuang Tzu na tradução que o currículo de 1919 indica ('S. B. E. Series'). Crowley chamava o Tao Te King de sistema iniciado do misticismo chinês. O Outer College da A∴A∴ inclui estes volumes na leitura do Estudante.",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/wg939/WG939-1891%20-The%20Sacred%20Books%20of%20East%20-%20Vol%2039%20of%2050-China-Texts%20Of%20Taoism%20Part%201%20Of%202.pdf",
+     "origem": "archive.org — scan da edição de Oxford, 1891 (vol. 39: Tao Te King e Chuang Tzu I–XVII)",
+     "tamanho": "11,1 MB",
+     "rotulo": "vol. 39",
+     "local": "livros/textos-taoismo-1.pdf"
+    },
+    {
+     "formato": "PDF",
+     "url": "https://archive.org/download/wg940/WG940-1891%20-The%20Sacred%20Books%20of%20East%20-%20Vol%2040%20of%2050%20-%20China%20-%20Texts%20Of%20Taoism%20Part%202%20Of%202.pdf",
+     "origem": "archive.org — scan da edição de Oxford, 1891 (vol. 40: Chuang Tzu XVIII–XXXIII e outros)",
+     "tamanho": "8,8 MB",
+     "rotulo": "vol. 40",
+     "local": "livros/textos-taoismo-2.pdf"
+    },
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/216.epub.noimages",
+     "origem": "Project Gutenberg #216 — só o Tao Te King, tradução de Legge",
+     "tamanho": "100 KB",
+     "local": "livros/textos-taoismo-3.epub"
+    }
+   ],
+   "pagina": "https://archive.org/details/wg939",
+   "dominio_publico": "James Legge morreu em 1897: tradução em domínio público.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/textos-taoismo.jpg"
+  },
+  {
+   "id": "varieties",
+   "titulo": "The Varieties of Religious Experience",
+   "titulo_pt": "As Variedades da Experiência Religiosa",
+   "autor": "William James",
+   "ano_edicao": 1902,
+   "idioma": "en",
+   "categoria": "relacionados",
+   "descricao": "Estudo de psicologia sobre conversão, êxtase e misticismo. O currículo de 1919 o recomenda porque mostra 'a uniformidade da realização mística' em várias religiões.",
+   "arquivos": [
+    {
+     "formato": "EPUB",
+     "url": "https://www.gutenberg.org/ebooks/621.epub.noimages",
+     "origem": "Project Gutenberg #621",
+     "tamanho": "640 KB",
+     "local": "livros/varieties-1.epub"
+    },
+    {
+     "formato": "TXT",
+     "url": "https://www.gutenberg.org/ebooks/621.txt.utf-8",
+     "origem": "Project Gutenberg #621",
+     "tamanho": "1,2 MB",
+     "local": "livros/varieties-2.txt"
+    },
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "convertido aqui em PDF a partir do EPUB (Project Gutenberg #621)",
+     "tamanho": "2,4 MB",
+     "convertido_de": 0,
+     "local": "livros/varieties-3.pdf"
+    }
+   ],
+   "pagina": "https://www.gutenberg.org/ebooks/621",
+   "dominio_publico": "William James morreu em 1910: obra em domínio público. (A edição de 2002 da Routledge tem prefácio e notas protegidos; por isso usamos o Gutenberg.)",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/varieties.jpg"
+  },
+  {
+   "id": "uma-estrela-a-vista",
+   "titulo": "One Star in Sight",
+   "titulo_pt": "Uma Estrela à Vista",
+   "autor": "Aleister Crowley; trad. Frater Set Rah",
+   "ano_edicao": 2018,
+   "idioma": "pt",
+   "categoria": "thelema",
+   "descricao": "O texto em que Crowley explica a estrutura da A∴A∴ e o que cada grau faz, do Estudante ao Ipsissimus. É a melhor primeira leitura sobre a ordem.",
+   "fonte": "Tradução de Frater Set Rah (revisão de 23/03/2018), publicada pelo Hadnu (hadnu.org)",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Tradução de Frater Set Rah (revisão de 23/03/2018), publicada pelo Hadnu (hadnu.org)",
+     "tamanho": "534 KB",
+     "local": "livros/uma-estrela-a-vista-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/",
+   "dominio_publico": "O texto original de Crowley (m. 1947) está em domínio público no Brasil desde 01/01/2018. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/uma-estrela-a-vista.jpg"
+  },
+  {
+   "id": "liber-lxi-pt",
+   "titulo": "Liber LXI vel Causæ",
+   "titulo_pt": "Liber LXI vel Causæ: a Lição Preliminar",
+   "autor": "Aleister Crowley; trad. Frater Set Rah",
+   "ano_edicao": 2018,
+   "idioma": "pt",
+   "categoria": "thelema",
+   "descricao": "A 'lição preliminar' da A∴A∴: a história de como a ordem surgiu da Golden Dawn e por que Crowley a refundou.",
+   "fonte": "Tradução de Frater Set Rah (revisão de 20/07/2018), publicada pelo Hadnu (hadnu.org)",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Tradução de Frater Set Rah (revisão de 20/07/2018), publicada pelo Hadnu (hadnu.org)",
+     "tamanho": "425 KB",
+     "local": "livros/liber-lxi-pt-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/publicacoes/liber-lxi-vel-causae",
+   "dominio_publico": "O texto original de Crowley (m. 1947) está em domínio público no Brasil desde 01/01/2018. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/liber-lxi-pt.jpg"
+  },
+  {
+   "id": "relato-aa-pt",
+   "titulo": "An Account of A∴A∴ (Liber XXXIII)",
+   "titulo_pt": "Um Relato da A∴A∴",
+   "autor": "Aleister Crowley (a partir de Eckartshausen); trad. Frater Set Rah",
+   "ano_edicao": 2018,
+   "idioma": "pt",
+   "categoria": "thelema",
+   "descricao": "A descrição da 'Igreja interior' de Eckartshausen reescrita por Crowley como retrato da A∴A∴. Abriu o primeiro número da Equinox, em 1909.",
+   "fonte": "Tradução de Frater Set Rah (revisão de 11/02/2018), publicada pelo Hadnu (hadnu.org)",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Tradução de Frater Set Rah (revisão de 11/02/2018), publicada pelo Hadnu (hadnu.org)",
+     "tamanho": "520 KB",
+     "local": "livros/relato-aa-pt-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/publicacoes/um-relato-da-a-a",
+   "dominio_publico": "O texto original de Crowley (m. 1947) está em domínio público no Brasil desde 01/01/2018. Eckartshausen morreu em 1803. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/relato-aa-pt.jpg"
+  },
+  {
+   "id": "passando-novo-eon",
+   "titulo": "Stepping Out of the Old Æon into the New",
+   "titulo_pt": "Passando do Velho ao Novo Éon",
+   "autor": "Charles Stansfeld Jones (Frater Achad); trad. Alan Michel Willms Quinot",
+   "ano_edicao": 2018,
+   "idioma": "pt",
+   "categoria": "thelema",
+   "descricao": "Palestra curta de Frater Achad sobre o que muda para quem aceita a Lei de Thelema. Saiu na 'Equinox Azul' de 1919.",
+   "fonte": "Tradução de Alan Michel Willms Quinot (1ª edição, 27/12/2018), publicada pelo Hadnu (hadnu.org)",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Tradução de Alan Michel Willms Quinot (1ª edição, 27/12/2018), publicada pelo Hadnu (hadnu.org)",
+     "tamanho": "136 KB",
+     "local": "livros/passando-novo-eon-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/",
+   "dominio_publico": "C. S. Jones morreu em 1950: o original está em domínio público no Brasil desde 01/01/2021. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/passando-novo-eon.jpg"
+  },
+  {
+   "id": "eleusis-pt",
+   "obra": "eleusis",
+   "titulo": "Eleusis",
+   "titulo_pt": "Elêusis",
+   "autor": "Aleister Crowley; tradutor identificado como N.S.R.",
+   "ano_edicao": 2011,
+   "idioma": "pt",
+   "categoria": "thelema",
+   "descricao": "O ensaio de Crowley sobre religião e iniciação, em português. Item 12 da lista do Estudante.",
+   "fonte": "Tradução publicada pelo Hadnu (hadnu.org; PDF de 04/03/2011, notas do tradutor marcadas 'NSR')",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Tradução publicada pelo Hadnu (hadnu.org; PDF de 04/03/2011, notas do tradutor marcadas 'NSR')",
+     "tamanho": "364 KB",
+     "local": "livros/eleusis-pt-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/",
+   "dominio_publico": "O texto original de Crowley (m. 1947) está em domínio público no Brasil desde 01/01/2018. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/eleusis-pt.jpg"
+  },
+  {
+   "id": "dogma-ritual-pt",
+   "obra": "dogme-rituel",
+   "titulo": "Dogme et Rituel de la Haute Magie",
+   "titulo_pt": "Dogma e Ritual de Alta Magia",
+   "autor": "Eliphas Lévi; tradutor não indicado no arquivo",
+   "ano_edicao": 2010,
+   "idioma": "pt",
+   "categoria": "magia",
+   "descricao": "A obra que fundou o ocultismo moderno, em português. Item 7 da lista do Estudante.",
+   "fonte": "PDF publicado pelo Hadnu (hadnu.org; arquivo de 10/06/2010, montado por Alan Willms). O arquivo não diz quem traduziu",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "PDF publicado pelo Hadnu (hadnu.org; arquivo de 10/06/2010, montado por Alan Willms). O arquivo não diz quem traduziu",
+     "tamanho": "5,0 MB",
+     "local": "livros/dogma-ritual-pt-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/",
+   "dominio_publico": "Lévi morreu em 1875: o original está em domínio público. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/dogma-ritual-pt.jpg"
+  },
+  {
+   "id": "liber-777-pt",
+   "titulo": "777 Revised",
+   "titulo_pt": "Liber 777 (777 Revisado)",
+   "autor": "Aleister Crowley; trad. André Bassi, Xamanian, Frater S.R. e Frater V.I.T.R.I.O.L.",
+   "ano_edicao": 2012,
+   "idioma": "pt",
+   "categoria": "cabala",
+   "descricao": "As tabelas de correspondências de Crowley, em português, com o material que ele acrescentou depois de 1909. Item 6 da lista do Estudante.",
+   "fonte": "Tradução de André Bassi, Xamanian, Frater S.R. e Frater V.I.T.R.I.O.L., com notas de Frater T.S. (Kevin Park), publicada pelo Hadnu (hadnu.org; PDF de 10/11/2012)",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Tradução de André Bassi, Xamanian, Frater S.R. e Frater V.I.T.R.I.O.L., com notas de Frater T.S. (Kevin Park), publicada pelo Hadnu (hadnu.org; PDF de 10/11/2012)",
+     "tamanho": "2,8 MB",
+     "local": "livros/liber-777-pt-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/",
+   "dominio_publico": "O texto original de Crowley (m. 1947) está em domínio público no Brasil desde 01/01/2018. As notas de Frater T.S. são atuais. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/liber-777-pt.jpg"
+  },
+  {
+   "id": "goetia-pt",
+   "obra": "goetia",
+   "titulo": "The Goetia: The Lesser Key of Solomon the King",
+   "titulo_pt": "A Goetia do Lemegeton de Salomão, o Rei",
+   "autor": "S. L. MacGregor Mathers (trad.) e Aleister Crowley (ed.); tradução publicada pelo Hadnu",
+   "ano_edicao": 2011,
+   "idioma": "pt",
+   "categoria": "magia",
+   "descricao": "Os 72 espíritos, seus selos e as conjurações, em português. Item 8 da lista do Estudante. Traz também o material editorial da edição inglesa de 1995 em que se baseia.",
+   "fonte": "Tradução publicada pelo Hadnu (hadnu.org; PDF de 14/11/2011, montado por Alan Willms), feita a partir da edição inglesa ilustrada de 1995 (Weiser, ed. Hymenaeus Beta)",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Tradução publicada pelo Hadnu (hadnu.org; PDF de 14/11/2011, montado por Alan Willms), feita a partir da edição inglesa ilustrada de 1995 (Weiser, ed. Hymenaeus Beta)",
+     "tamanho": "24,9 MB",
+     "local": "livros/goetia-pt-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/",
+   "dominio_publico": "O texto de 1904 (Mathers m. 1918, Crowley m. 1947) está em domínio público. As notas e o material da edição de 1995 são protegidos. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/goetia-pt.jpg"
+  },
+  {
+   "id": "raja-yoga-pt",
+   "obra": "raja-yoga",
+   "titulo": "Raja-Yoga",
+   "titulo_pt": "Raja Yoga: o Caminho Real",
+   "autor": "Swami Vivekananda; tradutor não indicado no arquivo",
+   "ano_edicao": 2009,
+   "idioma": "pt",
+   "categoria": "yoga",
+   "descricao": "As aulas de Vivekananda e os Yoga Sutras de Patanjali, em português. Item 2 da lista do Estudante.",
+   "fonte": "E-book do Hadnu (hadnu.org), gerado em 29/12/2009. O arquivo não diz quem traduziu",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "E-book do Hadnu (hadnu.org), gerado em 29/12/2009. O arquivo não diz quem traduziu",
+     "tamanho": "369 KB",
+     "local": "livros/raja-yoga-pt-1.pdf"
+    }
+   ],
+   "pagina": "https://www.hadnu.org/",
+   "dominio_publico": "Vivekananda morreu em 1902: o original está em domínio público. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O Hadnu publica com o aviso 'Alguns direitos reservados. Conteúdo somente para uso pessoal e não-comercial' (rodapé de hadnu.org, conferido em 05/11/2026).",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/raja-yoga-pt.jpg"
+  },
+  {
+   "id": "konx-om-pax-pt",
+   "obra": "konx-om-pax",
+   "titulo": "Konx Om Pax",
+   "titulo_pt": "Konx Om Pax (em português, incompleto)",
+   "autor": "Aleister Crowley; trad. Instituto Aleister Crowley",
+   "ano_edicao": null,
+   "idioma": "pt",
+   "categoria": "thelema",
+   "descricao": "Parte de Konx Om Pax em português, começando por 'O Mundo Desperto', o conto de fadas cabalístico. A tradução está incompleta.",
+   "fonte": "Tradução do Instituto Aleister Crowley (o arquivo não traz data nem outros dados)",
+   "arquivos": [
+    {
+     "formato": "PDF",
+     "url": null,
+     "origem": "Tradução do Instituto Aleister Crowley (o arquivo não traz data nem outros dados)",
+     "tamanho": "92 KB",
+     "local": "livros/konx-om-pax-pt-1.pdf"
+    }
+   ],
+   "pagina": null,
+   "dominio_publico": "O texto original de Crowley (m. 1947) está em domínio público no Brasil desde 01/01/2018. A tradução é moderna e não está em domínio público (ver 'autorizacao').",
+   "autorizacao": "Hospedado com o crédito do tradutor e o link para a fonte. Arquivo servido como veio, sem alteração. O arquivo não traz licença.",
+   "conferido": "2026-11-05",
+   "capa": "img/capas/konx-om-pax-pt.jpg"
+  }
+ ],
+ "evitados": [
+  {
+   "titulo": "Magick in Theory and Practice (1929/1930)",
+   "por_que": "Texto em DP, mas o único scan da edição original no archive.org (b29825064, Wellcome) é de empréstimo restrito (arquivos 'private'), então o link não abre. As edições 'Magick: Liber ABA' (1994/1997, ed. Hymenaeus Beta) têm aparato editorial protegido. Do livro de 1930 só o Liber E está no Commons. A Wellcome Collection permite ler o exemplar de 1929 online (https://wellcomecollection.org/works?query=b29825064), mas o marca como 'In copyright' e não oferece PDF para baixar."
+  },
+  {
+   "titulo": "The Diary of a Drug Fiend — item b29826433 do archive.org",
+   "por_que": "Item da Wellcome restrito (empréstimo para pessoas com deficiência visual). Usamos o scan da mesma edição de 1922 hospedado no Wikimedia Commons."
+  },
+  {
+   "titulo": "The Book of Thoth (1944) e imagens do Tarô de Thoth",
+   "por_que": "O texto de Crowley está em DP, mas as pranchas são de Lady Frieda Harris (m. 1962), que só entram em DP no Brasil em 01/01/2033. A edição de 1991 no archive.org é moderna e restrita. Não incluir cartas do Thoth."
+  },
+  {
+   "titulo": "Magick: Liber ABA (1994/1997), Equinox vol. III nº 10 e vol. IV (edições Hymenaeus Beta/William Breeze)",
+   "por_que": "Edição, notas e reorganização modernas protegidas (O.T.O.)."
+  },
+  {
+   "titulo": "The Equinox — e-texts da O.T.O./Celephaïs (oto-equinox-vol-1-no-01-10, TheEquinox_201709, equinox-v1n1, 5-the-equinox-vol-i-no-iv)",
+   "por_que": "São textos redigitados com aviso '© Ordo Templi Orientis' e restrições de uso, ou reedições CreateSpace. Preferimos os scans fotográficos das edições originais (keepsilence.org)."
+  },
+  {
+   "titulo": "Traduções de Marcelo Ramos Motta (O Livro da Lei, Liber Aleph etc.)",
+   "por_que": "Motta morreu em 1987: as traduções e comentários dele estão protegidos até 2058. O item 'LiberaAlephVelCxi...' do archive.org traz um prefácio moderno."
+  },
+  {
+   "titulo": "O Livro da Lei (Hugin, 1998) e outras traduções modernas em português/espanhol",
+   "por_que": "Traduções de terceiros ainda protegidas."
+  },
+  {
+   "titulo": "Liber Aleph vel CXI",
+   "por_que": "Escrito em 1918, mas só publicado em 1962 (Germer/Motta). Não achamos texto 'cru' sem o aparato dessa edição."
+  },
+  {
+   "titulo": "Little Essays Toward Truth (item little-essays-towards-truth)",
+   "por_que": "O arquivo é uma reedição Amazon de 2021 (ISBN 9798547207914), não scan da edição de 1938. O texto está em DP, mas não há scan original verificado."
+  },
+  {
+   "titulo": "777 (1909), Eight Lectures on Yoga (1939), The Heart of the Master (1938), Moonchild (1929), Confessions vol. II (1929), Liber AL (1938), Tao Teh King, Olla (1946)",
+   "por_que": "Todos estão em DP, mas não achamos scan acessível da edição original. Os arquivos do archive.org são PDFs piratas de edições modernas (Weiser 1955/1970+, Sovereign Sanctuary 2004, Symonds & Grant 1969/1989) ou empréstimos restritos. Tao Teh King: os arquivos vêm do 'Equinox III:8' (edição moderna de 1975/76, com introdução de terceiros)."
+  },
+  {
+   "titulo": "The Law is for All (1975/1991, ed. Israel Regardie/Louis Wilkinson)",
+   "por_que": "Edição moderna com organização e introdução de terceiros (Regardie m. 1985). Restrita no archive.org."
+  },
+  {
+   "titulo": "Snowdrops from a Curate's Garden (item snowdrops_202502)",
+   "por_que": "Reedição da 100th Monkey Press (2008) com introdução moderna; não é a edição de 1904."
+  },
+  {
+   "titulo": "The Scorpion (1910) e Ali Sloper (1907) — itens the-scorpion / ali-sloper",
+   "por_que": "Reproduzem a edição Magick Theater de 1987. Ali Sloper já está em Konx Om Pax (1907)."
+  },
+  {
+   "titulo": "Liber LXX (item liber-lxx)",
+   "por_que": "Edição com '© 1988 Ordo Templi Orientis'."
+  },
+  {
+   "titulo": "The Star in the West (J. F. C. Fuller, 1907)",
+   "por_que": "Fuller morreu em 1966: protegido no Brasil até 01/01/2037."
+  },
+  {
+   "titulo": "Orpheu nº 1 e nº 2 (1915) — Gutenberg 23620/23621",
+   "por_que": "Têm textos de Almada Negreiros (m. 1970), Armando Côrtes-Rodrigues/'Violante de Cysneiros' (m. 1971) e Raul Leal (m. 1964), ainda protegidos no Brasil. Os textos de Pessoa e de Sá-Carneiro estão em DP, mas a revista inteira não."
+  },
+  {
+   "titulo": "Austin Osman Spare (todas as obras)",
+   "por_que": "Spare morreu em 1956: DP no Brasil só a partir de 01/01/2027."
+  },
+  {
+   "titulo": "Israel Regardie, The Golden Dawn (1937–40)",
+   "por_que": "Regardie morreu em 1985: protegido até 2056."
+  },
+  {
+   "titulo": "Papus, The Tarot of the Bohemians (trad. A. P. Morton, 1892/1896)",
+   "por_que": "Papus (m. 1916) está em DP, mas não conseguimos confirmar a data de morte do tradutor A. P. Morton. Se quiser incluir, use o original francês 'Le Tarot des Bohémiens' (1889)."
+  },
+  {
+   "titulo": "Pacotes 'Collected PDFs' / '100 books collection' / itens 'fringe' do archive.org",
+   "por_que": "Coleções de PDFs de edições modernas protegidas, sem procedência."
+  }
+ ],
+ "pacotes": [
+  {
+   "id": "estudante-aa",
+   "titulo": "Pacote Estudante da A∴A∴",
+   "resumo": "A lista oficial de leitura do grau de Estudante, na ordem em que Crowley a publicou em 1912. Antes de fazer o juramento de Probacionista, a pessoa passa três meses com estes livros e faz um exame sobre eles.",
+   "fontes": [
+    {
+     "titulo": "The Equinox, vol. I, nº 7 (março de 1912): 'must first pass three months as a Student of the Mysteries. He must possess the following books' (texto OCR no archive.org)",
+     "url": "https://archive.org/download/crowley-equinox_202110/The%20Equinox%20Vol.%201%2C%20No.%207_djvu.txt"
+    },
+    {
+     "titulo": "One Star in Sight (Magick in Theory and Practice, Paris, 1929, Apêndice II; exemplar da Wellcome Collection): o Estudante deve adquirir conhecimento intelectual geral 'conforme apresentados nos livros prescritos'",
+     "url": "https://wellcomecollection.org/works?query=b29825064"
+    },
+    {
+     "titulo": "Outer College da A∴A∴ (linhagem de Soror Meral): 'Student Reading Curriculum', com a mesma lista mais o Tao Teh King, Chuang Tzu e o Livro das Mentiras",
+     "url": "https://www.outercol.org/htmldoc/curriculum.html"
+    },
+    {
+     "titulo": "College of Thelema / Temple of Thelema: a Studentship foi criada por Crowley em 1912",
+     "url": "https://www.thelema.org/aa/"
+    }
+   ],
+   "itens": [
+    {
+     "livros": [
+      "curriculo-aa-1912"
+     ],
+     "por_que": "Comece pela própria página de 1912: é a ordem e as regras do exame."
+    },
+    {
+     "livros": [
+      "uma-estrela-a-vista",
+      "liber-lxi-pt",
+      "relato-aa-pt"
+     ],
+     "por_que": "Antes da lista, em português: Uma Estrela à Vista (o que é cada grau), Liber LXI (de onde veio a A∴A∴) e Um Relato da A∴A∴."
+    },
+    {
+     "livros": [
+      "equinox-i-1",
+      "equinox-i-2",
+      "equinox-i-3",
+      "equinox-i-4",
+      "equinox-i-5",
+      "equinox-i-6",
+      "equinox-i-7",
+      "equinox-i-8",
+      "equinox-i-9",
+      "equinox-i-10"
+     ],
+     "zip": false,
+     "por_que": "1. The Equinox, vol. I, nºs 1 a 10: as instruções oficiais da A∴A∴ (Liber E, Liber O, os livros sagrados). Ficam só como link porque cada número tem textos de outros autores ainda protegidos, como os de Fuller.",
+     "pagina_externa": {
+      "titulo": "The Equinox em português no Hadnu",
+      "url": "https://www.hadnu.org/equinox"
+     }
+    },
+    {
+     "livros": [
+      "raja-yoga",
+      "raja-yoga-pt"
+     ],
+     "por_que": "2. Raja Yoga, de Vivekananda: a base da concentração e da meditação que o Probacionista vai praticar."
+    },
+    {
+     "livros": [
+      "shiva-samhita",
+      "shiva-samhita-pt",
+      "hatha-yoga-pradipika-pt"
+     ],
+     "por_que": "3. Shiva Samhita ou Hatha Yoga Pradipika (a lista aceita um ou outro): o corpo, a respiração e as posturas. As duas têm versão em português."
+    },
+    {
+     "livros": [
+      "konx-om-pax",
+      "konx-om-pax-pt"
+     ],
+     "por_que": "4. Konx Om Pax: quatro textos de Crowley sobre iniciação, entre eles 'The Wake World', um conto de fadas sobre a Árvore da Vida."
+    },
+    {
+     "livros": [
+      "spiritual-guide"
+     ],
+     "por_que": "5. O Guia Espiritual, de Molinos: o lado da devoção e do silêncio, pela via cristã."
+    },
+    {
+     "pagina": "ferramenta_777.html",
+     "por_que": "6. 777: as tabelas de correspondências (planetas, deuses, cores, letras), o 'dicionário' de toda a magia da A∴A∴. Em português, na versão revisada; a ferramenta 777 do site busca no texto em inglês.",
+     "livros": [
+      "liber-777-pt"
+     ]
+    },
+    {
+     "livros": [
+      "dogme-rituel",
+      "transcendental-magic",
+      "dogma-ritual-pt"
+     ],
+     "por_que": "7. Dogma e Ritual da Alta Magia, de Lévi, em francês ou na tradução inglesa de Waite, como a lista permite."
+    },
+    {
+     "livros": [
+      "goetia-1904",
+      "goetia-pt"
+     ],
+     "por_que": "8. A Goetia: o ritual clássico de evocação, na edição que o próprio Crowley publicou em 1904."
+    },
+    {
+     "livros": [
+      "tannhauser"
+     ],
+     "por_que": "9. Tannhäuser: drama em verso sobre a queda e a redenção da alma."
+    },
+    {
+     "livros": [
+      "sword-of-song"
+     ],
+     "por_que": "10. A Espada da Canção: Crowley compara budismo, ceticismo e magia."
+    },
+    {
+     "livros": [
+      "time"
+     ],
+     "por_que": "11. Tempo: diálogo entre um cético britânico e um místico indiano."
+    },
+    {
+     "livros": [
+      "eleusis",
+      "eleusis-pt"
+     ],
+     "por_que": "12. Elêusis: ensaio irônico sobre religião e iniciação."
+    },
+    {
+     "livros": [
+      "abramelin"
+     ],
+     "por_que": "13. Abramelin: o ritual de seis meses para o Conhecimento e Conversação do Sagrado Anjo Guardião, a meta do Adepto."
+    },
+    {
+     "livros": [
+      "textos-taoismo",
+      "book-of-lies"
+     ],
+     "por_que": "Acréscimos do Outer College à lista de 1912: o Tao Teh King com Chuang Tzu (o currículo de 1919 também os indica) e o Livro das Mentiras."
+    },
+    {
+     "livros": [
+      "curriculo-aa-1919"
+     ],
+     "por_que": "Para depois: o currículo ampliado de 1919, que organiza a leitura por grau."
+    }
+   ],
+   "zips": {
+    "pt": {
+     "local": "livros/pacotes/estudante-aa-pt.zip",
+     "tamanho": "96,3 MB",
+     "arquivos": 21,
+     "outra_lingua": {
+      "en": [
+       "O currículo do Estudante da A∴A∴ (1912)",
+       "O Guia Espiritual",
+       "Tannhäuser: uma história de todos os tempos",
+       "A Espada da Canção",
+       "Tempo",
+       "O Livro da Magia Sagrada de Abramelin, o Mago",
+       "Tao Te King e Chuang Tzu (tradução de Legge)",
+       "O Livro das Mentiras",
+       "O currículo da A∴A∴ ampliado (1919)"
+      ]
+     },
+     "livros": {
+      "curriculo-aa-1912": "curriculo-aa-1912",
+      "uma-estrela-a-vista": "uma-estrela-a-vista",
+      "liber-lxi": "liber-lxi-pt",
+      "relato-aa": "relato-aa-pt",
+      "equinox-i-1": "equinox-i-1",
+      "equinox-i-2": "equinox-i-2",
+      "equinox-i-3": "equinox-i-3",
+      "equinox-i-4": "equinox-i-4",
+      "equinox-i-5": "equinox-i-5",
+      "equinox-i-6": "equinox-i-6",
+      "equinox-i-7": "equinox-i-7",
+      "equinox-i-8": "equinox-i-8",
+      "equinox-i-9": "equinox-i-9",
+      "equinox-i-10": "equinox-i-10",
+      "raja-yoga": "raja-yoga-pt",
+      "shiva-samhita": "shiva-samhita-pt",
+      "hatha-yoga-pradipika": "hatha-yoga-pradipika-pt",
+      "konx-om-pax": "konx-om-pax-pt",
+      "spiritual-guide": "spiritual-guide",
+      "liber-777": "liber-777-pt",
+      "dogme-rituel": "dogma-ritual-pt",
+      "goetia": "goetia-pt",
+      "tannhauser": "tannhauser",
+      "sword-of-song": "sword-of-song",
+      "time": "time",
+      "eleusis": "eleusis-pt",
+      "abramelin": "abramelin",
+      "textos-taoismo": "textos-taoismo",
+      "book-of-lies": "book-of-lies",
+      "curriculo-aa-1919": "curriculo-aa-1919"
+     }
+    },
+    "en": {
+     "local": "livros/pacotes/estudante-aa-en.zip",
+     "tamanho": "106,7 MB",
+     "arquivos": 21,
+     "outra_lingua": {
+      "pt": [
+       "Uma Estrela à Vista",
+       "Liber LXI vel Causæ: a Lição Preliminar",
+       "Um Relato da A∴A∴",
+       "Hatha Yoga Pradipika",
+       "Liber 777 (777 Revisado)"
+      ]
+     },
+     "livros": {
+      "curriculo-aa-1912": "curriculo-aa-1912",
+      "uma-estrela-a-vista": "uma-estrela-a-vista",
+      "liber-lxi": "liber-lxi-pt",
+      "relato-aa": "relato-aa-pt",
+      "equinox-i-1": "equinox-i-1",
+      "equinox-i-2": "equinox-i-2",
+      "equinox-i-3": "equinox-i-3",
+      "equinox-i-4": "equinox-i-4",
+      "equinox-i-5": "equinox-i-5",
+      "equinox-i-6": "equinox-i-6",
+      "equinox-i-7": "equinox-i-7",
+      "equinox-i-8": "equinox-i-8",
+      "equinox-i-9": "equinox-i-9",
+      "equinox-i-10": "equinox-i-10",
+      "raja-yoga": "raja-yoga",
+      "shiva-samhita": "shiva-samhita",
+      "hatha-yoga-pradipika": "hatha-yoga-pradipika-pt",
+      "konx-om-pax": "konx-om-pax",
+      "spiritual-guide": "spiritual-guide",
+      "liber-777": "liber-777-pt",
+      "dogme-rituel": "transcendental-magic",
+      "goetia": "goetia-1904",
+      "tannhauser": "tannhauser",
+      "sword-of-song": "sword-of-song",
+      "time": "time",
+      "eleusis": "eleusis",
+      "abramelin": "abramelin",
+      "textos-taoismo": "textos-taoismo",
+      "book-of-lies": "book-of-lies",
+      "curriculo-aa-1919": "curriculo-aa-1919"
+     }
+    }
+   },
+   "zip": {
+    "local": "livros/pacotes/estudante-aa-pt.zip",
+    "tamanho": "96,3 MB",
+    "arquivos": 21
+   }
+  },
+  {
+   "id": "essenciais",
+   "titulo": "Pacote Essenciais de Thelema",
+   "resumo": "Para quem está começando: o Livro da Lei, os textos curtos que o explicam e as duas narrativas de Crowley mais fáceis de ler.",
+   "fontes": [
+    {
+     "titulo": "Curriculum of A∴A∴, The Equinox, vol. III, nº 1 (1919): o Livro da Lei é 'the foundation of the New Æon'; o Liber DCCCXXXVII (The Law of Liberty) explica a Lei 'in reference to certain ethical problems'",
+     "url": "https://archive.org/details/crowley-equinox_202110"
+    }
+   ],
+   "itens": [
+    {
+     "texto": "liber-al",
+     "titulo": "O Livro da Lei (Liber AL vel Legis)",
+     "por_que": "O texto que funda Thelema, recebido no Cairo em 1904. Leia direto no site, em inglês e em português, e não esqueça o Comentário curto do fim."
+    },
+    {
+     "livros": [
+      "law-of-liberty"
+     ],
+     "por_que": "A Lei da Liberdade: Crowley explica que 'faze o que tu queres' é uma lei de liberdade, não de capricho."
+    },
+    {
+     "livros": [
+      "passando-novo-eon"
+     ],
+     "por_que": "Passando do Velho ao Novo Éon, de Frater Achad: uma palestra curta, em português, sobre o que muda com a Lei."
+    },
+    {
+     "livros": [
+      "uma-estrela-a-vista"
+     ],
+     "por_que": "Uma Estrela à Vista: como funciona a A∴A∴, grau por grau, em português."
+    },
+    {
+     "livros": [
+      "liber-legis-1909"
+     ],
+     "por_que": "O Livro da Lei como saiu em 1909, para ver o texto original impresso."
+    },
+    {
+     "texto": "liber-x",
+     "titulo": "Liber Porta Lucis",
+     "por_que": "Um livro sagrado curto que diz por que a A∴A∴ existe e o que ela oferece a quem busca."
+    },
+    {
+     "livros": [
+      "book-of-lies"
+     ],
+     "por_que": "O Livro das Mentiras: capítulos de uma página, cheios de humor, para ler um por dia."
+    },
+    {
+     "livros": [
+      "book-four"
+     ],
+     "por_que": "Livro Quatro (partes I e II): meditação e magia explicadas em linguagem simples."
+    },
+    {
+     "livros": [
+      "diary-drug-fiend"
+     ],
+     "por_que": "Diário de um Drogado: o romance que melhor mostra a ideia de Vontade Verdadeira na prática."
+    },
+    {
+     "livros": [
+      "confessions-1"
+     ],
+     "por_que": "As Confissões, vol. I: a vida de Crowley contada por ele, até a Golden Dawn."
+    },
+    {
+     "livros": [
+      "hino-a-pa"
+     ],
+     "por_que": "Hino a Pã, na tradução de Fernando Pessoa (1931): o texto de Crowley mais importante em português."
+    },
+    {
+     "texto": "liber-lxv",
+     "titulo": "Liber LXV (O Coração Cingido pela Serpente)",
+     "zip": false,
+     "por_que": "Para quando o resto já estiver lido: o livro sagrado sobre a relação com o Anjo."
+    }
+   ],
+   "zip": {
+    "local": "livros/pacotes/essenciais.zip",
+    "tamanho": "83,5 MB",
+    "arquivos": 9
+   }
+  },
+  {
+   "id": "yoga-meditacao",
+   "titulo": "Pacote Yoga e meditação",
+   "resumo": "O lado místico do sistema: postura, respiração, concentração e silêncio, do jeito que a A∴A∴ pede ao Probacionista e ao Zelator.",
+   "fontes": [
+    {
+     "titulo": "One Star in Sight (1929): o trabalho do Zelator é 'alcançar sucesso completo em Āsana e Prāṇāyāma'",
+     "url": "https://wellcomecollection.org/works?query=b29825064"
+    },
+    {
+     "titulo": "Curriculum of A∴A∴, The Equinox, vol. III, nº 1 (1919): Shiva Sanhita, Hathayoga Pradipika, Tao Teh King, Spiritual Guide",
+     "url": "https://archive.org/details/crowley-equinox_202110"
+    }
+   ],
+   "itens": [
+    {
+     "livros": [
+      "book-four"
+     ],
+     "por_que": "Livro Quatro, parte I: Crowley explica ásana, pranayama, dharana e dhyana sem mistério."
+    },
+    {
+     "livros": [
+      "equinox-i-1"
+     ],
+     "zip": false,
+     "por_que": "Equinox I(1) traz o Liber E, os exercícios básicos e o diário de prática. É link porque o número tem textos de terceiros."
+    },
+    {
+     "pagina": "pratica.html",
+     "titulo": "Cronômetro de prática do site",
+     "por_que": "Para cronometrar ásana e pranayama e anotar o registro do Liber E enquanto lê."
+    },
+    {
+     "livros": [
+      "raja-yoga",
+      "raja-yoga-pt"
+     ],
+     "por_que": "Raja Yoga: os Yoga Sutras de Patanjali comentados por Vivekananda."
+    },
+    {
+     "livros": [
+      "hatha-yoga-pradipika-pt"
+     ],
+     "por_que": "Hatha Yoga Pradipika em português, com notas de Pedro Kupfer: posturas, respiração e selos."
+    },
+    {
+     "livros": [
+      "shiva-samhita-pt",
+      "shiva-samhita"
+     ],
+     "por_que": "Shiva Samhita: o corpo sutil e o prana, em português e em inglês."
+    },
+    {
+     "livros": [
+      "time"
+     ],
+     "por_que": "Tempo: um cético britânico e um místico indiano discutem o tempo e a meditação."
+    },
+    {
+     "livros": [
+      "textos-taoismo",
+      "khing-kang-king"
+     ],
+     "por_que": "O Tao Te King na tradução de Legge e a versão em verso de Crowley do Clássico da Pureza."
+    },
+    {
+     "livros": [
+      "spiritual-guide"
+     ],
+     "por_que": "O Guia Espiritual: o silêncio interior pelo caminho cristão."
+    },
+    {
+     "livros": [
+      "varieties"
+     ],
+     "por_que": "As Variedades da Experiência Religiosa: mostra que as experiências místicas se parecem em todas as religiões."
+    }
+   ],
+   "zips": {
+    "pt": {
+     "local": "livros/pacotes/yoga-meditacao-pt.zip",
+     "tamanho": "48,3 MB",
+     "arquivos": 10,
+     "outra_lingua": {
+      "en": [
+       "Livro Quatro (partes I e II)",
+       "Tempo",
+       "Tao Te King e Chuang Tzu (tradução de Legge)",
+       "Khing Kang King: o Clássico da Pureza",
+       "O Guia Espiritual",
+       "As Variedades da Experiência Religiosa"
+      ]
+     },
+     "livros": {
+      "book-four": "book-four",
+      "equinox-i-1": "equinox-i-1",
+      "raja-yoga": "raja-yoga-pt",
+      "hatha-yoga-pradipika": "hatha-yoga-pradipika-pt",
+      "shiva-samhita": "shiva-samhita-pt",
+      "time": "time",
+      "textos-taoismo": "textos-taoismo",
+      "khing-kang-king": "khing-kang-king",
+      "spiritual-guide": "spiritual-guide",
+      "varieties": "varieties"
+     }
+    },
+    "en": {
+     "local": "livros/pacotes/yoga-meditacao-en.zip",
+     "tamanho": "48,0 MB",
+     "arquivos": 10,
+     "outra_lingua": {
+      "pt": [
+       "Hatha Yoga Pradipika"
+      ]
+     },
+     "livros": {
+      "book-four": "book-four",
+      "equinox-i-1": "equinox-i-1",
+      "raja-yoga": "raja-yoga",
+      "hatha-yoga-pradipika": "hatha-yoga-pradipika-pt",
+      "shiva-samhita": "shiva-samhita",
+      "time": "time",
+      "textos-taoismo": "textos-taoismo",
+      "khing-kang-king": "khing-kang-king",
+      "spiritual-guide": "spiritual-guide",
+      "varieties": "varieties"
+     }
+    }
+   },
+   "zip": {
+    "local": "livros/pacotes/yoga-meditacao-pt.zip",
+    "tamanho": "48,3 MB",
+    "arquivos": 10
+   }
+  },
+  {
+   "id": "cabala-777",
+   "titulo": "Pacote Cabala e 777",
+   "resumo": "A Árvore da Vida, as letras hebraicas e as tabelas de correspondências. One Star in Sight pede ao Practicus que 'estude a Cabala'.",
+   "fontes": [
+    {
+     "titulo": "One Star in Sight (1929): o Practicus deve completar o treino intelectual 'e em particular que estude a Cabala'",
+     "url": "https://wellcomecollection.org/works?query=b29825064"
+    },
+    {
+     "titulo": "Curriculum of A∴A∴ (1919): Kabbala Denudata e The Kabbalah Unveiled, 'a good elementary introduction to the subject'",
+     "url": "https://archive.org/details/crowley-equinox_202110"
+    }
+   ],
+   "itens": [
+    {
+     "pagina": "arvore_vida.html",
+     "titulo": "Árvore da Vida do site",
+     "por_que": "Comece pelo mapa: as dez esferas e os 22 caminhos, com os nomes em português."
+    },
+    {
+     "livros": [
+      "sepher-yetzirah"
+     ],
+     "por_que": "Sepher Yetzirah: o livro mais antigo da Cabala, sobre as letras e a criação."
+    },
+    {
+     "livros": [
+      "kabbalah-unveiled"
+     ],
+     "por_que": "A Kabbalah Desvelada, de Mathers: a introdução que o currículo de 1919 recomenda."
+    },
+    {
+     "pagina": "ferramenta_777.html",
+     "por_que": "777: as tabelas de correspondências de Crowley, em português. Para buscar no texto em inglês, use a ferramenta 777 do site.",
+     "livros": [
+      "liber-777-pt"
+     ]
+    },
+    {
+     "pagina": "ferramenta_gematria.html",
+     "titulo": "Gematria do site",
+     "por_que": "Para somar o valor das palavras em hebraico e grego enquanto estuda."
+    },
+    {
+     "texto": "liber-cd",
+     "titulo": "Liber Tau",
+     "zip": false,
+     "por_que": "Um livro sagrado curto sobre as letras de Tarô e a Cabala das Três Letras."
+    },
+    {
+     "livros": [
+      "agrippa-1651"
+     ],
+     "por_que": "Os Três Livros de Filosofia Oculta, de Agrippa: a fonte das tabelas que viraram a 777."
+    },
+    {
+     "livros": [
+      "the-magus"
+     ],
+     "por_que": "The Magus, de Barrett (1801): resume Agrippa e foi lido por toda a Golden Dawn."
+    }
+   ],
+   "zip": {
+    "local": "livros/pacotes/cabala-777.zip",
+    "tamanho": "74,1 MB",
+    "arquivos": 5
+   }
+  },
+  {
+   "id": "taro-thoth",
+   "titulo": "Pacote Tarô de Thoth",
+   "resumo": "Tudo o que é livre para estudar o tarô de Crowley. O Livro de Thoth (1944) e as cartas de Frieda Harris ainda não estão livres no Brasil (até 2033), então o caminho passa pelas fontes que vieram antes.",
+   "fontes": [
+    {
+     "titulo": "Equinox I(8), 1912: 'A Description of the Cards of the Tarot', base do que viria a ser o Livro de Thoth",
+     "url": "https://archive.org/details/crowley-equinox_202110"
+    },
+    {
+     "titulo": "Frieda Harris morreu em 1962; as pinturas entram em domínio público no Brasil em 01/01/2033 (Lei 9.610/98, art. 41)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm"
+    }
+   ],
+   "itens": [
+    {
+     "livros": [
+      "equinox-i-8"
+     ],
+     "zip": false,
+     "por_que": "A descrição das 78 cartas feita por Crowley em 1912, antes do baralho existir."
+    },
+    {
+     "texto": "liber-ccxxxi",
+     "titulo": "Liber CCXXXI (Arcanorum)",
+     "zip": false,
+     "por_que": "O livro sagrado dos 22 Atus e de seus gênios, em inglês e português."
+    },
+    {
+     "livros": [
+      "dogme-rituel",
+      "transcendental-magic",
+      "dogma-ritual-pt"
+     ],
+     "por_que": "Lévi foi quem ligou os 22 Arcanos às 22 letras hebraicas; Crowley parte daí."
+    },
+    {
+     "livros": [
+      "liber-777-pt"
+     ],
+     "por_que": "A 777 traz as atribuições de cada carta aos caminhos, letras, planetas e signos, em português."
+    },
+    {
+     "livros": [
+      "pictorial-key-tarot",
+      "rws-deck"
+     ],
+     "por_que": "O tarô de Waite e Pamela Smith (1909/1910): bom para comparar símbolo por símbolo com o Thoth."
+    },
+    {
+     "pagina": "tarot.html",
+     "titulo": "As cartas de Thoth no site",
+     "por_que": "O guia das 78 cartas com as correspondências de cada uma."
+    },
+    {
+     "pagina": "oraculo.html",
+     "titulo": "Oráculo de Thoth",
+     "por_que": "Para praticar a leitura: tire as cartas e veja o significado de cada posição."
+    }
+   ],
+   "zips": {
+    "pt": {
+     "local": "livros/pacotes/taro-thoth-pt.zip",
+     "tamanho": "10,0 MB",
+     "arquivos": 3,
+     "outra_lingua": {
+      "en": [
+       "A Chave Ilustrada do Tarô"
+      ]
+     },
+     "livros": {
+      "equinox-i-8": "equinox-i-8",
+      "dogme-rituel": "dogma-ritual-pt",
+      "liber-777": "liber-777-pt",
+      "pictorial-key-tarot": "pictorial-key-tarot",
+      "rws-deck": "rws-deck"
+     }
+    },
+    "en": {
+     "local": "livros/pacotes/taro-thoth-en.zip",
+     "tamanho": "26,7 MB",
+     "arquivos": 3,
+     "outra_lingua": {
+      "pt": [
+       "Liber 777 (777 Revisado)"
+      ]
+     },
+     "livros": {
+      "equinox-i-8": "equinox-i-8",
+      "dogme-rituel": "transcendental-magic",
+      "liber-777": "liber-777-pt",
+      "pictorial-key-tarot": "pictorial-key-tarot",
+      "rws-deck": "rws-deck"
+     }
+    }
+   },
+   "zip": {
+    "local": "livros/pacotes/taro-thoth-pt.zip",
+    "tamanho": "10,0 MB",
+    "arquivos": 3
+   }
+  }
+ ],
+ "baixar_tudo": [
+  {
+   "id": "livros-sagrados",
+   "titulo": "Livros sagrados em PDF (português e inglês)",
+   "local": "livros/pacotes/livros-sagrados.zip",
+   "tamanho": "1,2 MB",
+   "arquivos": 14
+  },
+  {
+   "id": "tudo-portugues",
+   "titulo": "Tudo em português",
+   "local": "livros/pacotes/tudo-portugues.zip",
+   "tamanho": "64,7 MB",
+   "arquivos": 29
+  },
+  {
+   "id": "tudo-ingles-1",
+   "titulo": "Tudo em inglês, parte 1: Thelema, poesia, romances, tarô e yoga",
+   "local": "livros/pacotes/tudo-ingles-1.zip",
+   "tamanho": "173,1 MB",
+   "arquivos": 42
+  },
+  {
+   "id": "tudo-ingles-2",
+   "titulo": "Tudo em inglês, parte 2: magia, cabala e clássicos relacionados (e os livros em francês)",
+   "local": "livros/pacotes/tudo-ingles-2.zip",
+   "tamanho": "219,2 MB",
+   "arquivos": 21
+  }
+ ]
+}

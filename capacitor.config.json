@@ -1,0 +1,29 @@
+{
+  "appId": "wiki.thelema.app",
+  "appName": "Thelema Wiki",
+  "webDir": "www",
+  "backgroundColor": "#0b0a08",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0b0a08"
+  },
+  "ios": {
+    "backgroundColor": "#0b0a08",
+    "contentInset": "automatic"
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "SplashScreen": {
+      "launchShowDuration": 900,
+      "launchAutoHide": true,
+      "backgroundColor": "#0b0a08",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_resh",
+      "iconColor": "#B8913A"
+    }
+  }
+}

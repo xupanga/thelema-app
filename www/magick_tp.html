@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guia de leitura de Magick in Theory and Practice (Crowley, 1929) | thelema.wiki</title>
+  <meta name="description" content="Índice de capítulos com página do PDF e glossário de termos-chave com trechos literais curtos de Magick in Theory and Practice (1929), para estudo.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' rx='22' fill='%230f0c18'/%3E%3Cpath d='M0-36L31.2 18-31.2-18 0 36 31.2-18-31.2 18Z' fill='none' stroke='%23e9c46a' stroke-width='7' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#141216">
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=20261128b">
+  <link rel="stylesheet" href="assets/ferramentas.css?v=20261113a">
+  <link rel="stylesheet" href="assets/legado.css?v=20261113a">
+  <script src="assets/site.js?v=20261111a" defer></script>
+  <style>
+    .aviso { border-left: 4px solid var(--destaque); padding: .5rem .9rem; background: var(--painel); border-radius: 6px; margin: .8rem 0; }
+    ol.indice { list-style: none; padding: 0; margin: 0; }
+    ol.indice li { display: flex; flex-wrap: wrap; gap: .3rem .8rem; justify-content: space-between; align-items: baseline;
+      padding: .5rem .8rem; border-bottom: 1px solid #3a2f5a; }
+    ol.indice li.nivel-2 { padding-left: 2rem; font-size: .93rem; color: var(--texto-suave); }
+    ol.indice .pg { color: var(--destaque); font-weight: 700; white-space: nowrap; }
+    ol.indice button { font: inherit; font-size: .85rem; color: var(--texto); background: #2c2444; border: 1px solid var(--linha);
+      border-radius: 999px; padding: .2rem .65rem; cursor: pointer; }
+    .busca-linha { display: grid; grid-template-columns: 1fr; gap: .6rem; margin: .6rem 0 1rem; }
+    @media (min-width: 640px) { .busca-linha { grid-template-columns: 2fr 1fr; } }
+    .busca-linha label { display: block; font-size: .95rem; color: var(--texto-suave); margin-bottom: .2rem; }
+    .busca-linha select { width: 100%; font: inherit; color: var(--texto); background: #2c2444; border: 1px solid var(--linha);
+      border-radius: 10px; padding: .55rem .7rem; }
+    blockquote.trecho { margin: .35rem 0; padding: .45rem .8rem; border-left: 3px solid var(--linha); background: #1a1528;
+      font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+    .acoes { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .4rem; }
+    .acoes button { font: inherit; font-size: .9rem; color: var(--texto); background: #2c2444; border: 1px solid var(--linha);
+      border-radius: 10px; padding: .4rem .8rem; cursor: pointer; }
+    .orig { font-size: .8em; font-style: italic; color: var(--texto-suave); }
+    p.traducao { margin: .3rem 0 .2rem; }
+    p.traducao b { font-weight: 600; color: var(--texto-suave); font-size: .85rem; }
+    mark { background: var(--destaque); color: #000; border-radius: 3px; padding: 0 .1em; }
+    .livro-pt { margin: .4rem 0 1.2rem; }
+    .acoes-livro { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 .5rem; }
+    .acoes-livro .botao { text-decoration: none; }
+    ol.indice a.ler-pt { font-size: .85rem; white-space: nowrap; }
+  </style>
+  <!-- seo -->
+  <link rel="canonical" href="https://thelema.wiki/magick_tp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="thelema.wiki">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Guia de leitura de Magick in Theory and Practice (Crowley, 1929)">
+  <meta property="og:description" content="Índice de capítulos com página do PDF e glossário de termos-chave com trechos literais curtos de Magick in Theory and Practice (1929), para estudo.">
+  <meta property="og:url" content="https://thelema.wiki/magick_tp.html">
+  <meta property="og:image" content="https://thelema.wiki/img/web/aleister-crowley-2-700.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "thelema.wiki", "item": "https://thelema.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Guia de leitura de Magick in Theory and Practice (Crowley, 1929)", "item": "https://thelema.wiki/magick_tp.html"}]}</script>
+  <!-- /seo -->
+</head>
+<body class="pg-legado">
+  <!-- casca:topo -->
+  <link rel="stylesheet" href="assets/casca.css?v=20261128c">
+  <script src="assets/casca.js?v=20261128c" defer></script>
+  <script>try{var q=/[?&]tema=(claro|escuro)/.exec(location.search);var t=q?q[1]:localStorage.getItem('thelema.tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='claro';if(t==='claro')document.documentElement.setAttribute('data-tema','claro');}catch(e){}</script>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progresso" aria-hidden="true"></div>
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="marca" href="index.html" aria-label="thelema.wiki, início"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+      <nav class="nav" aria-label="Menu principal">
+        <div class="nav-grupo">
+          <a class="nav-g" href="ferramentas.html">Ferramentas</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ferramentas" aria-label="Ferramentas: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub nav-mega" id="sub-ferramentas">
+            <li class="mega-grupo"><p class="sub-titulo" id="m-arvore">Árvore da Vida e Cabala</p><ul aria-labelledby="m-arvore"><li><a href="777.html">Árvore da Vida</a></li><li><a href="ferramenta_gematria.html">Gematria</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-taro">Tarô</p><ul aria-labelledby="m-taro"><li><a href="oraculo.html">Oráculo de Thoth</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-rituais">Rituais</p><ul aria-labelledby="m-rituais"><li><a href="ritual.html">Ritual do Pentagrama</a></li><li><a href="ritual-resh.html">Liber Resh</a></li><li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li><li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-dia">Dia mágico e astrologia</p><ul aria-labelledby="m-dia"><li><a href="agora.html">O dia mágico, agora</a></li><li><a href="data-magica.html">Data mágica</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-pratica">Prática</p><ul aria-labelledby="m-pratica"><li><a href="silencio.html">Silêncio e diário</a></li><li><a href="sigilo.html">Gerador de sigilos</a></li><li><a href="pratica.html">Cronômetro de prática</a></li></ul></li>
+            <li class="mega-mais"><ul><li><a href="artigos.html">Rituais e artigos em texto</a></li><li><a href="ferramentas.html">Todas as ferramentas</a></li></ul></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="historia.html">História</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-historia" aria-label="História: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-historia">
+            <li><a href="historia.html">A história no Brasil</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelemitas.html">Thelemitas</a></li>
+            <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+            <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="mapa.html">Ordens</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ordens" aria-label="Ordens: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-ordens">
+            <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+            <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+            <li><a href="oto.html">O.T.O. no Brasil</a></li>
+            <li><a href="mapa.html">Mapa das ordens</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g atual" href="textos.html">Livros</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-livros" aria-label="Livros: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-livros">
+            <li><a href="textos.html">Livros sagrados</a></li>
+            <li><a href="biblioteca.html">Biblioteca</a></li>
+            <li><a href="magick_tp.html" aria-current="page">Guia do livro Magick</a></li>
+            <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
+            <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
+            <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
+            <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+          </ul>
+        </div>
+        <a class="nav-d" href="espelhos.html">Espelhos</a>
+      </nav>
+      <button class="busca-botao" type="button" aria-expanded="false" aria-controls="busca-painel" aria-label="Buscar no site"><svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar</span></button>
+      <button class="tema-botao" type="button" aria-label="Mudar para o tema claro" title="Tema claro ou escuro"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="gaveta"><i aria-hidden="true"></i>Menu</button>
+    </div>
+    <div class="busca-painel" id="busca-painel" hidden>
+      <div class="busca-campo">
+        <svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="sr" for="busca-site">Buscar no site</label>
+        <input id="busca-site" type="search" placeholder="Motta, Liber AL, Nuit, Rio de Janeiro…" autocomplete="off" spellcheck="false" enterkeyhint="go"
+               role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list">
+        <button class="busca-fecha" type="button" aria-label="Fechar a busca">Fechar</button>
+      </div>
+      <p class="busca-estado" id="busca-estado" aria-live="polite"></p>
+      <div class="busca-lista" id="busca-lista" role="listbox" aria-label="Resultados da busca"></div>
+    </div>
+  </header>
+  <div class="gaveta" id="gaveta" aria-hidden="true">
+    <div class="gaveta-destaques" role="group" aria-label="Atalhos">
+      <a href="index.html">Início</a>
+      <a href="ferramentas.html">Ferramentas</a>
+      <a href="o-que-e-thelema.html">O que é Thelema</a>
+      <a href="espelhos.html">Espelhos</a>
+    </div>
+    <div class="gaveta-grupos">
+      <section>
+        <h2>Ferramentas</h2>
+        <ul>
+          <li class="sub-titulo">Árvore da Vida e Cabala</li>
+          <li><a href="777.html">Árvore da Vida</a></li>
+          <li><a href="ferramenta_gematria.html">Gematria</a></li>
+          <li class="sub-titulo">Tarô</li>
+          <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+          <li class="sub-titulo">Rituais</li>
+          <li><a href="ritual.html">Ritual do Pentagrama</a></li>
+          <li><a href="ritual-resh.html">Liber Resh</a></li>
+          <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
+          <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+          <li class="sub-titulo">Dia mágico e astrologia</li>
+          <li><a href="agora.html">O dia mágico, agora</a></li>
+          <li><a href="data-magica.html">Data mágica</a></li>
+          <li class="sub-titulo">Prática</li>
+          <li><a href="silencio.html">Silêncio e diário</a></li>
+          <li><a href="sigilo.html">Gerador de sigilos</a></li>
+          <li><a href="pratica.html">Cronômetro de prática</a></li>
+          <li class="sub-titulo">Mais</li>
+          <li><a href="artigos.html">Rituais e artigos em texto</a></li>
+          <li><a href="ferramentas.html">Todas as ferramentas</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>História</h2>
+        <ul>
+          <li><a href="historia.html">A história no Brasil</a></li>
+          <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li><a href="thelemitas.html">Thelemitas</a></li>
+          <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+          <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Ordens</h2>
+        <ul>
+          <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+          <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+          <li><a href="oto.html">O.T.O. no Brasil</a></li>
+          <li><a href="mapa.html">Mapa das ordens</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Livros</h2>
+        <ul>
+          <li><a href="textos.html">Livros sagrados</a></li>
+          <li><a href="biblioteca.html">Biblioteca</a></li>
+          <li><a href="magick_tp.html" aria-current="page">Guia do livro Magick</a></li>
+          <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
+          <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
+          <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
+          <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+        </ul>
+      </section>
+    </div>
+    <p>thelema.wiki — Thelema em português, com fonte.</p>
+  </div>
+  <nav class="barra-cel" aria-label="Atalhos">
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Início</a>
+    <a href="ferramentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14.2 9.8 20.5 12 14.2 14.2 12 20.5 9.8 14.2 3.5 12 9.8 9.8Z"/></svg>Ferramentas</a>
+    <a href="historia.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>História</a>
+    <a href="textos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>Livros</a>
+    <button type="button" onclick="document.querySelector('.menu-botao').click()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Mais</button>
+  </nav>
+  <nav class="migalha" aria-label="Você está em">
+    <ol class="caixa"><li><a href="index.html">Início</a></li><li><a href="textos.html">Livros</a></li><li><span aria-current="page">Guia do livro Magick</span></li></ol>
+  </nav>
+  <!-- /casca:topo -->
+
+  <main id="conteudo" class="legado">
+    <section class="abertura">
+      <div class="caixa">
+        <h1 class="sr">Guia de leitura: <em>Magick in Theory and Practice</em></h1>
+      </div>
+    </section>
+    <div class="caixa legado-corpo">
+    <div class="livro-pt">
+      <p class="acoes-livro"><a class="botao cheio" href="livros/magick-teoria-e-pratica-pt.pdf" download>Baixar o livro em português (PDF · 2,9 MB)</a> <a class="botao" href="livros/magick-teoria-e-pratica-pt.epub" download>EPUB · 1,7 MB</a></p>
+      <p class="legenda">Tradução integral do thelema.wiki, feita do texto de 1929: Hino a Pã, Introdução, Capítulos 0 a XXI e os sete apêndices (Liber Samekh, tabelas, Missa Gnóstica, Liber O e os demais rituais). No índice abaixo, “ler em português” abre o capítulo na tradução.</p>
+    </div>
+    <p><em>Magick in Theory and Practice</em> (<em>Magick em Teoria e Prática</em>) é o livro em que Crowley explica a sua Magick, a magia de Thelema. Este guia traz os capítulos em português, com a página do PDF, e um glossário dos termos principais: cada termo tem o trecho original em inglês e uma tradução ao lado.</p>
+    <details class="aviso" role="note"><summary>Sobre esta página e a fonte</summary><div>
+      <p><strong>Sobre o texto.</strong> Os trechos vêm de um <strong>OCR</strong> (reconhecimento automático de texto) de uma digitalização, arquivo <code>fontes/magick_theory_practice.txt</code>. Podem aparecer erros pequenos, como espaços faltando (“isa” em vez de “is a”); eles foram mantidos, para que o trecho seja literal. Quando ajuda, a observação aponta o erro.</p>
+      <p><strong>Para estudo.</strong> Cada trecho é curto (no máximo duas frases) e serve só para localizar a ideia no livro. A tradução que acompanha cada trecho é livre, só para ajudar a ler; não substitui o livro. Leia o capítulo inteiro.</p>
+      <p><strong>Páginas.</strong> “p.” é a página do <strong>PDF</strong> (marcador do arquivo), não o número impresso no livro. Esta digitalização vai até o <strong>Capítulo XIV</strong>. O sumário (p. 32) cita os capítulos XV a XXI, mas eles não estão neste arquivo e por isso ficaram de fora do índice.</p>
+    </div></details>
+
+    <section aria-labelledby="titulo-indice">
+      <h2 id="titulo-indice">Índice de capítulos</h2>
+      <p class="contador" id="resumo-indice"></p>
+      <ol class="indice" id="indice"></ol>
+    </section>
+
+    <section aria-labelledby="titulo-glossario">
+      <h2 id="titulo-glossario" tabindex="-1">Glossário de termos-chave</h2>
+      <div class="busca-linha">
+        <div>
+          <label for="busca">Buscar termo (inglês ou português)</label>
+          <input type="search" id="busca" autocomplete="off" placeholder="ex.: Vontade, Will, Abismo, Babalon" aria-describedby="dica-busca">
+          <p class="legenda" id="dica-busca">Procura no termo, no trecho em inglês e na tradução. Não diferencia maiúsculas nem acentos.</p>
+        </div>
+        <div>
+          <label for="filtro-cap">Capítulo</label>
+          <select id="filtro-cap"><option value="">Todos os capítulos</option></select>
+        </div>
+      </div>
+      <div class="acoes"><button type="button" id="limpar">Limpar busca e filtro</button></div>
+      <p class="contador" id="contador" aria-live="polite" role="status"></p>
+      <dl class="glossario" id="glossario"></dl>
+    </section>
+
+    <p class="fonte">Dados: <a href="magick_tp_dados.js">magick_tp_dados.js</a>. Cada trecho foi conferido por programa contra a página indicada do OCR.</p>
+      </div>
+  </main>
+
+  <!-- casca:rodape -->
+  <footer class="rodape">
+    <div class="caixa">
+      <p class="rodape-grande" aria-hidden="true">93 · 93/93</p>
+      <div class="rodape-colunas">
+        <div>
+          <a class="marca" href="index.html"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+          <p style="margin-top:16px">Um guia independente sobre a história de Thelema no Brasil. Não fala em nome de nenhuma ordem. Cada fato tem fonte.</p>
+        </div>
+        <div>
+          <h4>Comece aqui</h4>
+          <ul>
+            <li><a href="o-que-e-thelema.html">O que é Thelema</a></li>
+            <li><a href="como-entrar-na-aa.html">Como entrar na A∴A∴</a></li>
+            <li><a href="o-que-e-oto.html">O que é a O.T.O.</a></li>
+            <li><a href="onde-tem-oto.html">Onde tem O.T.O. no Brasil</a></li>
+            <li><a href="glossario.html">Glossário</a></li>
+            <li><a href="fontes.html">Fontes e créditos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>História e ordens</h4>
+          <ul>
+            <li><a href="historia.html">A história de Thelema no Brasil</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelemitas.html">Thelemitas brasileiros</a></li>
+            <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
+            <li><a href="internet-br.html">Thelema na internet antiga</a></li>
+            <li><a href="espelhos.html">Espelhos de sites thelêmicos</a></li>
+            <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
+            <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
+            <li><a href="oto.html">O.T.O. no Brasil</a></li>
+            <li><a href="mapa.html">Mapa das ordens</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Livros</h4>
+          <ul>
+            <li><a href="textos.html">Livros sagrados (inglês e português)</a></li>
+            <li><a href="baixar-livro-da-lei.html">Baixar o Livro da Lei</a></li>
+            <li><a href="biblioteca.html">Biblioteca para baixar</a></li>
+            <li><a href="magick_tp.html">Guia do livro Magick</a></li>
+            <li><a href="textos.html#baixar">Baixar tudo de uma vez</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ferramentas</h4>
+          <ul>
+            <li><a href="777.html">Árvore da Vida</a></li>
+            <li><a href="ferramenta_gematria.html">Gematria</a></li>
+            <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+            <li><a href="ritual.html">Ritual do Pentagrama</a></li>
+            <li><a href="ritual-resh.html">Liber Resh</a></li>
+            <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
+            <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+            <li><a href="agora.html">O dia mágico, agora</a></li>
+            <li><a href="data-magica.html">Data mágica</a></li>
+            <li><a href="silencio.html">Silêncio e diário</a></li>
+            <li><a href="sigilo.html">Gerador de sigilos</a></li>
+            <li><a href="pratica.html">Cronômetro de prática</a></li>
+            <li><a href="artigos.html">Rituais e artigos em texto</a></li>
+            <li><a href="ferramentas.html">Todas as ferramentas</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-base">
+        <span>Fotos: créditos e licenças em cada imagem</span>
+        <a href="#conteudo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+  <!-- /casca:rodape -->
+
+  <script src="magick_tp_dados.js?v=20261126a"></script>
+  <script src="magick_tp_paginas.js?v=20261126a"></script>
+  <script>
+    (function () {
+      'use strict';
+      var caps = (typeof MTP_CAPITULOS !== 'undefined') ? MTP_CAPITULOS : [];
+      var termos = (typeof MTP_TERMOS !== 'undefined') ? MTP_TERMOS : [];
+      var principais = caps.filter(function (c) { return c.nivel !== 2; });
+
+      function normal(s) {
+        return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      }
+
+      // Capítulo (nível 1) que contém uma página: o último que começa antes ou nela.
+      function capituloDa(pagina) {
+        var achado = null;
+        principais.forEach(function (c) { if (c.pagina <= pagina) achado = c; });
+        return achado;
+      }
+
+      // Página do capítulo na tradução (magick_tp_paginas.js, gerado com o PDF): "Capítulo V · ..." casa por "Capítulo V";
+      // Hino a Pã, Introdução e Sumário, pelo começo do título.
+      var paginasPt = (typeof MTP_PT_PAGINAS !== 'undefined') ? MTP_PT_PAGINAS : [];
+      function paginaPt(c) {
+        if (c.nivel === 2) return null;
+        var chave = c.titulo.split(' · ')[0];
+        for (var i = 0; i < paginasPt.length; i++) {
+          var t = paginasPt[i].titulo;
+          if (/^Capítulo /.test(chave) ? t.split(' · ')[0] === chave : c.titulo.indexOf(t) === 0) return paginasPt[i].pagina;
+        }
+        return null;
+      }
+
+      var indiceEl = document.getElementById('indice');
+      var glossEl = document.getElementById('glossario');
+      var busca = document.getElementById('busca');
+      var filtro = document.getElementById('filtro-cap');
+      var contador = document.getElementById('contador');
+      var tituloGloss = document.getElementById('titulo-glossario');
+
+      document.getElementById('resumo-indice').textContent =
+        principais.length + ' entradas principais e ' + (caps.length - principais.length) +
+        ' subseções encontradas no texto, com a página do PDF onde começam.';
+
+      // Índice
+      caps.forEach(function (c) {
+        var li = document.createElement('li');
+        li.className = c.nivel === 2 ? 'nivel-2' : 'nivel-1';
+        var t = document.createElement('span');
+        t.textContent = c.titulo;
+        if (c.original) {
+          var o = document.createElement('small');
+          o.className = 'orig';
+          o.lang = 'en';
+          o.textContent = c.original;
+          t.appendChild(document.createTextNode(' '));
+          t.appendChild(o);
+        }
+        li.appendChild(t);
+        var dir = document.createElement('span');
+        var pg = document.createElement('span');
+        pg.className = 'pg';
+        pg.textContent = 'p. ' + c.pagina;
+        dir.appendChild(pg);
+        var pt = paginaPt(c);
+        if (pt) {
+          var a = document.createElement('a');
+          a.className = 'ler-pt';
+          a.href = 'livros/magick-teoria-e-pratica-pt.pdf#page=' + pt;
+          a.textContent = 'ler em português';
+          a.setAttribute('aria-label', 'Ler em português: ' + c.titulo + ' (p. ' + pt + ' do PDF da tradução)');
+          dir.appendChild(document.createTextNode(' '));
+          dir.appendChild(a);
+        }
+        if (c.nivel !== 2) {
+          var n = termos.filter(function (x) { return capituloDa(x.pagina) === c; }).length;
+          if (n > 0) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = 'ver ' + n + (n === 1 ? ' termo' : ' termos');
+            b.setAttribute('aria-label', 'Ver ' + n + (n === 1 ? ' termo' : ' termos') + ' do glossário em: ' + c.titulo);
+            b.addEventListener('click', function () {
+              filtro.value = String(principais.indexOf(c));
+              busca.value = '';
+              render();
+              tituloGloss.focus();
+            });
+            dir.appendChild(document.createTextNode(' '));
+            dir.appendChild(b);
+          }
+        }
+        li.appendChild(dir);
+        indiceEl.appendChild(li);
+      });
+
+      // Filtro por capítulo
+      principais.forEach(function (c, i) {
+        var o = document.createElement('option');
+        o.value = String(i);
+        o.textContent = c.titulo + ' (p. ' + c.pagina + ')';
+        filtro.appendChild(o);
+      });
+
+      function realce(el, texto, q) {
+        el.textContent = '';
+        if (!q) { el.textContent = texto; return; }
+        var n = normal(texto);
+        var pos = 0, i;
+        // normal() preserva o comprimento para letras latinas comuns; se não, mostra sem realce
+        if (n.length !== texto.length) { el.textContent = texto; return; }
+        while ((i = n.indexOf(q, pos)) !== -1) {
+          el.appendChild(document.createTextNode(texto.slice(pos, i)));
+          var m = document.createElement('mark');
+          m.textContent = texto.slice(i, i + q.length);
+          el.appendChild(m);
+          pos = i + q.length;
+        }
+        el.appendChild(document.createTextNode(texto.slice(pos)));
+      }
+
+      function render() {
+        var q = normal(busca.value.trim());
+        var capSel = filtro.value === '' ? null : principais[+filtro.value];
+        var lista = termos.filter(function (x) {
+          if (capSel && capituloDa(x.pagina) !== capSel) return false;
+          if (!q) return true;
+          return normal([x.termo, x.original, x.outros, x.trecho, x.traducao, x.obs].join(' ')).indexOf(q) !== -1;
+        });
+        glossEl.textContent = '';
+        lista.forEach(function (x) {
+          var div = document.createElement('div');
+          var dt = document.createElement('dt');
+          realce(dt, x.termo, q);
+          if (x.original && normal(x.termo).indexOf(normal(x.original)) === -1) {
+            var or = document.createElement('small');
+            or.className = 'orig';
+            or.lang = 'en';
+            realce(or, x.original, q);
+            dt.appendChild(document.createTextNode(' '));
+            dt.appendChild(or);
+          }
+          var dd = document.createElement('dd');
+          var bq = document.createElement('blockquote');
+          bq.className = 'trecho';
+          bq.setAttribute('lang', 'en');
+          realce(bq, x.trecho, q);
+          dd.appendChild(bq);
+          if (x.traducao) {
+            var tr = document.createElement('p');
+            tr.className = 'traducao';
+            var tb = document.createElement('b');
+            tb.textContent = 'Tradução: ';
+            var ts = document.createElement('span');
+            realce(ts, x.traducao, q);
+            tr.appendChild(tb);
+            tr.appendChild(ts);
+            dd.appendChild(tr);
+          }
+          var ddF = document.createElement('dd');
+          ddF.className = 'fonte-g';
+          var cap = capituloDa(x.pagina);
+          ddF.textContent = 'p. ' + x.pagina + ' do PDF' + (cap ? ' · ' + cap.titulo : '') + (x.obs ? ' · ' + x.obs : '');
+          div.appendChild(dt);
+          div.appendChild(dd);
+          div.appendChild(ddF);
+          glossEl.appendChild(div);
+        });
+        var msg = lista.length + ' de ' + termos.length + ' termos';
+        if (capSel) msg += ' em “' + capSel.titulo + '”';
+        if (q) msg += ' para a busca “' + busca.value.trim() + '”';
+        if (lista.length === 0) msg += '. Nenhum termo encontrado com essa palavra e esse filtro.';
+        contador.textContent = msg + (lista.length ? '.' : '');
+      }
+
+      var timer = null;
+      busca.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(render, 150); });
+      filtro.addEventListener('change', render);
+      document.getElementById('limpar').addEventListener('click', function () {
+        busca.value = '';
+        filtro.value = '';
+        render();
+        busca.focus();
+      });
+
+      if (!termos.length) {
+        contador.textContent = 'Não foi possível carregar os dados (magick_tp_dados.js).';
+      } else {
+        render();
+      }
+    })();
+  </script>
+</body>
+</html>

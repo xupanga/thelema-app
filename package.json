@@ -1,0 +1,27 @@
+{
+  "name": "thelema-wiki-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "App Thelema Wiki (Android e iOS), feito com Capacitor em volta do site.",
+  "scripts": {
+    "site": "node scripts/monta-site.mjs",
+    "sync": "node scripts/monta-site.mjs && npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/browser": "^9.0.2",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/file-transfer": "^3.0.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/geolocation": "^9.0.0",
+    "@capacitor/ios": "^9.1.1",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@capacitor/network": "^9.0.2",
+    "@capacitor/splash-screen": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.1.1"
+  }
+}

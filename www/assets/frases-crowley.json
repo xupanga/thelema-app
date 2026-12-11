@@ -1,0 +1,2495 @@
+{
+ "frases": [
+  {
+   "id": "f001",
+   "pt": "Todo homem e toda mulher é uma estrela.",
+   "en": "Every man and every woman is a star.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:3",
+   "ano": 1904,
+   "tema": [
+    "vontade",
+    "identidade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f002",
+   "pt": "Todo número é infinito; não há diferença.",
+   "en": "Every number is infinite; there is no difference.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:4",
+   "ano": 1904,
+   "tema": [
+    "mistério"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f003",
+   "pt": "A estrela está no corpo de luz, não o corpo de luz na estrela. (Khabs no Khu, não o Khu no Khabs.)",
+   "en": "The Khabs is in the Khu, not the Khu in the Khabs.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:8",
+   "ano": 1904,
+   "tema": [
+    "iniciação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f004",
+   "pt": "Vinde, ó filhos, sob as estrelas, e saciai-vos de amor!",
+   "en": "Come forth, o children, under the stars, & take your fill of love!",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:12",
+   "ano": 1904,
+   "tema": [
+    "amor",
+    "liberdade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f005",
+   "pt": "Estou acima de vós e em vós. Meu êxtase está no vosso. Minha alegria é ver a vossa alegria.",
+   "en": "I am above you and in you. My ecstasy is in yours. My joy is to see your joy.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:13",
+   "ano": 1904,
+   "tema": [
+    "amor",
+    "alegria"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f006",
+   "pt": "o sinal será o meu êxtase: a consciência da continuidade da existência, a onipresença do meu corpo.",
+   "en": "the sign shall be my ecstasy, the consciousness of the continuity of existence, the omnipresence of my body.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:26",
+   "ano": 1904,
+   "tema": [
+    "êxtase",
+    "mistério"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f007",
+   "pt": "Pois estou dividida por amor, pela chance da união.",
+   "en": "For I am divided for love's sake, for the chance of union.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:29",
+   "ano": 1904,
+   "tema": [
+    "amor"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f008",
+   "pt": "Esta é a criação do mundo: a dor da divisão não é nada, e a alegria da dissolução é tudo.",
+   "en": "This is the creation of the world, that the pain of division is as nothing, and the joy of dissolution all.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:30",
+   "ano": 1904,
+   "tema": [
+    "amor",
+    "criação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f009",
+   "pt": "Faze o que tu queres há de ser tudo da Lei.",
+   "en": "Do what thou wilt shall be the whole of the Law.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:40",
+   "ano": 1904,
+   "tema": [
+    "vontade",
+    "lei"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f010",
+   "pt": "A palavra do Pecado é Restrição.",
+   "en": "The word of Sin is Restriction.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:41",
+   "ano": 1904,
+   "tema": [
+    "liberdade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f011",
+   "pt": "não tens direito senão o de fazer a tua vontade. Faze isso, e ninguém mais dirá não.",
+   "en": "thou hast no right but to do thy will. Do that, and no other shall say nay.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:42-43",
+   "ano": 1904,
+   "tema": [
+    "vontade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f012",
+   "pt": "Pois a vontade pura, sem o freio de um propósito, livre da ânsia de resultado, é perfeita em todos os sentidos.",
+   "en": "For pure will, unassuaged of purpose, delivered from the lust of result, is every way perfect.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:44",
+   "ano": 1904,
+   "tema": [
+    "vontade",
+    "desapego"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f013",
+   "pt": "tomai do amor o quanto quiserdes e como quiserdes: quando, onde e com quem quiserdes!",
+   "en": "take your fill and will of love as ye will, when, where and with whom ye will!",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:51",
+   "ano": 1904,
+   "tema": [
+    "amor",
+    "liberdade",
+    "sexo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f014",
+   "pt": "Amor é a lei, amor sob vontade.",
+   "en": "Love is the law, love under will.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:57",
+   "ano": 1904,
+   "tema": [
+    "amor",
+    "vontade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f015",
+   "pt": "Dou alegrias inimagináveis na terra: certeza, não fé, ainda em vida, sobre a morte; paz indizível, repouso, êxtase.",
+   "en": "I give unimaginable joys on earth: certainty, not faith, while in life, upon death; peace unutterable, rest, ecstasy;",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:58",
+   "ano": 1904,
+   "tema": [
+    "alegria",
+    "morte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f016",
+   "pt": "Eu sou a chama que arde em todo coração humano e no núcleo de toda estrela.",
+   "en": "I am the flame that burns in every heart of man, and in the core of every star.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:6",
+   "ano": 1904,
+   "tema": [
+    "identidade",
+    "fogo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f017",
+   "pt": "Eu sou a Vida e o doador da Vida; e por isso conhecer-me é conhecer a morte.",
+   "en": "I am Life, and the giver of Life, yet therefore is the knowledge of me the knowledge of death.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:6",
+   "ano": 1904,
+   "tema": [
+    "vida",
+    "morte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f018",
+   "pt": "Eu sou o Mago e o Exorcista. Sou o eixo da roda e o cubo dentro do círculo.",
+   "en": "I am the Magician and the Exorcist. I am the axle of the wheel, and the cube in the circle.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:7",
+   "ano": 1904,
+   "tema": [
+    "magia"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f019",
+   "pt": "Lembrai-vos, todos vós, de que a existência é pura alegria; de que todas as tristezas são apenas sombras: passam e acabam; mas há aquilo que permanece.",
+   "en": "Remember all ye that existence is pure joy; that all the sorrows are but as shadows; they pass & are done; but there is that which remains.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:9",
+   "ano": 1904,
+   "tema": [
+    "alegria"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f020",
+   "pt": "Beleza e força, riso que salta e langor delicioso, força e fogo: isso é nosso.",
+   "en": "Beauty and strength, leaping laughter and delicious languor, force and fire, are of us.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:20",
+   "ano": 1904,
+   "tema": [
+    "força",
+    "alegria"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f021",
+   "pt": "Não penses, ó rei, naquela mentira — Que Tu Tens De Morrer —: em verdade não morrerás, mas viverás.",
+   "en": "Think not, o king, upon that lie: That Thou Must Die: verily thou shalt not die, but live.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:21",
+   "ano": 1904,
+   "tema": [
+    "morte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f022",
+   "pt": "Sê forte, ó homem! Deseja, desfruta de todas as coisas dos sentidos e do arrebatamento: não temas que algum Deus te negue por isso.",
+   "en": "Be strong, o man! lust, enjoy all things of sense and rapture: fear not that any God shall deny thee for this.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:22",
+   "ano": 1904,
+   "tema": [
+    "prazer",
+    "coragem"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f023",
+   "pt": "Estou só: não há Deus onde eu estou.",
+   "en": "I am alone: there is no God where I am.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:23",
+   "ano": 1904,
+   "tema": [
+    "solidão",
+    "identidade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f024",
+   "pt": "Eu sou a Serpente secreta, enrodilhada, pronta para o bote.",
+   "en": "I am the secret Serpent coiled about to spring",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:26",
+   "ano": 1904,
+   "tema": [
+    "poder"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f025",
+   "pt": "Maldito seja o Porquê, e toda a sua parentela!",
+   "en": "Now a curse upon Because and his kin!",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:28",
+   "ano": 1904,
+   "tema": [
+    "humor ácido",
+    "razão"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f026",
+   "pt": "E a razão é uma mentira; pois há um fator infinito e desconhecido.",
+   "en": "Also reason is a lie; for there is a factor infinite & unknown",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:32",
+   "ano": 1904,
+   "tema": [
+    "razão",
+    "mistério"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f027",
+   "pt": "Sim! Festejai! Alegrai-vos! Não há pavor no além.",
+   "en": "Aye! feast! rejoice! there is no dread hereafter.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:44",
+   "ano": 1904,
+   "tema": [
+    "alegria",
+    "morte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f028",
+   "pt": "Falhas? Lamentas? Há medo em teu coração?",
+   "en": "Dost thou fail? Art thou sorry? Is fear in thine heart?",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:46",
+   "ano": 1904,
+   "tema": [
+    "coragem"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f029",
+   "pt": "Onde eu estou, essas coisas não estão.",
+   "en": "Where I am these are not.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:47",
+   "ano": 1904,
+   "tema": [
+    "coragem"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f030",
+   "pt": "Sim! Não penseis em mudança: sereis como sois, e não outra coisa.",
+   "en": "Yea! deem not of change: ye shall be as ye are, & not other.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:58",
+   "ano": 1904,
+   "tema": [
+    "identidade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f031",
+   "pt": "Cuidado, portanto! Amai a todos, pois talvez haja um Rei oculto!",
+   "en": "Beware therefore! Love all, lest perchance is a King concealed!",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:59",
+   "ano": 1904,
+   "tema": [
+    "respeito",
+    "amor"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f032",
+   "pt": "Vibra com a alegria da vida e da morte! Ah, tua morte será bela.",
+   "en": "Thrill with the joy of life & death! Ah! thy death shall be lovely",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:66",
+   "ano": 1904,
+   "tema": [
+    "morte",
+    "alegria"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f033",
+   "pt": "A sabedoria diz: sê forte! Então poderás suportar mais alegria. Não sejas bicho: refina o teu arrebatamento!",
+   "en": "Wisdom says: be strong! Then canst thou bear more joy. Be not animal; refine thy rapture!",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:70",
+   "ano": 1904,
+   "tema": [
+    "força",
+    "alegria"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "media"
+  },
+  {
+   "id": "f034",
+   "pt": "se amares, excede em delicadeza; e se fizeres algo alegre, que haja sutileza nisso!",
+   "en": "if thou love, exceed by delicacy; and if thou do aught joyous, let there be subtlety therein!",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:70",
+   "ano": 1904,
+   "tema": [
+    "amor",
+    "arte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f035",
+   "pt": "Mas excede! Excede!",
+   "en": "But exceed! exceed!",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:71",
+   "ano": 1904,
+   "tema": [
+    "excesso"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f036",
+   "pt": "Esforça-te sempre por mais!",
+   "en": "Strive ever to more!",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:72",
+   "ano": 1904,
+   "tema": [
+    "aspiração"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f037",
+   "pt": "a duração do teu anseio será a força da sua glória.",
+   "en": "the length of thy longing shall be the strength of its glory.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "II:74",
+   "ano": 1904,
+   "tema": [
+    "aspiração",
+    "desejo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f038",
+   "pt": "Não temas nada; não temas nem homens, nem Destinos, nem deuses, nem coisa alguma.",
+   "en": "Fear not at all; fear neither men nor Fates, nor gods, nor anything.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "III:17",
+   "ano": 1904,
+   "tema": [
+    "coragem"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f040",
+   "pt": "O tolo lê este Livro da Lei, e seu comentário; e não o entende.",
+   "en": "The fool readeth this Book of the Law, and its comment; & he understandeth it not.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "III:63",
+   "ano": 1904,
+   "tema": [
+    "humor ácido",
+    "iniciação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f041",
+   "pt": "O Muitos é tão adorável para o Um quanto o Um é para o Muitos.",
+   "en": "The Many is as adorable to the One as the One is to the Many.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 3, The Oyster",
+   "ano": 1913,
+   "tema": [
+    "amor",
+    "unidade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f042",
+   "pt": "Por isso o homem só é ele mesmo quando se perde de si na Carruagem.",
+   "en": "Therefore is man only himself when lost to himself in The Charioting.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 8, Steeped Horsehair",
+   "ano": 1913,
+   "tema": [
+    "ego",
+    "êxtase"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f043",
+   "pt": "Caminhas pelo prazer do passo.",
+   "en": "For the stride's sake thou stridest.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 13, Pilgrim-Talk",
+   "ano": 1913,
+   "tema": [
+    "caminho",
+    "iniciação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f044",
+   "pt": "O Universo é a Pegadinha do Geral às custas do Particular.",
+   "en": "The Universe is the Practical Joke of the General at the Expense of the Particular",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 14, Onion-Peelings",
+   "ano": 1913,
+   "tema": [
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f045",
+   "pt": "No amor a individualidade é morta; quem não ama o amor? Ama, pois, a morte, e anseia por ela. Morre todo dia.",
+   "en": "In love the individuality is slain; who loves not love? Love death therefore, and long eagerly for it. Die Daily.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 16, The Stag-Beetle",
+   "ano": 1913,
+   "tema": [
+    "morte",
+    "amor"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f046",
+   "pt": "Em verdade, o amor é morte, e a morte é a vida que virá.",
+   "en": "Verily, love is death, and death is life to come.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 18, Dewdrops",
+   "ano": 1913,
+   "tema": [
+    "amor",
+    "morte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f047",
+   "pt": "Deixa isto ir livre, como Ele quiser; tu não és o seu senhor, mas o seu veículo.",
+   "en": "Let this go free, even as It will; thou art not its master, but the vehicle of It.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 18, Dewdrops",
+   "ano": 1913,
+   "tema": [
+    "liberdade",
+    "vida"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f048",
+   "pt": "Assemelha-te a tudo o que te cerca; mas sê Tu Mesmo.",
+   "en": "Resemble all that surroundeth thee; yet be Thyself",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 19, The Leopard and the Deer",
+   "ano": 1913,
+   "tema": [
+    "identidade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f049",
+   "pt": "O Universo está em equilíbrio; por isso quem está fora dele, ainda que sua força seja a de uma pena, pode derrubar o Universo.",
+   "en": "The Universe is in equilibrium; therefore He that is without it, though his force be but a feather, can overturn the Universe.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 20, Samson",
+   "ano": 1913,
+   "tema": [
+    "liberdade",
+    "poder"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f050",
+   "pt": "Não te deixes prender nessa teia, ó filho da Liberdade! Não te enredes na mentira universal, ó filho da Verdade!",
+   "en": "Be not caught within that web, O child of Freedom! Be not entangled in the universal lie, O child of Truth!",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 20, Samson",
+   "ano": 1913,
+   "tema": [
+    "liberdade",
+    "verdade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f051",
+   "pt": "Não é preciso entender; basta adorar.",
+   "en": "It is not necessary to understand; it is enough to adore.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 21, The Blind Webster",
+   "ano": 1913,
+   "tema": [
+    "devoção"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f052",
+   "pt": "Criemos, pois, sem medo; não podemos criar nada que não seja DEUS.",
+   "en": "Let us create therefore without fear; for we can create nothing that is not GOD.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 21, The Blind Webster",
+   "ano": 1913,
+   "tema": [
+    "arte",
+    "criação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f053",
+   "pt": "Tornaste-te um iniciado. Cai fora.",
+   "en": "Thou hast become an initiate. Get out.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 23, Skidoo",
+   "ano": 1913,
+   "tema": [
+    "iniciação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f054",
+   "pt": "O amor é toda a virtude, pois o prazer do amor é só amor, e a dor do amor é só amor.",
+   "en": "Love is all virtue, since the pleasure of love is but love, and the pain of love is but love.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 28, The Pole-Star",
+   "ano": 1913,
+   "tema": [
+    "amor"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f055",
+   "pt": "Desperto do sonho, a verdade é conhecida; desperto da vigília, a Verdade é — o Desconhecido.",
+   "en": "Awake from dream, the truth is known: awake from waking, the Truth is-The Unknown.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 30, John-a-Dreams",
+   "ano": 1913,
+   "tema": [
+    "consciência",
+    "mistério"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f056",
+   "pt": "Pratica mil vezes, e fica difícil; um milhão de vezes, e fica fácil; um milhão de vezes um milhão, e já não és Tu quem o faz, mas Aquilo que se faz através de ti.",
+   "en": "Practise a thousand times, and it becomes difficult; a thousand thousand, and it becomes easy; a thousand thousand times a thousand thousand, and it is no longer Thou that doeth it, but It that doeth itself through thee.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 32, The Mountaineer",
+   "ano": 1913,
+   "tema": [
+    "prática",
+    "disciplina"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f057",
+   "pt": "Cada ato do homem é o zigue-zague de uma lebre. Amor e morte são os galgos que a perseguem.",
+   "en": "Each act of man is the twist and double of an hare. Love and death are the greyhounds that course him.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 34, The Smoking Dog",
+   "ano": 1913,
+   "tema": [
+    "amor",
+    "morte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f058",
+   "pt": "Não há forma, não há ser, a que eu não me entregue por inteiro. Tome-me quem quiser!",
+   "en": "There is no from [sic: form], no being, to which I do not give myself wholly up. Take me, who will!",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 35, Venus of Milo",
+   "ano": 1913,
+   "tema": [
+    "entrega",
+    "amor",
+    "sexo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f059",
+   "pt": "Dormi com a Fé e acordei com um cadáver nos braços; bebi e dancei a noite inteira com a Dúvida e, de manhã, ela continuava virgem.",
+   "en": "I slept with Faith, and found a corpse in my arms on awaking; I drank and danced all night with Doubt, and found her a virgin in the morning.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 45, Chinese Music",
+   "ano": 1913,
+   "tema": [
+    "dúvida",
+    "fé"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f060",
+   "pt": "a dúvida é uma boa serva, mas uma péssima patroa; uma amante perfeita, mas uma esposa ranzinza.",
+   "en": "doubt is a good servant but a bad master; a perfect mistress, but a nagging wife.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 45, Chinese Music",
+   "ano": 1913,
+   "tema": [
+    "dúvida",
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f061",
+   "pt": "Tem fome, ó homem, do infinito: sê insaciável até do finito.",
+   "en": "Hunger thou, O man, for the infinite: be insatiable even for the finite",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 46, Buttons and Rosettes",
+   "ano": 1913,
+   "tema": [
+    "desejo",
+    "aspiração"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f062",
+   "pt": "Porque eu sou real, e você é só imaginário.",
+   "en": "Because I am real and your [sic] are only imaginary.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 50, The Vigil of St. Hubert",
+   "ano": 1913,
+   "tema": [
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f063",
+   "pt": "Duvida. Duvida de ti. Duvida até de que duvidas de ti.",
+   "en": "Doubt. Doubt thyself. Doubt even if thou doubtest thyself.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 51, Terrier-Work",
+   "ano": 1913,
+   "tema": [
+    "dúvida"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f064",
+   "pt": "Todo código moral é inútil em si mesmo; mas em cada código novo há esperança.",
+   "en": "All moral codes are worthless in themselves; yet in every new code there is hope.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 60, The Wound of Amfortas",
+   "ano": 1913,
+   "tema": [
+    "moral",
+    "renovação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f065",
+   "pt": "O preço da existência é a guerra eterna.",
+   "en": "The price of existence is eternal warfare.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 80, Blackthorn",
+   "ano": 1913,
+   "tema": [
+    "luta",
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f066",
+   "pt": "\"Faze o que tu queres\" não significa \"faça o que te der na telha\".",
+   "en": "\"Do what thou wilt\" does not mean \"Do what you like.\"",
+   "obra": "Liber II: The Message of the Master Therion",
+   "local": "epístola única (sem seções)",
+   "ano": 1919,
+   "tema": [
+    "vontade",
+    "liberdade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-ii-the-message-of-the-master-therion/liber-ii-the-message-of-the-master-therion",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f067",
+   "pt": "É a apoteose da Liberdade; mas também é o laço mais estrito que existe.",
+   "en": "It is the apotheosis of Freedom; but it is also the strictest possible bond.",
+   "obra": "Liber II: The Message of the Master Therion",
+   "local": "epístola única (sem seções)",
+   "ano": 1919,
+   "tema": [
+    "vontade",
+    "liberdade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-ii-the-message-of-the-master-therion/liber-ii-the-message-of-the-master-therion",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f068",
+   "pt": "Faze o que tu queres — e então não faças mais nada. Que nada te desvie dessa tarefa austera e sagrada.",
+   "en": "Do what thou wilt--then do nothing else. Let nothing deflect thee from that austere and holy task.",
+   "obra": "Liber II: The Message of the Master Therion",
+   "local": "epístola única (sem seções)",
+   "ano": 1919,
+   "tema": [
+    "vontade",
+    "foco"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-ii-the-message-of-the-master-therion/liber-ii-the-message-of-the-master-therion",
+   "tamanho": "media"
+  },
+  {
+   "id": "f069",
+   "pt": "Há espaço de sobra para todos; só a desordem cria confusão.",
+   "en": "There is plenty of room for all; it is only disorder that creates confusion.",
+   "obra": "Liber II: The Message of the Master Therion",
+   "local": "epístola única (sem seções)",
+   "ano": 1919,
+   "tema": [
+    "vontade",
+    "harmonia"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-ii-the-message-of-the-master-therion/liber-ii-the-message-of-the-master-therion",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f070",
+   "pt": "A vontade não pode ser duas, mas uma.",
+   "en": "Will must not be two, but one.",
+   "obra": "Liber II: The Message of the Master Therion",
+   "local": "epístola única (sem seções)",
+   "ano": 1919,
+   "tema": [
+    "vontade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-ii-the-message-of-the-master-therion/liber-ii-the-message-of-the-master-therion",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f071",
+   "pt": "O Amor do Liber Legis é sempre ousado, viril, até orgiástico. Há delicadeza, mas é a delicadeza da força.",
+   "en": "The Love of Liber Legis is always bold, virile, even orgiastic. There is delicacy, but it is the delicacy of strength.",
+   "obra": "Liber II: The Message of the Master Therion",
+   "local": "epístola única (sem seções)",
+   "ano": 1919,
+   "tema": [
+    "vontade",
+    "amor"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-ii-the-message-of-the-master-therion/liber-ii-the-message-of-the-master-therion",
+   "tamanho": "media"
+  },
+  {
+   "id": "f072",
+   "pt": "O ser humano tem o direito de viver por sua própria lei.",
+   "en": "Man has the right to live by his own law",
+   "obra": "Liber Oz (Liber LXXVII)",
+   "local": "art. 1",
+   "ano": 1941,
+   "tema": [
+    "liberdade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-oz-liber-lxxvii/liber-oz",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f073",
+   "pt": "O ser humano tem o direito de pensar o que quiser, de falar o que quiser.",
+   "en": "Man has the right to think what he will: to speak what he will:",
+   "obra": "Liber Oz (Liber LXXVII)",
+   "local": "art. 3",
+   "ano": 1941,
+   "tema": [
+    "liberdade",
+    "arte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-oz-liber-lxxvii/liber-oz",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f074",
+   "pt": "O ser humano tem o direito de amar como quiser.",
+   "en": "Man has the right to love as he will",
+   "obra": "Liber Oz (Liber LXXVII)",
+   "local": "art. 4",
+   "ano": 1941,
+   "tema": [
+    "liberdade",
+    "amor"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-oz-liber-lxxvii/liber-oz",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f075",
+   "pt": "Descubra-se o centro do seu próprio Universo.",
+   "en": "Find yourself to be the centre of your own Universe",
+   "obra": "Duty",
+   "local": "A.1",
+   "ano": 1926,
+   "tema": [
+    "identidade"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f076",
+   "pt": "descobri-lo é Iniciação (a viagem para dentro); e, como sua natureza é mover-se sem parar, deve ser entendido não como estático, mas dinâmico — não como Substantivo, mas como Verbo.",
+   "en": "its discovery is Initiation (the travelling inwards) and as its Nature is to move continually, it must be understood not as static, but as dynamic, not as a Noun but as a Verb.",
+   "obra": "Duty",
+   "local": "A.2",
+   "ano": 1926,
+   "tema": [
+    "iniciação",
+    "identidade"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "media"
+  },
+  {
+   "id": "f077",
+   "pt": "Nunca permita que o pensamento ou a vontade de outro Ser interfira no seu.",
+   "en": "Never permit the thought or will of any other Being to interfere with your own.",
+   "obra": "Duty",
+   "local": "A.7",
+   "ano": 1926,
+   "tema": [
+    "liberdade",
+    "vontade"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f078",
+   "pt": "Não reprima nem restrinja nenhum instinto verdadeiro da sua Natureza; mas consagre tudo, com perfeição, ao serviço exclusivo da sua única Verdadeira Vontade.",
+   "en": "Do not repress or restrict any true instinct of your Nature; but devote all in perfection to the sole service of your one True Will.",
+   "obra": "Duty",
+   "local": "A.8",
+   "ano": 1926,
+   "tema": [
+    "vontade",
+    "instinto"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "media"
+  },
+  {
+   "id": "f079",
+   "pt": "Alegre-se!",
+   "en": "Rejoice!",
+   "obra": "Duty",
+   "local": "A.9",
+   "ano": 1926,
+   "tema": [
+    "alegria"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f080",
+   "pt": "Querer dominar ou influenciar o outro é querer deformá-lo ou destruí-lo; e ele é parte necessária do nosso próprio Universo, isto é, de nós mesmos.",
+   "en": "To seek to dominate or influence another is to seek to deform or destroy him; and he is a necessary part of one's own Universe, that is, of one's self.",
+   "obra": "Duty",
+   "local": "B.3",
+   "ano": 1926,
+   "tema": [
+    "respeito",
+    "liberdade"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "media"
+  },
+  {
+   "id": "f081",
+   "pt": "Influenciar o outro é deixar a própria cidadela desguarnecida.",
+   "en": "To influence another is to leave one's citadel unguarded",
+   "obra": "Duty",
+   "local": "B.4",
+   "ano": 1926,
+   "tema": [
+    "respeito"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f082",
+   "pt": "Venere a todos!",
+   "en": "Worship all!",
+   "obra": "Duty",
+   "local": "B.5",
+   "ano": 1926,
+   "tema": [
+    "respeito"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f083",
+   "pt": "Sendo esta uma Lei de Liberdade, o objetivo da legislação deve ser garantir a mais ampla liberdade a cada indivíduo.",
+   "en": "This Law being a Law of Liberty, the aim of the legislation must be to secure the amplest freedom for each individual in the state",
+   "obra": "Duty",
+   "local": "C.1",
+   "ano": 1926,
+   "tema": [
+    "liberdade",
+    "política"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-duty",
+   "tamanho": "media"
+  },
+  {
+   "id": "f084",
+   "pt": "Olha, irmão, somos livres! Alegra-te comigo, irmã: não há lei além de Faze o que tu queres!",
+   "en": "Look, brother, we are free! Rejoice with me, sister, there is no law beyond Do what thou wilt!",
+   "obra": "Liber DCCCXXXVII: The Law of Liberty",
+   "local": "I",
+   "ano": 1919,
+   "tema": [
+    "liberdade",
+    "alegria"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-dcccxxxvii-book-837-the-law-of-liberty/the-law-of-liberty",
+   "tamanho": "media"
+  },
+  {
+   "id": "f085",
+   "pt": "Somos todos livres, todos independentes, todos brilhando gloriosamente, cada um um mundo radiante.",
+   "en": "We are all free, all independent, all shining gloriously, each one a radiant world.",
+   "obra": "Liber DCCCXXXVII: The Law of Liberty",
+   "local": "II",
+   "ano": 1919,
+   "tema": [
+    "identidade",
+    "liberdade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-dcccxxxvii-book-837-the-law-of-liberty/the-law-of-liberty",
+   "tamanho": "media"
+  },
+  {
+   "id": "f086",
+   "pt": "todo ato deve ser um ritual, um ato de culto, um sacramento.",
+   "en": "every act must be a ritual, an act of worship, a sacrament.",
+   "obra": "Liber DCCCXXXVII: The Law of Liberty",
+   "local": "II",
+   "ano": 1919,
+   "tema": [
+    "ritual",
+    "prazer"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-dcccxxxvii-book-837-the-law-of-liberty/the-law-of-liberty",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f087",
+   "pt": "faça do seu prazer a sua religião.",
+   "en": "make your self-indulgence your religion.",
+   "obra": "Liber DCCCXXXVII: The Law of Liberty",
+   "local": "II",
+   "ano": 1919,
+   "tema": [
+    "prazer",
+    "sagrado"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-dcccxxxvii-book-837-the-law-of-liberty/the-law-of-liberty",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f088",
+   "pt": "Lembre-se: todo ato de amor e de prazer é ritual — tem de ser ritual.",
+   "en": "Remember that all acts of love and pleasure are rituals, must be rituals.",
+   "obra": "Liber DCCCXXXVII: The Law of Liberty",
+   "local": "II",
+   "ano": 1919,
+   "tema": [
+    "prazer",
+    "sagrado",
+    "sexo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-dcccxxxvii-book-837-the-law-of-liberty/the-law-of-liberty",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f089",
+   "pt": "o silêncio infinito das Estrelas te corteja com música sutil.",
+   "en": "the infinite silence of the Stars woos thee with subtile musick.",
+   "obra": "Liber CVI: Concerning Death",
+   "local": "I",
+   "ano": 1916,
+   "tema": [
+    "morte",
+    "silêncio"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-cvi-concerning-death/concerning-death",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f090",
+   "pt": "O Tempo, que devora seus filhos, não tem poder sobre quem não quer ser filho do Tempo.",
+   "en": "Time that eateth his children hath not power on them that would not be children of Time.",
+   "obra": "Liber CVI: Concerning Death",
+   "local": "I",
+   "ano": 1916,
+   "tema": [
+    "morte",
+    "tempo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-cvi-concerning-death/concerning-death",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f091",
+   "pt": "o próprio universo é uma enxurrada de luz eterna.",
+   "en": "the universe itself is a flood of light eternal.",
+   "obra": "Liber CVI: Concerning Death",
+   "local": "I",
+   "ano": 1916,
+   "tema": [
+    "morte",
+    "luz"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-cvi-concerning-death/concerning-death",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f092",
+   "pt": "Morte e Amor são gêmeos.",
+   "en": "Death and Love be twins.",
+   "obra": "Liber CVI: Concerning Death",
+   "local": "II",
+   "ano": 1916,
+   "tema": [
+    "morte",
+    "amor"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-cvi-concerning-death/concerning-death",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f093",
+   "pt": "A morte é a coroa de tudo.",
+   "en": "Death is the crown of all.",
+   "obra": "Liber CVI: Concerning Death",
+   "local": "II",
+   "ano": 1916,
+   "tema": [
+    "morte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-cvi-concerning-death/concerning-death",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f094",
+   "pt": "Magia é a Ciência e a Arte de fazer a Mudança acontecer em conformidade com a Vontade.",
+   "en": "Magick is the Science and Art of causing Change to occur in conformity with Will.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, I. Definição",
+   "ano": 1929,
+   "tema": [
+    "magia",
+    "vontade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f095",
+   "pt": "QUALQUER Mudança desejada pode ser realizada aplicando-se o tipo e o grau certos de Força, da maneira certa, pelo meio certo, sobre o objeto certo.",
+   "en": "ANY required Change may be effected by the application of the proper kind and degree of Force in the proper manner through the proper medium to the proper object.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, II. Postulado",
+   "ano": 1929,
+   "tema": [
+    "magia",
+    "vontade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "media"
+  },
+  {
+   "id": "f096",
+   "pt": "Todo ato intencional é um Ato Mágico.",
+   "en": "Every intentional act is a Magical Act.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, III. Teorema 1",
+   "ano": 1929,
+   "tema": [
+    "magia",
+    "vontade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f097",
+   "pt": "O ser humano ignora a natureza do próprio ser e dos próprios poderes.",
+   "en": "Man is ignorant of the nature of his own being and powers.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, Teorema 12",
+   "ano": 1929,
+   "tema": [
+    "autoconhecimento"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f098",
+   "pt": "Todo homem e toda mulher tem um curso, que depende em parte de si e em parte do ambiente natural e necessário a cada um.",
+   "en": "Every man and every woman has a course, depending partly on the self, and partly on the environment which is natural and necessary for each.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, Teorema 7",
+   "ano": 1929,
+   "tema": [
+    "vontade",
+    "harmonia"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "media"
+  },
+  {
+   "id": "f099",
+   "pt": "Quem está fazendo a sua Verdadeira Vontade tem a inércia do Universo a seu favor.",
+   "en": "A Man who is doing his True Will has the inertia of the Universe to assist him.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, Teorema 9",
+   "ano": 1929,
+   "tema": [
+    "vontade",
+    "harmonia"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f100",
+   "pt": "Magia é a Ciência de compreender a si mesmo e as próprias condições.",
+   "en": "Magick is the Science of understanding oneself and one's conditions.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, Teorema 23",
+   "ano": 1929,
+   "tema": [
+    "magia",
+    "autoconhecimento"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f101",
+   "pt": "Todo ser humano deveria fazer da Magia a nota-chave da sua vida.",
+   "en": "Every man should make Magick the keynote of his life.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, Teorema 27",
+   "ano": 1929,
+   "tema": [
+    "magia",
+    "vida"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f102",
+   "pt": "Todo aquele que se torna Mago ajuda outros a fazer o mesmo.",
+   "en": "Every man that becomes a Magician helps others to do likewise.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, Teorema 28 (ilustração)",
+   "ano": 1929,
+   "tema": [
+    "magia",
+    "comunidade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f103",
+   "pt": "Não é culpa minha se ser é desconcertante e fazer é desesperador!",
+   "en": "It is not my fault if being is baffling, and doing desperate!",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, fecho (depois dos teoremas)",
+   "ano": 1929,
+   "tema": [
+    "magia",
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f104",
+   "pt": "A MAGIA é simplesmente ser e fazer.",
+   "en": "MAGICK is merely to be and to do.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, fecho (depois dos teoremas)",
+   "ano": 1929,
+   "tema": [
+    "magia"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f105",
+   "pt": "Num certo sentido, Magia pode ser definida como o nome que o vulgo dá à Ciência.",
+   "en": "In one sense Magick may be defined as the name given to Science by the vulgar.",
+   "obra": "Magick in Theory and Practice",
+   "local": "Introdução, nota de rodapé",
+   "ano": 1929,
+   "tema": [
+    "magia"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f106",
+   "pt": "Pureza significa unicidade. Deus é um.",
+   "en": "Purity means singleness. God is one.",
+   "obra": "Magick in Theory and Practice",
+   "local": "cap. XIII",
+   "ano": 1929,
+   "tema": [
+    "pureza",
+    "foco"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f107",
+   "pt": "Quando as pessoas começam a discutir as coisas em vez de fazê-las, tornam-se absolutamente impossíveis.",
+   "en": "When people begin to argue about things instead of doing them, they become absolutely impossible.",
+   "obra": "Magick in Theory and Practice",
+   "local": "cap. XXI, §V",
+   "ano": 1929,
+   "tema": [
+    "prática",
+    "disciplina"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "media"
+  },
+  {
+   "id": "f108",
+   "pt": "Até o novato sabe recitar de cor que é preciso saber, ousar, querer e calar.",
+   "en": "Even the tyro can always rattle off that he has to know, to dare to will and to keep silence.",
+   "obra": "Magick in Theory and Practice",
+   "local": "cap. XXI, §V (Poderes da Esfinge)",
+   "ano": 1929,
+   "tema": [
+    "silêncio",
+    "esfinge",
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f109",
+   "pt": "de um lado, franqueza infinita e prontidão para comunicar todos os segredos; do outro, o sublime e terrível saber de que todo segredo verdadeiro é incomunicável.",
+   "en": "on the one hand infinite frankness and readiness to communicate all secrets; on the other the sublime and terrible knowledge that all real secrets are incommunicable.",
+   "obra": "Magick in Theory and Practice",
+   "local": "cap. IX, Of Silence and Secrecy",
+   "ano": 1929,
+   "tema": [
+    "silêncio",
+    "segredo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/text-file-of-magic-in-theory-and-practice",
+   "tamanho": "media"
+  },
+  {
+   "id": "f110",
+   "pt": "Estremece com a luxúria flexível da luz, ó homem! Meu homem!",
+   "en": "Thrill with lissome lust of the light, O man! My man!",
+   "obra": "Hymn to Pan (poema)",
+   "local": "verso inicial",
+   "ano": 1913,
+   "tema": [
+    "êxtase",
+    "poesia",
+    "arte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/hymn-to-pan",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f111",
+   "pt": "Eu sou Pã! Io Pã! Io Pã Pã! Pã!",
+   "en": "I am Pan! Io Pan! Io Pan Pan! Pan!",
+   "obra": "Hymn to Pan (poema)",
+   "local": "refrão (estrofes finais)",
+   "ano": 1913,
+   "tema": [
+    "poesia",
+    "êxtase",
+    "arte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-in-theory-and-practice/hymn-to-pan",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f112",
+   "pt": "a Voz da Alma, em sua verdadeira Natureza eterna e imutável, que abarca toda Mudança, é Silêncio; e a Voz da Alma, dinâmica, no Caminho da sua Vontade, é canto.",
+   "en": "the Voice of the Soul in its true Nature Eternal and Unchangeable, comprehending all Change, is Silence; and the Voice of the Soul, dynamic, in the Way of its Will, is song.",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. De Cantu",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "vontade",
+    "arte"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-delta-alpha-delta-omega",
+   "tamanho": "media"
+  },
+  {
+   "id": "f113",
+   "pt": "Assim o teu Silêncio é o Caminho do Tao, e toda Fala é um desvio dele.",
+   "en": "Thus is thy Silence the Way of the Tao, and all Speech a deviation therefrom.",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. Prolegomena de Silentio",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "tao"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-digamma-alpha-digamma-omega",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f114",
+   "pt": "A Natureza deste Silêncio é mostrada também pelo Deus Harpócrates, o Bebê no Lótus, que é também a Serpente e o Ovo, isto é, o Espírito Santo.",
+   "en": "The Nature of this Silence is shewn also by the God Harpocrates, the Babe in the Lotus, who is also the Serpent and the Egg, that is, the Holy Ghost.",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. De Natura Silentii Nostri",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "harpócrates"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-digamma-alpha-digamma-omega",
+   "tamanho": "media"
+  },
+  {
+   "id": "f115",
+   "pt": "Se pela tua Arte consegues te ocultar na tua própria Natureza, isso é Silêncio — isso, e não a Nulidade da Consciência.",
+   "en": "If then by thine Art thou canst conceal thyself in thine own Nature, this is Silence, this, and not Nullity of Consciousness",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. De Natura Silentii Nostri",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "iniciação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-digamma-alpha-digamma-omega",
+   "tamanho": "media"
+  },
+  {
+   "id": "f116",
+   "pt": "Mas, morando no teu Silêncio, estás numa Cidade de Refúgio, e as Águas não prevalecem contra o Lótus que te envolve.",
+   "en": "But, abiding in thy Silence, thou art in a City of Refuge, and the Waters prevail not against the Lotus that enfoldeth thee.",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. De Natura Silentii Nostri",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "refúgio"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-digamma-alpha-digamma-omega",
+   "tamanho": "media"
+  },
+  {
+   "id": "f117",
+   "pt": "este Silêncio, embora seja a Perfeição do Deleite, é apenas a Gestação do teu Leão; e, na tua Estação, terás de ousar e sair para a Batalha.",
+   "en": "this Silence, though it be Perfection of Delight, is but the Gestation of thy Lion, and in thy Season thou must dare, and come forth to the Battle.",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. De Natura Silentii Nostri",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "ousadia"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-digamma-alpha-digamma-omega",
+   "tamanho": "media"
+  },
+  {
+   "id": "f118",
+   "pt": "Este é o Adepto: quer com a Energia sólida do Touro, ousa com a Coragem feroz do Leão, sabe com a Inteligência veloz do Homem, e se cala com a Sutileza altaneira da Águia ou do Dragão.",
+   "en": "This then is the Adept, who doth Will with solid Energy as the Bull, doth dare with fierce Courage as the Lion, doth know with swift Intelligence as the Man, and doth keep Silence with soaring Subtilty as the Eagle or Dragon.",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. De Natura Sphingos (ΣΦΙΓΓΟΣ)",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "esfinge",
+    "vontade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-epsilon-alpha-epsilon-omega",
+   "tamanho": "media"
+  },
+  {
+   "id": "f119",
+   "pt": "Pois é da minha Natureza pensar que, nesta Matéria, a Soma da Sabedoria é o Silêncio.",
+   "en": "For it is in mine own Nature to think that in this Matter the Sum of Wisdom is Silence.",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. De Fratribus Nigris",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "sabedoria"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-digamma-alpha-digamma-omega",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f120",
+   "pt": "Mas nesta Matéria sê prudente e cala-te, discernindo com sutileza e agudeza a natureza da Vontade dentro de ti; para que não confundas Medo com Castidade, nem Raiva com Coragem.",
+   "en": "But in this Matter be prudent and be silent, discerning subtly and with acumen the nature of the Will within thee; so that thou mistake not Fear for Chastity, or Anger for Courage.",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. Ultima Thesis de Amore",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "vontade",
+    "prudência"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-alpha-omega",
+   "tamanho": "media"
+  },
+  {
+   "id": "f121",
+   "pt": "Pois nós, os Magos, trabalhamos sem Medo nem Pressa, onipotentes na Eternidade; e cada Estrela tem de seguir o seu Caminho.",
+   "en": "For we that are Magicians work without Fear or Haste, being omnipotent in Eternity, and each Star must go his Way",
+   "obra": "Liber Aleph vel CXI: The Book of Wisdom or Folly",
+   "local": "cap. De Sirenis",
+   "ano": 1918,
+   "tema": [
+    "magia",
+    "paciência"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/liber-aleph-vel-cxi-the-book-of-wisdom-or-folly/chapters-gamma-alpha-gamma-omega",
+   "tamanho": "media"
+  },
+  {
+   "id": "f122",
+   "pt": "Calar é a marca de quem age em pleno acordo com a sua Vontade.",
+   "en": "To keep silence is the mark of one who is acting in full accordance with his Will.",
+   "obra": "Tao Teh King (Liber CLVII), versão de Crowley",
+   "local": "cap. XXIII",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "vontade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-tao-teh-king-liber-clvii/the-tao-teh-king-by-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f123",
+   "pt": "Quem conhece o Tao guarda Silêncio; quem tagarela não o conhece.",
+   "en": "Who knoweth the Tao keepeth Silence; he who babbleth knoweth it not.",
+   "obra": "Tao Teh King (Liber CLVII), versão de Crowley",
+   "local": "cap. LVI",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "tao"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-tao-teh-king-liber-clvii/the-tao-teh-king-by-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f124",
+   "pt": "Ser puro e guardar silêncio é a Verdadeira Lei de tudo o que está sob o Céu.",
+   "en": "To be pure and to keep silence, is the True Law of all that are beneath Heaven.",
+   "obra": "Tao Teh King (Liber CLVII), versão de Crowley",
+   "local": "cap. XLV",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "pureza"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-tao-teh-king-liber-clvii/the-tao-teh-king-by-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f125",
+   "pt": "Poucos alcançam: aqueles cuja fala é Silêncio, cujo Trabalho é Inércia.",
+   "en": "Few are they who attain: whose speech is Silence, whose Work is Inertia.",
+   "obra": "Tao Teh King (Liber CLVII), versão de Crowley",
+   "local": "cap. XLIII",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "ação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-tao-teh-king-liber-clvii/the-tao-teh-king-by-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f126",
+   "pt": "O silêncio é uma forma de Gravidade.",
+   "en": "Silence is a form of Gravity.",
+   "obra": "Tao Teh King (Liber CLVII), versão de Crowley",
+   "local": "cap. LXI",
+   "ano": 1918,
+   "tema": [
+    "silêncio"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-tao-teh-king-liber-clvii/the-tao-teh-king-by-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f127",
+   "pt": "O Tao do Céu não disputa, e no entanto vence; é silencioso, e no entanto é atendido.",
+   "en": "The Tao of Heaven contendeth not, yet it overcometh; it is silent, yet its need is answered",
+   "obra": "Tao Teh King (Liber CLVII), versão de Crowley",
+   "local": "cap. LXXIII",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "tao"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-tao-teh-king-liber-clvii/the-tao-teh-king-by-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f128",
+   "pt": "Este retorno à raiz é o estado a que chamamos Silêncio.",
+   "en": "This return to the root is this state which we name Silence",
+   "obra": "Tao Teh King (Liber CLVII), versão de Crowley",
+   "local": "cap. XVI",
+   "ano": 1918,
+   "tema": [
+    "silêncio",
+    "origem"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-tao-teh-king-liber-clvii/the-tao-teh-king-by-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f129",
+   "pt": "O Quarto Poder da Esfinge é o Silêncio.",
+   "en": "The Fourth Power of the Sphinx is Silence",
+   "obra": "Little Essays Toward Truth",
+   "local": "Silence",
+   "ano": 1938,
+   "tema": [
+    "silêncio",
+    "esfinge"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f130",
+   "pt": "Harpócrates, Deus do Silêncio, é chamado \"o Senhor da Defesa e da Proteção\".",
+   "en": "Harpocrates, God of Silence, is called \"The Lord of Defense and Protection.\"",
+   "obra": "Little Essays Toward Truth",
+   "local": "Silence",
+   "ano": 1938,
+   "tema": [
+    "silêncio",
+    "harpócrates"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f131",
+   "pt": "Pois o Silêncio é o Equilíbrio da Perfeição.",
+   "en": "For Silence is the Equilibrium of Perfection",
+   "obra": "Little Essays Toward Truth",
+   "local": "Silence",
+   "ano": 1938,
+   "tema": [
+    "silêncio",
+    "perfeição"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f132",
+   "pt": "Mas o Silêncio, no sentido vulgar, não é a resposta ao Enigma da Esfinge; é aquilo que essa resposta cria.",
+   "en": "But Silence in the vulgar sense is not the answer to the Riddle of the Sphinx; it is that which is created by that answer.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Silence",
+   "ano": 1938,
+   "tema": [
+    "silêncio",
+    "esfinge"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "media"
+  },
+  {
+   "id": "f133",
+   "pt": "A Verdadeira Vontade deveria brotar de dentro, fonte de Luz, e correr sem freio, fervendo de Amor, até o Oceano da Vida.",
+   "en": "True Will should spring, a fountain of Light, from within, and flow unchecked, seething with Love, into the Ocean of Life.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Silence",
+   "ano": 1938,
+   "tema": [
+    "silêncio",
+    "vontade"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "media"
+  },
+  {
+   "id": "f134",
+   "pt": "Recuperar a Inocência é recuperar o Éden.",
+   "en": "To regain Innocence is to regain Eden.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Silence",
+   "ano": 1938,
+   "tema": [
+    "silêncio",
+    "inocência"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f135",
+   "pt": "recolhido à Perfeição que quis, é Silêncio.",
+   "en": "being withdrawn into the Perfection that he willed, is Silence.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Silence",
+   "ano": 1938,
+   "tema": [
+    "silêncio",
+    "pã"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f136",
+   "pt": "não há Visão mais decisiva na carreira do Adepto de Hórus do que a Piada Universal.",
+   "en": "there is no Vision more critical in the career of the Adept of Horus than the Universal Joke.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Laughter",
+   "ano": 1938,
+   "tema": [
+    "humor ácido",
+    "iniciação"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f137",
+   "pt": "A única resposta é dar de ombros, com desprezo bem-humorado.",
+   "en": "The only answer is to shrug the shoulders in humorous contempt.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Laughter",
+   "ano": 1938,
+   "tema": [
+    "humor ácido"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f138",
+   "pt": "Ter consciência do próprio infortúnio já é uma indicação do remédio.",
+   "en": "The awareness of one's misfortune is itself an indication of the remedy.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Sorrow",
+   "ano": 1938,
+   "tema": [
+    "dor",
+    "iniciação"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f139",
+   "pt": "Cada Evento é um Ato de Amor e, por isso, gera Alegria.",
+   "en": "Each Event is an Act of Love, and so generates Joy",
+   "obra": "Little Essays Toward Truth",
+   "local": "Sorrow",
+   "ano": 1938,
+   "tema": [
+    "alegria",
+    "amor"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f140",
+   "pt": "É assim: então, que maravilha que seja assim!",
+   "en": "It is so: then, how marvellous that it should so be!",
+   "obra": "Little Essays Toward Truth",
+   "local": "Sorrow",
+   "ano": 1938,
+   "tema": [
+    "espanto"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f141",
+   "pt": "A Indiferença deve ser uma condição intensamente ativa.",
+   "en": "Indifference is to be an intensely active condition.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Indifference",
+   "ano": 1938,
+   "tema": [
+    "equanimidade"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f142",
+   "pt": "A memória em si quase não vale nada; é como uma biblioteca abandonada.",
+   "en": "Memory as such is practically worthless; it is like an abandoned library.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Memory",
+   "ano": 1938,
+   "tema": [
+    "memória"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f143",
+   "pt": "O processo do Amor sob Vontade é, evidentemente, progressivo.",
+   "en": "The process of Love under Will is evidently progressive.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Love",
+   "ano": 1938,
+   "tema": [
+    "amor",
+    "vontade"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f144",
+   "pt": "O homem é um microcosmo: uma imagem (concentrada em torno do ponto de consciência) do macrocosmo, o Universo.",
+   "en": "Man is a microcosm: that is, an image (concentrated around the point of consciousness) of the macrocosm, or Universe.",
+   "obra": "Little Essays Toward Truth",
+   "local": "Man",
+   "ano": 1938,
+   "tema": [
+    "microcosmo"
+   ],
+   "fonte_url": "https://archive.org/details/little-essays-towards-truth",
+   "tamanho": "media"
+  },
+  {
+   "id": "f145",
+   "pt": "Luxúria implica não só força, mas a alegria da força em exercício. É vigor, e o arrebatamento do vigor.",
+   "en": "Lust implies not only strength, but the joy of strength exercised. It is vigour, and the rapture of vigour.",
+   "obra": "The Book of Thoth",
+   "local": "Atu XI, Lust",
+   "ano": 1944,
+   "tema": [
+    "força",
+    "alegria",
+    "sexo"
+   ],
+   "fonte_url": "https://archive.org/details/the-book-of-thoth-aleister-crowley",
+   "tamanho": "media"
+  },
+  {
+   "id": "f146",
+   "pt": "A ligação entre loucura e santidade é tradicional.",
+   "en": "The connection between foolishness and holiness is traditional.",
+   "obra": "The Book of Thoth",
+   "local": "Atu 0, The Fool",
+   "ano": 1944,
+   "tema": [
+    "loucura",
+    "sagrado"
+   ],
+   "fonte_url": "https://archive.org/details/the-book-of-thoth-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f147",
+   "pt": "Tudo o que se tem é o impulso dessa manifestação; e ela tem de acontecer em silêncio.",
+   "en": "All one has is the impulse of this manifestation; and that must take place in silence.",
+   "obra": "The Book of Thoth",
+   "local": "Atu 0, The Fool (Harpócrates)",
+   "ano": 1944,
+   "tema": [
+    "silêncio",
+    "harpócrates"
+   ],
+   "fonte_url": "https://archive.org/details/the-book-of-thoth-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f148",
+   "pt": "O Louco é o nada emergindo em manifestação; o Universo é essa manifestação, com seu propósito cumprido, pronta para retornar.",
+   "en": "The Fool is the negative issuing into manifestation; the Universe is that manifestation, its purpose accomplished, ready to return.",
+   "obra": "The Book of Thoth",
+   "local": "Atu XXI, The Universe",
+   "ano": 1944,
+   "tema": [
+    "ciclo"
+   ],
+   "fonte_url": "https://archive.org/details/the-book-of-thoth-aleister-crowley",
+   "tamanho": "media"
+  },
+  {
+   "id": "f149",
+   "pt": "Todas as coisas são harmonia e beleza; todas as coisas são Verdade — porque se anulam.",
+   "en": "All things are harmony and beauty; all things are Truth: because they cancel out.",
+   "obra": "The Book of Thoth",
+   "local": "Atu VIII, Adjustment",
+   "ano": 1944,
+   "tema": [
+    "harmonia",
+    "verdade"
+   ],
+   "fonte_url": "https://archive.org/details/the-book-of-thoth-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f150",
+   "pt": "A restrição de ideias como pecado e morte, no seu sentido antigo, foi abolida.",
+   "en": "The restriction of such ideas as sin and death in their old sense has been abolished.",
+   "obra": "The Book of Thoth",
+   "local": "Atu XIX, The Sun",
+   "ano": 1944,
+   "tema": [
+    "liberdade",
+    "morte"
+   ],
+   "fonte_url": "https://archive.org/details/the-book-of-thoth-aleister-crowley",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f151",
+   "pt": "O Tarô deveria ser aprendido o mais cedo possível na vida: um ponto de apoio para a memória e um esquema para a mente.",
+   "en": "The Tarot should be learnt as early in life as possible; a fulcrum for memory and a schema for mind.",
+   "obra": "The Book of Thoth",
+   "local": "Parte I, The Tree of Life",
+   "ano": 1944,
+   "tema": [
+    "tarô",
+    "prática"
+   ],
+   "fonte_url": "https://archive.org/details/the-book-of-thoth-aleister-crowley",
+   "tamanho": "media"
+  },
+  {
+   "id": "f152",
+   "pt": "O Mistério é inimigo da Verdade.",
+   "en": "Mystery is the enemy of Truth",
+   "obra": "Magick Without Tears",
+   "local": "cap. IX",
+   "ano": 1954,
+   "tema": [
+    "verdade",
+    "mistério"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-without-tears/mwt",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f153",
+   "pt": "É absolutamente essencial começar um diário mágico e mantê-lo todos os dias.",
+   "en": "It is absolutely essential to begin a magical diary, and keep it up daily.",
+   "obra": "Magick Without Tears",
+   "local": "Introdução (cartas a uma estudante)",
+   "ano": 1954,
+   "tema": [
+    "prática",
+    "disciplina"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-without-tears/mwt",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f154",
+   "pt": "Todo esse vaivém de hesitação é veneno moral.",
+   "en": "All this humming and hawing about things is moral poison.",
+   "obra": "Magick Without Tears",
+   "local": "Introdução (cartas a uma estudante)",
+   "ano": 1954,
+   "tema": [
+    "humor ácido",
+    "ação"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-without-tears/mwt",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f155",
+   "pt": "Cada respiração que você dá representa uma vitória na luta do Universo inteiro.",
+   "en": "Every breath that you draw represents a victory in the struggle of the whole Universe.",
+   "obra": "Magick Without Tears",
+   "local": "Introdução (cartas a uma estudante)",
+   "ano": 1954,
+   "tema": [
+    "vida"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-without-tears/mwt",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f156",
+   "pt": "A Grande Obra é a união dos opostos.",
+   "en": "The Great Work is the uniting of opposites.",
+   "obra": "Magick Without Tears",
+   "local": "Introdução (cartas a uma estudante)",
+   "ano": 1954,
+   "tema": [
+    "grande obra"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-without-tears/mwt",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f157",
+   "pt": "O cliente geralmente está errado; mas as estatísticas indicam que não compensa dizer isso a ele.",
+   "en": "The customer is usually wrong; but statistics indicate that it doesn't pay to tell him so.",
+   "obra": "Magick Without Tears",
+   "local": "cap. XXI",
+   "ano": 1954,
+   "tema": [
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-without-tears/mwt",
+   "tamanho": "media"
+  },
+  {
+   "id": "f158",
+   "pt": "Basta juntar pessoas para que, de algum modo, afundem coletivamente abaixo do nível do pior indivíduo do grupo.",
+   "en": "As soon as you put men together, they somehow sink, corporatively, below the level of the worst of the individuals composing it.",
+   "obra": "Magick Without Tears",
+   "local": "cap. LXXIII",
+   "ano": 1954,
+   "tema": [
+    "humor ácido",
+    "sociedade"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-without-tears/mwt",
+   "tamanho": "media"
+  },
+  {
+   "id": "f159",
+   "pt": "Tudo símbolo, sabe, minha querida criança — e não adianta espernear!",
+   "en": "All symbols, you see, my dear child, and it's no good your kicking!",
+   "obra": "Magick Without Tears",
+   "local": "cap. III",
+   "ano": 1954,
+   "tema": [
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/magick-without-tears/mwt",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f160",
+   "pt": "Fique parado. Pare de pensar. Cale a boca. Caia fora!",
+   "en": "Sit still. Stop thinking. Shut up. Get out!",
+   "obra": "Eight Lectures on Yoga",
+   "local": "Yoga for Yahoos, 4ª palestra (Asana and Pranayama)",
+   "ano": 1939,
+   "tema": [
+    "silêncio",
+    "meditação",
+    "humor ácido"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-eight-lectures-on-yoga",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f161",
+   "pt": "Yoga significa União.",
+   "en": "Yoga means Union.",
+   "obra": "Eight Lectures on Yoga",
+   "local": "Yoga for Yahoos, 1ª palestra (First Principles)",
+   "ano": 1939,
+   "tema": [
+    "união"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-eight-lectures-on-yoga",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f162",
+   "pt": "A intolerância é prova de impotência.",
+   "en": "Intolerance is evidence of impotence.",
+   "obra": "The Confessions of Aleister Crowley",
+   "local": "cap. 69",
+   "ano": 1929,
+   "tema": [
+    "tolerância"
+   ],
+   "fonte_url": "https://archive.org/details/symonds-grant-the-confessions-of-aleister-crowley-1989",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f163",
+   "pt": "a mentira é invariavelmente filha do medo, de uma forma ou de outra.",
+   "en": "falsehood is invariably the child of fear in one form or another.",
+   "obra": "The Confessions of Aleister Crowley",
+   "local": "cap. 49",
+   "ano": 1929,
+   "tema": [
+    "medo",
+    "verdade"
+   ],
+   "fonte_url": "https://archive.org/details/symonds-grant-the-confessions-of-aleister-crowley-1989",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f164",
+   "pt": "Não quero ser pai de rebanho, fetiche de tolos e fanáticos, nem fundador de uma fé cujos seguidores se contentem em ecoar minhas opiniões. Quero que cada um abra o próprio caminho na selva.",
+   "en": "I do not want to father a flock, to be the fetish of fools and fanatics, or the founder of a faith whose followers are content to echo my opinions. I want each man to cut his own way through the jungle.",
+   "obra": "The Confessions of Aleister Crowley",
+   "local": "cap. 66",
+   "ano": 1929,
+   "tema": [
+    "liberdade",
+    "autonomia"
+   ],
+   "fonte_url": "https://archive.org/details/symonds-grant-the-confessions-of-aleister-crowley-1989",
+   "tamanho": "media"
+  },
+  {
+   "id": "f165",
+   "pt": "Quem realmente fez a história foram os mártires.",
+   "en": "The people who have really made history are the martyrs.",
+   "obra": "The Confessions of Aleister Crowley",
+   "local": "cap. 4",
+   "ano": 1929,
+   "tema": [
+    "coragem",
+    "história"
+   ],
+   "fonte_url": "https://archive.org/details/symonds-grant-the-confessions-of-aleister-crowley-1989",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f166",
+   "pt": "Ler jornal é deixar de ler algo que valha a pena.",
+   "en": "To read a newspaper is to refrain from reading something worth while.",
+   "obra": "The Confessions of Aleister Crowley",
+   "local": "cap. 23",
+   "ano": 1929,
+   "tema": [
+    "humor ácido",
+    "mente"
+   ],
+   "fonte_url": "https://archive.org/details/symonds-grant-the-confessions-of-aleister-crowley-1989",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f167",
+   "pt": "A pretensão piedosa de que o mal não existe só o torna vago, enorme e ameaçador.",
+   "en": "The pious pretence that evil does not exist only makes it vague, enormous and menacing.",
+   "obra": "The Confessions of Aleister Crowley",
+   "local": "cap. 33",
+   "ano": 1929,
+   "tema": [
+    "coragem",
+    "mal"
+   ],
+   "fonte_url": "https://archive.org/details/symonds-grant-the-confessions-of-aleister-crowley-1989",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f168",
+   "pt": "Nunca superei a crença infantil de que o universo foi feito para eu mamar.",
+   "en": "I have never grown out of the infantile belief that the universe was made for me to suck.",
+   "obra": "The Confessions of Aleister Crowley",
+   "local": "cap. 54",
+   "ano": 1929,
+   "tema": [
+    "vida",
+    "humor ácido"
+   ],
+   "fonte_url": "https://archive.org/details/symonds-grant-the-confessions-of-aleister-crowley-1989",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f169",
+   "pt": "o deleite sem amarras em cada possibilidade da existência, potencial ou real.",
+   "en": "the untrammelled delight in every possibility of existence, potential or actual.",
+   "obra": "The Confessions of Aleister Crowley",
+   "local": "cap. 54",
+   "ano": 1929,
+   "tema": [
+    "vida",
+    "experiência"
+   ],
+   "fonte_url": "https://archive.org/details/symonds-grant-the-confessions-of-aleister-crowley-1989",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f170",
+   "pt": "Muitas vezes pensei que não existe \"eu\" nenhum; que somos apenas o meio de expressão de outra coisa.",
+   "en": "I've often thought that there isn't any \"I\" at all; that we are simply the means of expression of something else",
+   "obra": "Diary of a Drug Fiend",
+   "local": "Livro I, cap. 1 (narrador Peter Pendragon)",
+   "ano": 1922,
+   "tema": [
+    "ego",
+    "mistério"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-diary-of-a-drug-fiend",
+   "tamanho": "media"
+  },
+  {
+   "id": "f171",
+   "pt": "Detesto a lei. Parece-me apenas uma série elaborada de obstáculos para se fazer as coisas com bom senso.",
+   "en": "I loathe law. It seems to me as if it were merely an elaborate series of obstacles to doing things sensibly.",
+   "obra": "Diary of a Drug Fiend",
+   "local": "Livro I, cap. 1 (narrador Peter Pendragon)",
+   "ano": 1922,
+   "tema": [
+    "humor ácido",
+    "lei"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-diary-of-a-drug-fiend",
+   "tamanho": "media"
+  },
+  {
+   "id": "f172",
+   "pt": "Hoje em dia, quando os demônios entram nos porcos, eles não se atiram ribanceira abaixo. Chamam a si mesmos de reformadores morais e votam na Lei Seca.",
+   "en": "In these days, when devils enter into swine, they do not rush violently down a steep place. They call themselves moral reformers, and vote the Prohibition ticket.",
+   "obra": "Moonchild",
+   "local": "cap. I (fala de personagem)",
+   "ano": 1929,
+   "tema": [
+    "humor ácido",
+    "moral"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-moonchild",
+   "tamanho": "media"
+  },
+  {
+   "id": "f173",
+   "pt": "É um erro terrível deixar estagnar qualquer impulso natural, físico ou mental.",
+   "en": "It is a terrible error to let any natural impulse physical or mental stagnate.",
+   "obra": "Moonchild",
+   "local": "cap. XVIII",
+   "ano": 1929,
+   "tema": [
+    "instinto",
+    "liberdade"
+   ],
+   "fonte_url": "https://archive.org/details/aleister-crowley-moonchild",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f174",
+   "pt": "Que meus servos sejam poucos e secretos: eles governarão os muitos e os conhecidos.",
+   "en": "Let my servants be few & secret: they shall rule the many & the known.",
+   "obra": "Liber AL vel Legis (The Book of the Law)",
+   "local": "I:10",
+   "ano": 1904,
+   "tema": [
+    "silêncio",
+    "segredo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-the-law-liber-al-vel-legis-sub-figura-ccxx/the-book-of-the-law",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f175",
+   "pt": "A única Palavra é Silêncio. O único Significado dessa Palavra é não.",
+   "en": "The only Word is Silence. The only Meaning of that Word is not.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 5, The Battle of the Ants",
+   "ano": 1913,
+   "tema": [
+    "silêncio"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f176",
+   "pt": "Não há silêncio naquele Abismo: pois tudo o que os homens chamam de Silêncio é a Fala dele.",
+   "en": "There is no silence in that Abyss: for all that men call Silence is Its Speech.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 10, Windlestraws",
+   "ano": 1913,
+   "tema": [
+    "silêncio",
+    "abismo"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "media"
+  },
+  {
+   "id": "f177",
+   "pt": "Por isso os Adeptos louvaram o silêncio: pelo menos ele não engana como a fala.",
+   "en": "Therefore have Adepts praised silence; at least it does not mislead as speech does.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 24, The Hawk and the Blindworm",
+   "ano": 1913,
+   "tema": [
+    "silêncio",
+    "linguagem"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f178",
+   "pt": "Ó Mestre! Expõe-nos a GRANDE OBRA, ó Mestre! E eu me calei.",
+   "en": "O Master! Expound thou THE GREAT WORK unto us, O Master! And I held my peace.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 52, The Bull-Baiting",
+   "ano": 1913,
+   "tema": [
+    "silêncio",
+    "humor ácido"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  },
+  {
+   "id": "f179",
+   "pt": "a GRANDE OBRA se realiza em Silêncio.",
+   "en": "the GREAT WORK is accomplished in Silence.",
+   "obra": "The Book of Lies (Liber CCCXXXIII)",
+   "local": "cap. 69, The Way to Succeed",
+   "ano": 1913,
+   "tema": [
+    "silêncio",
+    "grande obra"
+   ],
+   "fonte_url": "https://sacred-texts.com/book/the-book-of-lies/book-of-lies",
+   "tamanho": "curta"
+  }
+ ],
+ "apocrifas": [
+  {
+   "texto": "Knowledge is power; knowledge shared is power lost.",
+   "por_que": "A Wikiquote a põe na seção 'Disputed': atribuída a Crowley na internet sem citação e não localizada nas obras dele; aparece como 'tradição oculta' num livro de psicologia de 1976, sem menção a Crowley. Também não está nos textos consultados aqui."
+  },
+  {
+   "texto": "Nothing is true, everything is permitted.",
+   "por_que": "Frase que costuma circular em contextos ocultistas; não foi encontrada em nenhuma das obras consultadas (Liber AL, Book of Lies, MTP, MWT, Confessions etc.). Não usar como Crowley."
+  },
+  {
+   "texto": "An ye harm none, do what ye will. (ou 'Do what thou wilt, an it harm none')",
+   "por_que": "Não aparece nas obras consultadas. A Wikiquote a trata como provérbio wiccano parecido com o 'Do what thou wilt' de Crowley, não como frase dele. A fórmula de Crowley é só 'Do what thou wilt shall be the whole of the Law' (AL I:40), sem a condição 'harm none'."
+  },
+  {
+   "texto": "Do what thou wilt = 'faça o que quiser' / 'faça o que der na telha'",
+   "por_que": "Não é uma citação: é uma leitura errada. O próprio Crowley a rejeita no Liber II: 'Do what thou wilt' does not mean 'Do what you like.' (incluída no banco)."
+  },
+  {
+   "texto": "Fay ce que vouldras / 'Love, and do what thou wilt' como se fossem de Crowley",
+   "por_que": "A Wikiquote registra que são precedentes de outros autores (Rabelais, na Abadia de Thélème; Santo Agostinho), não frases de Crowley."
+  },
+  {
+   "texto": "Scire, Audere, Velle, Tacere: to know, dare, will and to keep silent — the four powers of the Sphinx",
+   "por_que": "Esta formulação no volume das Confessions do archive.org é uma NOTA DOS EDITORES (Symonds & Grant), não texto de Crowley, e não está em domínio público. Para o tema, use as frases de Crowley no bloco silêncio (MTP cap. XXI §V, Little Essays 'Silence', Liber Aleph)."
+  },
+  {
+   "texto": "I loathe law. It seems to me as if it were merely an elaborate series of obstacles to doing things sensibly. / I've often thought that there isn't any 'I' at all...",
+   "por_que": "NÃO são apócrifas, apesar de a página de discussão da Wikiquote listá-las como 'Unsourced': ambas estão em Diary of a Drug Fiend (1922), Livro I, ditas pelo narrador ficcional. Entraram no banco com essa ressalva."
+  },
+  {
+   "texto": "Religion in life is either an amusement and a soporific, or a sham and a swindle.",
+   "por_que": "É autêntica ('The Testament of Magdalen Blair', The Equinox I:10, 1913, segundo a Wikiquote), mas circula atribuída a Lady Cynthia Asquith. Não entrou no banco porque não conferi o texto original."
+  }
+ ]
+}
