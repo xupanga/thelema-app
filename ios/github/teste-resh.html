@@ -21,6 +21,7 @@
     if (n[0]) out('primeiro: ' + n[0].title + ' — ' + n[0].body);
     return LN.schedule({ notifications: [{ id: 3000, title: 'Teste Thelema Wiki', body: 'Aviso local em 5 s', schedule: { at: new Date(Date.now() + 5000) } }] });
   }).then(function () { out('teste de 5 s agendado');
+    var C = window.Capacitor || {}; out('geo-diag: shim=' + (window.__thelemaGeo || 0) + ' plugin=' + typeof (C.Plugins && C.Plugins.Geolocation) + ' nativePromise=' + typeof C.nativePromise + ' fn=' + String(navigator.geolocation.getCurrentPosition).slice(0, 30));
     return new Promise(function (ok) { navigator.geolocation.getCurrentPosition(function (g) { out('GEO: ' + g.coords.latitude.toFixed(3) + ',' + g.coords.longitude.toFixed(3)); ok(); }, function (e) { out('GEO-ERRO: ' + e.code + ' ' + e.message); ok(); }, { timeout: 15000 }); });
   }).catch(function (e) { out('ERRO: ' + (e && e.message || e)); });
 })();

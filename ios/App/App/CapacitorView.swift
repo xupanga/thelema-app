@@ -37,7 +37,17 @@ class ThelemaViewController: CAPBridgeViewController {
     (function () {
       var geo = navigator.geolocation; if (!geo) return;
       var orig = { get: geo.getCurrentPosition.bind(geo), watch: geo.watchPosition.bind(geo), clear: geo.clearWatch.bind(geo) };
-      function plugin() { var C = window.Capacitor; return C && C.Plugins && C.Plugins.Geolocation; }
+      window.__thelemaGeo = 1;
+      function plugin() {
+        var C = window.Capacitor; if (!C) return null;
+        if (C.Plugins && C.Plugins.Geolocation) return C.Plugins.Geolocation;
+        if (!C.nativePromise) return null;
+        return {
+          getCurrentPosition: function (o) { return C.nativePromise('Geolocation', 'getCurrentPosition', o); },
+          watchPosition: function (o, cb) { return Promise.resolve(C.nativeCallback('Geolocation', 'watchPosition', o, cb)); },
+          clearWatch: function (o) { return C.nativePromise('Geolocation', 'clearWatch', o); }
+        };
+      }
       function pos(p) { var c = p.coords || {}; return { timestamp: p.timestamp || Date.now(), coords: { latitude: c.latitude, longitude: c.longitude, accuracy: c.accuracy, altitude: c.altitude == null ? null : c.altitude, altitudeAccuracy: c.altitudeAccuracy == null ? null : c.altitudeAccuracy, heading: c.heading == null ? null : c.heading, speed: c.speed == null ? null : c.speed } }; }
       function erro(e) { var m = (e && e.message) || String(e || ''); var c = /denied|permission|negad|not authorized/i.test(m) ? 1 : (/time/i.test(m) ? 3 : 2); return { code: c, message: m, PERMISSION_DENIED: 1, POSITION_UNAVAILABLE: 2, TIMEOUT: 3 }; }
       function opc(o) { o = o || {}; return { enableHighAccuracy: !!o.enableHighAccuracy, timeout: o.timeout || 20000, maximumAge: o.maximumAge || 0 }; }
@@ -70,6 +80,10 @@ struct AtualizaRouter: Router {
 
     func route(for path: String) -> String {
         var caminho = path
+        // /api/* não existe no app: responde 404 (não cai no index.html), igual ao Android.
+        if path.hasPrefix("/api/") || path == "/api" {
+            return basePath + "/__sem-api__"
+        }
         // Sem extensão: rota de página (mesma regra do roteador padrão do Capacitor).
         if URL(fileURLWithPath: path).pathExtension.isEmpty {
             caminho = "/index.html"
