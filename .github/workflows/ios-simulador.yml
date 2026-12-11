@@ -66,8 +66,11 @@ jobs:
         run: |
           curl -Ls "https://get.maestro.mobile.dev" | bash
           export PATH="$PATH:$HOME/.maestro/bin"
+          set +e
           maestro --device "$UDID" test ios/github/maestro/resh.yaml --test-output-dir maestro-saida; echo "maestro_exit=$?" > telas/maestro.txt
-          find maestro-saida -name "*.png" -exec cp {} telas/ \; || true
+          find . -maxdepth 4 -name "*.png" -newer package.json -not -path "./node_modules/*" -not -path "./ios/*" -not -path "./www/*" -not -path "./telas/*" -exec cp {} telas/ \;
+          xcrun simctl io "$UDID" screenshot telas/06-final.png
+          true
       - name: Registros do app
         if: always()
         run: |

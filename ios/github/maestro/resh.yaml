@@ -1,6 +1,9 @@
 appId: wiki.thelema.app
 ---
-- launchApp
+- launchApp:
+    permissions:
+      notifications: allow
+      location: allow
 - extendedWaitUntil:
     visible: "thelema.wiki"
     timeout: 30000
