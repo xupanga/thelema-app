@@ -1,0 +1,8 @@
+appId: wiki.thelema.app
+---
+- tapOn:
+    point: "67%,59%"
+- extendedWaitUntil:
+    visible: "nada-com-este-texto"
+    timeout: 15000
+    optional: true

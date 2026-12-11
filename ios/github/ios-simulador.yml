@@ -81,6 +81,7 @@ jobs:
           set +e
           maestro --device "$UDID" test ios/github/maestro/resh-teste.yaml --test-output-dir maestro-saida2; echo "maestro_resh=$?" >> telas/maestro.txt
           sleep 3; xcrun simctl io "$UDID" screenshot telas/08-resh-texto.png; sleep 15; xcrun simctl io "$UDID" screenshot telas/08b-geo.png
+          maestro --device "$UDID" test ios/github/maestro/geo-permitir.yaml --test-output-dir maestro-saida3; xcrun simctl io "$UDID" screenshot telas/08c-geo-depois.png
           sleep 6; xcrun simctl io "$UDID" screenshot telas/09-aviso.png
           find . -maxdepth 4 -name "*.png" -newer package.json -not -path "./node_modules/*" -not -path "./ios/*" -not -path "./www/*" -not -path "./telas/*" -exec cp {} telas/ \;
           rm -rf "$DATA/Documents/atualiza"
