@@ -195,6 +195,10 @@ html[data-tema="claro"] .rt-sol-raio { stroke: #d99a16; }
 .resh-bt-forte { background: var(--ouro); border-color: var(--ouro); color: #140e04; }
 .resh-bt-forte:hover { background: var(--ouro-claro); }
 .resh-bt-forte:active { background: var(--ouro-escuro); color: #fff6df; }
+a.resh-bt { text-decoration: none; }
+a.resh-bt[aria-disabled="true"] { opacity: .5; pointer-events: none; }
+.resh-link-txt { color: var(--ouro-claro); }
+.resh-link-txt[aria-disabled="true"] { color: var(--apagado); pointer-events: none; }
 .resh-msg { margin: 0; font-size: .88rem; color: var(--ouro-claro); min-height: 1em; }
 .resh-msg:empty { display: none; }
 .resh-nota { margin: 0; font-size: .84rem; color: var(--apagado); }
@@ -261,3 +265,52 @@ html[data-tema="claro"] .rt-sol-raio { stroke: #d99a16; }
 .resh-sinal-agora { color: var(--ouro-claro) !important; min-height: 1.2em; }
 .resh-sinal-agora:empty { display: none; }
 @media (max-width: 520px) { .resh-sinal { grid-template-columns: 1fr; gap: 8px; padding: 12px; } .resh-sinal-fig { width: 150px; justify-self: center; } }
+
+/* ---------- 12/2026: passos com nome, setas com nome, bússola no alto, botões sem cara de etiqueta ---------- */
+.rt-bt { border-radius: 12px; }
+.rt-modos { border-radius: 14px; }
+.rt-modos button { border-radius: 10px; }
+#bt-ant, #bt-prox { padding-inline: 16px; }
+.indice-passos { min-width: 0; max-width: 100%; position: relative; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; gap: 6px; padding: 4px 2px 10px; scroll-snap-type: x proximity; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+.indice-passos button {
+  flex: none; width: auto; height: auto; min-height: 44px; max-width: 240px; display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px 6px 6px; border-radius: 12px; border: 1px solid var(--linha-forte); background: rgba(var(--claro-rgb), .03);
+  color: var(--tinta-2); font: 600 .84rem/1.2 var(--sans); white-space: nowrap; text-align: left; scroll-snap-align: center;
+}
+.indice-passos button > * { pointer-events: none; }
+.indice-passos .ip-n { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--linha-forte); font: 500 .8rem var(--mono); color: var(--tinta-2); }
+.indice-passos .ip-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.indice-passos button:hover { border-color: color-mix(in srgb, var(--ouro) 60%, transparent); color: var(--tinta); background: color-mix(in srgb, var(--ouro) 7%, transparent); }
+.indice-passos button[aria-current] { background: color-mix(in srgb, var(--ouro) 13%, transparent); color: var(--ouro-claro); border-color: var(--ouro); box-shadow: 0 0 0 1px var(--ouro), 0 0 22px -6px color-mix(in srgb, var(--ouro) 75%, transparent); }
+.indice-passos button[aria-current] .ip-n { background: var(--ouro); color: #140e04; border-color: var(--ouro); }
+.bussola.bussola-topo { grid-template-columns: 76px 1fr; gap: 14px; margin: 0 0 16px; padding: 12px 16px; border: 1px solid var(--linha); border-radius: var(--raio); background: rgba(var(--claro-rgb), .02); }
+.bussola.bussola-topo > svg { width: 76px; }
+.bussola.bussola-topo #bt-bussola { gap: 8px; }
+/* Resh: o lugar é um botão com alfinete e o nome da cidade */
+.resh-lugar-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.resh-bt { border-radius: 12px; }
+.resh-bt.resh-link { text-decoration: none; color: var(--tinta); font: 500 .95rem var(--sans); padding: 8px 16px 8px 12px; gap: 8px; background: rgba(var(--claro-rgb), .03); }
+.resh-bt.resh-link b { font-weight: 650; color: var(--ouro-claro); }
+.resh-bt.resh-link small { font-size: .8rem; color: var(--apagado); }
+.resh-bt.resh-link:hover small { color: var(--tinta-2); }
+.resh-bt.resh-link[aria-expanded="true"] { border-color: var(--ouro); box-shadow: 0 0 0 1px var(--ouro); }
+.resh-pino { width: 18px; height: 18px; flex: none; color: var(--ouro); }
+/* Resh na agenda: "Todos os dias" (agenda assinada) ou "Só um dia" (um evento por adoração) */
+.resh-qual { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: 100%; }
+.resh-qual .resh-bt { flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 14px; text-align: left; }
+.resh-qual .resh-bt b { font-weight: 650; }
+.resh-qual .resh-bt small { font-size: .8rem; color: var(--apagado); font-weight: 400; }
+.resh-qual .resh-bt[aria-pressed="true"] { box-shadow: 0 0 0 1px var(--ouro); }
+.resh-qual .resh-bt[aria-pressed="true"] small { color: var(--tinta-2); }
+.resh-qual-caixa { display: grid; gap: 8px; justify-items: start; width: 100%; padding-top: 4px; }
+.resh-qual-caixa[hidden] { display: none; }
+.resh-rot { font: 500 .72rem var(--mono) !important; letter-spacing: .14em; text-transform: uppercase; color: var(--ouro); }
+.resh-dias { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.resh-alarme .resh-data { width: 9.5em; height: auto; min-height: 44px; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--linha-forte); background: transparent; color: var(--tinta); font: 500 1rem var(--mono); letter-spacing: .04em; accent-color: auto; }
+.resh-alarme .resh-data:focus-visible { outline: 2px solid var(--ouro-claro); outline-offset: 2px; border-color: var(--ouro); }
+.resh-dia-nome { font-size: .95rem; color: var(--tinta); min-height: 1.2em; }
+.resh-um-lista { display: flex; flex-wrap: wrap; gap: 8px; }
+.resh-um-item { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; }
+.resh-um-lista .resh-bt b { font-weight: 650; }
+.resh-passou { font-size: .75rem; color: var(--apagado); }
+@media (max-width: 420px) { .resh-qual { grid-template-columns: 1fr; } }

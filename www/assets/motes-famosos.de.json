@@ -1,0 +1,485 @@
+{
+  "_nota": "Deutsche Fassung von assets/motes-famosos.json, für die deutsche Seite (de/mote.html). Dieselben Mottos, dieselbe Reihenfolge und dieselben Schlüssel; ‘lingua’ bleibt auf Portugiesisch, weil das Skript es vergleicht. Die Bedeutung (‘pt’) ist ins Deutsche übertragen; die Quellen sind dieselben wie in der englischen Fassung.",
+  "fontes": {
+    "mm": [
+      "Magical motto (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Magical_motto"
+    ],
+    "crowley": [
+      "Aleister Crowley (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    ],
+    "csj": [
+      "Charles Stansfeld Jones (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Charles_Stansfeld_Jones"
+    ],
+    "fbennett": [
+      "Frank Bennett (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Frank_Bennett_(occultist)"
+    ],
+    "latimv": [
+      "List of Latin phrases (V) (Wikipedia)",
+      "https://en.wikipedia.org/wiki/List_of_Latin_phrases_(V)"
+    ],
+    "sapere": [
+      "Sapere aude (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Sapere_aude"
+    ],
+    "fiat": [
+      "Let there be light (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Let_there_be_light"
+    ],
+    "farr": [
+      "Florence Farr (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Florence_Farr"
+    ],
+    "fortune": [
+      "Dion Fortune (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Dion_Fortune"
+    ],
+    "regardie": [
+      "Israel Regardie (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Israel_Regardie"
+    ],
+    "case": [
+      "Paul Foster Case (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Paul_Foster_Case"
+    ],
+    "magick": [
+      "Magick in Theory and Practice, Anfang",
+      "magick_tp.html"
+    ],
+    "confissoes": [
+      "The Confessions of Aleister Crowley, S. 280",
+      "confissoes-de-aleister-crowley.html"
+    ],
+    "equinox2": [
+      "The Equinox, Bd. I, Nr. 2",
+      "estante.html?q=Equinox"
+    ]
+  },
+  "motes": [
+    {
+      "mote": "Perdurabo",
+      "quem": "Aleister Crowley",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Ich werde bis zum Ende ausharren",
+      "fonte": [
+        "crowley",
+        "mm"
+      ],
+      "foto": "img/pessoas/aleister-crowley.jpg",
+      "pagina": "quem-foi-aleister-crowley.html"
+    },
+    {
+      "mote": "To Mega Therion",
+      "quem": "Aleister Crowley",
+      "onde": "A∴A∴",
+      "lingua": "grego",
+      "grego": "το μεγα θηριον",
+      "pt": "Das Große Tier",
+      "fonte": [
+        "mm"
+      ],
+      "foto": "img/pessoas/aleister-crowley.jpg",
+      "pagina": "en/numero-666-aleister-crowley.html"
+    },
+    {
+      "mote": "V.V.V.V.V.",
+      "quem": "Aleister Crowley",
+      "onde": "A∴A∴, Grad 8°=3□",
+      "lingua": "latim",
+      "extenso": "Vi Veri Vniversum Vivus Vici",
+      "pt": "Durch die Kraft der Wahrheit habe ich, noch lebend, das Universum erobert",
+      "fonte": [
+        "latimv",
+        "magick",
+        "equinox2"
+      ],
+      "foto": "img/pessoas/aleister-crowley.jpg",
+      "pagina": "quem-foi-aleister-crowley.html"
+    },
+    {
+      "mote": "OU MH",
+      "quem": "Aleister Crowley",
+      "onde": "A∴A∴, Grad 7°=4□",
+      "pt": "",
+      "fonte": [
+        "magick"
+      ],
+      "foto": "img/pessoas/aleister-crowley.jpg",
+      "pagina": "quem-foi-aleister-crowley.html"
+    },
+    {
+      "mote": "Ol Sonuf Vaoresagi",
+      "quem": "Aleister Crowley",
+      "onde": "A∴A∴, Grad 6°=5□",
+      "pt": "",
+      "fonte": [
+        "magick"
+      ],
+      "foto": "img/pessoas/aleister-crowley.jpg",
+      "pagina": "quem-foi-aleister-crowley.html"
+    },
+    {
+      "mote": "Volo Noscere",
+      "quem": "George Cecil Jones",
+      "onde": "A∴A∴",
+      "lingua": "latim",
+      "pt": "Ich will wissen",
+      "fonte": [
+        "mm"
+      ],
+      "foto": "img/pessoas/george-cecil-jones.jpg"
+    },
+    {
+      "mote": "Iehi Aour",
+      "quem": "Allan Bennett",
+      "onde": "Alpha et Omega",
+      "lingua": "hebraico",
+      "hebraico": "יהי אור",
+      "pt": "Es werde Licht",
+      "nota": "Es ist der Satz aus Genesis 1,3. Auf Latein lautet derselbe Satz Fiat Lux.",
+      "fonte": [
+        "mm",
+        "fiat"
+      ],
+      "foto": "img/pessoas/allan-bennett.jpg",
+      "pagina": "quem-foi-allan-bennett.html"
+    },
+    {
+      "mote": "Fiat Lux",
+      "quem": "",
+      "onde": "Genesis 1,3, auf Latein",
+      "lingua": "latim",
+      "pt": "Es werde Licht (wörtlich: ‘Licht werde gemacht’)",
+      "nota": "Es ist nicht das Motto einer einzelnen Person: Es ist der Satz aus der Bibel, den viele Schulen als Motto benutzen. Auf Hebräisch ist es Iehi Aour, das Motto von Allan Bennett.",
+      "fonte": [
+        "fiat"
+      ]
+    },
+    {
+      "mote": "Achad",
+      "quem": "Charles Stansfeld Jones",
+      "onde": "A∴A∴, Neophyt",
+      "lingua": "hebraico",
+      "hebraico": "אחד",
+      "pt": "Einheit",
+      "fonte": [
+        "csj"
+      ],
+      "foto": "img/pessoas/charles-stansfeld-jones.jpg",
+      "pagina": "quem-foi-frater-achad.html"
+    },
+    {
+      "mote": "Unus in Omnibus",
+      "quem": "Charles Stansfeld Jones",
+      "onde": "A∴A∴, Probationer",
+      "lingua": "latim",
+      "pt": "Eins in allem",
+      "fonte": [
+        "csj",
+        "mm"
+      ],
+      "foto": "img/pessoas/charles-stansfeld-jones.jpg",
+      "pagina": "quem-foi-frater-achad.html"
+    },
+    {
+      "mote": "Progradior",
+      "quem": "Frank Bennett",
+      "onde": "A∴A∴",
+      "lingua": "latim",
+      "pt": "Ich schreite voran",
+      "nota": "Die Quelle sagt, es sei eine Annäherung an das lateinische Wort für “ich schreite voran”.",
+      "fonte": [
+        "fbennett"
+      ],
+      "foto": "img/pessoas/frank-bennett.jpg"
+    },
+    {
+      "mote": "Omnia Vincam",
+      "quem": "Victor Neuburg",
+      "onde": "A∴A∴",
+      "lingua": "latim",
+      "pt": "Ich werde alles besiegen",
+      "fonte": [
+        "mm"
+      ],
+      "foto": "img/pessoas/victor-neuburg.jpg",
+      "pagina": "quem-foi-victor-neuburg.html"
+    },
+    {
+      "mote": "Per Ardua ad Astra",
+      "quem": "J. F. C. Fuller",
+      "onde": "A∴A∴",
+      "lingua": "latim",
+      "pt": "Durch Mühsal zu den Sternen",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Sapere Aude",
+      "quem": "William Wynn Westcott",
+      "onde": "Golden Dawn, einer der Gründer",
+      "lingua": "latim",
+      "pt": "Wage zu wissen",
+      "nota": "Der Satz stammt vom römischen Dichter Horaz (Briefe, Buch I, 2, Vers 40).",
+      "fonte": [
+        "mm",
+        "sapere"
+      ]
+    },
+    {
+      "mote": "Non Sine Numine",
+      "quem": "Colonel Webber",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Nicht ohne göttliche Gunst",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Sub Spe",
+      "quem": "J. W. Brodie-Innes",
+      "onde": "Alpha et Omega",
+      "lingua": "latim",
+      "pt": "Unter der Hoffnung",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Ad Majorem Adonai Gloriam",
+      "quem": "Israel Regardie",
+      "onde": "Stella Matutina",
+      "lingua": "latim",
+      "pt": "Zur größeren Ehre des Herrn (Adonai)",
+      "fonte": [
+        "regardie",
+        "mm"
+      ],
+      "foto": "img/pessoas/israel-regardie.jpg",
+      "pagina": "quem-foi-israel-regardie.html"
+    },
+    {
+      "mote": "Deo Duce Comite Ferro",
+      "quem": "Samuel Liddell MacGregor Mathers",
+      "onde": "Golden Dawn, der Zweite Orden",
+      "lingua": "latim",
+      "pt": "",
+      "nota": "Crowley nennt Mathers in den Confessions bei seinen Initialen, D.D.C.F.",
+      "fonte": [
+        "confissoes"
+      ],
+      "pagina": "quem-foi-samuel-mathers.html"
+    },
+    {
+      "mote": "'S Rioghail Mo Dhream",
+      "quem": "Samuel Liddell MacGregor Mathers",
+      "onde": "Golden Dawn, einer der Gründer",
+      "lingua": "gaélico",
+      "pt": "Königlich ist mein Geschlecht",
+      "fonte": [
+        "mm"
+      ],
+      "pagina": "quem-foi-samuel-mathers.html"
+    },
+    {
+      "mote": "Vestigia Nulla Retrorsum",
+      "quem": "Moina Mathers",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Ich gehe nie zurück",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Per Ignem ad Lucem",
+      "quem": "Maud Gonne",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Durch das Feuer zum Licht",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Deo, non Fortuna",
+      "quem": "Dion Fortune",
+      "onde": "Alpha et Omega",
+      "lingua": "latim",
+      "pt": "Durch Gott, nicht durch Zufall",
+      "nota": "Es war das Motto ihrer Familie, der Firths.",
+      "fonte": [
+        "fortune",
+        "mm"
+      ],
+      "pagina": "quem-foi-dion-fortune.html"
+    },
+    {
+      "mote": "Resurgam",
+      "quem": "Edmund William Berridge",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Ich werde wieder auferstehen",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Sapientia Sapienti Dono Data",
+      "quem": "Florence Farr",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Weisheit ist ein Geschenk, das dem Weisen gegeben wird",
+      "fonte": [
+        "farr",
+        "mm"
+      ]
+    },
+    {
+      "mote": "Magna est Veritas et Praevalebit",
+      "quem": "William Robert Woodman",
+      "onde": "Golden Dawn, einer der Gründer",
+      "lingua": "latim",
+      "pt": "Groß ist die Wahrheit, und sie wird siegen",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Demon est Deus Inversus",
+      "quem": "William Butler Yeats",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Der Dämon ist die Umkehrung Gottes",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "De Profundis ad Lucem",
+      "quem": "Frederick Leigh Gardner",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Aus der Tiefe zum Licht",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Fortiter et Recte",
+      "quem": "Annie Horniman",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Stark und recht",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Causa Scientiae",
+      "quem": "Julian Baker",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Um des Wissens willen",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Sit Lux et Lux Fuit",
+      "quem": "A. F. A. Woodford",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Es sei Licht, und es ward Licht",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Fidelis",
+      "quem": "Elaine Simpson",
+      "onde": "Golden Dawn",
+      "lingua": "latim",
+      "pt": "Treu",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Ex Fide Fortis",
+      "quem": "Mrs. Tranchell-Hayes",
+      "onde": "Alpha et Omega",
+      "lingua": "latim",
+      "pt": "Stärke aus dem Glauben",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Quaestor Lucis",
+      "quem": "Harriet Felkin",
+      "onde": "Stella Matutina",
+      "lingua": "latim",
+      "pt": "Sucher des Lichts",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Finem Respice",
+      "quem": "Robert Felkin",
+      "onde": "Stella Matutina",
+      "lingua": "latim",
+      "pt": "Bedenke das Ende",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Ex Oriente Lux",
+      "quem": "Mr. Meakin",
+      "onde": "Stella Matutina",
+      "lingua": "latim",
+      "pt": "Licht aus dem Osten",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Perseverantia",
+      "quem": "Paul Foster Case",
+      "onde": "Alpha et Omega",
+      "lingua": "latim",
+      "pt": "Beharrlichkeit",
+      "fonte": [
+        "case"
+      ]
+    },
+    {
+      "mote": "Fiat Pax",
+      "quem": "George Macnie Cowie",
+      "onde": "O.T.O.",
+      "lingua": "latim",
+      "pt": "Es werde Friede",
+      "fonte": [
+        "mm"
+      ]
+    },
+    {
+      "mote": "Scire",
+      "quem": "Gerald Gardner",
+      "onde": "O.T.O.",
+      "lingua": "latim",
+      "pt": "Wissen",
+      "fonte": [
+        "mm"
+      ]
+    }
+  ]
+}

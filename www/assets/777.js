@@ -7,6 +7,8 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var LICENCIADAS = document.documentElement.getAttribute('data-thoth-licenciado') === 'sim';
   var CHAVE = 'thelema.777.';
+  // Página em inglês (en/777.html): dados em assets/777/tabela.en.json e assets/777-fotos.en.json (ferramentas/montar_777_en.py).
+  var EN = !/^pt/i.test(document.documentElement.lang);
 
   function ler(k, padrao) { try { var v = localStorage.getItem(CHAVE + k); return v ? JSON.parse(v) : padrao; } catch (e) { return padrao; } }
   function gravar(k, v) { try { localStorage.setItem(CHAVE + k, JSON.stringify(v)); } catch (e) { /* sem armazenamento */ } }
@@ -16,31 +18,47 @@
 
   var T;
   var prefs = ler('prefs', { escala: 'rainha', thoth: 'thoth', aba: 'arvore', colunas: null, atual: 1 });
-  var ESCALAS = { rei: 'Rei', rainha: 'Rainha', imperador: 'Imperador', imperatriz: 'Imperatriz' };
+  var ESCALAS = EN ? { rei: 'King', rainha: 'Queen', imperador: 'Emperor', imperatriz: 'Empress' } : { rei: 'Rei', rainha: 'Rainha', imperador: 'Imperador', imperatriz: 'Imperatriz' };
   var ESCALA_COL = { rei: 'cor_rei', rainha: 'cor_rainha', imperador: 'cor_imperador', imperatriz: 'cor_imperatriz' };
+  // Nomes dos campos (o mesmo nome serve à tabela, à busca, à comparação e à impressão).
+  var NOME = EN ? {
+    hebraico: 'Hebrew', significado: 'Meaning', ceu: 'Planet, sign, or element', arcano: 'Tarot',
+    cor_rei: 'Color (King Scale)', cor_rainha: 'Color (Queen Scale)', cor_imperador: 'Color (Emperor Scale)', cor_imperatriz: 'Color (Empress Scale)',
+    deus_assiah: 'Divine name', egipcios: 'Egyptian gods', gregos: 'Greek gods', romanos: 'Roman gods', hindus: 'Hindu gods',
+    animais: 'Animals', plantas: 'Plants', pedras: 'Stones', perfumes: 'Perfumes', armas: 'Magical weapons',
+    numero_mistico: 'Mystic number', inteligencia: 'Intelligence'
+  } : {
+    hebraico: 'Hebraico', significado: 'Significado', ceu: 'Planeta, signo ou elemento', arcano: 'Tarô',
+    cor_rei: 'Cor (Rei)', cor_rainha: 'Cor (Rainha)', cor_imperador: 'Cor (Imperador)', cor_imperatriz: 'Cor (Imperatriz)',
+    deus_assiah: 'Nome divino', egipcios: 'Deuses egípcios', gregos: 'Deuses gregos', romanos: 'Deuses romanos', hindus: 'Deuses hindus',
+    animais: 'Animais', plantas: 'Plantas', pedras: 'Pedras', perfumes: 'Perfumes', armas: 'Armas mágicas',
+    numero_mistico: 'Número místico', inteligencia: 'Inteligência'
+  };
+  var CLASSE = { 'mãe': 'mother', dupla: 'double', simples: 'single' };
+  function classe(c) { return EN ? CLASSE[c] || c : c; }
 
   // Campos que podem aparecer na tabela, na comparação e no estudo.
   var CAMPOS = [
-    { k: 'hebraico', nome: 'Hebraico', col: 'hebraico', txt: function (l) { return l.hebraico + ' · ' + l.nome; } },
-    { k: 'significado', nome: 'Significado', col: 'significado', txt: function (l) { return l.significado; } },
-    { k: 'ceu', nome: 'Planeta, signo ou elemento', col: 'ceu', txt: function (l) { return (l.simbolo ? l.simbolo + '︎ ' : '') + l.ceu.pt + (l.ceu.hebraico ? ' (' + l.ceu.hebraico + ')' : ''); }, quiz: function (l) { return l.ceu.pt; } },
-    { k: 'arcano', nome: 'Tarô', col: 'arcano', txt: function (l) { return (l.arcano.numero ? l.arcano.numero + ' · ' : '') + l.arcano.pt; }, quiz: function (l) { return l.arcano.pt; } },
-    { k: 'cor_rei', nome: 'Cor (Rei)', col: 'cor_rei', cor: 'rei' },
-    { k: 'cor_rainha', nome: 'Cor (Rainha)', col: 'cor_rainha', cor: 'rainha' },
-    { k: 'cor_imperador', nome: 'Cor (Imperador)', col: 'cor_imperador', cor: 'imperador' },
-    { k: 'cor_imperatriz', nome: 'Cor (Imperatriz)', col: 'cor_imperatriz', cor: 'imperatriz' },
-    { k: 'deus_assiah', nome: 'Nome divino', col: 'deus_assiah', txt: function (l) { return l.deus_assiah; } },
-    { k: 'egipcios', nome: 'Deuses egípcios', col: 'egipcios', lista: true },
-    { k: 'gregos', nome: 'Deuses gregos', col: 'gregos', lista: true },
-    { k: 'romanos', nome: 'Deuses romanos', col: 'romanos', lista: true },
-    { k: 'hindus', nome: 'Deuses hindus', col: 'hindus', lista: true },
-    { k: 'animais', nome: 'Animais', col: 'animais', lista: true },
-    { k: 'plantas', nome: 'Plantas', col: 'plantas', lista: true },
-    { k: 'pedras', nome: 'Pedras', col: 'pedras', lista: true },
-    { k: 'perfumes', nome: 'Perfumes', col: 'perfumes', lista: true },
-    { k: 'armas', nome: 'Armas mágicas', col: 'armas', lista: true },
-    { k: 'numero_mistico', nome: 'Número místico', col: 'numero_mistico', txt: function (l) { return String(l.numero_mistico); } },
-    { k: 'inteligencia', nome: 'Inteligência', col: 'inteligencia', txt: function (l) { return l.inteligencia; } },
+    { k: 'hebraico', nome: NOME.hebraico, col: 'hebraico', txt: function (l) { return l.hebraico + ' · ' + l.nome; } },
+    { k: 'significado', nome: NOME.significado, col: 'significado', txt: function (l) { return l.significado; } },
+    { k: 'ceu', nome: NOME.ceu, col: 'ceu', txt: function (l) { return (l.simbolo ? l.simbolo + '︎ ' : '') + l.ceu.pt + (l.ceu.hebraico ? ' (' + l.ceu.hebraico + ')' : ''); }, quiz: function (l) { return l.ceu.pt; } },
+    { k: 'arcano', nome: NOME.arcano, col: 'arcano', txt: function (l) { return (l.arcano.numero ? l.arcano.numero + ' · ' : '') + l.arcano.pt; }, quiz: function (l) { return l.arcano.pt; } },
+    { k: 'cor_rei', nome: NOME.cor_rei, col: 'cor_rei', cor: 'rei' },
+    { k: 'cor_rainha', nome: NOME.cor_rainha, col: 'cor_rainha', cor: 'rainha' },
+    { k: 'cor_imperador', nome: NOME.cor_imperador, col: 'cor_imperador', cor: 'imperador' },
+    { k: 'cor_imperatriz', nome: NOME.cor_imperatriz, col: 'cor_imperatriz', cor: 'imperatriz' },
+    { k: 'deus_assiah', nome: NOME.deus_assiah, col: 'deus_assiah', txt: function (l) { return l.deus_assiah; } },
+    { k: 'egipcios', nome: NOME.egipcios, col: 'egipcios', lista: true },
+    { k: 'gregos', nome: NOME.gregos, col: 'gregos', lista: true },
+    { k: 'romanos', nome: NOME.romanos, col: 'romanos', lista: true },
+    { k: 'hindus', nome: NOME.hindus, col: 'hindus', lista: true },
+    { k: 'animais', nome: NOME.animais, col: 'animais', lista: true },
+    { k: 'plantas', nome: NOME.plantas, col: 'plantas', lista: true },
+    { k: 'pedras', nome: NOME.pedras, col: 'pedras', lista: true },
+    { k: 'perfumes', nome: NOME.perfumes, col: 'perfumes', lista: true },
+    { k: 'armas', nome: NOME.armas, col: 'armas', lista: true },
+    { k: 'numero_mistico', nome: NOME.numero_mistico, col: 'numero_mistico', txt: function (l) { return String(l.numero_mistico); } },
+    { k: 'inteligencia', nome: NOME.inteligencia, col: 'inteligencia', txt: function (l) { return l.inteligencia; } },
   ];
   var CAMPO = {}; CAMPOS.forEach(function (c) { CAMPO[c.k] = c; });
   var COLUNAS_PADRAO = ['ceu', 'arcano', 'cor_rainha', 'plantas', 'pedras', 'perfumes'];
@@ -57,11 +75,12 @@
     return c;
   }
   function todas() { var r = []; for (var n = 1; n <= 32; n++) r.push(linha(n)); return r; }
-  function titulo(l) { return l.tipo === 'sephirah' ? l.nome : 'Caminho ' + l.n + ' · ' + l.nome; }
+  function titulo(l) { return l.tipo === 'sephirah' ? l.nome : (EN ? 'Path ' : 'Caminho ') + l.n + ' · ' + l.nome; }
   function tituloCurto(l) { return l.tipo === 'sephirah' ? l.n + '. ' + l.nome : l.n + '. ' + l.nome + ' (' + l.arcano.pt + ')'; }
   function cita(k, l) {
     var c = T.colunas[k]; if (!c) return '';
     var ln = l.trocada && T.troca_thoth.colunas.indexOf(k) >= 0 ? l.trocada : l.n;
+    if (EN) return 'Table I, ' + c.coluna + ', row ' + ln + ', p. ' + c.pagina + (ln !== l.n ? ' (Thoth swap)' : '');
     return 'Tab. I, ' + c.coluna + ', linha ' + ln + ', p. ' + c.pagina + (ln !== l.n ? ' (troca de Thoth)' : '');
   }
 
@@ -99,7 +118,7 @@
     var esc_ = prefs.escala;
     for (var n = 11; n <= 32; n++) {
       var l = linha(n), a = POS[l.liga[0]], b = POS[l.liga[1]];
-      var g = el('g', { 'class': 'cam', tabindex: 0, role: 'button', 'data-n': n, 'aria-label': 'Caminho ' + n + ', ' + l.nome + ', ' + l.arcano.pt + ', ' + l.ceu.pt }, gc);
+      var g = el('g', { 'class': 'cam', tabindex: 0, role: 'button', 'data-n': n, 'aria-label': (EN ? 'Path ' : 'Caminho ') + n + ', ' + l.nome + ', ' + l.arcano.pt + ', ' + l.ceu.pt }, gc);
       el('line', { x1: a[0], y1: a[1], x2: b[0], y2: b[1], 'class': 'fundo' }, g);
       el('line', { x1: a[0], y1: a[1], x2: b[0], y2: b[1], 'class': 'cor', stroke: corPlana(l.amostras[esc_]) }, g);
       el('line', { x1: a[0], y1: a[1], x2: b[0], y2: b[1], 'class': 'toque' }, g);
@@ -141,9 +160,14 @@
   /* ---------------- ficha ---------------- */
   function carta(id, unica, nome) {
     if (!LICENCIADAS) return '<figure class="f-carta' + (unica ? ' unica' : '') + '"><span class="sem-img">' + esc(nome) + '</span></figure>';
-    return '<figure class="f-carta' + (unica ? ' unica' : '') + '"><button type="button" class="carta-botao" data-foto="t:' + id + '" aria-haspopup="dialog" aria-label="' + esc(nome) + ': ver o significado"><img src="img/thoth/' + id + '.jpg" alt="Carta de Thoth: ' + esc(nome) + '" loading="lazy" width="150" height="240"></button>' + (unica ? '<figcaption>' + esc(nome) + '</figcaption>' : '') + '</figure>';
+    return '<figure class="f-carta' + (unica ? ' unica' : '') + '"><button type="button" class="carta-botao" data-foto="t:' + id + '" aria-haspopup="dialog" aria-label="' + esc(nome) + (EN ? ': see the meaning' : ': ver o significado') + '"><img src="img/thoth/' + id + '.jpg" alt="' + (EN ? 'Thoth card: ' : 'Carta de Thoth: ') + esc(nome) + '" loading="lazy" width="150" height="240"></button>' + (unica ? '<figcaption>' + esc(nome) + '</figcaption>' : '') + '</figure>';
   }
   function nomeCarta(id) {
+    if (EN) {
+      var suit = { P: 'Wands', C: 'Cups', E: 'Swords', D: 'Disks' }[id[0]];
+      if (id[1] === 'C') return { K: 'Knight', Q: 'Queen', P: 'Prince', S: 'Princess' }[id[2]] + ' of ' + suit;
+      return (id.slice(1) === '01' ? 'Ace' : +id.slice(1)) + ' of ' + suit;
+    }
     var naipe = { P: 'Paus', C: 'Copas', E: 'Espadas', D: 'Discos' }[id[0]];
     if (id[1] === 'C') return { K: 'Cavaleiro', Q: 'Rainha', P: 'Príncipe', S: 'Princesa' }[id[2]] + ' de ' + naipe;
     return (id.slice(1) === '01' ? 'Ás' : +id.slice(1)) + ' de ' + naipe;
@@ -158,7 +182,10 @@
   function termoHtml(i, deus) {
     var k = (deus ? 'd:' : 'i:') + i; // deuses e coisas separados: Hera é deusa e também planta
     if (!FOTOS[k]) return esc(i);
-    return '<button type="button" class="foto-termo" data-foto="' + esc(k) + '" aria-haspopup="dialog">' + esc(i) + ICONE_FOTO + '<span class="sr"> (ver a foto)</span></button>';
+    // a foto pequena no próprio botão (miniatura de ferramentas/miniaturas_777.py; se faltar, a foto inteira)
+    var f = FOTOS[k], mini = 'img/777/mini/' + f.img.replace(/\//g, '_').replace(/\.[^.\/]+$/, '') + '.webp';
+    return '<button type="button" class="foto-termo" data-foto="' + esc(k) + '" aria-haspopup="dialog"><img class="foto-mini' + (f.recorte ? ' rc' : '') + '" src="' + mini + '" alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\'' + esc(f.img) + '\'">' +
+      '<span>' + esc(i) + '</span><span class="sr">' + (EN ? ': see the photo' : ': ver a foto') + '</span></button>';
   }
   // Cartas de Thoth: os mesmos dados do Oráculo (assets/thoth-cartas.js, carregado depois das tabelas).
   var CARTAS = null;
@@ -169,12 +196,12 @@
   function cartaHtml(id, grande) {
     var c = cartaDados(id), nome = c ? c.nome : nomeCarta(id);
     var frases = c && c.leitura ? (c.leitura.match(/[^.!?]+[.!?]+/g) || [c.leitura]) : [];
-    return '<div class="foto-cena carta-cena"><img src="img/thoth/' + id + '.jpg" alt="Carta de Thoth: ' + esc(nome) + '" loading="lazy"></div>' +
+    return '<div class="foto-cena carta-cena"><img src="img/thoth/' + id + '.jpg" alt="' + (EN ? 'Thoth card: ' : 'Carta de Thoth: ') + esc(nome) + '" loading="lazy"></div>' +
       '<p class="foto-nome">' + esc(nome) + (c && c.tipo === 'maior' ? ' <small>' + esc(c.romano) + '</small>' : '') + '</p>' +
       (c && c.titulo ? '<p class="carta-titulo">' + esc(c.titulo) + '</p>' : '') +
       (frases.length ? '<p class="foto-quem">' + esc((grande ? frases : frases.slice(0, 2)).join(' ').trim()) + '</p>' : '') +
       (c && c.palavras && c.palavras.length ? '<p class="carta-palavras">' + c.palavras.map(function (w) { return '<span>' + esc(w) + '</span>'; }).join('') + '</p>' : '') +
-      (grande ? '<p class="foto-cred">Significado segundo o Livro de Thoth, como no <a href="oraculo.html">Oráculo de Thoth</a>.</p>' : '');
+      (grande ? (EN ? '<p class="foto-cred">Meaning according to The Book of Thoth, as in the <a href="en/oraculo.html">Thoth oracle</a>.</p>' : '<p class="foto-cred">Significado segundo o Livro de Thoth, como no <a href="oraculo.html">Oráculo de Thoth</a>.</p>') : '');
   }
   function temPrevia(t) { return t && (t.indexOf('t:') === 0 ? LICENCIADAS : !!FOTOS[t]); }
   function fotoHtml(t, grande) {
@@ -182,7 +209,7 @@
     var f = FOTOS[t]; if (!f) return '';
     t = t.slice(2);
     var tom = T ? corPlana(linha(prefs.atual).amostras[prefs.escala]) : '#d9b36c', c = f.credito;
-    var cr = c ? 'Foto: ' + esc(c.autor) + ', ' + esc(c.licenca) + (grande && c.url ? ', <a href="' + esc(c.url) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' : ', Wikimedia Commons') : '';
+    var cr = c ? (EN ? 'Photo: ' : 'Foto: ') + esc(c.autor) + ', ' + esc(c.licenca) + (grande && c.url ? ', <a href="' + esc(c.url) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' : ', Wikimedia Commons') : '';
     return '<div class="foto-cena" style="--tom:' + tom + '"><img class="' + (f.recorte ? 'rc' : 'polaroide') + '" src="' + esc(f.img) + '" alt="' + esc(t) + '" loading="lazy"></div>' +
       '<p class="foto-nome">' + esc(t) + '</p>' + (f.quem ? '<p class="foto-quem">' + esc(f.quem) + '</p>' : '') + (cr ? '<p class="foto-cred">' + cr + '</p>' : '');
   }
@@ -209,8 +236,8 @@
       dlg.addEventListener('close', function () { if (dlgDe && document.contains(dlgDe)) dlgDe.focus(); dlgDe = null; });
     }
     dlgDe = btn;
-    dlg.setAttribute('aria-label', t.indexOf('t:') === 0 ? 'Carta: ' + ((cartaDados(t.slice(2)) || {}).nome || nomeCarta(t.slice(2))) : 'Foto: ' + t.slice(2));
-    dlg.innerHTML = '<div class="foto-corpo"><button type="button" class="foto-fechar" data-fechar aria-label="Fechar a foto">×</button>' + fotoHtml(t, true) + '<button type="button" class="botao peq foto-fechar-baixo" data-fechar>Fechar</button></div>';
+    dlg.setAttribute('aria-label', t.indexOf('t:') === 0 ? (EN ? 'Card: ' : 'Carta: ') + ((cartaDados(t.slice(2)) || {}).nome || nomeCarta(t.slice(2))) : (EN ? 'Photo: ' : 'Foto: ') + t.slice(2));
+    dlg.innerHTML = '<div class="foto-corpo"><button type="button" class="foto-fechar" data-fechar aria-label="' + (EN ? 'Close the photo' : 'Fechar a foto') + '">×</button>' + fotoHtml(t, true) + '<button type="button" class="botao peq foto-fechar-baixo" data-fechar>' + (EN ? 'Close' : 'Fechar') + '</button></div>';
     dlg.showModal();
   }
   var toque = null, ignorarClique = false;
@@ -242,7 +269,21 @@
 
   /* ---------------- texto simples da ficha ---------------- */
   // Rótulo de cada coluna em palavras simples; o nome técnico do livro fica entre parênteses.
-  var EXPLICA = {
+  var EXPLICA = EN ? {
+    ceu: ['Planet, sign, or element', 'the heavenly body or the element of this point (in the book, “Heavens of Assiah”)'],
+    deus_assiah: ['Name of God', 'the divine name in Hebrew linked to this sphere'],
+    egipcios: ['Egyptian gods'],
+    gregos: ['Greek gods'],
+    romanos: ['Roman gods'],
+    hindus: ['Hindu gods'],
+    animais: ['Animals', 'animals, real or legendary, linked to this point'],
+    plantas: ['Plants'],
+    pedras: ['Stones'],
+    perfumes: ['Perfumes'],
+    armas: ['Magical weapons', 'ritual objects linked to this point'],
+    inteligencia: ['Intelligence', 'the title of this point in the Sepher Yetzirah, an ancient book of the Kabbalah'],
+    numero_mistico: ['Mystic number', 'the sum of all the numbers from 1 up to this one'],
+  } : {
     ceu: ['Planeta, signo ou elemento', 'o astro ou o elemento deste ponto (no livro, “Céu de Assiah”)'],
     deus_assiah: ['Nome de Deus', 'o nome divino em hebraico ligado a esta esfera'],
     egipcios: ['Deuses egípcios'],
@@ -271,7 +312,33 @@
   function caminhosDe(s) {
     var r = []; for (var n = 11; n <= 32; n++) { var lg = BASE[n].liga; if (lg[0] === s || lg[1] === s) r.push([n, lg[0] === s ? lg[1] : lg[0]]); } return r;
   }
+  // Inglês: "linked to the Sun", "to Saturn"; "at the top of the Middle Pillar".
+  var ARTIGO_EN = { 'Sun': 'the ', 'Moon': 'the ', 'Primum Mobile': 'the ', 'Sphere of the Zodiac': 'the ', 'Sphere of the Elements': 'the ' };
+  function ceuDoCaminhoEn(l) {
+    var c = l.ceu.pt;
+    if (l.classe === 'mãe') return 'the element ' + c;
+    if (l.classe === 'dupla') return c === 'Sun' || c === 'Moon' ? 'the ' + c : 'the planet ' + c;
+    return 'the sign of ' + c;
+  }
+  function resumoEn(l) {
+    var p = [];
+    if (l.tipo === 'sephirah') {
+      var pos = l.posicao || '', onde = '';
+      if (pos) onde = (/^(top|center|base)/.test(pos) ? ', at the ' : /^lower/.test(pos) ? ', in the ' : ', on the ') + pos;
+      p.push('This is sphere ' + l.n + ' of 10, <b>' + esc(l.nome) + '</b>, which means “' + esc(l.significado) + (onde ? ',”' + esc(onde.slice(1)) + '.' : '.”') + ' It is linked to ' + (ARTIGO_EN[l.ceu.pt] || '') + esc(l.ceu.pt) + '.');
+      p.push('In the Tarot, ' + esc(minus(l.arcano.pt)) + ' belong here.');
+      var cs = caminhosDe(l.n);
+      return '<div class="f-resumo"><p>' + p.join(' ') + '</p><p class="f-liga"><span>Paths that start here:</span> ' +
+        cs.map(function (c) { return '<button type="button" data-ir="' + c[0] + '">' + c[0] + ' → ' + esc(BASE[c[1]].nome) + '</button>'; }).join(' ') + '</p></div>';
+    }
+    var a = BASE[l.liga[0]], b = BASE[l.liga[1]];
+    p.push('This is path ' + l.n + ', the line that links <b>' + esc(a.nome) + '</b> (' + a.n + ') to <b>' + esc(b.nome) + '</b> (' + b.n + ').');
+    p.push('It has the Hebrew letter ' + esc(l.nome) + ', which means “' + esc(l.significado) + ',” ' + esc(ceuDoCaminhoEn(l)) + ', and the Tarot card “' + esc(l.arcano.pt) + '” (' + esc(l.arcano.numero) + ').');
+    return '<div class="f-resumo"><p>' + p.join(' ') + '</p><p class="f-liga"><span>The two ends of this path:</span> ' +
+      [a, b].map(function (s) { return '<button type="button" data-ir="' + s.n + '">' + s.n + ' · ' + esc(s.nome) + '</button>'; }).join(' ') + '</p></div>';
+  }
   function resumo(l) {
+    if (EN) return resumoEn(l);
     var p = [];
     if (l.tipo === 'sephirah') {
       var pos = l.posicao || '', onde = '';
@@ -291,65 +358,80 @@
 
   function ficha(n) {
     var l = linha(n), esc_ = prefs.escala, h = [];
-    h.push('<div class="f-topo"><div><span class="f-num">' + (l.tipo === 'sephirah' ? 'Esfera ' + n + ' de 10' : 'Caminho ' + n + ' · liga ' + l.liga.join(' e ')) + ' · linha ' + n + ' do 777</span>' +
+    if (EN) h.push('<div class="f-topo"><div><span class="f-num">' + (l.tipo === 'sephirah' ? 'Sphere ' + n + ' of 10' : 'Path ' + n + ' · links ' + l.liga.join(' and ')) + ' · row ' + n + ' of 777</span>' +
+      '<h2 class="f-nome">' + esc(l.nome) + ' <span class="f-heb" lang="he">' + esc(l.hebraico) + '</span></h2>' +
+      '<p class="f-sub">' + esc(l.significado) + (l.tipo === 'caminho' ? ' · ' + esc(classe(l.classe)) + ' letter, value ' + l.valor : '') + ' · ' + esc(l.ceu.pt) + (l.tipo === 'caminho' ? ' · ' + esc(l.arcano.numero) + ' ' + esc(l.arcano.pt) : '') + '</p></div>' +
+      '<div class="f-simbolo" aria-hidden="true">' + esc(l.simbolo) + '︎</div></div>');
+    else h.push('<div class="f-topo"><div><span class="f-num">' + (l.tipo === 'sephirah' ? 'Esfera ' + n + ' de 10' : 'Caminho ' + n + ' · liga ' + l.liga.join(' e ')) + ' · linha ' + n + ' do 777</span>' +
       '<h2 class="f-nome">' + esc(l.nome) + ' <span class="f-heb" lang="he">' + esc(l.hebraico) + '</span></h2>' +
       '<p class="f-sub">' + esc(l.significado) + (l.tipo === 'caminho' ? ' · letra ' + esc(l.classe) + ', valor ' + l.valor : '') + ' · ' + esc(l.ceu.pt) + (l.tipo === 'caminho' ? ' · ' + esc(l.arcano.numero) + ' ' + esc(l.arcano.pt) : '') + '</p></div>' +
       '<div class="f-simbolo" aria-hidden="true">' + esc(l.simbolo) + '︎</div></div>');
     h.push(resumo(l));
-    if (l.basico) h.push('<section class="f-texto f-entender"><h3>Para entender</h3><p>' + esc(l.basico) + '</p>' + (l.aprofundar ? '<details><summary>Aprofundar</summary><p>' + esc(l.aprofundar) + '</p></details>' : '') + '</section>');
-    if (l.trocada) h.push('<p class="f-nota">Atribuição de Thoth: cartas, cores, deuses, plantas e as outras colunas ligadas ao zodíaco vêm da linha ' + l.trocada + ' do livro (nota editorial do 777 Revised, p. 35). A opção “Como no livro”, no alto, mostra a linha impressa.</p>');
+    if (l.basico) h.push('<section class="f-texto f-entender"><h3>' + (EN ? 'In short' : 'Para entender') + '</h3><p>' + esc(l.basico) + '</p>' + (l.aprofundar ? '<details class="f-mais"><summary><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>' + (EN ? 'Read the longer explanation' : 'Ler a explicação mais longa') + '</summary><p>' + esc(l.aprofundar) + '</p></details>' : '') + '</section>');
+    if (l.trocada) h.push(EN ? '<p class="f-nota">Thoth attribution: cards, colors, gods, plants, and the other columns tied to the zodiac come from row ' + l.trocada + ' of the book (editorial note in 777 Revised, p. 35). The “As in the book” option at the top shows the printed row.</p>' : '<p class="f-nota">Atribuição de Thoth: cartas, cores, deuses, plantas e as outras colunas ligadas ao zodíaco vêm da linha ' + l.trocada + ' do livro (nota editorial do 777 Revised, p. 35). A opção “Como no livro”, no alto, mostra a linha impressa.</p>');
     h.push('<div class="f-cartas">' + l.carta.map(function (id) { return carta(id, l.carta.length === 1, l.carta.length === 1 ? l.arcano.numero + ' · ' + l.arcano.pt : nomeCarta(id)); }).join('') + '</div>');
-    if (l.tipo === 'sephirah') h.push('<p class="cita">Tarô: ' + esc(l.arcano.pt) + ' · ' + cita('arcano', l) + '</p>');
-    h.push('<h3 class="f-titulo">Cores</h3>');
+    if (l.tipo === 'sephirah') h.push('<p class="cita">' + (EN ? 'Tarot: ' : 'Tarô: ') + esc(l.arcano.pt) + ' · ' + cita('arcano', l) + '</p>');
+    h.push('<h3 class="f-titulo">' + (EN ? 'Colors' : 'Cores') + '</h3>');
     h.push('<div class="f-cores">' + Object.keys(ESCALAS).map(function (e) {
       return '<div class="f-cor' + (e === esc_ ? ' atual' : '') + '">' + amostra(l.amostras[e]) + '<b>' + ESCALAS[e] + '</b><span>' + esc(l.cores[e]) + '</span><small>' + cita(ESCALA_COL[e], l) + '</small></div>';
     }).join('') + '</div>');
     var dados = [
-      [rotulo('ceu'), esc(l.ceu.pt) + (l.ceu.hebraico ? ' (em hebraico, ' + esc(l.ceu.hebraico) + ')' : ''), 'ceu'],
+      [rotulo('ceu'), esc(l.ceu.pt) + (l.ceu.hebraico ? (EN ? ' (in Hebrew, ' : ' (em hebraico, ') + esc(l.ceu.hebraico) + ')' : ''), 'ceu'],
       l.deus_assiah ? [rotulo('deus_assiah'), esc(l.deus_assiah), 'deus_assiah'] : null,
       [rotulo('egipcios'), itensHtml(l.egipcios, true), 'egipcios'], [rotulo('gregos'), itensHtml(l.gregos, true), 'gregos'],
       [rotulo('romanos'), itensHtml(l.romanos, true), 'romanos'], [rotulo('hindus'), itensHtml(l.hindus, true), 'hindus'],
       [rotulo('animais'), itensHtml(l.animais), 'animais'], [rotulo('plantas'), itensHtml(l.plantas), 'plantas'],
       [rotulo('pedras'), itensHtml(l.pedras), 'pedras'], [rotulo('perfumes'), itensHtml(l.perfumes), 'perfumes'],
       [rotulo('armas'), itensHtml(l.armas), 'armas'], [rotulo('inteligencia'), esc(l.inteligencia), 'inteligencia'],
-      [rotulo('numero_mistico'), l.numero_mistico + ' <span class="cita" style="display:inline">(soma de 1 a ' + n + ')</span>', 'numero_mistico'],
+      [rotulo('numero_mistico'), l.numero_mistico + ' <span class="cita" style="display:inline">(' + (EN ? 'sum of 1 to ' : 'soma de 1 a ') + n + ')</span>', 'numero_mistico'],
     ].filter(Boolean);
-    h.push('<h3 class="f-titulo">O que combina com ' + (l.tipo === 'sephirah' ? 'esta esfera' : 'este caminho') + '</h3><p class="f-ajuda">Cada linha é uma coluna do livro. O texto pequeno no fim diz onde o dado está no livro: tabela, coluna, linha e página.' +
-      (['egipcios', 'gregos', 'romanos', 'hindus', 'animais', 'plantas', 'pedras', 'perfumes'].some(function (k) { return l[k].some(function (i) { return FOTOS[(['egipcios', 'gregos', 'romanos', 'hindus'].indexOf(k) >= 0 ? 'd:' : 'i:') + i]; }); }) ? ' Itens com o desenho de uma câmera têm foto.' : '') + '</p>');
+    var temFoto = ['egipcios', 'gregos', 'romanos', 'hindus', 'animais', 'plantas', 'pedras', 'perfumes'].some(function (k) { return l[k].some(function (i) { return FOTOS[(['egipcios', 'gregos', 'romanos', 'hindus'].indexOf(k) >= 0 ? 'd:' : 'i:') + i]; }); });
+    if (EN) h.push('<h3 class="f-titulo">What goes with ' + (l.tipo === 'sephirah' ? 'this sphere' : 'this path') + '</h3><p class="f-ajuda">Each line is a column of the book. The small text at the end says where the item is in the book: table, column, row, and page.' +
+      (temFoto ? ' Items with a camera icon have a photo.' : '') + '</p>');
+    else h.push('<h3 class="f-titulo">O que combina com ' + (l.tipo === 'sephirah' ? 'esta esfera' : 'este caminho') + '</h3><p class="f-ajuda">Cada linha é uma coluna do livro. O texto pequeno no fim diz onde o dado está no livro: tabela, coluna, linha e página.' +
+      (temFoto ? ' Itens com o desenho de uma câmera têm foto.' : '') + '</p>');
     h.push('<dl class="f-dados">' + dados.map(function (d) { return '<div><dt>' + d[0] + '</dt><dd>' + d[1] + '<span class="cita">' + cita(d[2], l) + '</span></dd></div>'; }).join('') + '</dl>');
     if (l.nota) h.push('<p class="f-nota">' + esc(l.nota) + '</p>');
     if (l.bis) h.push(bisHtml(l.bis));
 
-    h.push('<div class="f-acoes"><button class="botao peq" type="button" data-acao="imprimir">Imprimir esta ficha</button><button class="botao peq" type="button" data-acao="comparar">Comparar</button><button class="botao peq" type="button" data-acao="estudar">Estudar</button></div>');
+    // Comparar e Estudar ficam só nas abas do alto (ao abrir "Comparar pontos", o ponto aberto na árvore entra lá sozinho)
+    h.push('<div class="f-acoes"><button class="botao peq" type="button" data-acao="imprimir"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3.5h10V9M7 17H4.5V9h15v8H17M7 14h10v6.5H7z"/></svg>' + (EN ? 'Print this entry' : 'Imprimir esta ficha') + '</button></div>');
     h.push('<div class="f-nav"><button type="button" data-ir="' + (n === 1 ? 32 : n - 1) + '">← ' + (n === 1 ? 32 : n - 1) + '</button><button type="button" data-ir="' + (n === 32 ? 1 : n + 1) + '">' + (n === 32 ? 1 : n + 1) + ' →</button></div>');
     return h.join('');
   }
   function bisHtml(b) {
-    return '<section class="f-bloco"><h3>' + esc(b.rotulo) + '</h3><p class="ajuda">Linha extra do livro, logo abaixo da 32. ' + esc(b.ceu.pt) + ' (' + esc(b.ceu.hebraico) + ') · ' + esc(b.arcano.pt) + '.</p>' +
+    return '<section class="f-bloco"><h3>' + esc(b.rotulo) + '</h3><p class="ajuda">' + (EN ? 'Extra row of the book, just below 32. ' : 'Linha extra do livro, logo abaixo da 32. ') + esc(b.ceu.pt) + ' (' + esc(b.ceu.hebraico) + ') · ' + esc(b.arcano.pt) + '.</p>' +
       '<div class="f-cores">' + Object.keys(ESCALAS).map(function (e) { return '<div class="f-cor">' + amostra(b.amostras[e]) + '<b>' + ESCALAS[e] + '</b><span>' + esc(b.cores[e]) + '</span></div>'; }).join('') + '</div>' +
-      '<dl class="f-dados">' + [['Deuses', b.egipcios.concat(b.gregos, b.romanos, b.hindus)], ['Animais', b.animais], ['Plantas', b.plantas], ['Pedras', b.pedras], ['Perfumes', b.perfumes], ['Armas', b.armas]]
-        .map(function (d) { return '<div><dt>' + d[0] + '</dt><dd>' + itensHtml(d[1], d[0] === 'Deuses') + '</dd></div>'; }).join('') + '</dl><p class="cita">777 Revised, Tabela I, linha ' + esc(b.id) + ', pp. 2–13.</p></section>';
+      '<dl class="f-dados">' + [[EN ? 'Gods' : 'Deuses', b.egipcios.concat(b.gregos, b.romanos, b.hindus), true], [EN ? 'Animals' : 'Animais', b.animais], [EN ? 'Plants' : 'Plantas', b.plantas], [EN ? 'Stones' : 'Pedras', b.pedras], ['Perfumes', b.perfumes], [EN ? 'Weapons' : 'Armas', b.armas]]
+        .map(function (d) { return '<div><dt>' + d[0] + '</dt><dd>' + itensHtml(d[1], !!d[2]) + '</dd></div>'; }).join('') + '</dl><p class="cita">' + (EN ? '777 Revised, Table I, row ' : '777 Revised, Tabela I, linha ') + esc(b.id) + ', pp. 2–13.</p></section>';
   }
 
+  // Em inglês a página tem <base href="/">: um "#x" sozinho levaria o endereço para a raiz.
+  function marca(h) { history.replaceState(null, '', EN ? location.pathname + location.search + '#' + h : '#' + h); }
   function abrir(n, rolar) {
     n = +n; if (!(n >= 1 && n <= 32)) n = 1;
     prefs.atual = n; gravar('prefs', prefs);
     var f = $('#s7-ficha'); f.innerHTML = ficha(n);
     marcarAtivo();
-    if (location.hash !== '#' + n) history.replaceState(null, '', '#' + n);
+    if (location.hash !== '#' + n) marca(n);
     if (rolar) { mostrarAba('arvore'); if (window.innerWidth < 980) f.scrollIntoView({ behavior: 'smooth', block: 'start' }); f.focus({ preventScroll: true }); }
   }
 
   /* ---------------- abas ---------------- */
   function mostrarAba(a) {
+    var antes = prefs.aba;
+    // da árvore para "Comparar pontos": o ponto aberto entra na comparação (era o botão "Comparar" da ficha)
+    if (a === 'comparar' && antes === 'arvore' && T && prefs.atual && comparando.indexOf(prefs.atual) < 0) {
+      comparando = [prefs.atual].concat(comparando.filter(function (x) { return x !== prefs.atual; })).slice(0, 3); gravar('comparar', comparando);
+    }
     prefs.aba = a; gravar('prefs', prefs);
     $$('.s7-abas [data-aba]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-aba') === a); b.setAttribute('aria-selected', b.getAttribute('data-aba') === a); });
     $$('.s7-aba').forEach(function (s) { s.hidden = s.id !== 'aba-' + a; });
     if (a === 'tabela') tabela();
     if (a === 'comparar') comparar();
     if (a === 'estudar') estudo();
-    if (a !== 'arvore') history.replaceState(null, '', '#' + a);
-    else history.replaceState(null, '', '#' + prefs.atual);
+    if (a !== 'arvore') marca(a);
+    else marca(prefs.atual);
   }
 
   /* ---------------- busca ---------------- */
@@ -358,13 +440,13 @@
     INDICE = [];
     todas().forEach(function (l) {
       var add = function (campo, txt, extra) { if (txt) INDICE.push({ n: l.n, campo: campo, txt: String(txt), s: sem(txt), extra: extra || '' }); };
-      add('Nome', l.nome + ' ' + l.hebraico + ' ' + l.significado);
-      add('Céu', l.ceu.pt + (l.ceu.hebraico ? ' ' + l.ceu.hebraico : ''));
-      add('Tarô', l.arcano.pt + (l.arcano.en ? ' (' + l.arcano.en + ')' : ''));
-      Object.keys(ESCALAS).forEach(function (e) { add('Cor (' + ESCALAS[e] + ')', l.cores[e]); });
-      if (l.deus_assiah) add('Nome divino', l.deus_assiah);
-      add('Inteligência', l.inteligencia);
-      [['egipcios', 'Deuses egípcios'], ['gregos', 'Deuses gregos'], ['romanos', 'Deuses romanos'], ['hindus', 'Deuses hindus'], ['animais', 'Animais'], ['plantas', 'Plantas'], ['pedras', 'Pedras'], ['perfumes', 'Perfumes'], ['armas', 'Armas']].forEach(function (c) {
+      add(EN ? 'Name' : 'Nome', l.nome + ' ' + l.hebraico + ' ' + l.significado);
+      add(EN ? 'Heavens' : 'Céu', l.ceu.pt + (l.ceu.hebraico ? ' ' + l.ceu.hebraico : ''));
+      add(EN ? 'Tarot' : 'Tarô', l.arcano.pt + (l.arcano.en && l.arcano.en !== l.arcano.pt ? ' (' + l.arcano.en + ')' : ''));
+      Object.keys(ESCALAS).forEach(function (e) { add(EN ? 'Color (' + ESCALAS[e] + ')' : 'Cor (' + ESCALAS[e] + ')', l.cores[e]); });
+      if (l.deus_assiah) add(NOME.deus_assiah, l.deus_assiah);
+      add(NOME.inteligencia, l.inteligencia);
+      [['egipcios', NOME.egipcios], ['gregos', NOME.gregos], ['romanos', NOME.romanos], ['hindus', NOME.hindus], ['animais', NOME.animais], ['plantas', NOME.plantas], ['pedras', NOME.pedras], ['perfumes', NOME.perfumes], ['armas', EN ? 'Weapons' : 'Armas']].forEach(function (c) {
         l[c[0]].forEach(function (i) { add(c[1], i); });
       });
     });
@@ -377,7 +459,8 @@
     var porLinha = {};
     achados.forEach(function (x) { (porLinha[x.n] = porLinha[x.n] || []).push(x); });
     var ns = Object.keys(porLinha).map(Number).sort(function (a, b) { return a - b; });
-    tot.textContent = ns.length ? ns.length + (ns.length === 1 ? ' linha encontrada' : ' linhas encontradas') : 'Nada encontrado. Tente outra grafia ou só o começo da palavra.';
+    tot.textContent = EN ? (ns.length ? ns.length + (ns.length === 1 ? ' row found' : ' rows found') : 'Nothing found. Try another spelling or just the start of the word.')
+      : ns.length ? ns.length + (ns.length === 1 ? ' linha encontrada' : ' linhas encontradas') : 'Nada encontrado. Tente outra grafia ou só o começo da palavra.';
     var re = new RegExp('(' + termos.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')', 'gi');
     alvo.innerHTML = ns.map(function (n) {
       var l = linha(n);
@@ -412,10 +495,10 @@
           cols.map(function (c) { return '<div><dt>' + c.nome + '</dt><dd>' + celula(c, l) + '</dd></div>'; }).join('') + '</dl></li>';
       }).join('') + '</ol>';
     } else {
-      alvo.innerHTML = '<div class="rolagem-x"><table class="tabela-777"><thead><tr><th>Nº</th><th>Nome</th>' +
+      alvo.innerHTML = '<div class="rolagem-x"><table class="tabela-777"><thead><tr><th>' + (EN ? 'No.' : 'Nº') + '</th><th>' + (EN ? 'Name' : 'Nome') + '</th>' +
         cols.map(function (c) { var t = T.colunas[c.col]; return '<th>' + c.nome + (t ? '<small>' + t.coluna + ', p. ' + t.pagina + '</small>' : '') + '</th>'; }).join('') + '</tr></thead><tbody>' +
-        ls.map(function (l) { return '<tr><td><button class="abre" type="button" data-ir="' + l.n + '" aria-label="Abrir a ficha ' + l.n + '">' + l.n + '</button></td><td>' + esc(l.nome) + ' <span lang="he">' + esc(l.hebraico) + '</span></td>' + cols.map(function (c) { return '<td>' + celula(c, l) + '</td>'; }).join('') + '</tr>'; }).join('') +
-        '</tbody></table></div><p class="nota-pe">Colunas de: Aleister Crowley, 777 Revised, Tabela I.</p>';
+        ls.map(function (l) { return '<tr><td><button class="abre" type="button" data-ir="' + l.n + '" aria-label="' + (EN ? 'Open entry ' : 'Abrir a ficha ') + l.n + '">' + l.n + '</button></td><td>' + esc(l.nome) + ' <span lang="he">' + esc(l.hebraico) + '</span></td>' + cols.map(function (c) { return '<td>' + celula(c, l) + '</td>'; }).join('') + '</tr>'; }).join('') +
+        '</tbody></table></div><p class="nota-pe">' + (EN ? 'Columns from: Aleister Crowley, 777 Revised, Table I.' : 'Colunas de: Aleister Crowley, 777 Revised, Tabela I.') + '</p>';
     }
   }
 
@@ -424,19 +507,23 @@
   function comparar() {
     var box = $('#s7-comparar-escolha'), ls = todas();
     box.innerHTML = [0, 1, 2].map(function (i) {
-      return '<label class="sr" for="cmp-' + i + '">Linha ' + (i + 1) + '</label><select id="cmp-' + i + '" data-cmp="' + i + '"><option value="">—</option>' + ls.map(function (l) { return '<option value="' + l.n + '"' + (comparando[i] === l.n ? ' selected' : '') + '>' + esc(tituloCurto(l)) + '</option>'; }).join('') + '</select>';
+      return '<label class="sr" for="cmp-' + i + '">' + (EN ? 'Row ' : 'Linha ') + (i + 1) + '</label><select id="cmp-' + i + '" data-cmp="' + i + '"><option value="">—</option>' + ls.map(function (l) { return '<option value="' + l.n + '"' + (comparando[i] === l.n ? ' selected' : '') + '>' + esc(tituloCurto(l)) + '</option>'; }).join('') + '</select>';
     }).join('');
     var sel = comparando.filter(Boolean).map(linha);
-    if (!sel.length) { $('#s7-comparacao').innerHTML = '<p class="nota-pe">Nenhuma linha selecionada.</p>'; return; }
+    if (!sel.length) { $('#s7-comparacao').innerHTML = '<p class="nota-pe">' + (EN ? 'No row selected.' : 'Nenhuma linha selecionada.') + '</p>'; return; }
     var g = 'grid-template-columns:repeat(' + sel.length + ',minmax(0,1fr))';
     var linhas = ['ceu', 'arcano', 'cor_rei', 'cor_rainha', 'cor_imperador', 'cor_imperatriz', 'egipcios', 'gregos', 'romanos', 'hindus', 'animais', 'plantas', 'pedras', 'perfumes', 'armas', 'inteligencia'];
     $('#s7-comparacao').innerHTML = '<div class="cmp"><div class="cmp-linha cmp-topo" style="' + g + '">' + sel.map(function (l) { return '<div><button type="button" class="abre" data-ir="' + l.n + '" style="background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;text-align:left">' + l.n + ' · ' + esc(l.nome) + '</button></div>'; }).join('') + '</div>' +
       linhas.map(function (k) { var c = CAMPO[k]; return '<div class="cmp-linha" style="' + g + '"><b>' + c.nome + '</b>' + sel.map(function (l) { return '<div>' + (c.cor ? amostra(l.amostras[c.cor]) + ' ' : '') + (c.cor ? esc(l.cores[c.cor]) : celula(c, l)) + '</div>'; }).join('') + '</div>'; }).join('') + '</div>' +
-      '<p class="nota-pe">Fonte de cada linha: 777 Revised, Tabela I (colunas citadas na ficha de cada ponto).</p>';
+      '<p class="nota-pe">' + (EN ? 'Source of each row: 777 Revised, Table I (columns cited in the entry of each point).' : 'Fonte de cada linha: 777 Revised, Tabela I (colunas citadas na ficha de cada ponto).') + '</p>';
   }
 
   /* ---------------- estudo ---------------- */
-  var ASSUNTOS = [
+  var ASSUNTOS = EN ? [
+    { k: 'cor_rainha', nome: 'Color (Queen)' }, { k: 'cor_rei', nome: 'Color (King)' }, { k: 'cor_imperador', nome: 'Color (Emperor)' }, { k: 'cor_imperatriz', nome: 'Color (Empress)' },
+    { k: 'ceu', nome: 'Planet or sign' }, { k: 'arcano', nome: 'Tarot' }, { k: 'hebraico', nome: 'Hebrew letter' }, { k: 'gregos', nome: 'Greek god' },
+    { k: 'egipcios', nome: 'Egyptian god' }, { k: 'plantas', nome: 'Plant' }, { k: 'pedras', nome: 'Stone' }, { k: 'animais', nome: 'Animal' }, { k: 'perfumes', nome: 'Perfume' }, { k: 'armas', nome: 'Weapon' },
+  ] : [
     { k: 'cor_rainha', nome: 'Cor (Rainha)' }, { k: 'cor_rei', nome: 'Cor (Rei)' }, { k: 'cor_imperador', nome: 'Cor (Imperador)' }, { k: 'cor_imperatriz', nome: 'Cor (Imperatriz)' },
     { k: 'ceu', nome: 'Planeta ou signo' }, { k: 'arcano', nome: 'Tarô' }, { k: 'hebraico', nome: 'Letra hebraica' }, { k: 'gregos', nome: 'Deus grego' },
     { k: 'egipcios', nome: 'Deus egípcio' }, { k: 'plantas', nome: 'Planta' }, { k: 'pedras', nome: 'Pedra' }, { k: 'animais', nome: 'Animal' }, { k: 'perfumes', nome: 'Perfume' }, { k: 'armas', nome: 'Arma' },
@@ -453,7 +540,18 @@
     if (c.lista) return l[k].slice(0, 3).join(', ');
     return c.quiz ? c.quiz(l) : c.txt(l);
   }
+  function perguntaEn(l, k) {
+    var quem = l.tipo === 'sephirah' ? l.nome : 'path ' + l.n + ' (' + l.nome + ')';
+    var cor = { cor_rainha: 'Queen', cor_rei: 'King', cor_imperador: 'Emperor', cor_imperatriz: 'Empress' }[k];
+    if (cor) return 'What is the color of ' + quem + ' in the ' + cor + ' Scale?';
+    if (k === 'ceu') return l.tipo === 'sephirah' ? 'What is the heaven (planet or sphere) of ' + l.nome + '?' : 'What planet, sign, or element rules path ' + l.n + ' (' + l.nome + ')?';
+    if (k === 'arcano') return l.tipo === 'sephirah' ? 'Which Tarot cards go in ' + l.nome + '?' : 'Which Tarot card goes on path ' + l.n + ' (' + l.nome + ')?';
+    if (k === 'hebraico') return l.tipo === 'sephirah' ? 'How is ' + l.nome + ' written in Hebrew?' : 'Which Hebrew letter goes on path ' + l.n + '?';
+    var nomes = { gregos: 'a Greek god', egipcios: 'an Egyptian god', plantas: 'a plant', pedras: 'a stone', animais: 'an animal', perfumes: 'a perfume', armas: 'a magical weapon' };
+    return 'Name ' + nomes[k] + ' of ' + quem + '.';
+  }
   function pergunta(l, k) {
+    if (EN) return perguntaEn(l, k);
     var quem = l.tipo === 'sephirah' ? l.nome : 'o caminho ' + l.n + ' (' + l.nome + ')';
     var de = l.tipo === 'sephirah' ? l.nome : 'do caminho ' + l.n + ' (' + l.nome + ')';
     var cor = { cor_rainha: 'da Rainha', cor_rei: 'do Rei', cor_imperador: 'do Imperador', cor_imperatriz: 'da Imperatriz' }[k];
@@ -480,12 +578,12 @@
   function desenharCartao(mostrar) {
     var box = $('#s7-estudo');
     if (!atualCartao) atualCartao = proximoCartao();
-    if (!atualCartao) { box.innerHTML = '<p class="nota-pe">Nenhum assunto selecionado.</p>'; return; }
+    if (!atualCartao) { box.innerHTML = '<p class="nota-pe">' + (EN ? 'No subject selected.' : 'Nenhum assunto selecionado.') + '</p>'; return; }
     var c = atualCartao, b = caixas[c.id] || { c: 0 };
-    box.innerHTML = '<div class="s7-cartao"><span class="passo-num">Cartão · nível ' + b.c + ' de 5 (sobe quando você sabe)</span><p class="pergunta">' + esc(pergunta(c.l, c.k)) + '</p>' +
+    box.innerHTML = '<div class="s7-cartao"><span class="passo-num">' + (EN ? 'Card · level ' + b.c + ' of 5 (goes up when you know it)' : 'Cartão · nível ' + b.c + ' de 5 (sobe quando você sabe)') + '</span><p class="pergunta">' + esc(pergunta(c.l, c.k)) + '</p>' +
       (mostrar ? '<div class="resposta">' + amostraResp(c.l, c.k) + '<b>' + esc(resposta(c.l, c.k)) + '</b><p class="cita">' + esc(cita(CAMPO[c.k].col, c.l)) + '</p></div>' +
-        '<div class="linha-botoes"><button class="botao peq" type="button" data-cartao="errei">Ainda não sabia</button><button class="botao cheio peq" type="button" data-cartao="sabia">Eu sabia</button></div>'
-        : '<div class="linha-botoes"><button class="botao cheio" type="button" data-cartao="mostrar">Mostrar a resposta</button></div>') + '</div>';
+        '<div class="linha-botoes"><button class="botao peq" type="button" data-cartao="errei">' + (EN ? 'I didn’t know yet' : 'Ainda não sabia') + '</button><button class="botao cheio peq" type="button" data-cartao="sabia">' + (EN ? 'I knew it' : 'Eu sabia') + '</button></div>'
+        : '<div class="linha-botoes"><button class="botao cheio" type="button" data-cartao="mostrar">' + (EN ? 'Show the answer' : 'Mostrar a resposta') + '</button></div>') + '</div>';
     progresso();
   }
   function marcarCartao(sabia) {
@@ -510,16 +608,17 @@
   }
   function desenharQuiz() {
     var box = $('#s7-estudo');
-    if (!quiz || !quiz.perguntas.length) { box.innerHTML = '<p class="nota-pe">Nenhum assunto selecionado.</p>'; return; }
+    if (!quiz || !quiz.perguntas.length) { box.innerHTML = '<p class="nota-pe">' + (EN ? 'No subject selected.' : 'Nenhum assunto selecionado.') + '</p>'; return; }
     if (quiz.i >= quiz.perguntas.length) {
       quizStats.rodadas++; quizStats.acertos += quiz.acertos; quizStats.perguntas += quiz.perguntas.length; quizStats.melhor = Math.max(quizStats.melhor, quiz.acertos);
       gravar('quiz', quizStats);
-      box.innerHTML = '<div class="s7-cartao"><span class="passo-num">Fim da rodada</span><p class="pergunta">' + quiz.acertos + ' de ' + quiz.perguntas.length + ' certas</p><div class="linha-botoes"><button class="botao cheio" type="button" data-quiz="novo">Outra rodada</button></div></div>';
+      box.innerHTML = EN ? '<div class="s7-cartao"><span class="passo-num">End of round</span><p class="pergunta">' + quiz.acertos + ' of ' + quiz.perguntas.length + ' right</p><div class="linha-botoes"><button class="botao cheio" type="button" data-quiz="novo">Another round</button></div></div>'
+        : '<div class="s7-cartao"><span class="passo-num">Fim da rodada</span><p class="pergunta">' + quiz.acertos + ' de ' + quiz.perguntas.length + ' certas</p><div class="linha-botoes"><button class="botao cheio" type="button" data-quiz="novo">Outra rodada</button></div></div>';
       quiz.fim = true; progresso(); return;
     }
     var q = quiz.perguntas[quiz.i];
     if (!q.ops) q.ops = opcoes(q.l, q.k);
-    box.innerHTML = '<div class="s7-cartao"><span class="passo-num">Pergunta ' + (quiz.i + 1) + ' de ' + quiz.perguntas.length + ' · ' + quiz.acertos + ' certas</span><p class="pergunta">' + esc(pergunta(q.l, q.k)) + '</p>' +
+    box.innerHTML = '<div class="s7-cartao"><span class="passo-num">' + (EN ? 'Question ' + (quiz.i + 1) + ' of ' + quiz.perguntas.length + ' · ' + quiz.acertos + ' right' : 'Pergunta ' + (quiz.i + 1) + ' de ' + quiz.perguntas.length + ' · ' + quiz.acertos + ' certas') + '</span><p class="pergunta">' + esc(pergunta(q.l, q.k)) + '</p>' +
       '<div class="s7-opcoes-quiz">' + q.ops.map(function (o, i) { return '<button type="button" data-op="' + i + '">' + (o.am ? '<span class="mini" style="background:' + fundo(o.am) + '"></span>' : '') + '<span>' + esc(o.txt) + '</span></button>'; }).join('') + '</div>' +
       '<p class="s7-retorno" id="s7-retorno" role="status" aria-live="polite"></p></div>';
     progresso();
@@ -531,12 +630,18 @@
     if (o.certa) quiz.acertos++;
     var b = caixas[q.id] || { c: 0, t: 0 }; b.c = o.certa ? Math.min(5, b.c + 1) : 0; b.t = Date.now(); caixas[q.id] = b; gravar('caixas', caixas);
     $$('.s7-opcoes-quiz button').forEach(function (bt, j) { bt.disabled = true; if (q.ops[j].certa) bt.classList.add('certa'); else if (j === i) bt.classList.add('errada'); });
-    $('#s7-retorno').innerHTML = (o.certa ? '<b>Certo.</b> ' : '<b>Não.</b> A resposta é ' + esc(resposta(q.l, q.k)) + '. ') + '<span class="cita">' + esc(cita(CAMPO[q.k].col, q.l)) + '</span> <button class="botao peq" type="button" data-quiz="seguir" style="margin-left:8px">Seguir →</button>';
+    $('#s7-retorno').innerHTML = (EN ? (o.certa ? '<b>Right.</b> ' : '<b>No.</b> The answer is ' + esc(resposta(q.l, q.k)) + '. ') : (o.certa ? '<b>Certo.</b> ' : '<b>Não.</b> A resposta é ' + esc(resposta(q.l, q.k)) + '. ')) + '<span class="cita">' + esc(cita(CAMPO[q.k].col, q.l)) + '</span> <button class="botao peq" type="button" data-quiz="seguir" style="margin-left:8px">' + (EN ? 'Next →' : 'Seguir →') + '</button>';
     var s = $('[data-quiz="seguir"]'); if (s) s.focus();
   }
   function progresso() {
     var cs = cartoesTodos(), sabe = cs.filter(function (c) { return (caixas[c.id] || { c: 0 }).c >= 3; }).length;
     var pct = cs.length ? Math.round(sabe / cs.length * 100) : 0;
+    if (EN) {
+      $('#s7-progresso').innerHTML = '<span>You already know ' + sabe + ' of ' + cs.length + ' cards in this selection (level 3 or higher).</span><div class="s7-barra" aria-hidden="true"><i style="width:' + pct + '%"></i></div>' +
+        (quizStats.rodadas ? '<span>Quiz: ' + quizStats.rodadas + (quizStats.rodadas === 1 ? ' round, ' : ' rounds, ') + quizStats.acertos + ' of ' + quizStats.perguntas + ' right in total; best round: ' + quizStats.melhor + '.</span><br>' : '') +
+        '<button class="botao peq" type="button" id="s7-zerar">Erase my progress</button>';
+      return;
+    }
     $('#s7-progresso').innerHTML = '<span>Você já sabe ' + sabe + ' de ' + cs.length + ' cartões desta seleção (nível 3 ou mais).</span><div class="s7-barra" aria-hidden="true"><i style="width:' + pct + '%"></i></div>' +
       (quizStats.rodadas ? '<span>Quiz: ' + quizStats.rodadas + ' rodadas, ' + quizStats.acertos + ' de ' + quizStats.perguntas + ' certas no total; melhor rodada: ' + quizStats.melhor + '.</span><br>' : '') +
       '<button class="botao peq" type="button" id="s7-zerar">Apagar meu progresso</button>';
@@ -554,6 +659,13 @@
     var l = linha(n);
     var cartas = LICENCIADAS ? l.carta.map(function (id) { return '<img src="img/thoth/' + id + '.jpg" alt=""' + (l.carta.length === 1 ? ' class="unica"' : '') + '>'; }).join('') : '';
     var lin = function (rotulo, valor, k) { return '<tr><th>' + rotulo + '</th><td>' + valor + ' <small>' + esc(cita(k, l)) + '</small></td></tr>'; };
+    if (EN) return '<section class="pg"><div class="pi-topo"><div><p>' + (l.tipo === 'sephirah' ? 'Sphere ' + n : 'Path ' + n + ' (links ' + l.liga.join(' and ') + ')') + ' · Liber 777, row ' + n + '</p><h1>' + esc(l.nome) + ' <span class="heb" lang="he">' + esc(l.hebraico) + '</span></h1><p>' + esc(l.significado) + ' · ' + esc(l.ceu.pt) + ' · ' + esc(l.arcano.pt) + (l.trocada ? ' · Thoth attribution (zodiac columns taken from row ' + l.trocada + ')' : '') + '</p></div><div class="pi-sim">' + esc(l.simbolo) + '︎</div></div>' +
+      '<div class="pi-meio"><div class="pi-cartas">' + cartas + '</div><div class="pi-cores">' + Object.keys(ESCALAS).map(function (e) { return '<div>' + amostra(l.amostras[e]) + '<b>' + ESCALAS[e] + '</b><br>' + esc(l.cores[e]) + '</div>'; }).join('') + '</div></div>' +
+      '<table class="pi-dados">' + lin('Tarot', esc(l.arcano.pt), 'arcano') + lin('Heavens of Assiah', esc(l.ceu.pt) + (l.ceu.hebraico ? ' (' + esc(l.ceu.hebraico) + ')' : ''), 'ceu') + (l.deus_assiah ? lin(NOME.deus_assiah, esc(l.deus_assiah), 'deus_assiah') : '') +
+      ['egipcios', 'gregos', 'romanos', 'hindus', 'animais', 'plantas', 'pedras', 'perfumes', 'armas'].map(function (k) { return lin(NOME[k], esc(l[k].join(', ')), k); }).join('') +
+      lin(NOME.inteligencia, esc(l.inteligencia), 'inteligencia') + lin(NOME.numero_mistico, l.numero_mistico, 'numero_mistico') + '</table>' +
+      (l.nota ? '<p class="pi-rodape">Note: ' + esc(l.nota) + '</p>' : '') +
+      '<p class="pi-rodape">Source: Aleister Crowley, 777 Revised, Table I. Colors: the swatches are approximations of the colors described in the book. thelema.wiki.</p></section>';
     return '<section class="pg"><div class="pi-topo"><div><p>' + (l.tipo === 'sephirah' ? 'Esfera ' + n : 'Caminho ' + n + ' (liga ' + l.liga.join(' e ') + ')') + ' · Liber 777, linha ' + n + '</p><h1>' + esc(l.nome) + ' <span class="heb" lang="he">' + esc(l.hebraico) + '</span></h1><p>' + esc(l.significado) + ' · ' + esc(l.ceu.pt) + ' · ' + esc(l.arcano.pt) + (l.trocada ? ' · atribuição de Thoth (colunas do zodíaco vindas da linha ' + l.trocada + ')' : '') + '</p></div><div class="pi-sim">' + esc(l.simbolo) + '︎</div></div>' +
       '<div class="pi-meio"><div class="pi-cartas">' + cartas + '</div><div class="pi-cores">' + Object.keys(ESCALAS).map(function (e) { return '<div>' + amostra(l.amostras[e]) + '<b>' + ESCALAS[e] + '</b><br>' + esc(l.cores[e]) + '</div>'; }).join('') + '</div></div>' +
       '<table class="pi-dados">' + lin('Tarô', esc(l.arcano.pt), 'arcano') + lin('Céu de Assiah', esc(l.ceu.pt) + (l.ceu.hebraico ? ' (' + esc(l.ceu.hebraico) + ')' : ''), 'ceu') + (l.deus_assiah ? lin('Nome divino', esc(l.deus_assiah), 'deus_assiah') : '') +
@@ -565,13 +677,15 @@
   }
   function tabelaImpressa() {
     var ls = todas(), grupos = [
-      ['Hebraico, céu, tarô e cores', ['hebraico', 'ceu', 'arcano', 'cor_rei', 'cor_rainha', 'cor_imperador', 'cor_imperatriz']],
-      ['Deuses e números', ['deus_assiah', 'egipcios', 'gregos', 'romanos', 'hindus', 'numero_mistico']],
-      ['Animais, plantas, pedras, perfumes e armas', ['animais', 'plantas', 'pedras', 'perfumes', 'armas']],
+      [EN ? 'Hebrew, heavens, Tarot, and colors' : 'Hebraico, céu, tarô e cores', ['hebraico', 'ceu', 'arcano', 'cor_rei', 'cor_rainha', 'cor_imperador', 'cor_imperatriz']],
+      [EN ? 'Gods and numbers' : 'Deuses e números', ['deus_assiah', 'egipcios', 'gregos', 'romanos', 'hindus', 'numero_mistico']],
+      [EN ? 'Animals, plants, stones, perfumes, and weapons' : 'Animais, plantas, pedras, perfumes e armas', ['animais', 'plantas', 'pedras', 'perfumes', 'armas']],
     ];
+    var sub = EN ? 'Aleister Crowley, 777 Revised, Table I. Tarot: ' + (prefs.thoth === 'thoth' ? 'Thoth attribution (rows 15 and 28 swapped in the zodiac columns, note on p. 35)' : 'as in the book (Golden Dawn)') + '. thelema.wiki.'
+      : 'Aleister Crowley, 777 Revised, Tabela I. Tarô: ' + (prefs.thoth === 'thoth' ? 'atribuição de Thoth (linhas 15 e 28 trocadas nas colunas do zodíaco, nota da p. 35)' : 'como no livro (Golden Dawn)') + '. thelema.wiki.';
     var out = grupos.map(function (g, gi) {
-      return '<section class="pg"><h1 class="pi-titulo">Liber 777 · ' + g[0] + ' (' + (gi + 1) + '/' + grupos.length + ')</h1><p class="pi-sub">Aleister Crowley, 777 Revised, Tabela I. Tarô: ' + (prefs.thoth === 'thoth' ? 'atribuição de Thoth (linhas 15 e 28 trocadas nas colunas do zodíaco, nota da p. 35)' : 'como no livro (Golden Dawn)') + '. thelema.wiki.</p>' +
-        '<table class="pi-tabela"><thead><tr><th>Nº</th><th>Nome</th>' + g[1].map(function (k) { var t = T.colunas[CAMPO[k].col]; return '<th>' + CAMPO[k].nome + (t ? '<small>' + t.coluna + ', p. ' + t.pagina + '</small>' : '') + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      return '<section class="pg"><h1 class="pi-titulo">Liber 777 · ' + g[0] + ' (' + (gi + 1) + '/' + grupos.length + ')</h1><p class="pi-sub">' + sub + '</p>' +
+        '<table class="pi-tabela"><thead><tr><th>' + (EN ? 'No.' : 'Nº') + '</th><th>' + (EN ? 'Name' : 'Nome') + '</th>' + g[1].map(function (k) { var t = T.colunas[CAMPO[k].col]; return '<th>' + CAMPO[k].nome + (t ? '<small>' + t.coluna + ', p. ' + t.pagina + '</small>' : '') + '</th>'; }).join('') + '</tr></thead><tbody>' +
         ls.map(function (l) { return '<tr><td>' + l.n + '</td><td>' + esc(l.nome) + '</td>' + g[1].map(function (k) { var c = CAMPO[k]; return '<td>' + (c.cor ? '<span class="mini" style="background:' + fundo(l.amostras[c.cor]) + '"></span>' + esc(l.cores[c.cor]) : c.lista ? esc(l[k].join(', ')) : esc(c.txt(l) || '—')) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></section>';
     });
     return out.join('');
@@ -616,7 +730,7 @@
       if (t.hasAttribute('data-op')) return responder(+t.getAttribute('data-op'));
       if (t.getAttribute('data-quiz') === 'seguir') { quiz.i++; quiz.respondida = false; return desenharQuiz(); }
       if (t.getAttribute('data-quiz') === 'novo') return novoQuiz();
-      if (t.id === 's7-zerar') { if (confirm('Apagar o progresso dos cartões e do quiz neste aparelho?')) { caixas = {}; quizStats = { rodadas: 0, acertos: 0, perguntas: 0, melhor: 0 }; gravar('caixas', caixas); gravar('quiz', quizStats); estudo(); } return; }
+      if (t.id === 's7-zerar') { if (confirm(EN ? 'Erase the progress of the cards and the quiz on this device?' : 'Apagar o progresso dos cartões e do quiz neste aparelho?')) { caixas = {}; quizStats = { rodadas: 0, acertos: 0, perguntas: 0, melhor: 0 }; gravar('caixas', caixas); gravar('quiz', quizStats); estudo(); } return; }
       if (t.hasAttribute('data-sug')) { $('#s7-q').value = t.getAttribute('data-sug'); return buscar(t.getAttribute('data-sug')); }
     });
     $('#s7-arvore').addEventListener('keydown', function (ev) {
@@ -653,9 +767,9 @@
   // créditos das fotos (Wikimedia Commons), um por arquivo, tirados de assets/777-fotos.json
   function creditosFotos() {
     var vistos = {}, itens = [];
-    Object.keys(FOTOS).sort(function (a, b) { return a.slice(2).localeCompare(b.slice(2), 'pt'); }).forEach(function (k) {
+    Object.keys(FOTOS).sort(function (a, b) { return a.slice(2).localeCompare(b.slice(2), EN ? 'en' : 'pt'); }).forEach(function (k) {
       var f = FOTOS[k], c = f.credito; if (!c || vistos[f.img]) return; vistos[f.img] = 1;
-      itens.push('<li>' + esc(k.slice(2)) + ': ' + esc(c.autor || 'autor no Commons') + (c.licenca ? ', ' + esc(c.licenca) : '') + (c.url ? ' (<a href="' + esc(c.url) + '" target="_blank" rel="noopener">Wikimedia Commons</a>)' : '') + '</li>');
+      itens.push('<li>' + esc(k.slice(2)) + ': ' + esc(c.autor || (EN ? 'author on Commons' : 'autor no Commons')) + (c.licenca ? ', ' + esc(c.licenca) : '') + (c.url ? ' (<a href="' + esc(c.url) + '" target="_blank" rel="noopener">Wikimedia Commons</a>)' : '') + '</li>');
     });
     $('#s7-creditos').innerHTML = itens.join('');
   }
@@ -663,11 +777,11 @@
     T = tab;
     T.linhas.forEach(function (l) { BASE[l.n] = l; });
     $('#s7-escala').value = prefs.escala; $('#s7-thoth').value = prefs.thoth;
-    $('#s7-troca-texto').textContent = 'Em resumo: esta escolha só muda os caminhos 15 e 28. “Thoth” segue o Tarô de Thoth (é o padrão aqui); “Como no livro” mostra a tabela como foi impressa. Em detalhe: ' + T.troca_thoth.explica + ' Fonte: ' + T.troca_thoth.fonte;
+    $('#s7-troca-texto').textContent = (EN ? 'In short: this choice only changes paths 15 and 28. “Thoth” follows the Thoth Tarot (the default here); “As in the book” shows the table as it was printed. In detail: ' : 'Em resumo: esta escolha só muda os caminhos 15 e 28. “Thoth” segue o Tarô de Thoth (é o padrão aqui); “Como no livro” mostra a tabela como foi impressa. Em detalhe: ') + T.troca_thoth.explica + (EN ? ' Source: ' : ' Fonte: ') + T.troca_thoth.fonte;
     $('#s7-troca-sobre').textContent = T.troca_thoth.explica;
-    $('#s7-escalas-texto').textContent = [T.escalas.rei, T.escalas.rainha, T.escalas.imperador, T.escalas.imperatriz, T.escalas.amostra, 'Fonte: ' + T.escalas.fonte].join(' ');
+    $('#s7-escalas-texto').textContent = [T.escalas.rei, T.escalas.rainha, T.escalas.imperador, T.escalas.imperatriz, T.escalas.amostra, (EN ? 'Source: ' : 'Fonte: ') + T.escalas.fonte].join(' ');
     $('#s7-conferencia').textContent = T.conferencia;
-    $('#s7-sugestoes').innerHTML = ['Hermes', 'rubi', 'violeta', 'Marte', 'leão', 'Ísis', 'lótus', 'Estrela'].map(function (s) { return '<button type="button" data-sug="' + s + '">' + s + '</button>'; }).join('');
+    $('#s7-sugestoes').innerHTML = (EN ? ['Hermes', 'ruby', 'violet', 'Mars', 'lion', 'Isis', 'lotus', 'Star'] : ['Hermes', 'rubi', 'violeta', 'Marte', 'leão', 'Ísis', 'lótus', 'Estrela']).map(function (s) { return '<button type="button" data-sug="' + s + '">' + s + '</button>'; }).join('');
     $('#s7-carregando').hidden = true;
     ligar(); desenharArvore(); indexar();
     var h = decodeURIComponent(location.hash.slice(1));
@@ -686,13 +800,13 @@
     }
   }
 
-  fetch('assets/777/tabela.json?v=20261106b').then(function (r) { return r.json(); })
+  fetch(EN ? 'assets/777/tabela.en.json?v=20261217a' : 'assets/777/tabela.json?v=20261106b').then(function (r) { return r.json(); })
     .then(function (d) {
       iniciar(d); ligarFotos();
       // fotos depois das tabelas: a página abre sem esperar por elas
-      fetch('assets/777-fotos.json?v=20261211').then(function (r) { return r.json(); })
+      fetch(EN ? 'assets/777-fotos.en.json?v=20261217a' : 'assets/777-fotos.json?v=20261211').then(function (r) { return r.json(); })
         .then(function (f) { FOTOS = f || {}; creditosFotos(); $('#s7-ficha').innerHTML = ficha(prefs.atual); }).catch(function () { /* sem fotos: os termos ficam como texto */ });
-      if (LICENCIADAS && !window.THOTH) { var sc = document.createElement('script'); sc.src = 'assets/thoth-cartas.js?v=20261105'; sc.async = true; document.head.appendChild(sc); }
+      if (LICENCIADAS && !window.THOTH) { var sc = document.createElement('script'); sc.src = EN ? (window.DADOS_LINGUA || String)('assets/thoth-cartas.en.js?v=20261217a') : 'assets/thoth-cartas.js?v=20261105'; sc.async = true; document.head.appendChild(sc); }
     })
-    .catch(function (e) { $('#s7-carregando').textContent = 'Não foi possível carregar as tabelas (' + e.message + '). Recarregue a página.'; });
+    .catch(function (e) { $('#s7-carregando').textContent = EN ? 'Could not load the tables (' + e.message + '). Reload the page.' : 'Não foi possível carregar as tabelas (' + e.message + '). Recarregue a página.'; });
 })();

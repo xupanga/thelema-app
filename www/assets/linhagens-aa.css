@@ -237,3 +237,12 @@ html.lin-tela-cheia main { z-index: 325; }
   .lin-creditos, .lin-creditos a { color: #000 !important; }
   a[href^="http"]::after { content: none !important; }
 }
+
+/* recorte do diagrama em outra página (aa.html): o mesmo gráfico, sem arrastar; tocar abre linhagens-aa.html */
+.lin-mini { position: relative; }
+.lin-mini .lin-vista { height: clamp(300px, 58vh, 520px); touch-action: auto; cursor: pointer; }
+.lin-mini .lin-vista::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 130px; pointer-events: none;
+  background: linear-gradient(transparent, var(--bg-2)); }
+.lin-mini .lin-no { cursor: pointer; }
+.lin-mini-abre { position: absolute; left: 50%; bottom: 18px; z-index: 2; transform: translateX(-50%); white-space: nowrap; }
+@media print { .lin-mini { display: none; } }

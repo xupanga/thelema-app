@@ -1,4 +1,6 @@
-/* Mapa mundial: A∴A∴, O.T.O. e outras ordens. Lê assets/mapa.json (gerado por ferramentas/montar_dados.py). */
+/* Mapa mundial: A∴A∴, O.T.O. e outras ordens. Lê assets/mapa.json (gerado por ferramentas/montar_dados.py).
+   O mapa vem primeiro; a ficha abre por cima dele (no celular, embaixo). As linhagens da A∴A∴ têm cartões próprios (#cartoes-aa);
+   a lista longa, com os corpos da O.T.O. e as outras ordens, fica recolhida em "Ver a lista" (#ver-lista). */
 (function () {
   'use strict';
   var $ = function (s) { return document.querySelector(s); };
@@ -6,24 +8,26 @@
   function semAcento(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
   var COR = { aa: '#f0c040', otoG: '#e0874a', oto: '#c9734a', outras: '#8fa6c9' };
   var ITENS = [], mapa, camada = 'todas', marcadores = [], grupo;
+  /* página em inglês (en/): dados de assets/mapa.en.json (ferramentas/dados_en.py) e textos da tela em inglês */
+  var EN = !/^pt/i.test(document.documentElement.lang);
 
-  function cor(o) { return o.camada === 'aa' ? COR.aa : o.camada === 'outras' ? COR.outras : (/Grande Loja|Seção|Contato/i.test(o.tipo) ? COR.otoG : COR.oto); }
+  function cor(o) { return o.camada === 'aa' ? COR.aa : o.camada === 'outras' ? COR.outras : (/Grande Loja|Seção|Contato|Grand Lodge|Section|Contact|Gran Logia|Grande Loge|Gro(ß|ss)loge|Gran Loggia|Sección|Sektion|Sezione|Contacto|Kontakt|Contatto/i.test(o.tipo) ? COR.otoG : COR.oto); }
   function linkSeguro(u) { return /^https?:\/\//.test(u || '') ? u : null; }
 
   /* Fontes de cada cartão: no texto, [2] é a fonte nº 2 da lista do próprio cartão. */
   function urlOk(u) { return !!u && !/^\s*(javascript|data|vbscript):/i.test(u); }
   function marcas(txt, fontes, pre) {
-    return esc(txt).replace(/\n+/g, '</p><p>').replace(/ ?\[(\d+)\]/g, function (m, n) {
+    return esc(txt).replace(/\n+/g, '</p><p>').replace(/ ?\[(\d+)\]/g, function () { return ''; }).replace(/ ?\[(\d+)\]/g, function (m, n) {
       var f = (fontes || [])[n - 1];
-      return f ? '<a class="marca-fonte" href="#' + pre + '-' + n + '" title="Fonte ' + n + ': ' + esc(f.titulo) + '">[' + n + ']</a>' : m;
+      return f ? '<a class="marca-fonte" href="#' + pre + '-' + n + '" title="' + (EN ? 'Source ' : 'Fonte ') + n + ': ' + esc(f.titulo) + '">[' + n + ']</a>' : m;
     });
   }
   function listaFontes(fs, pre) {
     fs = fs || [];
     var item = function (f) { return urlOk(f.url) ? '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">' + esc(f.titulo) + ' ↗</a>' : esc(f.titulo); };
     if (!fs.length) return '';
-    if (fs.length === 1) return '<p class="fontes-um" id="' + pre + '-1">Fonte: ' + item(fs[0]) + '</p>';
-    return '<p class="fontes-tit">Fontes</p><ol class="lista-fontes">' + fs.map(function (f, i) { return '<li id="' + pre + '-' + (i + 1) + '">' + item(f) + '</li>'; }).join('') + '</ol>';
+    if (fs.length === 1) return '<p class="fontes-um" id="' + pre + '-1">' + (EN ? 'Source: ' : 'Fonte: ') + item(fs[0]) + '</p>';
+    return '<p class="fontes-tit">' + (EN ? 'Sources' : 'Fontes') + '</p><ol class="lista-fontes">' + fs.map(function (f, i) { return '<li id="' + pre + '-' + (i + 1) + '">' + item(f) + '</li>'; }).join('') + '</ol>';
   }
   function idDe(s) { return String(s || '').normalize('NFD').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase(); }
   document.addEventListener('click', function (e) {
@@ -34,12 +38,13 @@
     alvo.classList.add('realce'); setTimeout(function () { alvo.classList.remove('realce'); }, 1800);
     var l = alvo.querySelector('a'); if (l) l.focus({ preventScroll: true });
   });
-  var HOSTS = { 'otobr.com': 'site da O.T.O. Brasil', 'oto-usa.org': 'site da O.T.O. dos EUA', 'en.wikipedia.org': 'Wikipédia (em inglês)', 'pt.wikipedia.org': 'Wikipédia', 'web.archive.org': 'cópia na Wayback Machine' };
+  var HOSTS = EN ? { 'otobr.com': 'O.T.O. Brazil website', 'oto-usa.org': 'U.S. Grand Lodge of the O.T.O. website', 'en.wikipedia.org': 'Wikipedia (English)', 'pt.wikipedia.org': 'Wikipedia (Portuguese)', 'web.archive.org': 'copy on the Wayback Machine' }
+    : { 'otobr.com': 'site da O.T.O. Brasil', 'oto-usa.org': 'site da O.T.O. dos EUA', 'en.wikipedia.org': 'Wikipédia (em inglês)', 'pt.wikipedia.org': 'Wikipédia', 'web.archive.org': 'cópia na Wayback Machine' };
   function fontesDe(o) {
     if ((o.links || []).length) return o.links;
     if (!linkSeguro(o.fonte)) return [];
     var h = o.fonte.replace(/^https?:\/\/(www\.)?/, '').split('/')[0];
-    return [{ titulo: o.fonte === o.site ? 'site do próprio grupo (' + h + ')' : (HOSTS[h] || h), url: o.fonte }];
+    return [{ titulo: o.fonte === o.site ? (EN ? 'the group’s own website (' : 'site do próprio grupo (') + h + ')' : (HOSTS[h] || h), url: o.fonte }];
   }
 
 function figuraOrg(o, cls) {
@@ -52,12 +57,12 @@ function figuraOrg(o, cls) {
     var f = $('#ficha'), links = [], F = fontesDe(o), P = 'f-' + idDe(o.id || o.nome);
     if (linkSeguro(o.site)) links.push('<a href="' + esc(o.site) + '" rel="noopener" target="_blank">Site ↗</a>');
     if (o.email) links.push('<a href="mailto:' + esc(o.email) + '">' + esc(o.email) + '</a>');
-    if (linkSeguro(o.contato)) links.push('<a href="' + esc(o.contato) + '" rel="noopener" target="_blank">Contato ↗</a>');
+    if (linkSeguro(o.contato)) links.push('<a href="' + esc(o.contato) + '" rel="noopener" target="_blank">' + (EN ? 'Contact' : 'Contato') + ' ↗</a>');
     (o.outros || []).forEach(function (u) { if (linkSeguro(u)) links.push('<a href="' + esc(u) + '" rel="noopener" target="_blank">' + esc(u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + ' ↗</a>'); });
-    f.innerHTML = '<button class="fecha-x" type="button" aria-label="Fechar" style="position:static;justify-self:end;width:34px;height:34px">✕</button>' +
-      figuraOrg(o, 'ficha-img') + '<span class="passo-num">' + esc(o.tipo || '') + (o.fundacao ? ' · fundação: ' + esc(o.fundacao) : '') + '</span><h3>' + esc(o.nome) + '</h3>' +
-      '<p class="nota-pe">' + esc([o.cidade, o.pais].filter(Boolean).join(', ')) + (o.local_aproximado ? ' (local aproximado)' : '') + '</p>' +
-      (o.linha ? '<p><strong>Linhagem:</strong> ' + marcas(o.linha, F, P) + '</p>' : '') + (o.dirige ? '<p><strong>Quem dirige:</strong> ' + marcas(o.dirige, F, P) + '</p>' : '') +
+    f.innerHTML = '<button class="fecha-x" type="button" aria-label="' + (EN ? 'Close' : 'Fechar') + '" style="position:static;justify-self:end;width:34px;height:34px">✕</button>' +
+      figuraOrg(o, 'ficha-img') + '<span class="passo-num">' + esc(o.tipo || '') + (o.fundacao ? (EN ? ' · founded: ' : ' · fundação: ') + esc(o.fundacao) : '') + '</span><h3>' + esc(o.nome) + '</h3>' +
+      '<p class="nota-pe">' + esc([o.cidade, o.pais].filter(Boolean).join(', ')) + (o.local_aproximado ? (EN ? ' (approximate location)' : ' (local aproximado)') : '') + '</p>' +
+      (o.linha ? '<p><strong>' + (EN ? 'Lineage:' : 'Linhagem:') + '</strong> ' + marcas(o.linha, F, P) + '</p>' : '') + (o.dirige ? '<p><strong>' + (EN ? 'Led by:' : 'Quem dirige:') + '</strong> ' + marcas(o.dirige, F, P) + '</p>' : '') +
       (o.historia ? '<p>' + marcas(o.historia, F, P) + '</p>' : '') + (o.nota ? '<p>' + marcas(o.nota, F, P) + '</p>' : '') +
       (o.disputa ? '<p class="aviso" style="margin:4px 0">' + marcas(o.disputa, F, P) + '</p>' : '') +
       (links.length ? '<div class="links">' + links.join('') + '</div>' : '') + listaFontes(F, P);
@@ -74,19 +79,26 @@ function figuraOrg(o, cls) {
   }
   function desenha(ajustar) {
     var lista = filtrados();
-    $('#contagem').textContent = lista.length + ' resultado' + (lista.length === 1 ? '' : 's');
+    $('#contagem').textContent = lista.length + (EN ? (lista.length === 1 ? ' place on the map' : ' places on the map') : (lista.length === 1 ? ' lugar no mapa' : ' lugares no mapa'));
     var ul = $('#lista'); ul.innerHTML = '';
-    lista.slice().sort(function (a, b) { return (a.camada === 'aa' ? 0 : 1) - (b.camada === 'aa' ? 0 : 1) || (a.status === 'incerta' ? 1 : 0) - (b.status === 'incerta' ? 1 : 0) || (a.pais || '').localeCompare(b.pais || '') || a.nome.localeCompare(b.nome); }).forEach(function (o) {
+    // sem busca, a lista recolhida traz só a O.T.O. e as outras ordens (as linhagens têm os cartões); com busca, traz tudo o que achou e abre
+    var busca = !!$('#busca-mapa').value.trim();
+    var longa = lista.filter(function (o) { return busca || o.camada !== 'aa'; });
+    $('#n-lista').textContent = longa.length;
+    $('#rotulo-lista').textContent = EN ? (busca ? 'search results: ' : 'O.T.O. bodies and other orders: ') : (busca ? 'resultados da busca: ' : 'corpos da O.T.O. e outras ordens: ');
+    $('#sec-lista').hidden = !longa.length;
+    if (busca && longa.length) $('#ver-lista').open = true;
+    longa.sort(function (a, b) { return (a.camada === 'aa' ? 0 : a.camada === 'outras' ? 2 : 1) - (b.camada === 'aa' ? 0 : b.camada === 'outras' ? 2 : 1) || (a.status === 'incerta' ? 1 : 0) - (b.status === 'incerta' ? 1 : 0) || (a.pais || '').localeCompare(b.pais || '') || a.nome.localeCompare(b.nome); }).forEach(function (o) {
       var li = document.createElement('li'), b = document.createElement('button'); b.type = 'button';
       b.innerHTML = '<span class="ponto" style="background:' + cor(o) + '"></span><span><b>' + esc(o.nome) + '</b><small>' + esc([o.tipo, o.cidade, o.pais].filter(Boolean).join(' · ')) + '</small></span>';
-      b.addEventListener('click', function () { abre(o); Array.prototype.forEach.call(ul.querySelectorAll('button'), function (x) { x.removeAttribute('aria-current'); }); b.setAttribute('aria-current', 'true'); });
+      b.addEventListener('click', function () { vaiAoMapa(); abre(o); Array.prototype.forEach.call(ul.querySelectorAll('button'), function (x) { x.removeAttribute('aria-current'); }); b.setAttribute('aria-current', 'true'); });
       li.appendChild(b); ul.appendChild(li);
     });
     if (!mapa) return;
     grupo.clearLayers(); marcadores = [];
     lista.forEach(function (o) {
       if (typeof o.lat !== 'number' || typeof o.lon !== 'number') return;
-      var tam = o.camada === 'aa' ? 18 : /Grande Loja|Seção/i.test(o.tipo || '') ? 15 : 11;
+      var tam = o.camada === 'aa' ? 18 : /Grande Loja|Seção|Grand Lodge|Section|Gran Logia|Grande Loge|Gro(ß|ss)loge|Gran Loggia|Sección|Sektion|Sezione/i.test(o.tipo || '') ? 15 : 11;
       var ic = L.divIcon({ className: '', html: '<span class="marca-org" style="display:block;width:' + tam + 'px;height:' + tam + 'px;background:' + cor(o) + ';color:' + cor(o) + '"></span>', iconSize: [tam, tam] });
       var m = L.marker([o.lat, o.lon], { icon: ic, title: o.nome, alt: o.nome, keyboard: true });
       m.bindPopup('<b>' + esc(o.nome) + '</b><br>' + esc([o.tipo, o.cidade, o.pais].filter(Boolean).join(' · ')));
@@ -95,11 +107,12 @@ function figuraOrg(o, cls) {
     });
     if (ajustar && marcadores.length) mapa.fitBounds(L.featureGroup(marcadores).getBounds().pad(.15), { maxZoom: 6 });
   }
+  function vaiAoMapa() { $('.mapa-palco').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }
   function abre(o) {
     ficha(o);
     var m = marcadores.filter(function (x) { return x._org === o; })[0];
     if (m && mapa) { mapa.flyTo(m.getLatLng(), Math.max(mapa.getZoom(), 6), { duration: .8 }); setTimeout(function () { m.openPopup(); }, 850); }
-    if (matchMedia('(max-width: 900px)').matches) $('#ficha').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (matchMedia('(max-width: 760px)').matches) setTimeout(function () { $('#ficha').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 900);
   }
   function cartoesAA() {
     var g = $('#cartoes-aa'); g.innerHTML = '';
@@ -109,14 +122,14 @@ function figuraOrg(o, cls) {
       a.innerHTML = '<div class="corpo"><span class="papel">' + esc([o.fundacao, o.pais].filter(Boolean).join(' · ')) + '</span><h3>' + esc(o.nome) + '</h3>' +
         (o.linha ? '<p><strong>' + marcas(o.linha, F, P) + '</strong></p>' : '') + '<p>' + marcas(o.historia || '', F, P) + '</p>' + (o.disputa ? '<p class="nota-pe">' + marcas(o.disputa, F, P) + '</p>' : '') + listaFontes(F, P) +
         '<div class="linha-botoes" style="margin-top:6px">' + (linkSeguro(o.site) ? '<a class="botao peq" href="' + esc(o.site) + '" rel="noopener" target="_blank">Site ↗</a>' : '') +
-        '<button class="botao peq" type="button">Ver no mapa</button></div></div>';
-      a.querySelector('button').addEventListener('click', function () { document.querySelector('.mapa-casca').scrollIntoView({ behavior: 'smooth' }); abre(o); });
+        '<button class="botao peq" type="button">' + (EN ? 'Show on the map' : 'Ver no mapa') + '</button></div></div>';
+      a.querySelector('button').addEventListener('click', function () { vaiAoMapa(); abre(o); });
       g.appendChild(a);
     });
     if (!g.children.length) document.getElementById('aa-historias').hidden = true;
   }
   function inicia() {
-    fetch('assets/mapa.json').then(function (r) { return r.json(); }).then(function (d) {
+    fetch(EN ? 'assets/mapa.en.json' : 'assets/mapa.json').then(function (r) { return r.json(); }).then(function (d) {
       ITENS = d.itens; if ($('#total')) $('#total').textContent = ITENS.length;
       if (window.L) {
         mapa = L.map('mapa', { worldCopyJump: true, zoomControl: true, minZoom: 2 }).setView([10, -20], 2);
@@ -124,7 +137,7 @@ function figuraOrg(o, cls) {
           attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 18
         }).addTo(mapa);
         grupo = L.layerGroup().addTo(mapa);
-      } else { $('#mapa').innerHTML = '<p style="padding:20px">O mapa não carregou (sem internet?). A lista ao lado continua funcionando.</p>'; }
+      } else { $('#mapa').innerHTML = '<p style="padding:20px">' + (EN ? 'The map did not load (no internet?). The list still works.' : 'O mapa não carregou (sem internet?). A lista ao lado continua funcionando.') + '</p>'; }
       // atalhos pelo endereço: #aa, #oto, #outras, #oto:País ou #id-da-ficha
       var h = decodeURIComponent(location.hash.slice(1)), alvo = null;
       if (h) {
@@ -137,7 +150,7 @@ function figuraOrg(o, cls) {
       }
       desenha(true); cartoesAA();
       if (alvo) setTimeout(function () { abre(alvo); }, 300);
-    }).catch(function () { $('#lista').innerHTML = '<li style="padding:14px">Não deu para carregar os dados do mapa.</li>'; });
+    }).catch(function () { $('#lista').innerHTML = '<li style="padding:14px">' + (EN ? 'The map data could not be loaded.' : 'Não deu para carregar os dados do mapa.') + '</li>'; });
     Array.prototype.forEach.call(document.querySelectorAll('#camadas button'), function (b) {
       b.addEventListener('click', function () {
         camada = b.dataset.camada; Array.prototype.forEach.call(document.querySelectorAll('#camadas button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });

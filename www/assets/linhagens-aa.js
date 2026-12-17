@@ -10,6 +10,9 @@
 
   var W = 200, H = 84, GX = 22, ROW = H + 84, ESCALA = 0.6, FINO = 14, MARGEM = 60;
   var RAIZ_PRINCIPAL = 'aleister-crowley';
+  /* página em inglês (en/): dados de assets/linhagens-aa.en.json e textos da tela em inglês */
+  var EN = !/^pt/i.test(document.documentElement.lang);
+  function tr(pt, en) { return EN ? en : pt; }
   var calmo = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var celular = window.matchMedia ? matchMedia('(max-width: 760px)') : { matches: false };
 
@@ -18,7 +21,7 @@
   function norm(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
   function urlOk(u) { return /^(https?:\/\/|espelhos\/)/.test(u || ''); }
   function iniciais(nome) {
-    if (nome === 'Instrutor não identificado') return '?';
+    if (nome === 'Instrutor não identificado' || nome === 'Unidentified instructor') return '?';
     var partes = String(nome).replace(/\(.*?\)/g, '').replace(/^(Frater|Soror)\s+/i, '').replace(/[∴.]/g, ' ').split(/\s+/).filter(Boolean);
     if (!partes.length) return '·';
     if (partes.length === 1) return partes[0].slice(0, /\d/.test(partes[0]) ? 3 : 2).toUpperCase();
@@ -35,9 +38,9 @@
   var est = { x: 0, y: 0, k: 1 };
   var DADOS = null;
 
-  fetch('assets/linhagens-aa.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+  fetch(EN ? 'assets/linhagens-aa.en.json' : 'assets/linhagens-aa.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(iniciar).catch(function () {
-      var e = $('#lin-estado'); if (e) e.textContent = 'Não foi possível carregar a árvore agora. Tente recarregar a página.';
+      var e = $('#lin-estado'); if (e) e.textContent = tr('Não foi possível carregar a árvore agora. Tente recarregar a página.', 'The tree could not be loaded right now. Try reloading the page.');
     });
 
   function iniciar(d) {
@@ -50,6 +53,7 @@
     });
     calculaCamadas();
     escolhePrincipal();
+    if ($('#lin-mini')) { montaMini($('#lin-mini')); return; }
     desenhaNumeros();
     vista = $('#lin-vista'); mundo = $('#lin-mundo'); fios = $('#lin-fios'); painel = $('#lin-painel'); palco = $('#lin-palco');
     montaGrafico();
@@ -63,6 +67,24 @@
     centraEm(RAIZ_PRINCIPAL, 0.95, false, true);
     var alvo = location.hash.slice(1);
     if (alvo && P[alvo]) setTimeout(function () { acha(alvo); }, 60);
+  }
+
+  /* ---------- recorte do diagrama em outra página (aa.html): <div id="lin-mini"> com #lin-vista, #lin-mundo, #lin-fios e #lin-cartoes.
+     Mostra o mesmo gráfico, a partir de Crowley, sem arrastar nem zoom; tocar abre linhagens-aa.html (na pessoa tocada). ---------- */
+  function montaMini(caixa) {
+    vista = $('#lin-vista', caixa); mundo = $('#lin-mundo', caixa); fios = $('#lin-fios', caixa);
+    if (!vista || !mundo || !fios) return;
+    montaGrafico();
+    Array.prototype.forEach.call(caixa.querySelectorAll('.lin-no'), function (b) { b.tabIndex = -1; });
+    function enquadra() { centraEm(RAIZ_PRINCIPAL, Math.max(0.36, Math.min(0.62, vista.clientWidth / 1500)), false, true); }
+    enquadra();
+    var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(enquadra, 150); });
+    vista.addEventListener('click', function (e) {
+      var b = e.target.closest('.lin-no');
+      location.href = (EN ? 'en/' : '') + 'linhagens-aa.html' + (b ? '#' + encodeURIComponent(b.dataset.id) : '');
+    });
+    var e = $('#lin-estado'); if (e) e.textContent = '';
+    caixa.classList.add('pronto');
   }
 
   /* ---------- camadas (gerações): caminho mais longo desde as raízes ---------- */
@@ -155,7 +177,7 @@
     return 'fio st-' + l.status + (P[l.para].brasil ? ' br' : '') + (l.encerrada ? ' encerrada' : '');
   }
   function dicaLig(l) {
-    return P[l.de].nome + ' → ' + P[l.para].nome + ' · ' + (NOME_ST[l.status] || l.status) + (l.periodo ? ' · ' + l.periodo : '') + (l.encerrada && !l.periodo ? ' · encerrada' : '');
+    return P[l.de].nome + ' → ' + P[l.para].nome + ' · ' + (NOME_ST[l.status] || l.status) + (l.periodo ? ' · ' + l.periodo : '') + (l.encerrada && !l.periodo ? ' · ' + tr('encerrada', 'ended') : '');
   }
   function montaGrafico() {
     var lay = posiciona(), partes = [], dicas = [];
@@ -187,10 +209,10 @@
     fios.innerHTML = partes.join('') + dicas.join('');
     var ordem = Object.keys(P).sort(function (a, b) { return camada[a] - camada[b] || pos[a].x - pos[b].x; });
     var html = ordem.map(function (id) {
-      var p = P[id], n = filhos[id].length, linha3 = n ? 'instruiu ' + n : (p.anos || '');
+      var p = P[id], n = filhos[id].length, linha3 = n ? tr('instruiu ', 'instructed ') + n : (p.anos || '');
       return '<button type="button" class="lin-no' + (p.brasil ? ' br' : '') + (id === RAIZ_PRINCIPAL ? ' raiz' : '') + '" data-id="' + esc(id) + '" style="left:' + r(pos[id].x - W / 2) + 'px;top:' + r(pos[id].y) + 'px">' +
         foto(p) + '<span class="lin-no-txt"><b>' + esc(p.nome) + '</b>' + (motto(p) ? '<i>' + esc(motto(p)) + '</i>' : '') +
-        (linha3 ? '<small>' + esc(linha3) + '</small>' : '') + (p.brasil ? '<span class="sr"> (ramo brasileiro)</span>' : '') + '</span></button>';
+        (linha3 ? '<small>' + esc(linha3) + '</small>' : '') + (p.brasil ? '<span class="sr">' + tr(' (ramo brasileiro)', ' (Brazilian branch)') + '</span>' : '') + '</span></button>';
     }).join('');
     $('#lin-cartoes').innerHTML = html;
     window.linhagensChecagem = function () { return checaSobreposicao(lay); };
@@ -331,15 +353,15 @@
   function linhaLista(id, visitados) {
     var p = P[id], meus = filhos[id].filter(function (l) { return principal[l.para] === id; }), outros = filhos[id].filter(function (l) { return principal[l.para] !== id; });
     var n = filhos[id].length, sub = 'lin-sub-' + id;
-    var txt = '<span class="lin-no-txt"><b>' + esc(p.nome) + (p.brasil ? ' <span class="lin-tag-br">Brasil</span>' : '') + '</b>' +
-      (motto(p) ? '<i>' + esc(motto(p)) + '</i>' : '') + '<small>' + (n ? 'instruiu ' + n : 'sem instruídos no diagrama') + '</small></span>';
+    var txt = '<span class="lin-no-txt"><b>' + esc(p.nome) + (p.brasil ? ' <span class="lin-tag-br">' + tr('Brasil', 'Brazil') + '</span>' : '') + '</b>' +
+      (motto(p) ? '<i>' + esc(motto(p)) + '</i>' : '') + '<small>' + (n ? tr('instruiu ', 'instructed ') + n : tr('sem instruídos no diagrama', 'no students in the diagram')) + '</small></span>';
     var seta = '<svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
     var h = '<li data-id="' + esc(id) + '"><div class="lin-linha">';
     if (n) {
-      h += '<button type="button" class="lin-item' + (p.brasil ? ' br' : '') + '" data-id="' + esc(id) + '" aria-expanded="false" aria-controls="' + esc(sub) + '" aria-label="' + esc(p.nome) + ': mostrar ou esconder os ' + n + ' instruídos">' + foto(p) + txt + seta + '</button>' +
-        '<button type="button" class="lin-ficha-bt" data-ficha="' + esc(id) + '" aria-label="Abrir a ficha de ' + esc(p.nome) + '">Ficha</button>';
+      h += '<button type="button" class="lin-item' + (p.brasil ? ' br' : '') + '" data-id="' + esc(id) + '" aria-expanded="false" aria-controls="' + esc(sub) + '" aria-label="' + esc(p.nome) + tr(': mostrar ou esconder os ' + n + ' instruídos', ': show or hide the ' + n + ' students') + '">' + foto(p) + txt + seta + '</button>' +
+        '<button type="button" class="lin-ficha-bt" data-ficha="' + esc(id) + '" aria-label="' + tr('Abrir a ficha de ', 'Open the profile of ') + esc(p.nome) + '">' + tr('Ficha', 'Profile') + '</button>';
     } else {
-      h += '<button type="button" class="lin-item' + (p.brasil ? ' br' : '') + '" data-id="' + esc(id) + '" data-ficha="' + esc(id) + '" aria-label="Abrir a ficha de ' + esc(p.nome) + '">' + foto(p) + txt + '<span></span></button>';
+      h += '<button type="button" class="lin-item' + (p.brasil ? ' br' : '') + '" data-id="' + esc(id) + '" data-ficha="' + esc(id) + '" aria-label="' + tr('Abrir a ficha de ', 'Open the profile of ') + esc(p.nome) + '">' + foto(p) + txt + '<span></span></button>';
     }
     h += '</div>';
     if (n) {
@@ -351,7 +373,7 @@
       });
       outros.forEach(function (l) {
         var q = P[l.para], dono = P[principal[l.para]];
-        h += '<li><button type="button" class="lin-tambem" data-vai="' + esc(l.para) + '"><b>' + esc(q.nome) + '</b> também aparece no ramo de ' + esc(dono ? dono.nome : '') + '. Ir até lá</button></li>';
+        h += '<li><button type="button" class="lin-tambem" data-vai="' + esc(l.para) + '"><b>' + esc(q.nome) + '</b>' + tr(' também aparece no ramo de ', ' also appears in the branch of ') + esc(dono ? dono.nome : '') + tr('. Ir até lá', '. Go there') + '</button></li>';
       });
       h += '</ul>';
     }
@@ -370,7 +392,7 @@
       if (!ids.length) return '';
       return (tit ? '<p class="lin-grupo-tit">' + tit + '</p>' : '') + '<ul>' + ids.map(function (id) { visitados[id] = true; return linhaLista(id, visitados); }).join('') + '</ul>';
     }
-    var h = bloco('', grupos.principal) + bloco('Trabalhou ao lado de Crowley', grupos.junto) + bloco('Outro ramo do diagrama', grupos.outro) + bloco('Sem ligação no diagrama', grupos.solto);
+    var h = bloco('', grupos.principal) + bloco(tr('Trabalhou ao lado de Crowley', 'Worked alongside Crowley'), grupos.junto) + bloco(tr('Outro ramo do diagrama', 'Another branch of the diagram'), grupos.outro) + bloco(tr('Sem ligação no diagrama', 'No link in the diagram'), grupos.solto);
     var caixa = $('#lin-arvore');
     caixa.innerHTML = h;
     var primeiro = caixa.querySelector('.lin-item[aria-expanded]'); if (primeiro) abreRamo(primeiro, true);
@@ -412,7 +434,7 @@
       lista.innerHTML = achados.length ? achados.map(function (id, i) {
         var p = P[id];
         return '<li role="option" id="lin-op-' + i + '" data-id="' + esc(id) + '" aria-selected="' + (i === atual) + '">' + foto(p) + '<span>' + esc(p.nome) + (motto(p) ? '<small>' + esc(motto(p)) + '</small>' : '') + '</span></li>';
-      }).join('') : '<li class="lin-sem" role="option" aria-disabled="true">Ninguém com esse nome na árvore.</li>';
+      }).join('') : '<li class="lin-sem" role="option" aria-disabled="true">' + tr('Ninguém com esse nome na árvore.', 'No one by that name in the tree.') + '</li>';
       lista.hidden = false; campo.setAttribute('aria-expanded', 'true');
       marca();
     }
@@ -445,19 +467,21 @@
   function cartao(id) { return $('#lin-cartoes .lin-no[data-id="' + cssId(id) + '"]'); }
 
   /* ---------- ficha ---------- */
-  var NOME_ST = { confirmada: 'confirmada', nova_confirmada: 'confirmada', divergente: 'fontes divergem', da_imagem: 'conforme a imagem' };
-  var NOME_ST_LONGO = { confirmada: 'confirmada por fonte', nova_confirmada: 'confirmada por fonte (fora do diagrama)', divergente: 'fontes divergem', da_imagem: 'conforme a imagem de referência' };
+  var NOME_ST = EN ? { confirmada: 'confirmed', nova_confirmada: 'confirmed', divergente: 'sources differ', da_imagem: 'as in the image' }
+    : { confirmada: 'confirmada', nova_confirmada: 'confirmada', divergente: 'fontes divergem', da_imagem: 'conforme a imagem' };
+  var NOME_ST_LONGO = EN ? { confirmada: 'confirmed by a source', nova_confirmada: 'confirmed by a source (outside the diagram)', divergente: 'sources differ', da_imagem: 'as in the reference image' }
+    : { confirmada: 'confirmada por fonte', nova_confirmada: 'confirmada por fonte (fora do diagrama)', divergente: 'fontes divergem', da_imagem: 'conforme a imagem de referência' };
   function deOnde(l) {
-    var t = '<span class="lin-st st-' + esc(l.status) + '">' + esc(NOME_ST[l.status] || l.status) + '</span>' + (l.encerrada ? '<span class="lin-st st-encerrada">encerrada</span>' : '');
+    var t = '<span class="lin-st st-' + esc(l.status) + '">' + esc(NOME_ST[l.status] || l.status) + '</span>' + (l.encerrada ? '<span class="lin-st st-encerrada">' + tr('encerrada', 'ended') + '</span>' : '');
     if (l.periodo) t += '<span class="lin-periodo">' + esc(l.periodo) + '.</span> ';
     var fs = (l.fontes || []).filter(function (f) { return f.titulo; });
-    if (fs.length) t += 'Fonte: ' + fs.map(function (f) { return urlOk(f.url) ? '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">' + esc(f.titulo) + ' ↗</a>' : esc(f.titulo); }).join('; ') + '.';
-    else if (l.status === 'da_imagem') t += 'Conforme a imagem de referência.';
-    else t += 'Sem link de fonte registrado.';
+    if (fs.length) t += tr('Fonte: ', 'Source: ') + fs.map(function (f) { return urlOk(f.url) ? '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">' + esc(f.titulo) + ' ↗</a>' : esc(f.titulo); }).join('; ') + '.';
+    else if (l.status === 'da_imagem') t += tr('Conforme a imagem de referência.', 'As in the reference image.');
+    else t += tr('Sem link de fonte registrado.', 'No source link on record.');
     if (l.nota) t += ' ' + esc(l.nota);
     if (l.rotulo) t += ' ' + esc(l.rotulo);
-    if (l.sem_seta && l.tipo !== 'colaborou') t += ' No diagrama esta linha não tem seta; a direção segue a posição das caixas.';
-    return '<p class="de-onde">' + t + '</p><button type="button" class="lin-corrige" data-corrige-lig="' + esc(l.de + '>' + l.para) + '">Sugerir correção desta ligação</button>';
+    if (l.sem_seta && l.tipo !== 'colaborou') t += tr(' No diagrama esta linha não tem seta; a direção segue a posição das caixas.', ' In the diagram this line has no arrow; the direction follows the position of the boxes.');
+    return '<p class="de-onde">' + t + '</p><button type="button" class="lin-corrige" data-corrige-lig="' + esc(l.de + '>' + l.para) + '">' + tr('Sugerir correção desta ligação', 'Suggest a correction to this link') + '</button>';
   }
   function relacoes(tit, itens) {
     if (!itens.length) return '';
@@ -469,40 +493,40 @@
   function resumoComMarcas(txt, fontes) {
     return '<p>' + esc(txt).replace(/\n+/g, '</p><p>').replace(/ ?\[(\d+)\]/g, function (m, n) {
       var f = (fontes || [])[n - 1];
-      return f ? '<a class="marca-fonte" href="#lin-f-' + n + '" title="Fonte ' + n + ': ' + esc(f.titulo) + '">[' + n + ']</a>' : '';
+      return f ? '<a class="marca-fonte" href="#lin-f-' + n + '" title="' + tr('Fonte ', 'Source ') + n + ': ' + esc(f.titulo) + '">[' + n + ']</a>' : '';
     }) + '</p>';
   }
   function abre(id, origem) {
     var p = P[id]; if (!p) return;
     if (!aberto) quemAbriu = origem || document.activeElement;
     aberto = id;
-    var h = '<div class="lin-painel-barra"><button type="button" class="lin-bt" id="lin-fecha">Fechar</button></div>';
+    var h = '<div class="lin-painel-barra"><button type="button" class="lin-bt" id="lin-fecha">' + tr('Fechar', 'Close') + '</button></div>';
     h += '<div class="lin-painel-topo">' + foto(p) + '<h2 id="lin-painel-nome" tabindex="-1">' + esc(p.nome) + '</h2>';
     if (p.nome_civil && norm(p.nome_civil) !== norm(p.nome)) h += '<p class="civil">' + esc(p.nome_civil) + '</p>';
     if (p.anos) h += '<p class="anos">' + esc(p.anos) + '</p>';
-    if (p.brasil) h += '<span class="lin-tag-br">Ramo brasileiro</span>';
+    if (p.brasil) h += '<span class="lin-tag-br">' + tr('Ramo brasileiro', 'Brazilian branch') + '</span>';
     h += '</div>';
     if ((p.mottos || []).length || (p.graus || []).length) {
       h += '<dl class="lin-dl">';
       if ((p.mottos || []).length) h += '<dt>' + (p.mottos.length > 1 ? 'Mottos' : 'Motto') + '</dt><dd>' + p.mottos.map(esc).join(' · ') + '</dd>';
-      if ((p.graus || []).length) h += '<dt>' + (p.graus.length > 1 ? 'Graus' : 'Grau') + '</dt><dd>' + p.graus.map(esc).join(' · ') + '</dd>';
+      if ((p.graus || []).length) h += '<dt>' + (p.graus.length > 1 ? tr('Graus', 'Grades') : tr('Grau', 'Grade')) + '</dt><dd>' + p.graus.map(esc).join(' · ') + '</dd>';
       h += '</dl>';
     }
-    if (p.resumo) h += '<h3>Quem foi</h3>' + resumoComMarcas(p.resumo, p.fontes);
-    h += relacoes('Instruído por', pais[id].map(function (l) { return { id: l.de, l: l }; }));
-    h += relacoes('Instruiu', filhos[id].slice().sort(function (a, b) { return pos[a.para].x - pos[b.para].x; }).map(function (l) { return { id: l.para, l: l }; }));
-    h += relacoes('Trabalhou com', juntos[id]);
-    if (!pais[id].length && !filhos[id].length && !juntos[id].length) h += '<p>No diagrama, esta caixa não tem nenhuma linha.</p>';
+    if (p.resumo) h += '<h3>' + tr('Quem foi', 'Who they were') + '</h3>' + resumoComMarcas(p.resumo, p.fontes);
+    h += relacoes(tr('Instruído por', 'Instructed by'), pais[id].map(function (l) { return { id: l.de, l: l }; }));
+    h += relacoes(tr('Instruiu', 'Instructed'), filhos[id].slice().sort(function (a, b) { return pos[a.para].x - pos[b.para].x; }).map(function (l) { return { id: l.para, l: l }; }));
+    h += relacoes(tr('Trabalhou com', 'Worked with'), juntos[id]);
+    if (!pais[id].length && !filhos[id].length && !juntos[id].length) h += '<p>' + tr('No diagrama, esta caixa não tem nenhuma linha.', 'In the diagram, this box has no lines.') + '</p>';
     if ((p.fontes || []).length) {
-      h += '<h3>Fontes da ficha</h3><ol class="lin-fontes">' + p.fontes.map(function (f, i) {
+      h += '<h3>' + tr('Fontes da ficha', 'Profile sources') + '</h3><ol class="lin-fontes">' + p.fontes.map(function (f, i) {
         return '<li id="lin-f-' + (i + 1) + '">' + (urlOk(f.url) ? '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">' + esc(f.titulo) + ' ↗</a>' : esc(f.titulo)) + '</li>';
       }).join('') + '</ol>';
     }
-    h += '<div class="lin-acoes">' + (emTelaDeLista() ? '<button type="button" class="lin-bt" data-grafico="' + esc(id) + '">Ver no gráfico</button>' : '<button type="button" class="lin-bt" data-centra="' + esc(id) + '">Centralizar no gráfico</button>') +
-      '<button type="button" class="lin-bt" data-copiar="' + esc(id) + '">Copiar ficha</button>' +
-      '<button type="button" class="lin-bt" data-sugerir="' + esc(id) + '">Sugerir correção</button></div><p class="lin-aviso" role="status" aria-live="polite"></p>';
-    if (p.foto && p.foto_tipo === 'simbolo') h += '<p class="lin-credito-foto">Sem retrato público: a imagem é um símbolo (selo do ramo, capa ou documento), não um retrato.' + (p.foto_origem ? ' Origem: ' + esc(p.foto_origem) : '') + '</p>';
-    else if (p.foto && p.foto_origem) h += '<p class="lin-credito-foto">Foto: ' + esc(p.foto_origem) + '</p>';
+    h += '<div class="lin-acoes">' + (emTelaDeLista() ? '<button type="button" class="lin-bt" data-grafico="' + esc(id) + '">' + tr('Ver no gráfico', 'See in the chart') + '</button>' : '<button type="button" class="lin-bt" data-centra="' + esc(id) + '">' + tr('Centralizar no gráfico', 'Center in the chart') + '</button>') +
+      '<button type="button" class="lin-bt" data-copiar="' + esc(id) + '">' + tr('Copiar ficha', 'Copy profile') + '</button>' +
+      '<button type="button" class="lin-bt" data-sugerir="' + esc(id) + '">' + tr('Sugerir correção', 'Suggest a correction') + '</button></div><p class="lin-aviso" role="status" aria-live="polite"></p>';
+    if (p.foto && p.foto_tipo === 'simbolo') h += '<p class="lin-credito-foto">' + tr('Sem retrato público: a imagem é um símbolo (selo do ramo, capa ou documento), não um retrato.', 'No public portrait: the image is a symbol (branch seal, cover or document), not a portrait.') + (p.foto_origem ? tr(' Origem: ', ' Origin: ') + esc(p.foto_origem) : '') + '</p>';
+    else if (p.foto && p.foto_origem) h += '<p class="lin-credito-foto">' + tr('Foto: ', 'Photo: ') + esc(p.foto_origem) + '</p>';
     painel.innerHTML = h;
     painel.hidden = false;
     painel.scrollTop = 0;
@@ -554,10 +578,10 @@
     var c = e.target.closest('[data-centra]'); if (c) { centraEm(c.dataset.centra, Math.max(est.k, 0.9)); foraDoPainel(c.dataset.centra); return; }
     var g = e.target.closest('[data-grafico]'); if (g) { var gid = g.dataset.grafico; fecha(); abreTelaCheia(gid, true); var bb = cartao(gid); if (bb) pisca(bb); return; }
     var cp = e.target.closest('[data-copiar]');
-    if (cp) { copia(textoFicha(cp.dataset.copiar), painel.querySelector('.lin-aviso'), 'Ficha copiada.'); return; }
-    var sg = e.target.closest('[data-sugerir]'); if (sg) { abreSugestao('Pessoa: ' + P[sg.dataset.sugerir].nome, sg); return; }
+    if (cp) { copia(textoFicha(cp.dataset.copiar), painel.querySelector('.lin-aviso'), tr('Ficha copiada.', 'Profile copied.')); return; }
+    var sg = e.target.closest('[data-sugerir]'); if (sg) { abreSugestao(tr('Pessoa: ', 'Person: ') + P[sg.dataset.sugerir].nome, sg); return; }
     var cl = e.target.closest('[data-corrige-lig]');
-    if (cl) { var par = cl.dataset.corrigeLig.split('>'); abreSugestao('Ligação: ' + P[par[0]].nome + ' → ' + P[par[1]].nome, cl); return; }
+    if (cl) { var par = cl.dataset.corrigeLig.split('>'); abreSugestao(tr('Ligação: ', 'Link: ') + P[par[0]].nome + ' → ' + P[par[1]].nome, cl); return; }
     var m = e.target.closest('.marca-fonte');
     if (m) {
       e.preventDefault();
@@ -568,7 +592,7 @@
 
   /* ---------- copiar e baixar ---------- */
   function copia(texto, aviso, ok) {
-    function feito(sim) { if (aviso) { aviso.textContent = sim ? ok : 'Não deu para copiar. Selecione o texto e copie à mão.'; setTimeout(function () { aviso.textContent = ''; }, 4000); } }
+    function feito(sim) { if (aviso) { aviso.textContent = sim ? ok : tr('Não deu para copiar. Selecione o texto e copie à mão.', 'Could not copy. Select the text and copy it by hand.'); setTimeout(function () { aviso.textContent = ''; }, 4000); } }
     function velho() {
       var ta = document.createElement('textarea'); ta.value = texto; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
       document.body.appendChild(ta); ta.select(); var sim = false; try { sim = document.execCommand('copy'); } catch (e) {} ta.remove(); feito(sim);
@@ -580,23 +604,23 @@
   function ligTxt(nome, l) {
     var extra = [NOME_ST_LONGO[l.status] || l.status];
     if (l.periodo) extra.push(l.periodo);
-    if (l.encerrada && !l.periodo) extra.push('encerrada');
+    if (l.encerrada && !l.periodo) extra.push(tr('encerrada', 'ended'));
     var s = '- ' + nome + ' (' + extra.join('; ') + ')';
-    if ((l.fontes || []).length) s += '. Fontes: ' + l.fontes.map(fonteTxt).join('; ');
+    if ((l.fontes || []).length) s += tr('. Fontes: ', '. Sources: ') + l.fontes.map(fonteTxt).join('; ');
     return s;
   }
   function textoFicha(id) {
     var p = P[id], L = [p.nome];
-    if (p.nome_civil && norm(p.nome_civil) !== norm(p.nome)) L.push('Nome civil: ' + p.nome_civil);
-    if (p.anos) L.push('Anos: ' + p.anos);
+    if (p.nome_civil && norm(p.nome_civil) !== norm(p.nome)) L.push(tr('Nome civil: ', 'Legal name: ') + p.nome_civil);
+    if (p.anos) L.push(tr('Anos: ', 'Years: ') + p.anos);
     if ((p.mottos || []).length) L.push('Mottos: ' + p.mottos.join(' · '));
-    if ((p.graus || []).length) L.push('Graus: ' + p.graus.join(' · '));
+    if ((p.graus || []).length) L.push(tr('Graus: ', 'Grades: ') + p.graus.join(' · '));
     if (p.resumo) L.push('', semMarcas(p.resumo));
-    if (pais[id].length) L.push('', 'Instruído por:'), pais[id].forEach(function (l) { L.push(ligTxt(P[l.de].nome, l)); });
-    if (filhos[id].length) L.push('', 'Instruiu:'), filhos[id].forEach(function (l) { L.push(ligTxt(P[l.para].nome, l)); });
-    if (juntos[id].length) L.push('', 'Trabalhou com:'), juntos[id].forEach(function (j) { L.push('- ' + P[j.id].nome); });
-    if ((p.fontes || []).length) L.push('', 'Fontes da ficha:'), p.fontes.forEach(function (f) { L.push('- ' + fonteTxt(f)); });
-    L.push('', 'Linhagens da A∴A∴ · thelema.wiki: ' + (location.origin + location.pathname) + '#' + id);
+    if (pais[id].length) L.push('', tr('Instruído por:', 'Instructed by:')), pais[id].forEach(function (l) { L.push(ligTxt(P[l.de].nome, l)); });
+    if (filhos[id].length) L.push('', tr('Instruiu:', 'Instructed:')), filhos[id].forEach(function (l) { L.push(ligTxt(P[l.para].nome, l)); });
+    if (juntos[id].length) L.push('', tr('Trabalhou com:', 'Worked with:')), juntos[id].forEach(function (j) { L.push('- ' + P[j.id].nome); });
+    if ((p.fontes || []).length) L.push('', tr('Fontes da ficha:', 'Profile sources:')), p.fontes.forEach(function (f) { L.push('- ' + fonteTxt(f)); });
+    L.push('', tr('Linhagens da A∴A∴ · thelema.wiki: ', 'A∴A∴ lineages · thelema.wiki: ') + (location.origin + location.pathname) + '#' + id);
     return L.join('\n');
   }
   function baixa(nome, tipo, conteudo) {
@@ -606,10 +630,10 @@
   }
   function csv() {
     function c(v) { v = String(v == null ? '' : v); return /[",\n;]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
-    var linhas = [['instrutor', 'instruído', 'período', 'status', 'fontes', 'nota'].join(',')];
+    var linhas = [(EN ? ['instructor', 'student', 'period', 'status', 'sources', 'note'] : ['instrutor', 'instruído', 'período', 'status', 'fontes', 'nota']).join(',')];
     LIG.forEach(function (l) {
       if (l.tipo === 'colaborou') return;
-      linhas.push([P[l.de].nome, P[l.para].nome, l.periodo || (l.encerrada ? 'encerrada' : ''), NOME_ST_LONGO[l.status] || l.status,
+      linhas.push([P[l.de].nome, P[l.para].nome, l.periodo || (l.encerrada ? tr('encerrada', 'ended') : ''), NOME_ST_LONGO[l.status] || l.status,
         (l.fontes || []).map(fonteTxt).join(' | '), [l.nota, l.rotulo].filter(Boolean).join(' ')].map(c).join(','));
     });
     return '\ufeff' + linhas.join('\r\n') + '\r\n';
@@ -630,7 +654,7 @@
   function montaSugestao() {
     var dlg = $('#lin-sugestao'), form = $('#lin-sug-form'); if (!dlg || !form) return;
     var bt = $('#lin-sug-enviar');
-    bt.textContent = ENVIO.tipo === 'post' && ENVIO.url ? 'Enviar sugestão' : ENVIO.tipo === 'mailto' && ENVIO.url ? 'Enviar por e-mail' : 'Copiar sugestão';
+    bt.textContent = ENVIO.tipo === 'post' && ENVIO.url ? tr('Enviar sugestão', 'Send suggestion') : ENVIO.tipo === 'mailto' && ENVIO.url ? tr('Enviar por e-mail', 'Send by email') : tr('Copiar sugestão', 'Copy suggestion');
     $('#lin-sug-cancelar').addEventListener('click', function () { fechaSugestao(); });
     dlg.addEventListener('cancel', function (e) { e.preventDefault(); fechaSugestao(); });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) fechaSugestao(); });
@@ -639,18 +663,20 @@
       if (!form.reportValidity()) return;
       var f = form.elements, estado = $('#lin-sug-estado');
       var dados = { sobre: f.sobre.value.trim(), texto: f.texto.value.trim(), fonte: f.fonte.value.trim(), nome: f.nome.value.trim(), pagina: (location.origin + location.pathname) };
-      var texto = ['Sugestão de correção · Linhagens da A∴A∴', 'Sobre: ' + dados.sobre, 'O que está errado / o que falta: ' + dados.texto,
-        'Fonte: ' + (dados.fonte || '(sem link)'), 'Nome: ' + (dados.nome || '(não informado)'), 'Página: ' + dados.pagina].join('\n');
+      var texto = (EN ? ['Correction suggestion · A∴A∴ lineages', 'About: ' + dados.sobre, 'What is wrong / what is missing: ' + dados.texto,
+        'Source: ' + (dados.fonte || '(no link)'), 'Name: ' + (dados.nome || '(not given)'), 'Page: ' + dados.pagina]
+        : ['Sugestão de correção · Linhagens da A∴A∴', 'Sobre: ' + dados.sobre, 'O que está errado / o que falta: ' + dados.texto,
+        'Fonte: ' + (dados.fonte || '(sem link)'), 'Nome: ' + (dados.nome || '(não informado)'), 'Página: ' + dados.pagina]).join('\n');
       if (ENVIO.tipo === 'post' && ENVIO.url) {
         var fd = new FormData(); Object.keys(dados).forEach(function (k) { fd.append(k, dados[k]); });
-        estado.textContent = 'Enviando…';
+        estado.textContent = tr('Enviando…', 'Sending…');
         fetch(ENVIO.url, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
-          .then(function (r) { if (!r.ok) throw new Error(r.status); estado.textContent = 'Sugestão enviada. Obrigado.'; form.reset(); })
-          .catch(function () { estado.textContent = 'Não foi possível enviar agora. O texto foi copiado; tente de novo mais tarde.'; copia(texto, null, ''); });
+          .then(function (r) { if (!r.ok) throw new Error(r.status); estado.textContent = tr('Sugestão enviada. Obrigado.', 'Suggestion sent. Thank you.'); form.reset(); })
+          .catch(function () { estado.textContent = tr('Não foi possível enviar agora. O texto foi copiado; tente de novo mais tarde.', 'Could not send right now. The text was copied; try again later.'); copia(texto, null, ''); });
       } else if (ENVIO.tipo === 'mailto' && ENVIO.url) {
-        location.href = 'mailto:' + encodeURIComponent(ENVIO.url).replace(/%40/g, '@') + '?subject=' + encodeURIComponent('Correção: ' + dados.sobre) + '&body=' + encodeURIComponent(texto);
+        location.href = 'mailto:' + encodeURIComponent(ENVIO.url).replace(/%40/g, '@') + '?subject=' + encodeURIComponent(tr('Correção: ', 'Correction: ') + dados.sobre) + '&body=' + encodeURIComponent(texto);
       } else {
-        copia(texto, estado, 'Sugestão copiada.');
+        copia(texto, estado, tr('Sugestão copiada.', 'Suggestion copied.'));
       }
     });
   }
@@ -674,11 +700,11 @@
     var conf = inst.filter(function (l) { return l.status === 'confirmada' || l.status === 'nova_confirmada'; }).length;
     var br = Object.keys(P).filter(function (id) { return P[id].brasil; }).length;
     var ul = $('#lin-numeros'); if (!ul) return;
-    ul.innerHTML = '<li><b>' + Object.keys(P).length + '</b>pessoas</li><li><b>' + inst.length + '</b>ligações de instrução</li>' +
-      '<li><b>' + conf + '</b>confirmadas por fonte</li><li><b>' + br + '</b>no ramo brasileiro</li>';
+    ul.innerHTML = '<li><b>' + Object.keys(P).length + '</b>' + tr('pessoas', 'people') + '</li><li><b>' + inst.length + '</b>' + tr('ligações de instrução', 'instruction links') + '</li>' +
+      '<li><b>' + conf + '</b>' + tr('confirmadas por fonte', 'confirmed by a source') + '</li><li><b>' + br + '</b>' + tr('no ramo brasileiro', 'in the Brazilian branch') + '</li>';
   }
   function montaCreditos(d) {
     var el = $('#lin-fontes-diagrama'); if (!el || !(d.fontes_diagrama || []).length) return;
-    el.innerHTML = 'Fontes citadas no próprio diagrama: ' + d.fontes_diagrama.map(function (f) { return urlOk(f.url) ? '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">' + esc(f.titulo) + ' ↗</a>' : esc(f.titulo); }).join(' · ') + '.';
+    el.innerHTML = tr('Fontes citadas no próprio diagrama: ', 'Sources cited in the diagram itself: ') + d.fontes_diagrama.map(function (f) { return urlOk(f.url) ? '<a href="' + esc(f.url) + '" rel="noopener" target="_blank">' + esc(f.titulo) + ' ↗</a>' : esc(f.titulo); }).join(' · ') + '.';
   }
 })();

@@ -5,8 +5,29 @@
 .s7 * { min-width: 0; }
 .s7 h2 em { font-style: italic; color: var(--ouro-claro); }
 
-.s7-abas { margin: 0 0 14px; gap: 8px; }
-.s7-abas button { font-size: .9rem; }
+/* abas: cartões com desenho, nome e uma linha (no celular, só desenho e nome, quatro por linha) */
+.s7-abas { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; margin: 0 0 16px; }
+.s7-abas button {
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px; min-height: 92px; padding: 12px 6px 10px;
+  border: 1px solid var(--linha-forte); border-radius: 12px; background: rgba(var(--claro-rgb), .035); color: var(--tinta);
+  font: 650 .88rem/1.2 var(--sans); text-align: center; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: border-color .2s, background-color .2s, box-shadow .25s, transform .15s var(--ease);
+}
+.s7-abas button > * { pointer-events: none; }
+.s7-abas .op-ico { margin: 0 0 4px; }
+.s7-abas .op-ico svg { width: 26px; height: 26px; }
+.s7-abas small { font: 400 .74rem/1.25 var(--sans); color: var(--apagado); }
+.s7-abas button:hover { border-color: color-mix(in srgb, var(--ouro) 60%, transparent); background: color-mix(in srgb, var(--ouro) 7%, transparent); }
+.s7-abas button:active { transform: scale(.97); }
+.s7-abas button:focus-visible { outline: 2px solid var(--ouro-claro); outline-offset: 2px; }
+.s7-abas button[aria-pressed="true"] { border-color: var(--ouro); color: var(--ouro-claro); background: color-mix(in srgb, var(--ouro) 13%, transparent); box-shadow: 0 0 0 1px var(--ouro), 0 0 26px -6px color-mix(in srgb, var(--ouro) 75%, transparent); }
+@media (max-width: 900px) { .s7-abas { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .s7-abas { gap: 6px; }
+  .s7-abas button { min-height: 66px; padding: 9px 4px 8px; font-size: .78rem; }
+  .s7-abas small { display: none; }
+  .s7-abas .op-ico svg { width: 22px; height: 22px; }
+}
 .s7-opcoes { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; margin: 0 0 18px; }
 .s7-opcao { display: grid; gap: 4px; font: 500 .8rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--tinta-2); flex: 1 1 180px; max-width: 280px; }
 .s7-opcao select {
@@ -253,3 +274,15 @@
 .carta-titulo { margin: 2px 0 0; font-size: .86rem; color: var(--ouro-claro); font-style: italic; }
 .carta-palavras { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 0; }
 .carta-palavras span { font-size: .74rem; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--linha-forte); color: var(--tinta-2); }
+
+/* botões de foto da ficha: a foto pequena no próprio botão */
+.foto-termo { gap: 8px; padding: 3px 10px 3px 3px; text-decoration: none; }
+.foto-mini { width: 34px; height: 34px; flex: none; border-radius: 50%; object-fit: cover; background: var(--bg-3); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ouro) 55%, transparent); }
+.foto-mini.rc { object-fit: contain; background: #efe8da; padding: 2px; }
+.foto-termo span:not(.sr) { text-decoration: underline dotted color-mix(in srgb, var(--ouro) 70%, transparent); text-underline-offset: 3px; }
+/* "Ler a explicação mais longa": texto com livro, não botão */
+.f-mais > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; color: var(--ouro-claro); font-weight: 500; list-style: none; }
+.f-mais > summary::-webkit-details-marker { display: none; }
+.f-mais > summary .ico { width: 18px; height: 18px; flex: none; color: var(--ouro); }
+.f-mais > summary:hover { color: var(--ouro); }
+.f-nav button, .f-liga button { border-radius: 12px; }

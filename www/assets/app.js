@@ -12,7 +12,7 @@
   window.__thelemaApp = true;
   document.documentElement.classList.add('e-app');
   // doações ficam só no site (no app os links somem; no iPhone a página nem abre)
-  if (/^\/doar(\.html)?$/.test(location.pathname)) { location.replace('/index.html'); return; }
+  if (/^\/([a-z]{2}\/)?doar(\.html)?$/.test(location.pathname)) { location.replace('/index.html'); return; }
 
   // os arquivos vêm do endereço do Cloudflare Pages: o domínio thelema.wiki esconde e-mails dentro do HTML,
   // e aí o arquivo não bate com o manifesto. Para abrir no navegador, vale o endereço bonito.
@@ -20,6 +20,17 @@
   var P = function (n) { return C.Plugins[n] || C.registerPlugin(n); };
   var FS = P('Filesystem'), FT = P('FileTransfer'), Browser = P('Browser'), App = P('App'), Nativo = P('AppNativo');
   var DATA = 'DATA', UTF8 = 'utf8';
+
+  /* ---------- abertura: a tela do Android fica até a página estar pronta para cobrir com a abertura animada ---------- */
+  // na primeira página de cada vez que o app abre entra a abertura com o nome (assets/abertura-app.js), que tira a tela do Android;
+  // nas outras páginas a tela do Android sai logo. Se a página vai trocar de língua, espera a próxima.
+  if (!window.__trocaLingua) {
+    var jaViu = true; try { jaViu = !!sessionStorage.getItem('thelema.abertura.vista'); sessionStorage.setItem('thelema.abertura.vista', '1'); } catch (e) { /* ok */ }
+    if (jaViu) { try { P('SplashScreen').hide(); } catch (e) { /* ok */ } }
+    else { var ab = document.createElement('script'); ab.src = '/assets/abertura-app.js?v=20261217c'; (document.head || document.documentElement).appendChild(ab); }
+  }
+  var EN = !/^pt/i.test(document.documentElement.lang);
+  function tx(pt, en) { return EN ? en : pt; }
 
   function ler(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function grava(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* ok */ } }
@@ -150,7 +161,7 @@
       })
       .then(function () {
         localStorage.removeItem('thelema.app.trava');
-        if (mudou) aviso('O conteúdo foi atualizado (' + mudou + (mudou > 1 ? ' arquivos' : ' arquivo') + ').', [['Ver agora', function () { location.reload(); }], ['Depois', null, 1]]);
+        if (mudou) aviso(tx('O conteúdo foi atualizado (', 'The content was updated (') + mudou + (mudou > 1 ? tx(' arquivos', ' files') : tx(' arquivo', ' file')) + ').', [[tx('Ver agora', 'See it now'), function () { location.reload(); }], [tx('Depois', 'Later'), null, 1]]);
         return mudou;
       })
       .catch(function (e) {
@@ -164,30 +175,30 @@
 
   /* ---------- livros em PDF e links que só existem no site ---------- */
   // livros, espelhos e doações ficam no site; o app abre no navegador
-  var SO_ONLINE = /^\/((livros|espelhos|api)\/|doar\.html)/;
+  var SO_ONLINE = /^\/((livros|espelhos|api)\/|([a-z]{2}\/)?doar(\.html)?$)/;
   function nomeArquivo(p) { return decodeURIComponent(p.split('/').pop()); }
   function guardadoEm(p) { return 'livros-baixados/' + decodeURIComponent(p.replace(/^\/livros\//, '')); }
   function existe(caminho) { return FS.stat({ path: caminho, directory: DATA }).then(function () { return true; }, function () { return false; }); }
   function abreArquivo(caminho) {
     return FS.getUri({ path: caminho, directory: DATA }).then(function (u) { return Nativo.abrir({ caminho: u.uri, tipo: 'application/pdf' }); })
-      .catch(function () { aviso('Não achei um leitor de PDF neste aparelho. Instale um (por exemplo, o Google Drive ou o Adobe Acrobat) e tente de novo.'); });
+      .catch(function () { aviso(tx('Não achei um leitor de PDF neste aparelho. Instale um (por exemplo, o Google Drive ou o Adobe Acrobat) e tente de novo.', 'No PDF reader found on this device. Install one (for example, Google Drive or Adobe Acrobat) and try again.')); });
   }
   function abreNoSite(caminho) { Browser.open({ url: NAVEGADOR + caminho, toolbarColor: '#0b0a08' }); }
   function baixa(caminho) {
     var dest = guardadoEm(caminho), tmp = dest + '.baixando';
-    aviso('Baixando “' + esc(nomeArquivo(caminho)) + '”… Pode continuar lendo.', null, true);
+    aviso(tx('Baixando “', 'Downloading “') + esc(nomeArquivo(caminho)) + tx('”… Pode continuar lendo.', '”… You can keep reading.'), null, true);
     return FS.mkdir({ path: dest.replace(/\/[^/]+$/, ''), directory: DATA, recursive: true }).catch(function () {})
       .then(function () { return FS.getUri({ path: tmp, directory: DATA }); })
       .then(function (u) { return FT.downloadFile({ url: siteBom + caminho, path: u.uri }); })
       .then(function () { return FS.rename({ from: tmp, to: dest, directory: DATA }); })
-      .then(function () { aviso('Pronto. Este livro agora abre sem internet.', [['Abrir', function () { abreArquivo(dest); }], ['Fechar', null, 1]], true); })
-      .catch(function () { apaga(tmp); aviso('Não deu para baixar agora. Confira a internet e tente de novo.'); });
+      .then(function () { aviso(tx('Pronto. Este livro agora abre sem internet.', 'Done. This book now opens offline.'), [[tx('Abrir', 'Open'), function () { abreArquivo(dest); }], [tx('Fechar', 'Close'), null, 1]], true); })
+      .catch(function () { apaga(tmp); aviso(tx('Não deu para baixar agora. Confira a internet e tente de novo.', 'Could not download right now. Check your connection and try again.')); });
   }
   function menuPdf(caminho) {
     var dest = guardadoEm(caminho), nome = esc(nomeArquivo(caminho));
     existe(dest).then(function (tem) {
-      if (tem) aviso('“' + nome + '” já está neste aparelho.', [['Abrir', function () { abreArquivo(dest); }], ['Apagar do aparelho', function () { apaga(dest).then(function () { aviso('Apagado.'); }); }, 1], ['Fechar', null, 1]], true);
-      else aviso('“' + nome + '”', [['Ler agora (com internet)', function () { abreNoSite(caminho); }], ['Baixar para ler sem internet', function () { baixa(caminho); }, 1], ['Fechar', null, 1]], true);
+      if (tem) aviso('“' + nome + tx('” já está neste aparelho.', '” is already on this device.'), [[tx('Abrir', 'Open'), function () { abreArquivo(dest); }], [tx('Apagar do aparelho', 'Delete from device'), function () { apaga(dest).then(function () { aviso(tx('Apagado.', 'Deleted.')); }); }, 1], [tx('Fechar', 'Close'), null, 1]], true);
+      else aviso('“' + nome + '”', [[tx('Ler agora (com internet)', 'Read now (online)'), function () { abreNoSite(caminho); }], [tx('Baixar para ler sem internet', 'Download to read offline'), function () { baixa(caminho); }, 1], [tx('Fechar', 'Close'), null, 1]], true);
     });
   }
   document.addEventListener('click', function (e) {
@@ -199,7 +210,7 @@
     if (u.origin === location.origin) {
       if (!SO_ONLINE.test(u.pathname)) return;
       e.preventDefault();
-      if (/^\/doar/.test(u.pathname) && C.getPlatform() === 'ios') return;   // App Store (regra 3.1.1): sem doação no iPhone
+      if (/^\/([a-z]{2}\/)?doar/.test(u.pathname) && C.getPlatform() === 'ios') return;   // App Store (regra 3.1.1): sem doação no iPhone
       if (/^\/livros\/.+\.pdf$/i.test(u.pathname)) menuPdf(u.pathname);
       else abreNoSite(u.pathname + u.search + u.hash);
     } else if (/^https?:$/.test(u.protocol)) {
@@ -241,7 +252,9 @@
     var f = document.getElementById('form-artigo');
     if (!f) return;
     var d = document.createElement('div');
-    d.innerHTML = '<p>Para mandar o seu artigo, use o site no navegador. O texto vai direto para a revisão.</p>' +
+    d.innerHTML = EN ? '<p>To send your article, use the website in your browser. The text goes straight to review.</p>' +
+      '<p><a class="botao" href="https://thelema.wiki/en/artigos.html#escreva">Open the submission form on the website</a></p>'
+      : '<p>Para mandar o seu artigo, use o site no navegador. O texto vai direto para a revisão.</p>' +
       '<p><a class="botao" href="https://thelema.wiki/artigos.html#escreva">Abrir o envio no site</a></p>';
     f.replaceWith(d);
   }

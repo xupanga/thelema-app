@@ -128,11 +128,14 @@
     ['Sagittarius', 'Sagittarii', 'Sagitário', '\u2650'], ['Capricornus', 'Capricorni', 'Capricórnio', '\u2651'],
     ['Aquarius', 'Aquarii', 'Aquário', '\u2652'], ['Pisces', 'Piscium', 'Peixes', '\u2653']
   ];
+  /* nomes em inglês (páginas em inglês: <html lang="en">) */
+  var SIGNOS_EN = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'];
+  function ingles() { return typeof document !== 'undefined' && !!document.documentElement && !/^pt/i.test(document.documentElement.lang || ''); }
   function posicaoZodiaco(lon) {
     lon = norm360(lon);
     var i = Math.floor(lon / 30), noSigno = lon - 30 * i;
     var g = Math.floor(noSigno), m = Math.floor((noSigno - g) * 60);
-    return { longitude: lon, indice: i, grau: g, minuto: m, latim: SIGNOS[i][0], genitivo: SIGNOS[i][1], pt: SIGNOS[i][2], simbolo: SIGNOS[i][3] + '\uFE0E' };
+    return { longitude: lon, indice: i, grau: g, minuto: m, latim: SIGNOS[i][0], genitivo: SIGNOS[i][1], pt: SIGNOS[i][2], en: SIGNOS_EN[i], simbolo: SIGNOS[i][3] + '\uFE0E' };
   }
 
   var DIAS_LATIM = ['dies Solis', 'dies Lunae', 'dies Martis', 'dies Mercurii', 'dies Jovis', 'dies Veneris', 'dies Saturni'];
@@ -145,9 +148,11 @@
     var lua = posicaoZodiaco(longitudeLua(jde));
     var anno = annoThelemico(ms);
     var dia = DIAS_LATIM[diaSemanaLocal];
-    var txt = '\u2609 in ' + sol.grau + '\u00B0 ' + sol.genitivo + ' : \u263D in ' + lua.grau + '\u00B0 ' + lua.genitivo +
+    /* em português, o signo no genitivo latino (in 24° Sagittarii); em inglês, como os thelemitas escrevem: in 24° Sagittarius */
+    var sS = ingles() ? sol.en : sol.genitivo, sL = ingles() ? lua.en : lua.genitivo;
+    var txt = '\u2609 in ' + sol.grau + '\u00B0 ' + sS + ' : \u263D in ' + lua.grau + '\u00B0 ' + sL +
               ' : ' + dia + (anno ? ' : ' + anno.texto : '');
-    var extenso = 'Sol in ' + sol.grau + '\u00B0 ' + sol.genitivo + ', Luna in ' + lua.grau + '\u00B0 ' + lua.genitivo +
+    var extenso = 'Sol in ' + sol.grau + '\u00B0 ' + sS + ', Luna in ' + lua.grau + '\u00B0 ' + sL +
               ', ' + dia + (anno ? ', ' + anno.texto : '');
     return { sol: sol, lua: lua, anno: anno, dia: dia, simboloDia: DIAS_SIMBOLO[diaSemanaLocal], texto: txt, extenso: extenso };
   }

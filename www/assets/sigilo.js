@@ -3,6 +3,7 @@
 (function () {
   'use strict';
   var $ = function (s) { return document.querySelector(s); };
+  var EN = !/^pt/i.test(document.documentElement.lang);
   // anéis da rosa: 3 mães (centro), 7 duplas (meio), 12 simples (fora)
   var MAES = ['א', 'מ', 'ש'], DUPLAS = ['ב', 'ג', 'ד', 'כ', 'פ', 'ר', 'ת'],
     SIMPLES = ['ה', 'ו', 'ז', 'ח', 'ט', 'י', 'ל', 'נ', 'ס', 'ע', 'צ', 'ק'];
@@ -77,13 +78,17 @@
     if (modo === 'rosa') {
       var heb = paraHebraico(txt, $('#reduzir').checked);
       corpo = svgRosa(heb, $('#mostrar-rosa').checked);
-      info = heb.length ? 'Este é o sigilo da frase. O traço liga ' + heb.length + (heb.length === 1 ? ' letra hebraica' : ' letras hebraicas') + ', nesta ordem (um círculo marca o começo e um traço marca o fim): ' + heb.map(function (l) { return l + ' ' + NOMES[l]; }).join(' → ') : 'O campo está vazio.';
+      info = heb.length ? (EN
+        ? 'This is the sigil of the phrase. The line joins ' + heb.length + (heb.length === 1 ? ' Hebrew letter' : ' Hebrew letters') + ', in this order (a circle marks the start and a bar marks the end): '
+        : 'Este é o sigilo da frase. O traço liga ' + heb.length + (heb.length === 1 ? ' letra hebraica' : ' letras hebraicas') + ', nesta ordem (um círculo marca o começo e um traço marca o fim): ') + heb.map(function (l) { return l + ' ' + NOMES[l]; }).join(' → ') : (EN ? 'The field is empty.' : 'O campo está vazio.');
     } else {
       var lat = reduzLatino(txt);
       corpo = svgMonograma(lat, txt);
-      info = lat.length ? 'Este é o sigilo da frase. Sem as vogais e as letras repetidas, ' + (lat.length === 1 ? 'a letra que sobrou virou o desenho.' : 'as ' + lat.length + ' que sobraram foram sobrepostas num só desenho.') + ' Letras usadas: ' + lat.join(' ') : 'O campo está vazio.';
+      info = lat.length ? (EN
+        ? 'This is the sigil of the phrase. Without the vowels and repeated letters, ' + (lat.length === 1 ? 'the one letter left became the design.' : 'the ' + lat.length + ' letters left were layered into a single design.') + ' Letters used: '
+        : 'Este é o sigilo da frase. Sem as vogais e as letras repetidas, ' + (lat.length === 1 ? 'a letra que sobrou virou o desenho.' : 'as ' + lat.length + ' que sobraram foram sobrepostas num só desenho.') + ' Letras usadas: ') + lat.join(' ') : (EN ? 'The field is empty.' : 'O campo está vazio.');
     }
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -230 460 460" role="img" aria-label="Sigilo gerado"><rect x="-230" y="-230" width="460" height="460" fill="' + COR.fundo + '"/>' + corpo + '</svg>|' + info;
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-230 -230 460 460" role="img" aria-label="' + (EN ? 'Generated sigil' : 'Sigilo gerado') + '"><rect x="-230" y="-230" width="460" height="460" fill="' + COR.fundo + '"/>' + corpo + '</svg>|' + info;
   }
   function desenha() {
     var r = atual().split('|'), alvo = $('#sigilo');
@@ -96,9 +101,9 @@
   }
   function baixar(tipo) {
     var svg = atual().split('|')[0];
-    if (tipo === 'svg') { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' })); a.download = 'sigilo.svg'; a.click(); return; }
+    if (tipo === 'svg') { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' })); a.download = EN ? 'sigil.svg' : 'sigilo.svg'; a.click(); return; }
     var img = new Image();
-    img.onload = function () { var c = document.createElement('canvas'); c.width = c.height = 1080; c.getContext('2d').drawImage(img, 0, 0, 1080, 1080); var a = document.createElement('a'); a.href = c.toDataURL('image/png'); a.download = 'sigilo.png'; a.click(); };
+    img.onload = function () { var c = document.createElement('canvas'); c.width = c.height = 1080; c.getContext('2d').drawImage(img, 0, 0, 1080, 1080); var a = document.createElement('a'); a.href = c.toDataURL('image/png'); a.download = EN ? 'sigil.png' : 'sigilo.png'; a.click(); };
     img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   }
   function inicia() {

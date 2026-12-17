@@ -1852,30 +1852,6 @@
    "camada": "oto"
   },
   {
-   "nome": "Acampamento Estai",
-   "tipo": "O.T.O. · Acampamento",
-   "pais": "Brasil",
-   "cidade": "São Paulo (SP)",
-   "lat": -23.55,
-   "lon": -46.633,
-   "site": "https://estaioto.org/",
-   "email": "acampamento.estai@gmail.com",
-   "outros": [
-    "tesouraria.estai@gmail.com"
-   ],
-   "fundacao": null,
-   "nota": "Coordenadas da cidade, não do local de reuniões.",
-   "fonte": "https://otobr.com/",
-   "conferido": "2026-11-13",
-   "imagem": "img/web/mapa-acampamento-estai-700.jpg",
-   "imagem_w": 72,
-   "imagem_h": 108,
-   "imagem_tipo": "logo",
-   "imagem_alt": "Logotipo de Acampamento Estai",
-   "imagem_origem": "https://img1.wsimg.com/isteam/ip/e7e691f4-143a-46bb-89eb-c145414f4bed/WhatsApp%20Image%202026-05-21%20at%2023.56.52%20(1).jpeg/:/rs=w:72,h:72,m",
-   "camada": "oto"
-  },
-  {
    "nome": "Acampamento Olho do Sol",
    "tipo": "O.T.O. · Acampamento",
    "pais": "Brasil",

@@ -6,14 +6,39 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var POR_ID = {}; C.forEach(function (c) { POR_ID[c.id] = c; });
   var API = (document.documentElement.getAttribute('data-api') || '/api/oraculo');
+  // página em inglês (en/oraculo.html): textos em inglês; as chaves (naipe, elemento, atribuição) ficam em português nos dados
+  var EN = !/^pt/i.test(document.documentElement.lang);
+  var tr = window.thothTr || function (s) { return s; };
+  function L(pt, en) { return EN ? en : pt; }
+  // mensagens do servidor (em português) no oráculo em inglês
+  var ERROS_EN = { 'imagem inválida': 'invalid image', 'a IA recusou esta imagem': 'this image was refused', 'resposta ilegível': 'unreadable answer',
+    'o reconhecimento falhou': 'recognition failed', 'muitas fotos nesta hora; tente mais tarde': 'too many photos this hour; try again later', 'não encontrado': 'not found', 'falhou': 'failed' };
 
-  var TIRAGENS = {
-    um: { nome: '1 carta — o conselho', pos: ['O que a carta tem a dizer'] },
-    tres: { nome: '3 cartas — tríade de Crowley', pos: ['O que vem de antes', 'O centro da questão', 'Para onde vai'] },
-    vontade: { nome: '3 cartas — a Vontade', pos: ['O que eu quero', 'O que me impede', 'O que me ajuda'] },
-    cinco: { nome: '5 cartas — a cruz', pos: ['A situação', 'O que desafia', 'A raiz', 'O passado próximo', 'O resultado provável'] },
-    livre: { nome: 'Livre — quantas quiser', pos: [] }
+  // as chaves (um, tres…) ficam: o diário salvo usa elas. nome = nome curto do cartão; linha = a frase de baixo;
+  // desenho = as cartas do tipo, vistas de cima (cada [x, y] é o centro de uma carta, num quadro de 64 × 40)
+  var TIRAGENS = EN ? {
+    um: { nome: 'One card', linha: 'advice for right now', pos: ['What the card has to say'], desenho: [[32, 20]] },
+    tres: { nome: 'Crowley’s Triad', linha: 'what came, what is, what comes', pos: ['What comes before', 'The heart of the matter', 'Where it leads'], desenho: [[16, 20], [32, 20], [48, 20]] },
+    vontade: { nome: 'The Will', linha: 'what I want, what blocks, what helps', pos: ['What I want', 'What blocks me', 'What helps me'], desenho: [[32, 10], [22, 30], [42, 30]] },
+    cinco: { nome: 'The Cross', linha: 'five cards about a situation', pos: ['The situation', 'The challenge', 'The root', 'The recent past', 'The likely outcome'], desenho: [[32, 20], [32, 7], [32, 33], [19, 20], [45, 20]] },
+    livre: { nome: 'Free', linha: 'as many cards as you like', pos: [], desenho: [[22, 21], [32, 19], [42, 21]], mais: true }
+  } : {
+    um: { nome: 'Uma carta', linha: 'um conselho para agora', pos: ['O que a carta tem a dizer'], desenho: [[32, 20]] },
+    tres: { nome: 'Tríade de Crowley', linha: 'o que veio, o que é, o que vem', pos: ['O que vem de antes', 'O centro da questão', 'Para onde vai'], desenho: [[16, 20], [32, 20], [48, 20]] },
+    vontade: { nome: 'A Vontade', linha: 'o que quero, o que impede, o que ajuda', pos: ['O que eu quero', 'O que me impede', 'O que me ajuda'], desenho: [[32, 10], [22, 30], [42, 30]] },
+    cinco: { nome: 'A cruz', linha: 'cinco cartas sobre uma situação', pos: ['A situação', 'O que desafia', 'A raiz', 'O passado próximo', 'O resultado provável'], desenho: [[32, 20], [32, 7], [32, 33], [19, 20], [45, 20]] },
+    livre: { nome: 'Livre', linha: 'quantas cartas quiser', pos: [], desenho: [[22, 21], [32, 19], [42, 21]], mais: true }
   };
+  function desenhoTiragem(t) {
+    var d = TIRAGENS[t], cartas = d.desenho.map(function (p, i) {
+      var w = d.desenho.length > 3 ? 8 : 10, h = d.desenho.length > 3 ? 12 : 15;
+      var rot = d.mais ? (i - 1) * 9 : 0;
+      return '<rect x="' + (p[0] - w / 2) + '" y="' + (p[1] - h / 2) + '" width="' + w + '" height="' + h + '" rx="1.6"' +
+        (rot ? ' transform="rotate(' + rot + ' ' + p[0] + ' ' + p[1] + ')"' : '') + '/>';
+    }).join('');
+    return '<svg viewBox="0 0 64 40" width="64" height="40" aria-hidden="true"><g fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1.3">' + cartas + '</g>' +
+      (d.mais ? '<path d="M54 8v8M50 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>' : '') + '</svg>';
+  }
   var ELEM = {
     Fogo: { sim: '△', cor: '#e0874a' }, 'Água': { sim: '▽', cor: '#5b9bd5' },
     Ar: { sim: '△', cor: '#e9d36a', barra: true }, Terra: { sim: '▽', cor: '#7fae5a', barra: true }
@@ -33,8 +58,8 @@
   }
   function emblema(c) {
     var cor = c.cor || '#d9b36c', ouro = '#d9b36c';
-    var topo = c.tipo === 'maior' ? c.romano : (c.tipo === 'corte' ? c.nome.split(' ')[0].toUpperCase() : (c.numero === 1 ? 'ÁS' : c.numero));
-    var base = c.tipo === 'maior' ? c.letra : c.naipe.toUpperCase();
+    var topo = c.tipo === 'maior' ? c.romano : (c.tipo === 'corte' ? c.nome.split(' ')[0].toUpperCase() : (c.numero === 1 ? L('ÁS', 'ACE') : c.numero));
+    var base = c.tipo === 'maior' ? c.letra : tr(c.naipe).toUpperCase();
     var meio = '';
     if (c.tipo === 'maior') {
       meio = '<circle cx="60" cy="88" r="34" fill="none" stroke="' + cor + '" stroke-width="1" opacity=".5"/>' +
@@ -107,19 +132,20 @@
         var g = canvas.getContext('2d', { willReadFrequently: true });
         g.drawImage(img, 0, 0, canvas.width, canvas.height);
         estado.img = canvas; estado.marcas = []; estado.cartas = []; dadosFoto = null; deteccao = null; reordenando = null;
-        var area = $('#foto-area'); area.innerHTML = ''; area.appendChild(canvas); area.classList.add('tem-foto');
+        var area = $('#foto-area'); area.innerHTML = ''; area.appendChild(canvas); area.classList.add('tem-foto'); area.hidden = false;
         $('#bt-ia').hidden = !iaLigada; $('#foto-acoes').hidden = false; atualizaMarcas();
-        if (!R) { avisa('Cada toque na foto marca uma carta, na ordem da tiragem.'); return; }
+        area.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+        if (!R) { avisa(L('Cada toque na foto marca uma carta, na ordem da tiragem.', 'Each tap on the photo marks a card, in the order of the spread.')); return; }
         dadosFoto = g.getImageData(0, 0, canvas.width, canvas.height); mostraAprendidas();
         area.classList.add('lendo');
-        avisa('Preparando as 78 cartas para comparar…');
-        R.carregaReferencias(C.map(function (c) { return c.id; }), 'img/thoth/', function (f, t) { avisa('Preparando as cartas para comparar… ' + Math.round(100 * f / t) + '%'); })
+        avisa(L('Preparando as 78 cartas para comparar…', 'Preparing the 78 cards for comparison…'));
+        R.carregaReferencias(C.map(function (c) { return c.id; }), 'img/thoth/', function (f, t) { avisa(L('Preparando as cartas para comparar… ', 'Preparing the cards for comparison… ') + Math.round(100 * f / t) + '%'); })
           .then(function () {
-            avisa('Procurando as cartas na foto…');
+            avisa(L('Procurando as cartas na foto…', 'Looking for the cards in the photo…'));
             return new Promise(function (ok) { setTimeout(ok, 30); });
           })
           .then(acharCartas)
-          .catch(function () { avisa('O reconhecimento automático falhou. Cada toque na foto marca uma carta, na ordem da tiragem.'); })
+          .catch(function () { avisa(L('O reconhecimento automático falhou. Cada toque na foto marca uma carta, na ordem da tiragem.', 'Automatic recognition failed. Each tap on the photo marks a card, in the order of the spread.')); })
           .then(function () { area.classList.remove('lendo'); });
       };
       img.src = leitor.result;
@@ -143,8 +169,11 @@
     estado.cartas = ordem.map(function (b) { return POR_ID[b.r[0].id]; });
     atualizaMarcas();
     var n = ordem.length, duv = estado.marcas.filter(function (m) { return m.duvida; }).length, lim = posicoes().length;
-    if (!n) { avisa('Nenhuma carta reconhecida. Cada toque na foto marca uma carta, na ordem da tiragem.'); return; }
-    avisa('Achei ' + n + ' carta' + (n > 1 ? 's' : '') + (duv ? ' (' + duv + ' com dúvida, em amarelo)' : '') + '.' +
+    if (!n) { avisa(L('Nenhuma carta reconhecida. Cada toque na foto marca uma carta, na ordem da tiragem.', 'No card recognized. Each tap on the photo marks a card, in the order of the spread.')); return; }
+    if (EN) avisa('Found ' + n + ' card' + (n > 1 ? 's' : '') + (duv ? ' (' + duv + ' uncertain, in yellow)' : '') + '.' +
+      (lim && n !== lim && estado.tiragem !== 'livre' ? ' This spread has ' + lim + ' cards.' : '') +
+      ' Tap a card’s number to open the list and change it.');
+    else avisa('Achei ' + n + ' carta' + (n > 1 ? 's' : '') + (duv ? ' (' + duv + ' com dúvida, em amarelo)' : '') + '.' +
       (lim && n !== lim && estado.tiragem !== 'livre' ? ' Essa tiragem tem ' + lim + ' cartas.' : '') +
       ' O número de cada carta abre a lista para trocar.');
   }
@@ -176,7 +205,7 @@
       b.className = 'marcador' + (estado.cartas[i] ? '' : ' falta') + (m.duvida ? ' duvida' : '') + (reordenando && reordenando.indexOf(i) >= 0 ? ' feito' : '');
       b.style.left = (m.x * 100) + '%'; b.style.top = (m.y * 100) + '%';
       b.textContent = reordenando ? (reordenando.indexOf(i) >= 0 ? reordenando.indexOf(i) + 1 : '?') : i + 1;
-      b.setAttribute('aria-label', 'Carta ' + (i + 1) + ': ' + (estado.cartas[i] ? estado.cartas[i].nome : 'não identificada') + (m.duvida ? ', com dúvida' : '') + '. Trocar a carta.');
+      b.setAttribute('aria-label', L('Carta ', 'Card ') + (i + 1) + ': ' + (estado.cartas[i] ? estado.cartas[i].nome : L('não identificada', 'not identified')) + (m.duvida ? L(', com dúvida', ', uncertain') : '') + L('. Trocar a carta.', '. Change the card.'));
       b.addEventListener('click', function (e) { e.stopPropagation(); if (reordenando) proximaDaOrdem(i); else abreEscolha(i); });
       area.appendChild(b);
     });
@@ -185,16 +214,16 @@
   // mudar a ordem: a pessoa toca nos números na ordem certa
   function comecaOrdem() {
     if (estado.marcas.filter(Boolean).length < 2) return;
-    reordenando = []; $('#bt-ordem').textContent = 'Cancelar ordem';
-    avisa('Nova ordem: cada toque numera a próxima carta, 1, 2, 3…'); atualizaMarcas();
+    reordenando = []; $('#bt-ordem').textContent = L('Cancelar ordem', 'Cancel reordering');
+    avisa(L('Nova ordem: cada toque numera a próxima carta, 1, 2, 3…', 'New order: each tap numbers the next card, 1, 2, 3…')); atualizaMarcas();
   }
   function proximaDaOrdem(i) {
     if (reordenando.indexOf(i) < 0) reordenando.push(i);
     var total = estado.marcas.filter(Boolean).length;
     if (reordenando.length >= total) {
       var m = reordenando.map(function (k) { return estado.marcas[k]; }), c = reordenando.map(function (k) { return estado.cartas[k]; });
-      estado.marcas = m; estado.cartas = c; reordenando = null; $('#bt-ordem').textContent = 'Mudar a ordem';
-      avisa('Ordem trocada.');
+      estado.marcas = m; estado.cartas = c; reordenando = null; $('#bt-ordem').textContent = L('Mudar a ordem', 'Change the order');
+      avisa(L('Ordem trocada.', 'Order changed.'));
     }
     atualizaMarcas();
   }
@@ -202,7 +231,9 @@
     var el = $('#aprendidas'); if (!el || !R) return;
     var n = R.aprendidas();
     if (!n && !estado.img) { el.innerHTML = ''; return; }
-    el.innerHTML = n ? 'O Oráculo já aprendeu ' + n + ' carta' + (n > 1 ? 's' : '') + ' do seu baralho (só neste aparelho). <button type="button" class="link-botao" id="bt-esquece">Esquecer</button>'
+    el.innerHTML = EN ? (n ? 'The Oracle has already learned ' + n + ' card' + (n > 1 ? 's' : '') + ' from your deck (on this device only). <button type="button" class="link-botao" id="bt-esquece">Forget</button>'
+      : 'Tip: when you confirm or correct a card, the Oracle learns your deck and recognizes it better next time (it stays on this device only).')
+      : n ? 'O Oráculo já aprendeu ' + n + ' carta' + (n > 1 ? 's' : '') + ' do seu baralho (só neste aparelho). <button type="button" class="link-botao" id="bt-esquece">Esquecer</button>'
       : 'Dica: quando você confirma ou corrige uma carta, o Oráculo aprende o seu baralho e reconhece melhor da próxima vez (fica só neste aparelho).';
     var b = $('#bt-esquece'); if (b) b.addEventListener('click', function () { R.esquece(); mostraAprendidas(); });
   }
@@ -218,7 +249,7 @@
     var sug = m && m.sug ? m.sug.map(function (id) { return POR_ID[id]; }).filter(Boolean)
       : (m && estado.img ? sugestoes(corDaRegiao(estado.img, m.x * estado.img.width, m.y * estado.img.height)) : []);
     sugVisuais = !!(m && m.sug);
-    $('#escolha-titulo').textContent = 'Qual é a carta ' + (i + 1) + '?' + (posicoes()[i] ? ' (' + posicoes()[i] + ')' : '');
+    $('#escolha-titulo').textContent = L('Qual é a carta ', 'Which is card ') + (i + 1) + '?' + (posicoes()[i] ? ' (' + posicoes()[i] + ')' : '');
     $('#escolha-busca').value = '';
     $('#escolha-remove').hidden = !m;
     preencheLista(sug);
@@ -233,10 +264,10 @@
     var sugIds = {};
     if (!q && sug && sug.length) {
       var h = document.createElement('p'); h.className = 'nota-pe'; h.style.gridColumn = '1/-1';
-      h.textContent = sugVisuais ? 'As mais parecidas com a carta da foto:' : 'Palpites pela cor da foto (confira!):';
+      h.textContent = sugVisuais ? L('As mais parecidas com a carta da foto:', 'Closest to the card in the photo:') : L('Palpites pela cor da foto (confira!):', 'Guesses from the photo’s color (check them!):');
       lista.appendChild(h);
       sug.forEach(function (c) { sugIds[c.id] = 1; lista.appendChild(botaoCarta(c, true, sugVisuais)); });
-      var h2 = document.createElement('p'); h2.className = 'nota-pe'; h2.style.gridColumn = '1/-1'; h2.textContent = 'Todas as 78 cartas:'; lista.appendChild(h2);
+      var h2 = document.createElement('p'); h2.className = 'nota-pe'; h2.style.gridColumn = '1/-1'; h2.textContent = L('Todas as 78 cartas:', 'All 78 cards:'); lista.appendChild(h2);
     }
     mostrar.forEach(function (c) { lista.appendChild(botaoCarta(c, false)); });
   }
@@ -244,7 +275,7 @@
   function botaoCarta(c, sug, comFoto) {
     var b = document.createElement('button'); b.type = 'button'; if (sug) b.className = 'sugestao' + (comFoto ? ' com-foto' : '');
     b.innerHTML = (comFoto ? '<img src="img/thoth/' + c.id + '.jpg" alt="" loading="lazy">' : '') +
-      '<span><i class="amostra" style="background:' + c.cor + '"></i>' + esc(c.nome) + '</span><small>' + esc(c.titulo || '') + ' · ' + esc(c.en) + '</small>';
+      '<span><i class="amostra" style="background:' + c.cor + '"></i>' + esc(c.nome) + '</span><small>' + esc(c.titulo || '') + (EN ? '' : ' · ' + esc(c.en)) + '</small>';
     b.addEventListener('click', function () { escolhe(c); });
     return b;
   }
@@ -285,13 +316,13 @@
     paraTimers(); ritual.fase = 'embaralha';
     var perg = $('#pergunta').value.trim();
     $('#ritual-pergunta').textContent = perg ? '“' + perg + '”' : '';
-    frase.textContent = 'Mentalize a sua pergunta'; frase.classList.remove('some');
+    frase.textContent = L('Mentalize a sua pergunta', 'Hold your question in mind'); frase.classList.remove('some');
     $('#ritual-embaralha').hidden = false; $('#ritual-resultado').hidden = true;
     dlg.classList.remove('rodando'); dlg.scrollTop = 0;
     requestAnimationFrame(function () { requestAnimationFrame(function () { dlg.classList.add('rodando'); }); });
     var troca = function (t) { frase.classList.add('some'); ritual.timers.push(setTimeout(function () { frase.textContent = t; frase.classList.remove('some'); }, 350)); };
-    ritual.timers.push(setTimeout(function () { troca('Respire fundo…'); }, 3000));
-    ritual.timers.push(setTimeout(function () { troca('Pronto. As cartas vão virar.'); }, 5700));
+    ritual.timers.push(setTimeout(function () { troca(L('Respire fundo…', 'Take a deep breath…')); }, 3000));
+    ritual.timers.push(setTimeout(function () { troca(L('Pronto. As cartas vão virar.', 'Ready. The cards will turn now.')); }, 5700));
     ritual.timers.push(setTimeout(mostraResultado, DURACAO));
     setTimeout(function () { $('#ritual-pula').focus(); }, 50);
   }
@@ -320,10 +351,10 @@
       var b = document.createElement('button'); b.type = 'button'; b.className = 'ritual-carta';
       b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', 'ritual-detalhe');
       b.innerHTML = '<span class="carta vira" style="--i:' + i + '">' + figuraCarta(c, i) + '</span>' +
-        '<span class="rc-pos">' + (i + 1) + ' · ' + esc(pos[i] || 'Carta ' + (i + 1)) + '</span>' +
+        '<span class="rc-pos">' + (i + 1) + ' · ' + esc(pos[i] || L('Carta ', 'Card ') + (i + 1)) + '</span>' +
         '<span class="rc-nome">' + esc(c.nome) + '</span>' +
         '<span class="dig ' + dig[i].tipo + '">' + ETIQUETA[dig[i].tipo] + '</span>' +
-        '<span class="rc-dica">Ver o significado</span>';
+        '<span class="rc-dica">' + L('Ver o significado', 'See the meaning') + '</span>';
       b.addEventListener('click', function () { abreDetalhe(i, cartas, dig, pos, emFila, b); });
       fila.appendChild(b);
     });
@@ -339,18 +370,28 @@
     if (aberto) { det.hidden = true; det.innerHTML = ''; return; }
     bt.setAttribute('aria-expanded', 'true');
     det.innerHTML = '<article class="leitura-carta">' + significado(cartas[i], i, cartas, dig[i], pos, emFila) +
-      '<div class="linha-botoes"><button class="botao peq" type="button" id="ritual-detalhe-fecha">Fechar este significado</button></div></article>';
+      '<div class="linha-botoes"><button class="botao peq" type="button" id="ritual-detalhe-fecha">' + L('Fechar este significado', 'Close this meaning') + '</button></div></article>';
     det.hidden = false;
     $('#ritual-detalhe-fecha').addEventListener('click', function () { det.hidden = true; det.innerHTML = ''; bt.setAttribute('aria-expanded', 'false'); bt.focus(); });
     det.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
   }
   function posicoes() { return TIRAGENS[estado.tiragem].pos; }
+  var VERSO = '<span class="mc-verso"><svg viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg></span>';
   function desenhaEscolhidas() {
+    // a mesa: cada lugar da tiragem é uma carta virada para baixo, com o nome do lugar embaixo; tocar abre a escolha
     var alvoEl = $('#escolhidas'); alvoEl.innerHTML = '';
-    var n = Math.max(estado.cartas.length, estado.marcas.length, estado.img ? 0 : posicoes().length);
-    for (var i = 0; i < n; i++) {
-      var c = estado.cartas[i], d = document.createElement('button'); d.type = 'button'; d.className = 'pilula';
-      d.textContent = (i + 1) + '. ' + (c ? c.nome : 'escolher…');
+    var pos = posicoes(), livre = !pos.length;
+    var n = Math.max(estado.cartas.length, estado.marcas.length, estado.img ? 0 : pos.length);
+    var vagas = livre && !estado.img ? n + 1 : n; // na livre sempre sobra um lugar para mais uma carta
+    alvoEl.className = 'mesa' + (estado.tiragem === 'cinco' && n <= 5 ? ' mesa-cruz' : '');
+    for (var i = 0; i < vagas; i++) {
+      var c = estado.cartas[i], d = document.createElement('button'); d.type = 'button'; d.className = 'mesa-carta' + (c ? ' tem' : '');
+      var lugar = pos[i] || (livre && i === n ? L('Mais uma carta', 'One more card') : L('Carta ', 'Card ') + (i + 1));
+      d.style.gridArea = alvoEl.classList.contains('mesa-cruz') ? 'p' + (i + 1) : '';
+      d.innerHTML = '<span class="mc-fig">' + (c ? (LICENCIADAS ? '<img src="img/thoth/' + c.id + '.jpg" alt="" loading="lazy" onerror="this.outerHTML=decodeURIComponent(this.dataset.alt)" data-alt="' + encodeURIComponent(emblema(c)) + '">' : emblema(c)) : VERSO) + '</span>' +
+        '<span class="mc-pos">' + (livre ? '' : (i + 1) + '. ') + esc(lugar) + '</span>' +
+        '<span class="mc-nome">' + (c ? esc(c.nome) : L('Escolher a carta', 'Choose the card')) + '</span>';
+      d.setAttribute('aria-label', lugar + ': ' + (c ? c.nome + L('. Trocar a carta', '. Change the card') : L('escolher a carta', 'choose the card')));
       (function (k) { d.addEventListener('click', function () { abreEscolha(k); }); })(i);
       alvoEl.appendChild(d);
     }
@@ -371,17 +412,47 @@
       var tipo = !c.elemento ? 'neutra' : (s >= 2 || (viz.length === 1 && s >= 1) ? 'forte' : (s <= -2 || (viz.length === 1 && s < 0) ? 'fraca' : 'neutra'));
       var sinal = tipo === 'forte' ? 1 : -1;
       var por = viz.filter(function (v) { var r = relacao(c.elemento, v.elemento); return r && (r > 0) === (sinal > 0); })
-        .map(function (v) { return v.nome + ' (' + v.elemento + ')'; }).join(' e ');
+        .map(function (v) { return v.nome + ' (' + tr(v.elemento) + ')'; }).join(L(' e ', ' and '));
       return { tipo: tipo, s: s, por: por };
     });
   }
   // o que a carta diz e quanto ela pesa, em palavras do dia a dia (mesma regra de relacao())
-  var TEMA = { Fogo: 'vontade, ação e energia', 'Água': 'emoção, relações e intuição', Ar: 'ideias, conversas e decisões', Terra: 'corpo, dinheiro e coisas práticas' };
-  var ETIQUETA = { forte: '↑ Forte', fraca: '↓ Fraca', neutra: '= Normal' };
+  var TEMA = EN ? { Fogo: 'will, action and energy', 'Água': 'emotion, relationships and intuition', Ar: 'ideas, conversations and decisions', Terra: 'body, money and practical things' }
+    : { Fogo: 'vontade, ação e energia', 'Água': 'emoção, relações e intuição', Ar: 'ideias, conversas e decisões', Terra: 'corpo, dinheiro e coisas práticas' };
+  var ETIQUETA = EN ? { forte: '↑ Strong', fraca: '↓ Weak', neutra: '= Normal' } : { forte: '↑ Forte', fraca: '↓ Fraca', neutra: '= Normal' };
   function minuscula(t) { return t.charAt(0).toLowerCase() + t.slice(1); }
   function maiuscula(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
   // "Por que está forte/fraca?": uma linha por carta ao lado
+  function porQueEn(c, i, cartas, d, emFila) {
+    var linhas = [], ant = cartas[i - 1], prox = cartas[i + 1];
+    var nomeForca = d.tipo === 'forte' ? 'strong' : d.tipo === 'fraca' ? 'weak' : 'normal';
+    if (!c.elemento) {
+      linhas.push('This is a planet card (' + esc(tr(c.atribuicao) || 'no element') + '), not an element card. So the cards beside it do not change its strength.');
+    } else if (!ant && !prox) {
+      linhas.push('There is only one card on the table, so nothing changes its strength.');
+    } else {
+      linhas.push('This card belongs to the element ' + esc(tr(c.elemento)) + ' (' + TEMA[c.elemento] + ').');
+      var sobe = 0, desce = 0;
+      [[ant, emFila ? 'on the left' : 'before it'], [prox, emFila ? 'on the right' : 'after it']].forEach(function (l) {
+        var v = l[0]; if (!v) return;
+        var quem = 'The card ' + l[1] + ' (' + esc(v.nome) + ')';
+        if (!v.elemento) { linhas.push(quem + ' is a planet card, so it changes nothing.'); return; }
+        var r = relacao(c.elemento, v.elemento);
+        if (r === 2) { sobe++; linhas.push(quem + ' is also ' + esc(tr(v.elemento)) + ', so it gives a lot of strength.'); }
+        else if (r === 1) { sobe++; linhas.push(quem + ' is ' + esc(tr(v.elemento)) + ', which goes well with ' + esc(tr(c.elemento)) + ', so it gives a little strength.'); }
+        else { desce++; linhas.push(quem + ' is ' + esc(tr(v.elemento)) + ', the opposite of ' + esc(tr(c.elemento)) + ', so it takes strength away.'); }
+      });
+      if (d.tipo === 'neutra') {
+        linhas.push(sobe && desce ? 'One gives strength and the other takes it away: they cancel each other out, and the card stays normal.'
+          : sobe ? 'It is only a little strength, from one side only, so it is not enough to change the card.'
+          : 'So the strength of this card does not change.');
+      }
+    }
+    return '<details class="porque"><summary>Why is it ' + nomeForca + '?</summary><ul>' +
+      linhas.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul></details>';
+  }
   function porQue(c, i, cartas, d, emFila) {
+    if (EN) return porQueEn(c, i, cartas, d, emFila);
     var linhas = [], ant = cartas[i - 1], prox = cartas[i + 1];
     var nomeForca = d.tipo === 'forte' ? 'forte' : d.tipo === 'fraca' ? 'fraca' : 'normal';
     if (!c.elemento) {
@@ -410,12 +481,92 @@
       linhas.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul></details>';
   }
   function ladoDificil(c) {
-    var t = c.dificil.replace(/^Mal aspectad[oa]s?,\s*/, '');
+    var t = c.dificil.replace(/^(Mal aspectad[oa]s?|Ill-dignified|Mal dignificat[oaie]|Mal (?:digné|aspecté)(?:\(e\)|e|s|es)?|Schlecht (?:gestellt|aspektiert)),?\s*/i, '');
     return t.charAt(0).toUpperCase() + t.slice(1);
   }
   /* ---------- tradução simples de cada carta: tom, frase curta e conselho ----------
      Tirado dos títulos do Book of Thoth e dos textos de thoth-cartas.js; só linguagem do dia a dia.
      tom: b = bom, d = difícil, n = neutro. A frase não começa com "o/a" para caber em "Você vem de…". */
+  var SIMPLES_EN = {
+    M00: ['b', 'a new beginning and an invitation to take a risk', 'Trust and take the first step, even without everything planned.'],
+    M01: ['b', 'talent, initiative and good ideas in action', 'Use what you know and speak clearly; avoid clever shortcuts.'],
+    M02: ['n', 'patience and listening to intuition', 'Wait a little and listen to your intuition before acting.'],
+    M03: ['b', 'affection, comfort and natural growth', 'Take care of what is growing and enjoy it with love.'],
+    M04: ['b', 'leadership, firmness and order', 'Take the reins and organize the way, without being too harsh.'],
+    M05: ['b', 'learning and advice from someone who knows more', 'Ask an experienced person for guidance and keep at it steadily.'],
+    M06: ['n', 'a meeting or an important choice', 'Think carefully before you choose, and choose wholeheartedly.'],
+    M07: ['b', 'steady progress toward your goal', 'Keep going without straying from your goal.'],
+    M08: ['n', 'a fair decision and a settling of accounts', 'Be honest and correct what is out of balance.'],
+    M09: ['n', 'a time of withdrawal and reflection', 'Take some time alone to think before the next step.'],
+    M10: ['b', 'a turn of luck, nearly always for the better', 'Ride the movement and do not resist the change.'],
+    M11: ['b', 'vigor, passion and courage', 'Use your energy with courage, without holding back and without losing control.'],
+    M12: ['d', 'a forced pause or a sacrifice', 'Accept the pause and try to see the situation from another angle.'],
+    M13: ['d', 'the end of a phase and a deep change', 'Let go of what is over to make room for the new.'],
+    M14: ['b', 'balance and a good blend of forces', 'Combine the parts patiently; the middle way works.'],
+    M15: ['n', 'a strong desire and a lot of persistence', 'Go after what you want, but do not become a slave to desire.'],
+    M16: ['d', 'a crisis or sudden change that can set you free', 'Let what cannot stand fall, and rebuild on new ground.'],
+    M17: ['b', 'hope, inspiration and trust in the path', 'Trust your path and keep hope alive.'],
+    M18: ['d', 'a confusing phase, with fears and illusions', 'Do not decide in the dark: wait for the situation to clear.'],
+    M19: ['b', 'joy, clarity and victory', 'Show yourself as you are and enjoy the good moment.'],
+    M20: ['b', 'a fresh start and a final decision', 'Make the decision and do not look back.'],
+    M21: ['b', 'the close of a cycle and a feeling of being whole', 'Finish what you started and celebrate what you achieved.'],
+    P01: ['b', 'a new impulse and the courage to begin', 'Start now, while the will is burning.'],
+    P02: ['b', 'energy at its peak, ready to conquer', 'Take the initiative, but without haste or aggression.'],
+    P03: ['b', 'a plan that starts to bear fruit', 'Follow the plan with confidence and honesty.'],
+    P04: ['b', 'a stage completed and a moment of balance', 'Celebrate what is finished and keep things in order.'],
+    P05: ['d', 'friction and dispute', 'Pick your fights: fight only for what is worth it.'],
+    P06: ['b', 'a victory that still needs looking after', 'Look after what you have already won.'],
+    P07: ['n', 'a brave fight against the odds', 'Have courage and stand your ground, even alone.'],
+    P08: ['b', 'news and decisions that arrive quickly', 'Act fast and answer the news right away.'],
+    P09: ['b', 'endurance and strength that renews itself', 'Keep a firm defense, but stay flexible.'],
+    P10: ['d', 'too much weight and force without direction', 'Drop what is not yours and lighten the load.'],
+    C01: ['b', 'a new feeling being born', 'Open your heart to what is coming.'],
+    C02: ['b', 'affection, union and reconciliation', 'Get closer to the people who matter and seek agreement.'],
+    C03: ['b', 'plenty and a reason to celebrate', 'Celebrate and share, but without overdoing it.'],
+    C04: ['n', 'comfort that is starting to turn into complacency', 'Enjoy the comfort, but do not settle.'],
+    C05: ['d', 'a disappointment and a frustrated expectation', 'Accept the loss and let go of attachment.'],
+    C06: ['b', 'well-being and a wish come true', 'Enjoy what is good and take care of your health.'],
+    C07: ['d', 'illusion and emotional excess', 'Wake up to reality and cut the excess.'],
+    C08: ['d', 'weariness and stagnant emotions', 'Leave behind what has dried up and move on.'],
+    C09: ['b', 'happiness and a wish granted', 'Enjoy the joy and be grateful.'],
+    C10: ['b', 'complete fulfillment in love, already calling for renewal', 'Enjoy the achievement and prepare for renewal.'],
+    E01: ['b', 'a clear idea and a truth spoken plainly', 'Tell the truth and decide clearly.'],
+    E02: ['b', 'a truce and calm after conflict', 'Use the calm to think, but do not put off the decision too long.'],
+    E03: ['d', 'sorrow and a hard truth', 'Let yourself feel the pain; it will pass.'],
+    E04: ['n', 'a pause to rest and think', 'Rest and rethink before going back to the fight.'],
+    E05: ['d', 'a loss and a sense of defeat', 'Do not give in out of fear: defend what is yours.'],
+    E06: ['b', 'clear thinking and good solutions', 'Analyze calmly; the solution comes from reasoning.'],
+    E07: ['d', 'an effort that leads nowhere', 'Do not waste energy on weak plans; watch out for illusions.'],
+    E08: ['d', 'distractions and unexpected obstacles', 'Focus on one thing and persist.'],
+    E09: ['d', 'anguish and hurtful thoughts', 'Stop being so hard on yourself and calm your mind.'],
+    E10: ['d', 'a plan that ends suddenly', 'Accept the end and use the space to start over.'],
+    D01: ['b', 'a concrete opportunity and a firm base', 'Plant now: the opportunity is real.'],
+    D02: ['n', 'change and the need to adapt', 'Be flexible and balance both things.'],
+    D03: ['b', 'teamwork and a work under construction', 'Work steadily and count on others.'],
+    D04: ['b', 'stability and secure possessions', 'Protect what you have, without becoming rigid.'],
+    D05: ['d', 'hardship and worry about money or health', 'Deal with the hardship calmly, one step at a time.'],
+    D06: ['b', 'material success and generosity', 'Enjoy the success and be generous.'],
+    D07: ['d', 'a time of discouragement and work that does not pay off', 'Be patient and change your strategy.'],
+    D08: ['b', 'care and patient cultivation', 'Go slowly and take care of the small details.'],
+    D09: ['b', 'gain, luck and comfort', 'Enjoy the good phase and save a part of it.'],
+    D10: ['b', 'complete abundance', 'Keep wealth moving so it does not stop.'],
+    PCK: ['n', 'quick action full of drive', 'Act with energy, but look before you leap.'],
+    PCQ: ['n', 'a calm strength that welcomes and transforms', 'Use your strength calmly and confidently.'],
+    PCP: ['n', 'an idea carried forward with enthusiasm', 'Carry the idea forward with enthusiasm.'],
+    PCS: ['n', 'a desire taking concrete shape', 'Give practical shape to what you want.'],
+    CCK: ['n', 'an impulse of the heart that stirs everything', 'Follow your heart, but keep your feet on the ground.'],
+    CCQ: ['n', 'warmth, sensitivity and intuition', 'Welcome what you feel and trust your intuition.'],
+    CCP: ['n', 'a smart way of dealing with feelings', 'Think about what you feel before you act.'],
+    CCS: ['n', 'a feeling that takes shape', 'Show your affection with concrete gestures.'],
+    ECK: ['n', 'a quick, cutting decision', 'Decide quickly, but without hurting anyone needlessly.'],
+    ECQ: ['n', 'a sharp eye that sees clearly', 'Observe calmly and speak clearly.'],
+    ECP: ['n', 'ideas in motion and a lot of talk', 'Organize your ideas before you start talking.'],
+    ECS: ['n', 'an idea put into practice', 'Put the idea into practice, one step at a time.'],
+    DCK: ['n', 'practical work that starts with force', 'Start the practical work without delay.'],
+    DCQ: ['n', 'care for the body, the home and money', 'Look after your body, your home and your bills with patience.'],
+    DCP: ['n', 'steady, methodical work', 'Be steady and work with method.'],
+    DCS: ['n', 'a concrete beginning, like a seed', 'Take care of what is starting to grow.']
+  };
   var SIMPLES = {
     M00: ['b', 'um começo novo e um convite para arriscar', 'Confie e dê o primeiro passo, mesmo sem ter tudo planejado.'],
     M01: ['b', 'talento, iniciativa e boas ideias em ação', 'Use o que você sabe e fale com clareza; fuja de atalhos espertos.'],
@@ -497,21 +648,31 @@
     DCS: ['n', 'um começo concreto, como uma semente', 'Cuide do que está começando a crescer.']
   };
   function simples(c) {
-    var s = SIMPLES[c.id];
+    var s = (EN ? SIMPLES_EN : SIMPLES)[c.id];
     return s ? { tom: s[0], frase: s[1], conselho: s[2] } : { tom: 'n', frase: minuscula(c.titulo || c.nome), conselho: '' };
   }
   // a força dita conforme o tom da carta (forte numa carta difícil não é "bom")
-  var FORCA_FRASE = {
+  var FORCA_FRASE = EN ? {
+    forte: { b: 'and that works in your favor', d: 'and that still weighs heavily', n: 'and that weighs heavily right now' },
+    fraca: { b: 'but it is still weak and needs effort from you', d: 'but that is already losing strength', n: 'but that shows up without much strength right now' }
+  } : {
     forte: { b: 'e isso está a seu favor', d: 'e isso ainda pesa bastante', n: 'e isso pesa bastante agora' },
     fraca: { b: 'mas ainda está sem força e precisa de esforço seu', d: 'mas isso já está perdendo força', n: 'mas isso aparece sem muita força agora' }
   };
   function consequencia(c, tipo) {
-    if (tipo === 'neutra') return 'Leia pelo sentido de sempre.';
-    var t = FORCA_FRASE[tipo][simples(c).tom].replace(/^(e|mas) isso /, '').replace(/^mas /, '');
+    if (tipo === 'neutra') return L('Leia pelo sentido de sempre.', 'Read it with its usual meaning.');
+    var t = FORCA_FRASE[tipo][simples(c).tom].replace(/^(e|mas) isso /, '').replace(/^mas /, '').replace(/^(and|but) that /, 'That ').replace(/^but /, '')
+      .replace(/^(y|pero) /, '').replace(/^(et|mais) /, '').replace(/^(und|aber) /, '').replace(/^(e|ma) /, '');
     return maiuscula(t) + '.';
   }
   // como cada posição começa a frase
-  var POS_FRASE = {
+  var POS_FRASE = EN ? {
+    'What the card has to say': 'the card speaks of %',
+    'What comes before': 'you come from %', 'The heart of the matter': 'now the heart of it: %', 'Where it leads': 'what lies ahead: %',
+    'What I want': 'what you want: %', 'What blocks me': 'what gets in the way: %', 'What helps me': 'what helps: %',
+    'The situation': 'the situation today: %', 'The challenge': 'the challenge: %', 'The root': 'the root of it: %',
+    'The recent past': 'you have just been through %', 'The likely outcome': 'the likely outcome: %'
+  } : {
     'O que a carta tem a dizer': 'a carta fala de %',
     'O que vem de antes': 'você vem de %', 'O centro da questão': 'agora o centro: %', 'Para onde vai': 'o que vem por aí: %',
     'O que eu quero': 'o que você quer: %', 'O que me impede': 'o que atrapalha: %', 'O que me ajuda': 'o que ajuda: %',
@@ -519,27 +680,41 @@
     'O passado próximo': 'você acabou de passar por %', 'O resultado provável': 'o resultado provável: %'
   };
   // a resposta em uma frase, como uma história
-  var HISTORIA = {
+  var HISTORIA = EN ? {
+    um: 'The answer speaks of {1}.',
+    tres: 'You come from {1}, you arrive at {2}, and ahead lies {3}.',
+    vontade: 'You want {1}; on the way there is {2}, and help comes from {3}.',
+    cinco: 'Today the situation brings {1}, and the challenge involves {2}. At the root there is {3}; you have just been through {4}, and the likely outcome brings {5}.'
+  } : {
     um: 'A resposta fala de {1}.',
     tres: 'Você sai de {1}, chega a {2}, e pela frente há {3}.',
     vontade: 'Você quer {1}; no caminho há {2}, e a ajuda vem de {3}.',
     cinco: 'Hoje a situação traz {1}, e o desafio envolve {2}. Na raiz há {3}; você acabou de passar por {4}, e o resultado provável traz {5}.'
   };
+  // nas línguas além do português e do inglês, as frases da leitura vêm de assets/oraculo-textos.<lingua>.js
+  // (window.ORACULO_TXT: simples, forca, pos, historia, com a mesma forma das tabelas em inglês acima; ferramentas/montar_idiomas.py carrega o arquivo)
+  if (EN && window.ORACULO_TXT) {
+    var OT = window.ORACULO_TXT;
+    if (OT.simples) Object.keys(OT.simples).forEach(function (k) { SIMPLES_EN[k] = OT.simples[k]; });
+    if (OT.forca) FORCA_FRASE = OT.forca;
+    if (OT.pos) Object.keys(OT.pos).forEach(function (k) { POS_FRASE[k] = OT.pos[k]; });
+    if (OT.historia) HISTORIA = OT.historia;
+  }
   // "Sua leitura": resposta, clima, uma frase por posição e um conselho
   function suaLeitura(cartas, dig) {
     var pos = posicoes(), total = cartas.length, S = cartas.map(simples);
     var completa = pos.length === total && HISTORIA[estado.tiragem];
     var resposta;
     if (completa) resposta = HISTORIA[estado.tiragem].replace(/\{(\d)\}/g, function (m, k) { return S[k - 1].frase; });
-    else if (total === 1) resposta = 'A resposta fala de ' + S[0].frase + '.';
-    else resposta = 'A tiragem fala de ' + S.slice(0, -1).map(function (s) { return s.frase; }).join(', depois ') + ' e, por fim, ' + S[total - 1].frase + '.';
+    else if (total === 1) resposta = L('A resposta fala de ', 'The answer speaks of ') + S[0].frase + '.';
+    else resposta = L('A tiragem fala de ', 'The spread speaks of ') + S.slice(0, -1).map(function (s) { return s.frase; }).join(L(', depois ', ', then ')) + L(' e, por fim, ', ' and, finally, ') + S[total - 1].frase + '.';
     // clima: tom de cada carta, pesado pela força
     var PESO = { forte: 1.5, neutra: 1, fraca: .5 }, VAL = { b: 1, d: -1, n: 0 }, soma = 0, pesos = 0;
     S.forEach(function (s, i) { soma += VAL[s.tom] * PESO[dig[i].tipo]; pesos += PESO[dig[i].tipo]; });
     var media = soma / pesos;
-    var clima = media > .25 ? ['bom', '▲', 'Favorável'] : media < -.25 ? ['dificil', '▼', 'Desafiador'] : ['misto', '◆', 'Misto'];
+    var clima = media > .25 ? ['bom', '▲', L('Favorável', 'Favorable')] : media < -.25 ? ['dificil', '▼', L('Desafiador', 'Challenging')] : ['misto', '◆', L('Misto', 'Mixed')];
     var linhas = cartas.map(function (c, i) {
-      var modelo = POS_FRASE[pos[i]] || (total === 1 ? 'a carta fala de %' : 'carta ' + (i + 1) + ': %');
+      var modelo = POS_FRASE[pos[i]] || (total === 1 ? L('a carta fala de %', 'the card speaks of %') : L('carta ', 'card ') + (i + 1) + ': %');
       var t = maiuscula(modelo.replace('%', S[i].frase));
       if (dig[i].tipo !== 'neutra') t += ', ' + FORCA_FRASE[dig[i].tipo][S[i].tom];
       return '<li><span class="sl-nome">' + (i + 1) + '. ' + esc(c.nome) + '</span>' + esc(t) + '.</li>';
@@ -549,10 +724,10 @@
     if (!completa && total > 1) { var f = dig.map(function (d) { return d.tipo; }).indexOf('forte'); if (f >= 0) k = f; }
     var conselho = S[k].conselho;
     estado.resumo = resposta;
-    return '<div class="sl-topo"><h2>Sua leitura</h2><span class="clima clima-' + clima[0] + '"><span aria-hidden="true">' + clima[1] + '</span> Clima: ' + clima[2] + '</span></div>' +
+    return '<div class="sl-topo"><h2>' + L('Sua leitura', 'Your reading') + '</h2><span class="clima clima-' + clima[0] + '"><span aria-hidden="true">' + clima[1] + '</span> ' + L('Clima: ', 'Mood: ') + clima[2] + '</span></div>' +
       '<p class="sl-resposta">' + esc(resposta) + '</p>' +
       '<ul class="sl-cartas">' + linhas.join('') + '</ul>' +
-      (conselho ? '<p class="sl-conselho"><strong>Conselho:</strong> ' + esc(conselho) + '</p>' : '');
+      (conselho ? '<p class="sl-conselho"><strong>' + L('Conselho:', 'Advice:') + '</strong> ' + esc(conselho) + '</p>' : '');
   }
 
   /* ---------- recorte da carta na foto da própria pessoa (fica no aparelho) ---------- */
@@ -590,7 +765,7 @@
       return '<span class="carta-foto"><img src="img/thoth/' + c.id + '.jpg" alt="' + esc(c.nome) + '" onerror="this.parentNode.outerHTML=decodeURIComponent(this.dataset.alt)" data-alt="' + encodeURIComponent(emblema(c)) + '"></span>';
     }
     if (!foto) return emblema(c);
-    return '<span class="carta-foto"><img src="' + foto + '" alt="' + esc(c.nome) + ' (recorte da sua foto)"><span class="carta-selo">' + emblema(c) + '</span></span>';
+    return '<span class="carta-foto"><img src="' + foto + '" alt="' + esc(c.nome) + L(' (recorte da sua foto)', ' (cropped from your photo)') + '"><span class="carta-selo">' + emblema(c) + '</span></span>';
   }
 
   /* ---------- leitura ---------- */
@@ -611,13 +786,13 @@
   }
   // o significado de uma carta: posição, nome, força e texto (usado na página e na tiragem digital)
   function significado(c, i, cartas, d, pos, emFila) {
-    return '<div class="posicao">' + (i + 1) + ' · ' + esc(pos[i] || 'Carta ' + (i + 1)) + '</div>' +
-        '<div>' + (c.titulo && c.titulo !== c.atribuicao ? '<div class="sub">' + esc(c.titulo) + '</div>' : '') + '<h3>' + esc(c.nome) + '</h3></div>' +
+    return '<div class="posicao">' + (i + 1) + ' · ' + esc(pos[i] || L('Carta ', 'Card ') + (i + 1)) + '</div>' +
+        '<div>' + (c.titulo && c.titulo !== tr(c.atribuicao) ? '<div class="sub">' + esc(c.titulo) + '</div>' : '') + '<h3>' + esc(c.nome) + '</h3></div>' +
         '<p class="forca-linha"><span class="dig ' + d.tipo + '">' + ETIQUETA[d.tipo] + '</span> ' + consequencia(c, d.tipo) + '</p>' +
         '<p>' + esc(c.leitura) + '</p>' +
-        (d.tipo === 'fraca' && c.dificil ? '<p class="lado-dificil"><strong>Lado difícil:</strong> ' + esc(ladoDificil(c)) + '</p>' : '') +
+        (d.tipo === 'fraca' && c.dificil ? '<p class="lado-dificil"><strong>' + L('Lado difícil:', 'Difficult side:') + '</strong> ' + esc(ladoDificil(c)) + '</p>' : '') +
         porQue(c, i, cartas, d, emFila) +
-        (c.fundo ? '<details class="mais"><summary>Aprofundar (Book of Thoth' + (c.paginas ? ', ' + esc(c.paginas) : '') + ')</summary><p>' + esc(c.fundo) + '</p>' +
+        (c.fundo ? '<details class="mais"><summary>' + L('Aprofundar (Book of Thoth', 'Go deeper (The Book of Thoth') + (c.paginas ? ', ' + esc(c.paginas) : '') + ')</summary><p>' + esc(c.fundo) + '</p>' +
           (c.citacao ? '<p><em>“' + esc(c.citacao.texto_pt) + '”</em> — ' + esc(c.citacao.pagina) + '</p>' : '') + '</details>' : '');
   }
   function sintese(cartas, dig) {
@@ -625,6 +800,8 @@
     cartas.forEach(function (c) { if (c.elemento) cont[c.elemento]++; if (c.tipo === 'maior') maiores++; if (c.tipo === 'corte') cortes++; if (c.tipo === 'menor') nums[c.numero] = (nums[c.numero] || 0) + 1; });
     var total = cartas.length, frases = [];
     var dom = Object.keys(cont).sort(function (a, b) { return cont[b] - cont[a]; })[0];
+    if (EN) sinteseEn(cont, total, maiores, cortes, nums, dig, dom, frases);
+    else {
     if (cont[dom] > total / 3) frases.push('O elemento que mais aparece é <strong>' + dom + '</strong>. Então o assunto gira em torno de ' + TEMA[dom] + '.');
     Object.keys(cont).forEach(function (e) { if (!cont[e] && total >= 3) frases.push('Não saiu nenhuma carta de <strong>' + e + '</strong>. Talvez seja isso que falta na situação: ' + TEMA[e] + '.'); });
     if (maiores / total > .5) frases.push('Mais da metade são <strong>arcanos maiores</strong> (as 22 cartas com número romano). Isso fala de forças grandes, além do seu controle no dia a dia: é hora de destino, não de detalhe.');
@@ -635,10 +812,24 @@
     if (fracas > fortes) frases.push('Há mais cartas <strong>enfraquecidas ↓</strong> do que reforçadas: os elementos estão brigando. Leia com atenção o lado difícil de cada uma.');
     if (fortes > fracas) frases.push('Há mais cartas <strong>reforçadas ↑</strong> do que enfraquecidas: os elementos se dão bem, e a leitura puxa para o lado bom.');
     if (!frases.length) frases.push('A tiragem está equilibrada. Leia cada carta pela posição e procure o que liga a primeira à última.');
+    }
     $('#sintese-texto').innerHTML = frases.map(function (f) { return '<p>' + f + '</p>'; }).join('');
     var max = Math.max.apply(null, Object.keys(cont).map(function (k) { return cont[k]; })) || 1;
-    $('#sintese-barras').innerHTML = Object.keys(cont).map(function (k) { return '<div class="barra"><span>' + ELEM[k].sim + ' ' + k + '</span><i style="--c:' + ELEM[k].cor + '"></i><b>' + cont[k] + '</b></div>'; }).join('');
+    $('#sintese-barras').innerHTML = Object.keys(cont).map(function (k) { return '<div class="barra"><span>' + ELEM[k].sim + ' ' + tr(k) + '</span><i style="--c:' + ELEM[k].cor + '"></i><b>' + cont[k] + '</b></div>'; }).join('');
     requestAnimationFrame(function () { Array.prototype.slice.call(document.querySelectorAll('#sintese-barras .barra i')).forEach(function (el, i) { el.style.setProperty('--v', cont[Object.keys(cont)[i]] / max); }); });
+  }
+
+  function sinteseEn(cont, total, maiores, cortes, nums, dig, dom, frases) {
+    if (cont[dom] > total / 3) frases.push('The element that shows up most is <strong>' + tr(dom) + '</strong>. So the matter revolves around ' + TEMA[dom] + '.');
+    Object.keys(cont).forEach(function (e) { if (!cont[e] && total >= 3) frases.push('No <strong>' + tr(e) + '</strong> card came up. Maybe that is what the situation lacks: ' + TEMA[e] + '.'); });
+    if (maiores / total > .5) frases.push('More than half are <strong>Major Arcana</strong> (the 22 cards with Roman numerals). This speaks of large forces, beyond your everyday control: it is a time of destiny, not of detail.');
+    else if (!maiores && total >= 3) frases.push('No Major Arcana came up (the 22 cards with Roman numerals). The matter is in your hands, in everyday life.');
+    if (cortes >= 2) frases.push('Several <strong>court cards</strong> came up (Knight, Queen, Prince, Princess). Other people are involved, or different parts of you are pulling in different directions.');
+    Object.keys(nums).forEach(function (n) { if (nums[n] >= 2) frases.push('The number <strong>' + n + '</strong> appears ' + nums[n] + ' times. The theme of that number (' + ({ 1: 'root, beginning', 2: 'duality, choice', 3: 'creation, growth', 4: 'structure, stability', 5: 'crisis, change', 6: 'harmony, balance', 7: 'test, illusion', 8: 'movement, adjustment', 9: 'peak, solidity', 10: 'end of a cycle' })[n] + ') weighs more in the reading.'); });
+    var fracas = dig.filter(function (d) { return d.tipo === 'fraca'; }).length, fortes = dig.filter(function (d) { return d.tipo === 'forte'; }).length;
+    if (fracas > fortes) frases.push('There are more <strong>weakened ↓</strong> cards than strengthened ones: the elements are at odds. Read the difficult side of each one carefully.');
+    if (fortes > fracas) frases.push('There are more <strong>strengthened ↑</strong> cards than weakened ones: the elements get along, and the reading leans to the good side.');
+    if (!frases.length) frases.push('The spread is balanced. Read each card by its position and look for what links the first to the last.');
   }
 
   /* ---------- diário (fica só no aparelho) ---------- */
@@ -656,19 +847,19 @@
     var l = lerDiario();
     l.unshift({ quando: new Date().toISOString(), pergunta: $('#pergunta').value.trim(), tiragem: estado.tiragem, cartas: estado.cartas.filter(Boolean).map(function (c) { return c.id; }), nota: $('#nota').value.trim(), foto: ritual.aberto ? null : miniatura() });
     var ok = gravaDiario(l); mostraDiario();
-    var msg = ok ? 'Salvo no diário deste aparelho.' : 'Não deu para salvar (o navegador bloqueou o armazenamento).';
+    var msg = ok ? L('Salvo no diário deste aparelho.', 'Saved to the diary on this device.') : L('Não deu para salvar (o navegador bloqueou o armazenamento).', 'Could not save (the browser blocked storage).');
     $('#status-salvo').textContent = msg;
     if (ritual.aberto && $('#ritual-status')) $('#ritual-status').textContent = msg;
   }
   function mostraDiario() {
     var l = lerDiario(), ul = $('#diario'); ul.innerHTML = '';
-    if (!l.length) { ul.innerHTML = '<li><span class="sem-foto">∅</span><span>Nenhuma tiragem salva ainda.</span><span></span></li>'; return; }
+    if (!l.length) { ul.innerHTML = '<li><span class="sem-foto">∅</span><span>' + L('Nenhuma tiragem salva ainda.', 'No spreads saved yet.') + '</span><span></span></li>'; return; }
     l.forEach(function (t, i) {
       var li = document.createElement('li');
       li.innerHTML = (t.foto ? '<img alt="" src="' + t.foto + '">' : '<span class="sem-foto">✦</span>') +
         '<span><strong>' + esc(t.cartas.map(function (id) { return POR_ID[id] ? POR_ID[id].nome : id; }).join(' · ')) + '</strong>' +
-        '<small>' + new Date(t.quando).toLocaleString('pt-BR') + (t.pergunta ? ' — ' + esc(t.pergunta) : '') + '</small>' + (t.nota ? '<small>' + esc(t.nota) + '</small>' : '') + '</span>' +
-        '<button class="botao peq" type="button">Abrir</button>';
+        '<small>' + new Date(t.quando).toLocaleString(L('pt-BR', (window.LOC_SITE || 'en-US'))) + (t.pergunta ? ' — ' + esc(t.pergunta) : '') + '</small>' + (t.nota ? '<small>' + esc(t.nota) + '</small>' : '') + '</span>' +
+        '<button class="botao peq" type="button">' + L('Abrir', 'Open') + '</button>';
       li.querySelector('button').addEventListener('click', function () {
         estado.tiragem = TIRAGENS[t.tiragem] ? t.tiragem : 'livre'; marcaTiragem();
         estado.cartas = t.cartas.map(function (id) { return POR_ID[id]; }).filter(Boolean); estado.marcas = estado.cartas.map(function () { return null; });
@@ -679,7 +870,7 @@
   }
   function exporta() {
     var blob = new Blob([JSON.stringify(lerDiario(), null, 2)], { type: 'application/json' });
-    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'diario-tiragens-thoth.json'; a.click();
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = L('diario-tiragens-thoth.json', 'thoth-spread-diary.json'); a.click();
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
   }
 
@@ -690,10 +881,10 @@
     g.fillStyle = '#050506'; g.fillRect(0, 0, 1080, 1350);
     var rad = g.createRadialGradient(540, 1350, 50, 540, 1350, 900); rad.addColorStop(0, 'rgba(217,179,108,.22)'); rad.addColorStop(1, 'rgba(217,179,108,0)'); g.fillStyle = rad; g.fillRect(0, 0, 1080, 1350);
     g.fillStyle = '#d9b36c'; g.font = '500 26px Inter, sans-serif'; g.textAlign = 'center';
-    g.fillText('TIRAGEM DE THOTH · ' + new Date().toLocaleDateString('pt-BR'), 540, 110);
+    g.fillText(L('TIRAGEM DE THOTH · ', 'THOTH SPREAD · ') + new Date().toLocaleDateString(L('pt-BR', (window.LOC_SITE || 'en-US'))), 540, 110);
     var perg = $('#pergunta').value.trim();
     g.fillStyle = '#efe8da'; g.font = 'italic 600 54px Cormorant, Georgia, serif';
-    quebra(g, perg ? '“' + perg + '”' : 'O que as cartas dizem', 540, 200, 900, 62);
+    quebra(g, perg ? '“' + perg + '”' : L('O que as cartas dizem', 'What the cards say'), 540, 200, 900, 62);
     var n = cartas.length, w = Math.min(260, 900 / n - 20), h = w * 1.5, x0 = 540 - (n * (w + 20) - 20) / 2;
     var pend = cartas.map(function (c, i) {
       return new Promise(function (ok) {
@@ -710,8 +901,8 @@
       g.fillStyle = '#c9c1b1'; g.font = '300 30px Inter, sans-serif';
       var tx = estado.resumo || ($('#sintese-texto').innerText.split('\n').filter(Boolean)[0] || '');
       quebra(g, tx, 540, 360 + h + 130, 920, 42);
-      g.fillStyle = '#8f887b'; g.font = '500 22px Inter, sans-serif'; g.fillText('Faze o que tu queres há de ser o todo da Lei', 540, 1290);
-      var a = document.createElement('a'); a.download = 'tiragem-thoth.png'; a.href = cv.toDataURL('image/png'); a.click();
+      g.fillStyle = '#8f887b'; g.font = '500 22px Inter, sans-serif'; g.fillText(L('Faze o que tu queres há de ser o todo da Lei', 'Do what thou wilt shall be the whole of the Law'), 540, 1290);
+      var a = document.createElement('a'); a.download = L('tiragem-thoth.png', 'thoth-spread.png'); a.href = cv.toDataURL('image/png'); a.click();
     });
   }
   function quebra(g, t, x, y, larg, alt) {
@@ -728,34 +919,36 @@
   }
   function reconhece() {
     if (!estado.img) return;
-    var bt = $('#bt-ia'), st = $('#dica-foto'); bt.disabled = true; st.textContent = 'Enviando a foto para reconhecer as cartas… (a foto não é guardada)';
+    var bt = $('#bt-ia'), st = $('#dica-foto'); bt.disabled = true; st.textContent = L('Enviando a foto para reconhecer as cartas… (a foto não é guardada)', 'Sending the photo to recognize the cards… (the photo is not stored)');
     fetch(API + '/reconhecer', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ imagem: estado.img.toDataURL('image/jpeg', .85) }) })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.erro || 'falhou'); return j; }); })
       .then(function (j) {
         var achadas = (j.cartas || []).filter(function (c) { return POR_ID[c.id]; });
-        if (!achadas.length) { st.textContent = 'O reconhecimento online não achou nenhuma carta. Marque à mão, tocando em cada uma.'; return; }
+        if (!achadas.length) { st.textContent = L('O reconhecimento online não achou nenhuma carta. Marque à mão, tocando em cada uma.', 'Online recognition found no cards. Mark them by hand, tapping each one.'); return; }
         achadas.sort(function (a, b) { return (a.y - b.y) * 2 + (a.x - b.x); });
         if (j.ordem === 'esquerda-direita') achadas.sort(function (a, b) { return a.x - b.x; });
         estado.marcas = achadas.map(function (c) { return { x: c.x, y: c.y }; });
         estado.cartas = achadas.map(function (c) { return POR_ID[c.id]; });
-        st.textContent = 'Achei ' + achadas.length + ' carta(s). Confira os números na foto e toque para corrigir se precisar.';
+        st.textContent = EN ? 'Found ' + achadas.length + ' card(s). Check the numbers on the photo and tap to correct if needed.' : 'Achei ' + achadas.length + ' carta(s). Confira os números na foto e toque para corrigir se precisar.';
         atualizaMarcas();
       })
-      .catch(function (e) { st.textContent = 'Não deu para reconhecer agora (' + e.message + '). Marque à mão.'; })
+      .catch(function (e) { st.textContent = L('Não deu para reconhecer agora (', 'Could not recognize the cards right now (') + (EN ? ERROS_EN[e.message] || 'error' : e.message) + L('). Marque à mão.', '). Mark them by hand.'); })
       .then(function () { bt.disabled = false; });
   }
 
   /* ---------- ligações ---------- */
   function marcaTiragem() {
     Array.prototype.slice.call(document.querySelectorAll('#tiragens button')).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.t === estado.tiragem)); });
-    $('#posicoes').textContent = posicoes().length ? posicoes().map(function (p, i) { return (i + 1) + '. ' + p; }).join(' · ') : 'Quantas cartas quiser.';
-    var bt = $('#bt-sorteia'), q = posicoes().length || 3; if (bt) bt.textContent = 'Tirar ' + q + (q === 1 ? ' carta' : ' cartas');
+    // o nome do botão fica "Fazer a tiragem"; quantas cartas vem do tipo escolhido
+    var bt = $('#bt-sorteia'), q = posicoes().length || 3;
+    if (bt) { bt.textContent = L('Fazer a tiragem', 'Draw the cards'); bt.setAttribute('aria-label', L('Fazer a tiragem: ', 'Draw the cards: ') + TIRAGENS[estado.tiragem].nome + ', ' + q + (q === 1 ? L(' carta', ' card') : L(' cartas', ' cards'))); }
   }
   function inicia() {
     if (!C.length || !document.getElementById('tiragens')) return; // em outras páginas só expõe o emblema
     var tg = $('#tiragens');
     Object.keys(TIRAGENS).forEach(function (k) {
-      var b = document.createElement('button'); b.type = 'button'; b.dataset.t = k; b.textContent = TIRAGENS[k].nome;
+      var b = document.createElement('button'); b.type = 'button'; b.dataset.t = k;
+      b.innerHTML = '<span class="op-ico">' + desenhoTiragem(k) + '</span><b>' + esc(TIRAGENS[k].nome) + '</b><small>' + esc(TIRAGENS[k].linha) + '</small>';
       b.addEventListener('click', function () { estado.tiragem = k; marcaTiragem(); if (!estado.img) { estado.cartas = []; estado.marcas = []; } desenhaEscolhidas(); });
       tg.appendChild(b);
     });
@@ -765,19 +958,19 @@
       if (!estado.img || ev.target !== canvas || reordenando) return;
       if ($('#foto-area').classList.contains('lendo')) return;
       var p = posNoCanvas(ev), lim = posicoes().length;
-      if (lim && estado.marcas.filter(Boolean).length >= lim && estado.tiragem !== 'livre') { avisa('Essa tiragem tem ' + lim + ' cartas. A tiragem “Livre” aceita quantas quiser.'); return; }
+      if (lim && estado.marcas.filter(Boolean).length >= lim && estado.tiragem !== 'livre') { avisa(EN ? 'This spread has ' + lim + ' cards. The “Free” spread takes as many as you like.' : 'Essa tiragem tem ' + lim + ' cartas. A tiragem “Livre” aceita quantas quiser.'); return; }
       var t = marcaNoToque(p);
       if (t.marca) {
         estado.marcas.push(t.marca); estado.cartas.push(t.carta); atualizaMarcas();
         if (t.marca.duvida) abreEscolha(estado.marcas.length - 1);
-        else avisa('Carta ' + estado.marcas.length + ': ' + t.carta.nome + '.');
+        else avisa(L('Carta ', 'Card ') + estado.marcas.length + ': ' + t.carta.nome + '.');
       } else { estado.marcas.push(p); atualizaMarcas(); abreEscolha(estado.marcas.length - 1); }
     });
     $('#bt-desfaz').addEventListener('click', function () { estado.marcas.pop(); estado.cartas.length = estado.marcas.length; atualizaMarcas(); });
     $('#bt-ordem').addEventListener('click', function () {
-      if (reordenando) { reordenando = null; this.textContent = 'Mudar a ordem'; avisa('Ordem mantida.'); atualizaMarcas(); } else comecaOrdem();
+      if (reordenando) { reordenando = null; this.textContent = L('Mudar a ordem', 'Change the order'); avisa(L('Ordem mantida.', 'Order kept.')); atualizaMarcas(); } else comecaOrdem();
     });
-    $('#bt-limpa').addEventListener('click', function () { estado.marcas = []; estado.cartas = []; reordenando = null; atualizaMarcas(); avisa('Marcas apagadas.'); });
+    $('#bt-limpa').addEventListener('click', function () { estado.marcas = []; estado.cartas = []; reordenando = null; atualizaMarcas(); avisa(L('Marcas apagadas.', 'Marks cleared.')); });
     $('#escolha-remove').addEventListener('click', function () { var d = $('#escolha'); if (d.close) d.close(); else d.removeAttribute('open'); removeMarca(alvo); });
     $('#bt-sorteia').addEventListener('click', abreRitual);
     if ($('#ritual')) {

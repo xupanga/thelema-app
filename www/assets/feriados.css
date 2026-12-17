@@ -1,0 +1,321 @@
+/* Feriados thelêmicos (feriados.html). Preto e dourado, serif nos nomes.
+   Sem JS: a lista fica com as datas fixas; o calendário, a janela de cada festa e a impressão vêm de assets/feriados-pagina.js. Com "reduzir movimento" ou ?parado=1 (classe fe-parado) nada se mexe. */
+.fe { overflow-x: clip; }
+.fe-abre .caixa { padding-bottom: 8px; }
+.fe-sobre { margin: 0 0 6px; font: 400 .72rem/1.5 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ouro); }
+.fe-h1 { margin: 0 0 22px; font: 500 clamp(2rem, 1.5rem + 2.2vw, 3.1rem)/1.05 var(--serif); letter-spacing: -.01em; }
+.fe-h1 em, .fe-h2 em { font-style: italic; color: var(--ouro-claro); }
+.fe-h2 { margin: 0 0 18px; font: 500 clamp(1.6rem, 1.3rem + 1.2vw, 2.2rem)/1.1 var(--serif); }
+.fe-sub { margin: 0 0 16px; color: var(--tinta-2); max-width: 60ch; }
+
+/* ---------- próxima festa + roda ---------- */
+.fe-topo { display: grid; gap: 22px; align-items: center; }
+@media (min-width: 860px) { .fe-topo { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; } }
+.fe-proxima {
+  position: relative; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--linha-forte); border-radius: var(--raio);
+  background: radial-gradient(120% 90% at 0% 0%, rgba(217, 179, 108, .13), transparent 60%), var(--bg-2);
+  min-width: 0;
+}
+.fe-rotulo { margin: 0; font: 500 .68rem var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--ouro); }
+.fe-prox-nome { margin: 8px 0 4px; font: 500 clamp(1.8rem, 1.4rem + 1.8vw, 2.7rem)/1.05 var(--serif); overflow-wrap: break-word; }
+.fe-prox-nome a { color: inherit; text-decoration: none; }
+.fe-prox-nome a:hover { color: var(--ouro-claro); }
+.fe-prox-data { margin: 0 0 16px; color: var(--tinta-2); }
+.fe-conta { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px; }
+.fe-conta span { display: grid; justify-items: center; min-width: 76px; padding: 10px 12px 8px; border: 1px solid var(--linha); border-radius: var(--raio-p); background: rgba(var(--claro-rgb, 236, 222, 190), .03); }
+.fe-conta b { font: 500 2.3rem/1 var(--serif); color: var(--ouro-claro); font-variant-numeric: tabular-nums; }
+.fe-conta small { font: 400 .68rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--apagado); }
+.fe-hoje { margin: 0; font: 500 1.6rem/1.2 var(--serif); color: var(--ouro-claro); }
+.fe-depois { margin: 16px 0 0; font-size: .9rem; color: var(--apagado); }
+.fe-depois a { color: var(--tinta-2); }
+.fe-depois small { color: var(--apagado); }
+
+.fe-roda-caixa { margin: 0; justify-self: center; width: min(100%, 360px); }
+@media (max-width: 560px) { .fe-roda-caixa { width: min(100%, 300px); } }
+.fe-roda { width: 100%; height: auto; overflow: visible; }
+.fe-r-aro { fill: none; stroke: var(--linha-forte); stroke-width: 1.2; }
+.fe-r-traco { stroke: var(--linha-forte); stroke-width: 1; }
+.fe-r-mes { fill: var(--apagado); font: 400 9px var(--mono); text-anchor: middle; dominant-baseline: middle; letter-spacing: .06em; text-transform: uppercase; }
+.fe-r-arco { fill: none; stroke: var(--ouro); stroke-width: 3; stroke-linecap: round; opacity: .85; }
+.fe-r-ponto { fill: var(--ouro); stroke: var(--bg); stroke-width: 2; transition: r .3s; }
+.fe-r-ponto.estacao { fill: var(--bg); stroke: var(--ouro); stroke-width: 2; }
+.fe-r-ponto.prox { fill: var(--ouro-claro); stroke: var(--bg); filter: drop-shadow(0 0 6px rgba(217, 179, 108, .8)); }
+.fe-roda a:hover .fe-r-ponto, .fe-roda a:focus-visible .fe-r-ponto { r: 8; }
+.fe-r-hoje { stroke: var(--tinta); stroke-width: 2; stroke-linecap: round; }
+.fe-r-centro-n { fill: var(--tinta); font: 500 26px var(--serif); text-anchor: middle; }
+.fe-r-centro { fill: var(--apagado); font: 400 9px var(--mono); text-anchor: middle; letter-spacing: .2em; text-transform: uppercase; }
+/* desenho do arco até a próxima festa: só com movimento */
+.fe-r-anima .fe-r-arco { stroke-dasharray: 1; stroke-dashoffset: 1; animation: fe-arco 1.6s .3s var(--ease) forwards; }
+@keyframes fe-arco { to { stroke-dashoffset: 0; } }
+.fe-parado .fe-r-arco { animation: none; stroke-dashoffset: 0; }
+
+.fe-todos-linha { margin: 22px 0 0; }
+.fe-todos-linha .botao { white-space: normal; text-align: left; line-height: 1.3; }
+
+/* ---------- botões de agenda ---------- */
+.fe-botoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.fe-botoes:empty { display: none; }
+.fe-bt {
+  display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 99px; cursor: pointer;
+  border: 1px solid var(--linha-forte); background: transparent; color: var(--tinta); text-decoration: none;
+  font: 500 .84rem/1.1 var(--sans); transition: border-color .25s, background-color .25s, color .25s;
+}
+.fe-bt svg { width: 15px; height: 15px; flex: none; color: var(--ouro); }
+.fe-bt:hover, .fe-bt:focus-visible { border-color: var(--ouro); background: rgba(217, 179, 108, .1); }
+.fe-bt.cheio { background: var(--ouro); border-color: transparent; color: var(--sobre-ouro, #140e04); }
+.fe-bt.cheio svg { color: inherit; }
+.fe-bt.cheio:hover, .fe-bt.cheio:focus-visible { background: var(--ouro-claro); }
+.fe-botoes-grandes .fe-bt { padding: 11px 18px; font-size: .9rem; }
+
+/* ---------- a lista do ano ---------- */
+.fe-ano { padding-top: clamp(40px, 6vw, 70px); }
+.fe-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.fe-festa {
+  display: grid; grid-template-columns: 64px minmax(0, 1fr) 64px; gap: 4px 16px; align-items: start;
+  padding: 18px; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--bg-2);
+  scroll-margin-top: 100px; transition: border-color .3s;
+}
+.fe-festa:target, .fe-festa:hover { border-color: rgba(217, 179, 108, .45); }
+.fe-data { grid-column: 1; grid-row: 1 / span 2; margin: 0; display: grid; justify-items: center; padding: 8px 0 6px; border-right: 1px solid var(--linha); }
+.fe-dia { font: 500 2rem/1 var(--serif); color: var(--ouro-claro); white-space: nowrap; }
+.fe .fe-festa#tres-dias .fe-dia { font-size: 1.3rem; letter-spacing: -.02em; }
+.fe-mes { font: 400 .7rem var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--apagado); }
+.fe-foto { grid-column: 3; grid-row: 1; width: 64px; height: 64px; object-fit: cover; object-position: center 25%; border-radius: 50%; border: 1px solid var(--linha-forte); }
+html:not([data-tema="claro"]) img.fe-foto { filter: grayscale(.35) sepia(.25); }
+.fe-astro { display: grid; place-items: center; background: var(--bg-3); }
+.fe-astro svg { width: 40px; height: 40px; }
+.fe-astro .c { fill: none; stroke: var(--ouro); stroke-width: 1.6; }
+.fe-astro .m { fill: var(--ouro); stroke: none; }
+.fe-astro .c.m { fill: rgba(217, 179, 108, .35); stroke: var(--ouro); }
+.fe-texto { grid-column: 2; grid-row: 1 / span 2; min-width: 0; }
+.fe-texto h3 { margin: 2px 0 2px; font: 500 clamp(1.35rem, 1.2rem + .6vw, 1.7rem)/1.15 var(--serif); }
+.fe-quando { margin: 0 0 8px; font: 400 .8rem/1.4 var(--mono); color: var(--ouro); letter-spacing: .02em; }
+.fe-o-que { margin: 0 0 8px; color: var(--tinta-2); max-width: 64ch; }
+.fe-origem { margin: 0 0 12px; font-size: .8rem; color: var(--apagado); }
+.fe-origem a { color: var(--apagado); text-underline-offset: 3px; }
+.fe-origem a:hover { color: var(--ouro-claro); }
+.fe-estacao { background: linear-gradient(90deg, rgba(217, 179, 108, .05), transparent 50%), var(--bg-2); }
+@media (max-width: 560px) {
+  .fe-festa { grid-template-columns: 52px minmax(0, 1fr); padding: 16px 14px; gap: 4px 12px; }
+  .fe-foto { display: none; }
+  .fe-dia { font-size: 1.55rem; }
+  .fe .fe-festa#tres-dias .fe-dia { font-size: 1.1rem; }
+  .fe-conta span { min-width: 64px; padding: 8px 8px 6px; }
+  .fe-conta b { font-size: 1.9rem; }
+}
+
+/* ---------- sem data ---------- */
+.fe-livres { padding-top: clamp(40px, 6vw, 70px); }
+.fe-cartoes { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.fe-cartoes li { padding: 16px 18px; border: 1px solid var(--linha); border-radius: var(--raio-p); background: var(--bg-2); }
+.fe-cartoes h3 { margin: 0 0 4px; font: 500 1.35rem/1.15 var(--serif); }
+.fe-cartoes p { margin: 0 0 6px; color: var(--tinta-2); font-size: .95rem; }
+.fe-cartoes .fe-origem { margin: 0; }
+
+/* ---------- versículos ---------- */
+.fe-verso { padding: clamp(40px, 6vw, 70px) clamp(18px, 4vw, 40px) clamp(50px, 7vw, 90px); }
+.fe-citacao { margin: 0 0 26px; padding: 6px 0 6px clamp(16px, 3vw, 28px); border-left: 2px solid var(--ouro); max-width: 62ch; }
+.fe-citacao p { margin: 0 0 6px; font: italic 400 clamp(1.12rem, 1rem + .4vw, 1.3rem)/1.45 var(--serif); color: var(--tinta); }
+.fe-citacao sup { font: 400 .62rem var(--mono); font-style: normal; color: var(--ouro); margin-right: 4px; vertical-align: .5em; }
+.fe-citacao footer { margin-top: 10px; font-size: .82rem; }
+.fe-citacao footer a { color: var(--apagado); }
+.fe-mais { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fe-r-anima .fe-r-arco { animation: none; stroke-dashoffset: 0; }
+  .fe-festa, .fe-bt, .fe-r-ponto { transition: none; }
+}
+
+/* ---------- o calendário (assets/feriados-pagina.js) ---------- */
+.fe-cal-sec { padding-top: clamp(40px, 6vw, 70px); }
+.fe-cal-sec[hidden] { display: none; }
+.fe-cal-cabeca { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin-bottom: 14px; }
+.fe-cal-cabeca .fe-h2 { margin: 0; }
+.fe-cal-nav { display: flex; align-items: center; gap: 6px; }
+.fe-cal-seta {
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+  border: 1px solid var(--linha-forte); background: transparent; color: var(--tinta); transition: border-color .2s, background-color .2s;
+}
+.fe-cal-seta svg { width: 18px; height: 18px; }
+.fe-cal-seta:hover, .fe-cal-seta:focus-visible { border-color: var(--ouro); background: rgba(217, 179, 108, .1); }
+.fe-cal-rotulo { min-width: 5ch; text-align: center; font: 500 1.35rem/1 var(--serif); color: var(--ouro-claro); font-variant-numeric: tabular-nums; }
+.fe-cal-acoes { margin: 0 0 8px; }
+.fe-cal-nota { margin: 0 0 14px; font-size: .84rem; color: var(--apagado); }
+.fe-cal-nota a { color: var(--tinta-2); text-underline-offset: 3px; cursor: pointer; }
+.fe-legenda { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 16px; font-size: .8rem; color: var(--apagado); }
+.fe-leg { display: inline-flex; align-items: center; gap: 7px; }
+.fe-leg::before { content: ""; width: 12px; height: 12px; border-radius: 50%; box-sizing: border-box; }
+.fe-leg.fixa::before { background: var(--ouro); }
+.fe-leg.est::before { border: 2px solid var(--ouro); }
+.fe-leg.fe-hj::before { border: 2px solid var(--tinta); }
+
+.fe-cal { display: grid; gap: 14px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 1100px) { .fe-cal { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.fe-m {
+  min-width: 0; padding: 14px 12px 12px; border: 1px solid var(--linha); border-radius: var(--raio-p);
+  background: var(--bg-2); display: flex; flex-direction: column;
+}
+.fe-m.atual { border-color: rgba(217, 179, 108, .4); background: radial-gradient(120% 70% at 50% 0%, rgba(217, 179, 108, .08), transparent 70%), var(--bg-2); }
+.fe-m-nome { margin: 0 0 8px 4px; font: 500 1.4rem/1.1 var(--serif); color: var(--ouro-claro); text-transform: capitalize; }
+.fe-m-sem, .fe-m-dias { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.fe-m-sem span { text-transform: uppercase; text-align: center; font: 500 .62rem/1 var(--mono); letter-spacing: .08em; color: var(--apagado); padding-bottom: 6px; }
+.fe-d {
+  position: relative; display: grid; place-items: center; aspect-ratio: 1; min-width: 0; margin: 1px 0;
+  font: 400 .82rem/1 var(--sans); color: var(--tinta-2); font-variant-numeric: tabular-nums;
+}
+.fe-d.passou { color: var(--apagado); opacity: .7; }
+.fe-d.fe-hj > span, .fe-d.fe-hj:not(button) { font-weight: 700; color: var(--tinta); }
+.fe-d.fe-hj::after { content: ""; position: absolute; inset: 9%; border-radius: 50%; border: 2px solid var(--tinta); pointer-events: none; }
+button.fe-d { min-width: 0; min-height: 0; width: auto; border: 0; padding: 0; background: none; cursor: pointer; font-weight: 600; color: var(--ouro-claro); }
+button.fe-d > span { position: relative; z-index: 1; display: grid; place-items: center; width: 84%; aspect-ratio: 1; border-radius: 50%; transition: transform .2s var(--ease), background-color .2s; }
+button.fe-d.fixa > span { background: var(--ouro); color: var(--sobre-ouro, #140e04); }
+button.fe-d.est > span { box-shadow: inset 0 0 0 2px var(--ouro); }
+button.fe-d.fixa.est > span { box-shadow: 0 0 0 2px var(--bg-2), 0 0 0 4px var(--ouro-claro); }
+button.fe-d.passou { opacity: .62; }
+button.fe-d:hover > span, button.fe-d:focus-visible > span { transform: scale(1.14); }
+button.fe-d:focus-visible { outline: none; }
+button.fe-d:focus-visible > span { outline: 2px solid var(--ouro-claro); outline-offset: 2px; }
+.fe-d.faixa::before { content: ""; position: absolute; top: 12%; bottom: 12%; left: 0; right: 0; background: rgba(217, 179, 108, .22); }
+.fe-d.faixa.ini::before { left: 50%; }
+.fe-d.faixa.fim::before { right: 50%; }
+.fe-d-mais { position: absolute; z-index: 2; top: 4%; right: 4%; width: 7px; height: 7px; border-radius: 50%; background: var(--ouro-claro); box-shadow: 0 0 0 2px var(--bg-2); }
+.fe-m-festas { list-style: none; margin: 10px 0 0; padding: 10px 0 0; border-top: 1px solid var(--linha); display: grid; gap: 2px; }
+.fe-m-festas button {
+  display: grid; grid-template-columns: 3.2em minmax(0, 1fr); gap: 6px; width: 100%; padding: 5px 6px; border: 0; border-radius: 8px;
+  background: none; color: var(--tinta); text-align: left; cursor: pointer; font: 400 .84rem/1.3 var(--sans); transition: background-color .2s;
+}
+.fe-m-festas button:hover, .fe-m-festas button:focus-visible { background: rgba(217, 179, 108, .1); }
+.fe-m-festas b { font: 600 .78rem/1.3 var(--mono); color: var(--ouro); white-space: nowrap; }
+.fe-m-festas small { color: var(--apagado); font-size: .76rem; white-space: nowrap; }
+.fe-m-nada { margin: 10px 0 0; padding: 10px 6px 0; border-top: 1px solid var(--linha); font-size: .78rem; color: var(--apagado); }
+
+/* celular: um mês por vez, de lado */
+@media (max-width: 759px) {
+  .fe-cal-cabeca { flex-direction: column; align-items: stretch; }
+  .fe-cal-nav { justify-content: space-between; }
+  .fe-cal-rotulo { font-size: 1.5rem; }
+  .fe-cal {
+    display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch; border-radius: var(--raio-p);
+  }
+  .fe-cal::-webkit-scrollbar { display: none; }
+  .fe-m { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; padding: 16px 12px 14px; }
+  .fe-m-nome { display: none; }
+  .fe-d { font-size: 1rem; }
+  .fe-m-festas button { font-size: .95rem; padding: 8px 6px; }
+  .fe-cal-acoes .fe-bt { flex: 1 1 auto; justify-content: center; }
+}
+
+/* a prévia ao passar o mouse (computador) */
+.fe-previa {
+  position: fixed; z-index: 60; width: 320px; display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px; padding: 12px;
+  border: 1px solid var(--linha-forte); border-radius: 14px; background: var(--bg-2); color: var(--tinta);
+  box-shadow: 0 18px 50px -12px rgba(0, 0, 0, .7); pointer-events: none; opacity: 0; transform: translateY(4px); transition: opacity .15s, transform .15s;
+}
+.fe-previa.on { opacity: 1; transform: none; }
+.fe-previa img { width: 84px; height: 106px; object-fit: cover; object-position: center 20%; border-radius: 8px; border: 1px solid var(--linha-forte); }
+.fe-previa p { margin: 0; }
+.fe-previa-tipo { font: 500 .62rem/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ouro); }
+.fe-previa-nome { font: 600 1.2rem/1.1 var(--serif); margin: 2px 0 4px !important; }
+.fe-previa-data { font-size: .78rem; color: var(--ouro-claro); }
+.fe-previa-txt { font-size: .8rem; line-height: 1.4; color: var(--tinta-2); margin-top: 4px !important; }
+.fe-previa-mais { font-size: .76rem; color: var(--tinta-2); margin-top: 4px !important; }
+.fe-previa-dica { font-size: .7rem; color: var(--apagado); margin-top: 6px !important; }
+
+/* ---------- a janela da festa ---------- */
+html.fe-trava, html.fe-trava body { overflow: hidden; }
+dialog.fe-janela {
+  width: min(880px, calc(100vw - 24px)); max-width: none; max-height: calc(100dvh - 24px); padding: 0; overflow: auto; overscroll-behavior: contain;
+  border: 1px solid var(--linha-forte); border-radius: var(--raio); background: var(--bg-2); color: var(--tinta);
+}
+dialog.fe-janela[open] { animation: fe-janela-entra .3s var(--ease) both; }
+dialog.fe-janela::backdrop { background: rgba(0, 0, 0, .66); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+@keyframes fe-janela-entra { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+.fe-j-x {
+  position: sticky; top: 12px; float: right; z-index: 3; margin: 12px 12px -56px 0; width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+  border: 1px solid var(--linha-forte); background: rgba(10, 10, 13, .75); color: #efe8da; font-size: 1.5rem; line-height: 1;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); transition: border-color .2s, transform .3s var(--ease);
+}
+.fe-j-x:hover, .fe-j-x:focus-visible { border-color: var(--ouro); transform: rotate(90deg); }
+.fe-j-grade { display: grid; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) { .fe-j-grade { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.fe-j-fig { margin: 0; position: relative; background: #0b0a0e; min-height: 0; }
+.fe-j-fig img { display: block; width: 100%; height: 100%; max-height: 36vh; object-fit: cover; object-position: center 22%; }
+@media (min-width: 720px) { .fe-j-fig img { max-height: none; min-height: 100%; position: absolute; inset: 0; } .fe-j-fig { min-height: 420px; } }
+.fe-j-fig.arte img { object-position: center 40%; }
+.fe-j-credito { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 12px 8px; font-size: .68rem; line-height: 1.3;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .78)); }
+.fe-j-credito:empty { display: none; }
+.fe-j-credito a { color: rgba(239, 232, 218, .78); text-decoration: none; }
+.fe-j-credito a:hover { color: #f6e2ae; text-decoration: underline; }
+.fe-j-texto { padding: 22px clamp(18px, 4vw, 32px) 24px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.fe-j-texto p { margin: 0; }
+.fe-j-tipo { font: 500 .68rem/1.4 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--ouro); padding-right: 48px; }
+.fe-j-nome { margin: 0; font: 500 clamp(1.8rem, 1.4rem + 1.6vw, 2.6rem)/1.05 var(--serif); padding-right: 40px; overflow-wrap: break-word; }
+@media (max-width: 719px) { .fe-j-tipo, .fe-j-nome { padding-right: 0; } }
+.fe-j-data { font: 500 .9rem/1.45 var(--sans); color: var(--ouro-claro); }
+.fe-j-falta { font-size: .85rem; color: var(--tinta-2); }
+.fe-j-falta[hidden] { display: none; }
+.fe-j-o-que { color: var(--tinta-2); line-height: 1.65; }
+.fe-j-verso { margin: 2px 0; padding: 4px 0 4px 16px; border-left: 2px solid var(--ouro); }
+.fe-j-verso[hidden] { display: none; }
+.fe-j-verso p { font: italic 400 1.18rem/1.45 var(--serif); color: var(--tinta); }
+.fe-j-verso footer { margin-top: 4px; font-size: .78rem; }
+.fe-j-verso footer a { color: var(--ouro); text-underline-offset: 3px; }
+.fe-j-origem { font-size: .8rem; color: var(--apagado); }
+.fe-j-origem a { color: var(--apagado); text-underline-offset: 3px; }
+.fe-j-origem a:hover { color: var(--ouro-claro); }
+.fe-j-mesmo { font-size: .84rem; color: var(--tinta-2); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.fe-j-mesmo[hidden] { display: none; }
+.fe-j-chip { padding: 6px 12px; border-radius: 99px; border: 1px solid var(--linha-forte); background: none; color: var(--ouro-claro); font: 500 .82rem var(--sans); cursor: pointer; }
+.fe-j-chip:hover, .fe-j-chip:focus-visible { border-color: var(--ouro); background: rgba(217, 179, 108, .1); }
+.fe-j-botoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+@media (max-width: 460px) { .fe-j-botoes .fe-bt { flex: 1 1 auto; justify-content: center; } .fe-j-botoes .fe-bt.cheio { flex-basis: 100%; } }
+.fe-j-aviso { min-height: 1.2em; font-size: .8rem; color: var(--ouro-claro); }
+.fe-j-aviso:empty { min-height: 0; }
+html[data-tema="claro"] .fe-j-x { background: rgba(242, 234, 219, .85); color: var(--tinta); }
+/* a janela "Compartilhar" (assets/redes.js) fica por cima desta */
+.m-share .pilulas { margin-bottom: 14px; }
+
+/* só na impressão */
+.fe-imp-lista, .fe-imp-pe { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.fe-janela[open] { animation: none; }
+  button.fe-d > span, .fe-previa, .fe-j-x { transition: none; }
+  .fe-cal { scroll-behavior: auto; }
+}
+
+/* ---------- impressão: o calendário do ano numa folha, claro, com a lista das festas ---------- */
+@media print {
+  @page { size: A4 portrait; margin: 11mm 12mm; }
+  html, body { background: #fff !important; color: #1b1712 !important; transition: none !important; }
+  body > :not(main) { display: none !important; }
+  main.fe > :not(.fe-cal-sec) { display: none !important; }
+  .fe-cal-sec { padding: 0 !important; display: block !important; max-width: none !important; }
+  .fe-cal-sec * { color: #1b1712 !important; box-shadow: none !important; }
+  .fe-cal-nav, .fe-cal-acoes, .fe-cal-nota { display: none !important; }
+  .fe-cal-cabeca { margin: 0 0 2mm; }
+  .fe-cal-sec .fe-h2 { font-size: 22pt; margin: 0; }
+  .fe-cal-sec .fe-h2::before { content: "Feriados thelêmicos · "; }
+  .fe-legenda { margin: 0 0 3mm; font-size: 8pt; }
+  .fe-leg.fixa::before { background: #8a5f17 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .fe-leg.est::before { border-color: #8a5f17 !important; }
+  .fe-leg.fe-hj { display: none; }
+  .fe-cal { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 3mm !important; overflow: visible !important; }
+  .fe-m { flex: none !important; padding: 2.5mm 2.5mm 2mm !important; border: .3mm solid #cbbd9f !important; background: #fff !important; break-inside: avoid; }
+  .fe-m-nome { display: block !important; font-size: 13pt !important; margin: 0 0 1.5mm 1mm !important; color: #74500f !important; }
+  .fe-m-sem span { font-size: 6pt; padding-bottom: 1mm; color: #6e6454 !important; }
+  .fe-d { font-size: 7.5pt !important; margin: 0; opacity: 1 !important; }
+  .fe-d.fe-hj::after { display: none; }
+  .fe-d.fe-hj > span, .fe-d.fe-hj:not(button) { font-weight: 400; }
+  button.fe-d.fixa > span { background: #8a5f17 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  button.fe-d.est > span { box-shadow: inset 0 0 0 .5mm #8a5f17 !important; }
+  button.fe-d.fixa.est > span { box-shadow: 0 0 0 .4mm #fff, 0 0 0 .8mm #8a5f17 !important; }
+  .fe-d.faixa::before { background: #ecdfc4 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .fe-d-mais { display: none; }
+  .fe-m-festas, .fe-m-nada { display: none !important; }
+  .fe-imp-lista { display: grid !important; grid-template-columns: 1fr 1fr; gap: 1.2mm 8mm; margin: 5mm 0 0; padding: 4mm 0 0 5mm; border-top: .3mm solid #cbbd9f; font-size: 9pt; line-height: 1.35; }
+  .fe-imp-lista b { color: #74500f !important; font-weight: 600; margin-right: 1.5mm; }
+  .fe-imp-pe { display: block !important; margin: 4mm 0 0; font-size: 8pt; color: #6e6454 !important; text-align: right; }
+}

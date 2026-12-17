@@ -396,10 +396,11 @@
     }
    ],
    "confianca": "confirmado",
-   "imagem": "frieda-harris.jpg",
-   "credito": "Autor desconhecido · Public domain",
-   "imagem_l": 204,
-   "imagem_a": 321
+   "imagem": "book-of-thoth-capa.jpg",
+   "credito": "Aleister Crowley (capa da edição Weiser) · Reprodução",
+   "imagem_alt": "Capa do The Book of Thoth, de Aleister Crowley",
+   "imagem_l": 400,
+   "imagem_a": 601
   },
   {
    "ano": 1947,
@@ -662,11 +663,11 @@
     }
    ],
    "confianca": "uma fonte",
-   "imagem": "liber-aleph-1961-capa.jpg",
-   "credito": "Reprodução de ordoaa.com.br · Desconhecida",
-   "imagem_alt": "Sobrecapa do Liber Aleph de 1961",
-   "imagem_l": 149,
-   "imagem_a": 282
+   "imagem": "retrato-karl-germer.jpg",
+   "credito": "Desconhecido · Desconhecida",
+   "imagem_alt": "Karl Germer, que aceitou a loja de Motta",
+   "imagem_l": 462,
+   "imagem_a": 480
   },
   {
    "ano": 1962,
@@ -2414,60 +2415,6 @@
    "imagem_a": 750
   },
   {
-   "ano": 2013,
-   "data": "2013-09-18",
-   "titulo": "Springsteen canta Raul em São Paulo",
-   "texto": "Bruce Springsteen abre seu show no Espaço das Américas, em São Paulo, cantando 'Sociedade Alternativa' em português.",
-   "categoria": "musica",
-   "brasil": true,
-   "pessoas": [],
-   "fontes": [
-    {
-     "titulo": "G1 — Show histórico de Bruce Springsteen em SP tem Raul e surfe na plateia (19/09/2013)",
-     "url": "https://g1.globo.com/musica/rock-in-rio/2013/noticia/2013/09/show-historico-de-bruce-springsteen-em-sp-tem-raul-e-surfe-na-plateia.html"
-    },
-    {
-     "titulo": "setlist.fm — Bruce Springsteen, Espaço das Américas, 18/09/2013",
-     "url": "https://www.setlist.fm/setlist/bruce-springsteen/2013/espaco-das-americas-sao-paulo-brazil-43c7ab6f.html"
-    }
-   ],
-   "confianca": "confirmado",
-   "imagem": "bruce-springsteen-2013.jpg",
-   "credito": "Blindedbtlight · CC BY-SA 3.0",
-   "imagem_alt": "Bruce Springsteen num show da turnê de 2013 (Londres)",
-   "imagem_l": 700,
-   "imagem_a": 933
-  },
-  {
-   "ano": 2013,
-   "data": "2013-09-21",
-   "titulo": "'Sociedade Alternativa' no Rock in Rio",
-   "texto": "No último show da turnê, no Rock in Rio, Springsteen diz 'Obrigado, Raul Seixas' e abre a apresentação com 'Sociedade Alternativa'.",
-   "categoria": "musica",
-   "brasil": true,
-   "pessoas": [],
-   "fontes": [
-    {
-     "titulo": "Wikipédia (pt) — Sociedade Alternativa",
-     "url": "https://pt.wikipedia.org/wiki/Sociedade_Alternativa"
-    },
-    {
-     "titulo": "Wikipédia (en) — Wrecking Ball World Tour",
-     "url": "https://en.wikipedia.org/wiki/Wrecking_Ball_World_Tour"
-    },
-    {
-     "titulo": "Internet Archive — Bruce Springsteen, Rock in Rio, 21/09/2013 (setlist)",
-     "url": "https://archive.org/details/bs2013-09-21.sbd.unknown.flac16"
-    }
-   ],
-   "confianca": "confirmado",
-   "imagem": "bruce-springsteen-2013.jpg",
-   "credito": "Blindedbtlight · CC BY-SA 3.0",
-   "imagem_alt": "Bruce Springsteen num show da turnê de 2013 (Londres)",
-   "imagem_l": 700,
-   "imagem_a": 933
-  },
-  {
    "ano": 2015,
    "data": null,
    "titulo": "A Sociedade Novo Æon volta à ativa",
@@ -2764,65 +2711,6 @@
   },
   {
    "ano": 2023,
-   "data": "2023-01-27",
-   "titulo": "Criação do canal Seu Chaos (@seuchaos)",
-   "texto": "Em 27 de janeiro de 2023 foi criado no YouTube o canal @SeuChaos, que se apresenta como o de um thelemita brasileiro e artista dedicado à restauração de áudios, imagens e documentos históricos do ocultismo. O vídeo mais antigo ainda publicado, de 28 de fevereiro de 2023, traz Marcelo Ramos Motta instruindo sobre a O.T.O., e foi seguido por áudios restaurados de Motta e de Aleister Crowley. O projeto mantém também perfis no Instagram, no Threads e no X com o nome Seu Chaos | Thelema | Magia | Ocultismo.",
-   "categoria": "internet",
-   "brasil": true,
-   "pessoas": [],
-   "fontes": [
-    {
-     "titulo": "YouTube @SeuChaos, aba Sobre ('Inscreveu-se em 27 de jan. de 2023', país Brasil, 2,01 mil inscritos, 72 vídeos, 247.504 visualizações)",
-     "url": "https://www.youtube.com/@seuchaos/about",
-     "lido_em": "2026-11-05"
-    },
-    {
-     "titulo": "Feed RSS do canal (data de criação do canal: 2023-01-27T14:39:33+00:00)",
-     "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChdLUVHBXL5UkFejAOiKiYA",
-     "lido_em": "2026-11-05"
-    },
-    {
-     "titulo": "Playlist de uploads do canal (72 vídeos; o mais antigo é 1bnOAOmwKao)",
-     "url": "https://www.youtube.com/playlist?list=UUhdLUVHBXL5UkFejAOiKiYA",
-     "lido_em": "2026-11-05"
-    },
-    {
-     "titulo": "Vídeo mais antigo: 'Marcelo Ramos Motta instruindo sobre a O.T.O' (uploadDate 2023-02-28)",
-     "url": "https://www.youtube.com/watch?v=1bnOAOmwKao",
-     "lido_em": "2026-11-05"
-    },
-    {
-     "titulo": "Segundo vídeo: 'Audio Restaurado : Marcelo Ramos Motta para Euclydes Lacerda [ O.T.O ]' (2023-03-01)",
-     "url": "https://www.youtube.com/watch?v=8-ZmJ4d7-nI",
-     "lido_em": "2026-11-05"
-    },
-    {
-     "titulo": "Terceiro vídeo: 'Aleister Crowley Recita : O Pentagrama [ Audio Restaurado ]' (2023-03-02)",
-     "url": "https://www.youtube.com/watch?v=Gd7G3TEB8hM",
-     "lido_em": "2026-11-05"
-    },
-    {
-     "titulo": "Instagram @seuchaos (2.563 seguidores, 85 publicações na data da consulta)",
-     "url": "https://www.instagram.com/seuchaos/",
-     "lido_em": "2026-11-05"
-    },
-    {
-     "titulo": "Wayback Machine CDX: post mais antigo arquivado de twitter.com/SeuChaos (status 1631624710088806403, cujo ID corresponde a 2023-03-03)",
-     "url": "https://web.archive.org/cdx/search/cdx?url=twitter.com/seuchaos*&limit=3&output=json",
-     "lido_em": "2026-11-05"
-    },
-    {
-     "titulo": "Wayback Machine CDX: primeira captura de youtube.com/@SeuChaos em 2023-03-08",
-     "url": "https://web.archive.org/cdx/search/cdx?url=youtube.com/@seuchaos*&output=json&limit=5",
-     "lido_em": "2026-11-05"
-    }
-   ],
-   "confianca": "confirmado",
-   "imagem": null,
-   "credito": null
-  },
-  {
-   "ano": 2023,
    "data": "2023-03-04",
    "titulo": "4ª Conferência do Iluminismo Científico",
    "texto": "A quarta edição foi realizada em 4 de março de 2023, no templo da loja Concordia et Humanitas, no Rio de Janeiro, e foi organizada por Pedro Lamarão e Vinicius Rosa. Vídeos e fotos foram publicados.",
@@ -3114,8 +3002,8 @@
   {
    "ano": 2026,
    "data": "2026-05",
-   "titulo": "Oito corpos locais da O.T.O. no Brasil",
-   "texto": "Com o Acampamento Pansofia (Santos), a lista oficial passa a ter oito corpos locais [1][2]. São eles: Quetzalcoatl (RJ), Estai (São Paulo), Olho do Sol (Curitiba), Sub Lege Libertas (Mairiporã), Pansofia, Pantagruel (Niterói), Sothis (Brasília) e Amaru Mach'ay (Ananindeua) [1]. O Brasil continua sendo Seção Nacional, sem Grande Loja.",
+   "titulo": "A O.T.O. chega a Santos",
+   "texto": "Abre em Santos o Acampamento Pansofia, mais um corpo local da O.T.O. no Brasil [2]. A ordem também tem corpos no Rio de Janeiro (Quetzalcoatl), em Curitiba (Olho do Sol), Mairiporã (Sub Lege Libertas), Niterói (Pantagruel), Brasília (Sothis) e Ananindeua (Amaru Mach'ay) [1]. O Brasil continua sendo Seção Nacional, sem Grande Loja.",
    "categoria": "ordem",
    "brasil": true,
    "pessoas": [],
@@ -3127,10 +3015,6 @@
     {
      "titulo": "Acampamento Pansofia",
      "url": "https://pansofia-oto.com.br/"
-    },
-    {
-     "titulo": "Acampamento Estai (estaioto.org)",
-     "url": "https://estaioto.org/"
     }
    ],
    "confianca": "uma fonte",

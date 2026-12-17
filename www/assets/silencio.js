@@ -4,6 +4,21 @@
   'use strict';
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var EN = !/^pt/i.test(document.documentElement.lang);
+  // em inglês, os textos gravados em português (no aparelho) são traduzidos só na hora de mostrar
+  var TIPOS_EN = { 'Palavra': 'Word', 'Gesto': 'Gesture', 'Pensamento': 'Thought' };
+  function tipoTela(t) { return EN && TIPOS_EN[t] ? TIPOS_EN[t] : t; }
+  function textoTela(s) {
+    if (!EN || !s) return s;
+    var m;
+    if (s === 'Completo.') return 'Complete.';
+    if (s === 'Interrompido antes do fim.') return 'Stopped before the end.';
+    if ((m = /^(\d+) ciclos\.$/.exec(s))) return m[1] + ' cycles.';
+    if ((m = /^ritmo (.*)$/.exec(s))) return 'rhythm ' + m[1];
+    if ((m = /^(\d+) deslize\(s\) desde (\d{1,2})\/(\d{1,2})\/(\d{4})\.$/.exec(s))) return m[1] + ' slip(s) since ' + new Date(+m[4], +m[3] - 1, +m[2]).toLocaleDateString((window.LOC_SITE || 'en-US')) + '.';
+    if ((m = /^(Palavra|Gesto|Pensamento): ([\s\S]*)$/.exec(s))) return TIPOS_EN[m[1]] + ': ' + m[2];
+    return s;
+  }
   function ler(k, padrao) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? padrao : v; } catch (e) { return padrao; } }
   function grava(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
@@ -45,30 +60,35 @@
     $('#diario-seq').textContent = sequencia(l);
     $('#diario-total').textContent = l.length;
     $('#diario-min').textContent = Math.round(l.reduce(function (t, e) { return t + (Number(e.minutos) || 0); }, 0));
-    ul.innerHTML = l.length ? '' : '<li><span class="sem-foto">✦</span><span>Nenhum registro ainda. O primeiro passo da Grande Obra é anotar.</span><span></span></li>';
+    ul.innerHTML = l.length ? '' : '<li><span class="sem-foto">✦</span><span>' + (EN ? 'No entries yet. The first step of the Great Work is to write it down.' : 'Nenhum registro ainda. O primeiro passo da Grande Obra é anotar.') + '</span><span></span></li>';
     l.slice(0, 60).forEach(function (e, i) {
       var li = document.createElement('li');
       li.innerHTML = '<span class="sem-foto" aria-hidden="true">' + ({ silencio: '◯', respiracao: '≈', ritual: '✦', resh: '☉', asana: '▲', leitura: '¶', sonho: '☾', juramento: '✕' }[e.pratica] || '·') + '</span>' +
         '<span><strong>' + esc(NOMES[e.pratica] || e.pratica) + (e.minutos ? ' · ' + esc(e.minutos) + ' min' : '') + '</strong>' +
-        '<small>' + new Date(e.quando).toLocaleString('pt-BR') + (e.condicoes ? ' — ' + esc(e.condicoes) : '') + '</small>' +
-        (e.resultado ? '<small>' + esc(e.resultado) + '</small>' : '') + '</span>' +
-        '<button class="botao peq" type="button" aria-label="Apagar registro">Apagar</button>';
+        '<small>' + new Date(e.quando).toLocaleString(EN ? (window.LOC_SITE || 'en-US') : 'pt-BR') + (e.condicoes ? ' — ' + esc(textoTela(e.condicoes)) : '') + '</small>' +
+        (e.resultado ? '<small>' + esc(textoTela(e.resultado)) + '</small>' : '') + '</span>' +
+        '<button class="botao peq" type="button" aria-label="' + (EN ? 'Delete entry' : 'Apagar registro') + '">' + (EN ? 'Delete' : 'Apagar') + '</button>';
       li.querySelector('button').addEventListener('click', function () {
-        if (!confirm('Apagar este registro do diário?')) return;
+        if (!confirm(EN ? 'Delete this entry from the diary?' : 'Apagar este registro do diário?')) return;
         var t = ler(CHAVE_DIARIO, []); t.splice(i, 1); grava(CHAVE_DIARIO, t); mostraDiario();
       });
       ul.appendChild(li);
     });
   }
-  var NOMES = { silencio: 'Silêncio', respiracao: 'Respiração (pranayama)', ritual: 'Ritual', resh: 'Liber Resh', asana: 'Asana (postura)', leitura: 'Leitura / estudo', sonho: 'Sonho', juramento: 'Juramento', outro: 'Outro' };
+  var NOMES = EN
+    ? { silencio: 'Silence', respiracao: 'Breathing (pranayama)', ritual: 'Ritual', resh: 'Liber Resh', asana: 'Asana (posture)', leitura: 'Reading / study', sonho: 'Dream', juramento: 'Oath', outro: 'Other' }
+    : { silencio: 'Silêncio', respiracao: 'Respiração (pranayama)', ritual: 'Ritual', resh: 'Liber Resh', asana: 'Asana (postura)', leitura: 'Leitura / estudo', sonho: 'Sonho', juramento: 'Juramento', outro: 'Outro' };
   function baixa(nome, tipo, texto) {
     var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([texto], { type: tipo })); a.download = nome; a.click();
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
   }
   function exportaCSV() {
     var l = ler(CHAVE_DIARIO, []), cols = ['quando', 'pratica', 'minutos', 'condicoes', 'resultado'];
-    var linhas = [cols.join(';')].concat(l.map(function (e) { return cols.map(function (c) { return '"' + String(e[c] == null ? '' : e[c]).replace(/"/g, '""') + '"'; }).join(';'); }));
-    baixa('diario-magico.csv', 'text/csv;charset=utf-8', '﻿' + linhas.join('\n'));
+    // em inglês: cabeçalho, prática e textos automáticos em inglês (os dados gravados não mudam)
+    var cab = EN ? ['when', 'practice', 'minutes', 'conditions', 'result'] : cols;
+    function valor(e, c) { var v = e[c] == null ? '' : e[c]; if (!EN) return v; if (c === 'pratica') return NOMES[v] || v; if (c === 'condicoes' || c === 'resultado') return textoTela(v); return v; }
+    var linhas = [cab.join(';')].concat(l.map(function (e) { return cols.map(function (c) { return '"' + String(valor(e, c)).replace(/"/g, '""') + '"'; }).join(';'); }));
+    baixa(EN ? 'magical-diary.csv' : 'diario-magico.csv', 'text/csv;charset=utf-8', '﻿' + linhas.join('\n'));
   }
 
   /* ---------- timer de silêncio ---------- */
@@ -104,24 +124,34 @@
     if (timer.trava) { timer.trava.release().catch(function () {}); timer.trava = null; }
     if (completo) sino(3);
     if (feito >= 1) registra({ pratica: 'silencio', minutos: feito, resultado: completo ? 'Completo.' : 'Interrompido antes do fim.' });
-    $('#status-silencio').textContent = feito >= 1 ? 'Registrado no diário: ' + feito + ' min de silêncio.' : 'Interrompido (menos de 1 minuto: não registrado).';
+    $('#status-silencio').textContent = EN
+      ? (feito >= 1 ? 'Saved to the diary: ' + feito + ' min of silence.' : 'Stopped (less than 1 minute: not saved).')
+      : (feito >= 1 ? 'Registrado no diário: ' + feito + ' min de silêncio.' : 'Interrompido (menos de 1 minuto: não registrado).');
   }
 
   /* ---------- respiração ---------- */
   var resp = { id: 0, ativo: false, fases: [], i: 0, ciclos: 0, inicio: 0 };
   var RITMOS = {
-    quadrada: { nome: 'Quadrada 4·4·4·4', f: [4, 4, 4, 4] },
-    calma: { nome: 'Calmante 4·0·6·0', f: [4, 0, 6, 0] },
-    lenta: { nome: 'Lenta 6·2·8·0', f: [6, 2, 8, 0] }
+    quadrada: { nome: EN ? 'Square' : 'Quadrada', f: [4, 4, 4, 4] },
+    calma: { nome: EN ? 'Calming' : 'Calmante', f: [4, 0, 6, 0] },
+    lenta: { nome: EN ? 'Slow' : 'Lenta', f: [6, 2, 8, 0] }
   };
-  var NOMES_FASE = ['Inspire', 'Segure (cheio)', 'Expire', 'Segure (vazio)'];
+  // desenho do ritmo: sobe ao inspirar, fica reto ao segurar, desce ao expirar (largura = segundos)
+  function desenhoRitmo(f) {
+    var tot = f.reduce(function (a, b) { return a + b; }, 0) || 1, s = 60 / tot, x = 2, alto = 5, baixo = 25, p = [[x, baixo]];
+    x += f[0] * s; p.push([x, alto]); x += f[1] * s; p.push([x, alto]); x += f[2] * s; p.push([x, baixo]); x += f[3] * s; p.push([x, baixo]);
+    return '<svg viewBox="0 0 64 30" width="64" height="30" aria-hidden="true"><path d="M2 25.5H62" stroke="currentColor" stroke-opacity=".25" stroke-width="1"/>' +
+      '<path d="M' + p.map(function (q) { return q[0].toFixed(1) + ' ' + q[1]; }).join('L') + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+  }
+
+  var NOMES_FASE = EN ? ['Breathe in', 'Hold (full)', 'Breathe out', 'Hold (empty)'] : ['Inspire', 'Segure (cheio)', 'Expire', 'Segure (vazio)'];
   function ritmoAtual() { return [0, 1, 2, 3].map(function (k) { return Math.max(0, Math.min(30, Number($('#f' + k).value) || 0)); }); }
   function poeRitmo(k) { RITMOS[k].f.forEach(function (v, i) { $('#f' + i).value = v; }); Array.prototype.slice.call(document.querySelectorAll('#ritmos button')).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.r === k)); }); }
   function respira() {
     if (resp.ativo) return paraResp(true);
     resp.fases = ritmoAtual(); if (!resp.fases.some(Boolean)) return;
     resp.ativo = true; resp.i = -1; resp.ciclos = 0; resp.inicio = Date.now();
-    $('#bt-resp').textContent = 'Parar'; proxFase();
+    $('#bt-resp').textContent = EN ? 'Stop' : 'Parar'; proxFase();
   }
   function proxFase() {
     if (!resp.ativo) return;
@@ -136,8 +166,8 @@
     resp.id = setInterval(function () { t--; $('#conta').textContent = Math.max(t, 0); if (t <= 0) { clearInterval(resp.id); proxFase(); } }, 1000);
   }
   function paraResp(registrar) {
-    resp.ativo = false; clearInterval(resp.id); $('#bt-resp').textContent = 'Começar';
-    $('#fase').textContent = 'Pronto'; $('#bola').style.transform = 'scale(.45)';
+    resp.ativo = false; clearInterval(resp.id); $('#bt-resp').textContent = EN ? 'Start' : 'Começar';
+    $('#fase').textContent = EN ? 'Ready' : 'Pronto'; $('#bola').style.transform = 'scale(.45)';
     var min = Math.round((Date.now() - resp.inicio) / 60000);
     if (registrar && min >= 1) registra({ pratica: 'respiracao', minutos: min, condicoes: 'ritmo ' + resp.fases.join('·'), resultado: resp.ciclos + ' ciclos.' });
   }
@@ -146,17 +176,17 @@
   var CHAVE_JUR = 'thelema.juramentos';
   function mostraJur() {
     var j = ler(CHAVE_JUR, []), box = $('#contadores'); box.innerHTML = '';
-    if (!j.length) { box.innerHTML = '<p class="nota-pe">Nenhum juramento ativo. Crie um acima.</p>'; return; }
+    if (!j.length) { box.innerHTML = '<p class="nota-pe">' + (EN ? 'No active oath. Make one above.' : 'Nenhum juramento ativo. Crie um acima.') + '</p>'; return; }
     j.forEach(function (x, i) {
       var n = x.dias[hoje()] || 0, sem = Object.keys(x.dias).length ? diasLimpos(x) : 0;
       var d = document.createElement('div'); d.className = 'contador';
-      d.innerHTML = '<span class="passo-num">' + esc(x.tipo) + '</span><strong>' + esc(x.texto) + '</strong>' +
-        '<b aria-live="polite">' + n + '</b><span class="nota-pe">deslizes hoje · ' + sem + ' dia(s) seguidos sem deslize</span>' +
-        '<div class="linha-botoes" style="margin-top:4px"><button class="botao cheio peq" type="button">✕ Marcar deslize</button><button class="botao peq" type="button">Encerrar</button></div>';
+      d.innerHTML = '<span class="passo-num">' + esc(tipoTela(x.tipo)) + '</span><strong>' + esc(x.texto) + '</strong>' +
+        '<b aria-live="polite">' + n + '</b><span class="nota-pe">' + (EN ? 'slips today · ' + sem + ' day(s) in a row with no slip' : 'deslizes hoje · ' + sem + ' dia(s) seguidos sem deslize') + '</span>' +
+        '<div class="linha-botoes" style="margin-top:4px"><button class="botao cheio peq" type="button">' + (EN ? '✕ Mark a slip' : '✕ Marcar deslize') + '</button><button class="botao peq" type="button">' + (EN ? 'End' : 'Encerrar') + '</button></div>';
       var bts = d.querySelectorAll('button');
       bts[0].addEventListener('click', function () { var t = ler(CHAVE_JUR, []); t[i].dias[hoje()] = (t[i].dias[hoje()] || 0) + 1; grava(CHAVE_JUR, t); if (navigator.vibrate) navigator.vibrate(60); mostraJur(); });
       bts[1].addEventListener('click', function () {
-        if (!confirm('Encerrar este juramento? O resultado vai para o diário.')) return;
+        if (!confirm(EN ? 'End this oath? The result goes to the diary.' : 'Encerrar este juramento? O resultado vai para o diário.')) return;
         var t = ler(CHAVE_JUR, []), tot = Object.keys(t[i].dias).reduce(function (s, k) { return s + t[i].dias[k]; }, 0);
         registra({ pratica: 'juramento', condicoes: t[i].tipo + ': ' + t[i].texto, resultado: tot + ' deslize(s) desde ' + new Date(t[i].criado).toLocaleDateString('pt-BR') + '.' });
         t.splice(i, 1); grava(CHAVE_JUR, t); mostraJur();
@@ -184,7 +214,8 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && $('#modo-silencio').classList.contains('ativo')) termina(false); });
 
     Object.keys(RITMOS).forEach(function (k) {
-      var b = document.createElement('button'); b.type = 'button'; b.dataset.r = k; b.textContent = RITMOS[k].nome;
+      var b = document.createElement('button'); b.type = 'button'; b.dataset.r = k;
+      b.innerHTML = '<span class="op-ico">' + desenhoRitmo(RITMOS[k].f) + '</span><b>' + RITMOS[k].nome + '</b><small>' + RITMOS[k].f.join(' · ') + (EN ? ' seconds' : ' segundos') + '</small>';
       b.addEventListener('click', function () { poeRitmo(k); }); $('#ritmos').appendChild(b);
     });
     poeRitmo('quadrada');
@@ -200,10 +231,15 @@
     $('#form-diario').addEventListener('submit', function (e) {
       e.preventDefault();
       registra({ pratica: $('#d-pratica').value, minutos: Number($('#d-min').value) || null, condicoes: $('#d-cond').value.trim(), resultado: $('#d-res').value.trim() });
-      this.reset(); $('#status-diario').textContent = 'Anotado.';
+      this.reset(); $('#status-diario').textContent = EN ? 'Saved.' : 'Anotado.';
     });
     $('#bt-csv').addEventListener('click', exportaCSV);
-    $('#bt-json').addEventListener('click', function () { baixa('diario-magico.json', 'application/json', JSON.stringify(ler(CHAVE_DIARIO, []), null, 2)); });
+    // o menu "Salvar meu diário" fecha depois de escolher o formato
+    Array.prototype.forEach.call(document.querySelectorAll('.menu-salvar .menu-lista button'), function (b) {
+      b.addEventListener('click', function () { var d = b.closest('details'); if (d) d.open = false; });
+    });
+
+    $('#bt-json').addEventListener('click', function () { baixa(EN ? 'magical-diary.json' : 'diario-magico.json', 'application/json', JSON.stringify(ler(CHAVE_DIARIO, []), null, 2)); });
     mostraDiario();
   }
   if (document.readyState !== 'loading') inicia(); else document.addEventListener('DOMContentLoaded', inicia);

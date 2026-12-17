@@ -1,0 +1,3027 @@
+{
+ "_nota": "Feito por ferramentas/dados_en.py a partir de assets/linha-do-tempo.json e traducoes/en/dados/linha-do-tempo.json.",
+ "marcos": [
+  {
+   "ano": 1875,
+   "data": "1875-10-12",
+   "titulo": "Aleister Crowley is born",
+   "texto": "Edward Alexander Crowley is born in Royal Leamington Spa, England. He later becomes known as Aleister Crowley, the founder of Thelema.",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Britannica — Aleister Crowley",
+     "url": "https://www.britannica.com/biography/Aleister-Crowley"
+    },
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "aleister-crowley-2.jpg",
+   "credito": "Aleister Crowley · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 976
+  },
+  {
+   "ano": 1898,
+   "data": "1898-11-18",
+   "titulo": "Crowley joins the Golden Dawn",
+   "texto": "Crowley is initiated in London into the Hermetic Order of the Golden Dawn, with the magical name Frater Perdurabo.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    },
+    {
+     "titulo": "Britannica — Aleister Crowley (joining the Golden Dawn in 1898)",
+     "url": "https://www.britannica.com/biography/Aleister-Crowley"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "aleister-crowley-3.png",
+   "credito": "Unknown author · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 1774
+  },
+  {
+   "ano": 1904,
+   "data": "1904-04-08",
+   "titulo": "The Book of the Law is written in Cairo",
+   "texto": "On April 8, 9 and 10, in Cairo (Egypt), Crowley writes Liber AL vel Legis, the Book of the Law. He said the text was dictated by a being called Aiwass.",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (pt) — Liber AL vel Legis",
+     "url": "https://pt.wikipedia.org/wiki/Liber_AL_vel_Legis"
+    },
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "liber-al-manuscrito.jpg",
+   "credito": "Aleister Crowley (manuscript); reproduction from ordoaa.com.br · Unknown",
+   "imagem_l": 296,
+   "imagem_a": 399
+  },
+  {
+   "ano": 1907,
+   "data": null,
+   "titulo": "The A∴A∴ is founded",
+   "texto": "Crowley and George Cecil Jones found the A∴A∴ (Argenteum Astrum), an order of study and practice created to spread Thelema.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    },
+    {
+     "titulo": "Britannica — Aleister Crowley",
+     "url": "https://www.britannica.com/biography/Aleister-Crowley"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "hexagrama-unicursal-1.png",
+   "credito": "Elembis · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 797
+  },
+  {
+   "ano": 1909,
+   "data": null,
+   "titulo": "The Equinox magazine comes out",
+   "texto": "In the European spring of 1909 the first issue of The Equinox comes out, the official magazine of the A∴A∴. It came out twice a year until 1913.",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — The Equinox",
+     "url": "https://en.wikipedia.org/wiki/The_Equinox"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "equinox-1909.jpg",
+   "credito": "Aleister Crowley (ed.); scan from archive.org · Public domain",
+   "imagem_l": 260,
+   "imagem_a": 334
+  },
+  {
+   "ano": 1912,
+   "data": null,
+   "titulo": "Crowley heads the British O.T.O.",
+   "texto": "Theodor Reuss, head of the Ordo Templi Orientis (O.T.O.), puts Crowley in charge of the order’s British branch, called Mysteria Mystica Maxima.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Ordo Templi Orientis",
+     "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    },
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "theodor-reuss.png",
+   "credito": "Unknown · Public domain",
+   "imagem_l": 286,
+   "imagem_a": 392
+  },
+  {
+   "ano": 1920,
+   "data": "1920-04-02",
+   "titulo": "Abbey of Thelema in Cefalù",
+   "texto": "Crowley rents a house in Cefalù, Sicily (Italy), and creates the Abbey of Thelema, a community and school of magick. The name comes from Rabelais’s book.",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    },
+    {
+     "titulo": "Wikipedia (en) — Abbey of Thelema",
+     "url": "https://en.wikipedia.org/wiki/Abbey_of_Thelema"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "abadia-thelema-1.jpg",
+   "credito": "Erik Albers · CC0",
+   "imagem_l": 700,
+   "imagem_a": 467
+  },
+  {
+   "ano": 1923,
+   "data": null,
+   "titulo": "Crowley leaves Italy; the Abbey closes",
+   "texto": "In April 1923 the Italian government orders Crowley to leave the country. Without him, the Abbey of Thelema closes.",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "abadia-thelema-3.jpg",
+   "credito": "Erik Albers · CC0",
+   "imagem_l": 700,
+   "imagem_a": 467
+  },
+  {
+   "ano": 1925,
+   "data": null,
+   "titulo": "Crowley is elected head of the O.T.O.",
+   "texto": "After Reuss’s death (1923), Crowley is elected Outer Head of the O.T.O. at a conference of grand masters. The order begins to follow Thelema.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Ordo Templi Orientis",
+     "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    },
+    {
+     "titulo": "Wikipedia (pt) — Ordo Templi Orientis",
+     "url": "https://pt.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "aleister-crowley-1.jpg",
+   "credito": "Aleister Crowley · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 875
+  },
+  {
+   "ano": 1929,
+   "data": "1929-12-04",
+   "titulo": "Fernando Pessoa writes to Crowley’s publishers",
+   "texto": "The Portuguese poet Fernando Pessoa wrote to the Mandrake Press, Crowley’s publisher. He said the horoscope printed in the “Confessions” was wrong [2]. That was the start of the letters between the two. Pessoa is the first bridge between Thelema and the Portuguese language.",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [
+    "Fernando Pessoa",
+    "Aleister Crowley"
+   ],
+   "fontes": [
+    {
+     "titulo": "Fernando Pessoa, 'O Mistério da Boca do Inferno' (Arquivo Pessoa)",
+     "url": "http://arquivopessoa.net/textos/2715"
+    },
+    {
+     "titulo": "Pasi and Ferrari, figure from Pessoa’s letter (Academia.edu)",
+     "url": "https://www.academia.edu/figures/10700853/figure-9-letter-bis-pessoas-carbon-copy-of-his-letter-to-the"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "pessoa-chapeu.jpg",
+   "credito": "Unknown author (public domain) · Public domain",
+   "imagem_l": 960,
+   "imagem_a": 1340
+  },
+  {
+   "ano": 1930,
+   "data": "1930-09-02",
+   "titulo": "Crowley arrives in Lisbon and meets Pessoa",
+   "texto": "Crowley arrived in Lisbon on the ship Alcântara, with his girlfriend Hanni Jaeger, and was met by Pessoa [1]. The two spent time together in Lisbon until September 23 [1].",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [
+    "Fernando Pessoa",
+    "Aleister Crowley",
+    "Hanni Larissa Jaeger"
+   ],
+   "fontes": [
+    {
+     "titulo": "Casa Fernando Pessoa — Chronology",
+     "url": "https://www.casafernandopessoa.pt/pt/fernando-pessoa/vida/cronologia"
+    },
+    {
+     "titulo": "Arquivo Pessoa — O Mistério da Boca do Inferno",
+     "url": "http://arquivopessoa.net/textos/2715"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "aleister-crowley-1.jpg",
+   "credito": "Aleister Crowley · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 875
+  },
+  {
+   "ano": 1930,
+   "data": "1930-09-23",
+   "titulo": "The Boca do Inferno hoax",
+   "texto": "Crowley pretended he had killed himself at the Boca do Inferno (“Mouth of Hell”) cliff, in Cascais [1]. He left a note signed “Tu Li Yu”. Pessoa and the journalist Augusto Ferreira Gomes helped stage the scene. In October, the story made the news in the Portuguese press [2].",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [
+    "Aleister Crowley",
+    "Fernando Pessoa",
+    "Augusto Ferreira Gomes"
+   ],
+   "fontes": [
+    {
+     "titulo": "Casa Fernando Pessoa — Chronology",
+     "url": "https://www.casafernandopessoa.pt/pt/fernando-pessoa/vida/cronologia"
+    },
+    {
+     "titulo": "Arquivo Pessoa — O Mistério da Boca do Inferno",
+     "url": "http://arquivopessoa.net/textos/2715"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "hell-s-mouth-cascais.jpg",
+   "credito": "Husond · CC BY-SA 3.0",
+   "imagem_l": 640,
+   "imagem_a": 480
+  },
+  {
+   "ano": 1931,
+   "data": "1931-10",
+   "titulo": "Pessoa publishes the 'Hymn to Pan' in Portuguese",
+   "texto": "Pessoa translated Crowley’s poem “Hymn to Pan” and published it in the magazine Presença, no. 33 [1]. It is one of the first literary translations of Crowley into Portuguese.",
+   "categoria": "livro",
+   "brasil": false,
+   "pessoas": [
+    "Fernando Pessoa",
+    "Aleister Crowley"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikisource — Hino a Pã",
+     "url": "https://pt.wikisource.org/wiki/Hino_a_P%C3%A3"
+    },
+    {
+     "titulo": "100th Monkey Press — Hymn to Pan",
+     "url": "https://www.100thmonkeypress.com/book_store/hymn/hymn.htm"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "revista-presenca-capa.jpg",
+   "credito": "Presença · Public domain",
+   "imagem_alt": "Cover of the magazine Presença, from Coimbra",
+   "imagem_l": 322,
+   "imagem_a": 426
+  },
+  {
+   "ano": 1933,
+   "data": "1933-02",
+   "titulo": "The Fraternitas Rosicruciana Antiqua comes to Brazil",
+   "texto": "The FRA is the Rosicrucian order of the German doctor Arnold Krumm-Heller, who had been in the O.T.O. [2]. It settled in Brazil, first in São Paulo and then in Rio [2]. Wikipedia says the FRA brothers called each other Thelemites [1]. But the FRA itself denies that its mass comes from Crowley [3]. The sources disagree on the year: 1932 or 1933.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Arnold Krumm-Heller",
+    "Giuseppe Cagliostro Cambareri",
+    "Joaquim Soares de Oliveira"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia pt — Thelema (section Thelema in Brazil)",
+     "url": "https://pt.wikipedia.org/wiki/Thelema"
+    },
+    {
+     "titulo": "Wikipedia pt — Fraternitas Rosicruciana Antiqua",
+     "url": "https://pt.wikipedia.org/wiki/Fraternitas_Rosicruciana_Antiqua"
+    },
+    {
+     "titulo": "FRA Brasil — História",
+     "url": "http://www.fra.org.br/historia.php"
+    }
+   ],
+   "confianca": "disputed",
+   "imagem": "dr-henrich-arnold-krumm-heller.jpg",
+   "credito": "Karinagp · CC BY-SA 3.0",
+   "imagem_l": 436,
+   "imagem_a": 605
+  },
+  {
+   "ano": 1935,
+   "data": null,
+   "titulo": "Agape Lodge is founded in California",
+   "texto": "Wilfred Talbot Smith founds the O.T.O.’s Agape Lodge in Hollywood. After World War II, it was the only O.T.O. group still active.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Agape Lodge",
+     "url": "https://en.wikipedia.org/wiki/Agape_Lodge"
+    },
+    {
+     "titulo": "Wikipedia (en) — Ordo Templi Orientis",
+     "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "retrato-wilfred-talbot-smith.jpg",
+   "credito": "Unknown · Non-free (fair use, Wikipedia)",
+   "imagem_alt": "Portrait of Wilfred Talbot Smith",
+   "imagem_l": 205,
+   "imagem_a": 300
+  },
+  {
+   "ano": 1944,
+   "data": "1944-03-21",
+   "titulo": "The Book of Thoth is published",
+   "texto": "The Book of Thoth comes out, Crowley’s book on the Thoth Tarot, painted by Lady Frieda Harris. The first edition had only 200 copies.",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — The Book of Thoth (Crowley)",
+     "url": "https://en.wikipedia.org/wiki/The_Book_of_Thoth_(Crowley)"
+    },
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "book-of-thoth-capa.jpg",
+   "credito": "Aleister Crowley (cover of the Weiser edition) · Reproduction",
+   "imagem_alt": "Cover of The Book of Thoth, by Aleister Crowley",
+   "imagem_l": 400,
+   "imagem_a": 601
+  },
+  {
+   "ano": 1947,
+   "data": "1947-12-01",
+   "titulo": "Crowley dies in Hastings",
+   "texto": "Crowley dies at 72 at the Netherwood boarding house, in Hastings, England.",
+   "categoria": "crowley",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Britannica — Aleister Crowley",
+     "url": "https://www.britannica.com/biography/Aleister-Crowley"
+    },
+    {
+     "titulo": "Wikipedia (en) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "aleister-crowley-netherwood.jpg",
+   "credito": "Unknown author · Public domain",
+   "imagem_l": 400,
+   "imagem_a": 415
+  },
+  {
+   "ano": 1947,
+   "data": null,
+   "titulo": "Karl Germer takes over the O.T.O.",
+   "texto": "Crowley had chosen the German Karl Germer as his successor in 1942. With Crowley’s death, Germer becomes head of the O.T.O.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Ordo Templi Orientis",
+     "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    },
+    {
+     "titulo": "Wikipedia (en) — Karl Germer",
+     "url": "https://en.wikipedia.org/wiki/Karl_Germer"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "retrato-karl-germer.jpg",
+   "credito": "Unknown · Unknown",
+   "imagem_alt": "Portrait of Karl Germer",
+   "imagem_l": 462,
+   "imagem_a": 480
+  },
+  {
+   "ano": 1948,
+   "data": "1948-08-19",
+   "titulo": "Marcelo Ramos Motta joins the FRA",
+   "texto": "At 17, Marcelo Ramos Motta, from Rio de Janeiro, was initiated into the FRA [1][2]. Before that, he had been in AMORC. It was along this Rosicrucian path that he came to Crowley.",
+   "categoria": "pessoa",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Aleister Crowley Timeline — Marcelo Ramos Motta",
+     "url": "https://aleistercrowleytimeline.com/People/Motta-Marcelo.html"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "marcelo-ramos-motta-retrato.jpg",
+   "credito": null,
+   "imagem_alt": "Marcelo Ramos Motta",
+   "imagem_l": 667,
+   "imagem_a": 1000
+  },
+  {
+   "ano": 1951,
+   "data": null,
+   "titulo": "Motta publishes 'Poesias'",
+   "texto": "Motta’s first book was a collection of poems (Poesias, “Poems”), from before Thelema. A photo of the cover is on Wikimedia Commons.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia en — Marcelo Ramos Motta",
+     "url": "https://en.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "marcelo-motta-poesias.jpg",
+   "credito": "Horatius Flaccus · CC BY-SA 4.0",
+   "imagem_l": 399,
+   "imagem_a": 572
+  },
+  {
+   "ano": 1953,
+   "data": null,
+   "titulo": "Motta meets Karl Germer",
+   "texto": "In the United States, Motta meets Karl Germer, who accepts him as a student in the A∴A∴. This is Brazil’s direct link to Crowley’s line.",
+   "categoria": "brasil",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Karl Germer",
+     "url": "https://en.wikipedia.org/wiki/Karl_Germer"
+    },
+    {
+     "titulo": "Wikipedia (en) — William Breeze",
+     "url": "https://en.wikipedia.org/wiki/William_Breeze"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "karl-e-sascha-germer.jpg",
+   "credito": "Reproduction from ordoaa.com.br · Unknown",
+   "imagem_alt": "Karl Germer and Sascha Germer",
+   "imagem_l": 226,
+   "imagem_a": 322
+  },
+  {
+   "ano": 1954,
+   "data": "1954-07-02",
+   "titulo": "Motta writes to Karl Germer",
+   "texto": "Motta read the biography of Crowley written by John Symonds. Then he wrote to Karl Germer, Crowley’s successor. The letter of July 2, 1954 is in Peter-R. Koenig’s archive [1]. Germer became Motta’s instructor in the A∴A∴.",
+   "categoria": "pessoa",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Karl Germer"
+   ],
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Euclydes Lacerda de Almeida, 'Marcelo Ramos Motta: Um Enigma'",
+     "url": "https://www.parareligion.ch/sunrise/motta.htm"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "retrato-karl-germer.jpg",
+   "credito": "Unknown · Unknown",
+   "imagem_alt": "Portrait of Karl Germer",
+   "imagem_l": 462,
+   "imagem_a": 480
+  },
+  {
+   "ano": 1956,
+   "data": null,
+   "titulo": "Germer is said to have given Motta the O.T.O. IX°",
+   "texto": "One chronology says Germer gave Motta the IX° at the end of 1956 [1]. In court, Motta himself spoke of 1955 or 1956. In 1987, a California judge said there was no reliable proof of this initiation [2]. O.T.O. Brazil states that Motta was never initiated into the Order [3].",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Karl Germer"
+   ],
+   "fontes": [
+    {
+     "titulo": "Aleister Crowley Timeline — Marcelo Ramos Motta",
+     "url": "https://aleistercrowleytimeline.com/People/Motta-Marcelo.html"
+    },
+    {
+     "titulo": "McMurtry v. Society Ordo Templi Orientis (Koenig archive)",
+     "url": "https://www.parareligion.ch/dplanet/html/los.htm"
+    },
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "disputed",
+   "imagem": "marcelo-ramos-motta-retrato.jpg",
+   "credito": null,
+   "imagem_alt": "Portrait of Marcelo Ramos Motta",
+   "imagem_l": 667,
+   "imagem_a": 1000
+  },
+  {
+   "ano": 1960,
+   "data": null,
+   "titulo": "The FRA takes Crowley out of its mass",
+   "texto": "According to Koenig, Duval Ernani de Paula, Krumm-Heller’s successor in Brazil, removed almost all Thelemic references from the FRA’s Gnostic Mass. This is said to have led Motta to create Thelemic groups of his own.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Duval Ernani de Paula",
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "dr-henrich-arnold-krumm-heller.jpg",
+   "credito": "Karinagp · CC BY-SA 3.0",
+   "imagem_alt": "Portrait of Arnold Krumm-Heller, founder of the FRA",
+   "imagem_l": 436,
+   "imagem_a": 605
+  },
+  {
+   "ano": 1962,
+   "data": "1962-04",
+   "titulo": "'Chamando os Filhos do Sol' and 'Liber Aleph' in Rio",
+   "texto": "Back in Brazil, Motta published “Chamando os Filhos do Sol” (Calling the Children of the Sun), considered the first Thelemic text printed in Brazil [1]. He also published a translation of Crowley’s “Liber Aleph” [1]. Later, he himself withdrew the first book. It was after reading that book that Euclydes Lacerda de Almeida wrote to Motta [2]. According to Euclydes himself, this was in 1962, and he met Motta in person in 1963 [3]. Koenig gives 1961 as the start of the relationship.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Euclydes Lacerda de Almeida"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia en — Marcelo Ramos Motta",
+     "url": "https://en.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "Marcio Beck, interview with Euclydes, part 1 (Wayback 2013)",
+     "url": "https://web.archive.org/web/20131221051335/http://euclydeslacerda.org/parte1.html"
+    },
+    {
+     "titulo": "Euclydes Lacerda de Almeida, 'Marcelo Ramos Motta: Um Enigma' (Koenig archive)",
+     "url": "https://www.parareligion.ch/sunrise/motta.htm"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "chamando-filhos-do-sol-capa.jpg",
+   "credito": "Reproduction from ordoaa.com.br · Unknown",
+   "imagem_alt": "Cover of the book Chamando os Filhos do Sol",
+   "imagem_l": 177,
+   "imagem_a": 283
+  },
+  {
+   "ano": 1962,
+   "data": "1962-04-20",
+   "titulo": "Germer agrees to an O.T.O. lodge in Brazil",
+   "texto": "In a letter from California, Karl Germer agreed that Motta could open a lodge in Brazil working only the first three degrees, with Motta as Grand Master. The letter set conditions before the charter would be sent. There is no proof that this lodge worked at the time.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Karl Germer",
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Germer’s letter to Motta, April 20, 1962 (Aleister Crowley Timeline)",
+     "url": "https://aleistercrowleytimeline.com/Correspondence/1962/1962-04-20-Germer-to-Motta.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "retrato-karl-germer.jpg",
+   "credito": "Unknown · Unknown",
+   "imagem_alt": "Karl Germer, who agreed to Motta’s lodge",
+   "imagem_l": 462,
+   "imagem_a": 480
+  },
+  {
+   "ano": 1962,
+   "data": "1962-10-25",
+   "titulo": "Karl Germer dies; his widow calls Motta 'the Follower'",
+   "texto": "Germer died without naming a successor. Days later, his widow, Sascha Germer, wrote to Motta saying he was the “Follower” [2]. Motta used this letter to claim he was the world head of the O.T.O. The American courts gave it little weight [1].",
+   "categoria": "justica",
+   "brasil": true,
+   "pessoas": [
+    "Karl Germer",
+    "Sascha Germer",
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Motta v. Samuel Weiser, 598 F.Supp. 941 (1984)",
+     "url": "https://static.case.law/f-supp/598/cases/0941-01.json"
+    },
+    {
+     "titulo": "Wikipedia en — Marcelo Ramos Motta",
+     "url": "https://en.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "carta-sascha-germer-1962.jpg",
+   "credito": "Archive of Euclydes Lacerda de Almeida, published on astruma · Unknown",
+   "imagem_alt": "Handwritten letter from Sascha Germer to Marcelo Motta, October 1962",
+   "imagem_l": 158,
+   "imagem_a": 202
+  },
+  {
+   "ano": 1969,
+   "data": null,
+   "titulo": "Grady McMurtry revives the O.T.O.",
+   "texto": "The American Grady McMurtry uses emergency letters of authority given by Crowley and takes over the O.T.O. as 'Caliph'. He begins performing initiations in 1970.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Ordo Templi Orientis",
+     "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    },
+    {
+     "titulo": "Wikipedia (en) — Grady Louis McMurtry",
+     "url": "https://en.wikipedia.org/wiki/Grady_Louis_McMurtry"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "grady-mcmurtry.jpg",
+   "credito": "United States Department of War · Public domain",
+   "imagem_l": 217,
+   "imagem_a": 247
+  },
+  {
+   "ano": 1972,
+   "data": null,
+   "titulo": "Raul Seixas meets Paulo Coelho",
+   "texto": "Raul Seixas, one of Brazil’s greatest rock stars, takes an interest in a text in the alternative magazine A Pomba and meets its author, the Brazilian writer Paulo Coelho. A musical partnership begins that lasts until 1976.",
+   "categoria": "musica",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (pt) — Raul Seixas",
+     "url": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+    },
+    {
+     "titulo": "Wikipedia (pt) — Paulo Coelho",
+     "url": "https://pt.wikipedia.org/wiki/Paulo_Coelho"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "raul-seixas-1.jpg",
+   "credito": "Correio da Manhã (Arquivo Nacional) · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 890
+  },
+  {
+   "ano": 1973,
+   "data": "1973-07-21",
+   "titulo": "Krig-ha, Bandolo! comes out",
+   "texto": "Raul Seixas’s first big hit album, with 'Ouro de Tolo' (Fool’s Gold) and 'Metamorfose Ambulante' (Walking Metamorphosis). Some tracks were recorded in English with translation by Marcelo Ramos Motta, but they were not released.",
+   "categoria": "musica",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (pt) — Krig-ha, Bandolo!",
+     "url": "https://pt.wikipedia.org/wiki/Krig-ha,_Bandolo!"
+    },
+    {
+     "titulo": "Wikipedia (pt) — Raul Seixas",
+     "url": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "raul-seixas-2.jpg",
+   "credito": "Correio da Manhã (Arquivo Nacional) · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 931
+  },
+  {
+   "ano": 1973,
+   "data": "1973-08-09",
+   "titulo": "Paulo Coelho writes to Euclydes",
+   "texto": "In a typed letter from Rio, Paulo Coelho tells Euclydes Lacerda de Almeida about his occult studies [1]. He says he is reading Liber Oz and wants to join the O.T.O. He mentions earlier talks with Marcelo Motta. Less than a year later, he would sign the Probationer’s oath.",
+   "categoria": "pessoa",
+   "brasil": true,
+   "pessoas": [
+    "Paulo Coelho",
+    "Euclydes Lacerda de Almeida"
+   ],
+   "fontes": [
+    {
+     "titulo": "Original letter, p. 1 (editor’s collection)",
+     "url": "img/docs/carta-paulo-coelho-1973-p1.jpg"
+    },
+    {
+     "titulo": "p. 2",
+     "url": "img/docs/carta-paulo-coelho-1973-p2.jpg"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "carta-paulo-coelho-1973.jpg",
+   "credito": "Archive of Euclydes Lacerda de Almeida, published on astruma · Unknown",
+   "imagem_alt": "First page of Paulo Coelho’s letter to Euclydes, August 9, 1973",
+   "imagem_l": 700,
+   "imagem_a": 963
+  },
+  {
+   "ano": 1973,
+   "data": "1973-12-18",
+   "titulo": "Euclydes becomes a Neophyte of the A∴A∴; Motta releases 'O Judoka'",
+   "texto": "Motta gave Euclydes Lacerda de Almeida the first three degrees of the O.T.O. On December 18, he received Euclydes as a Neophyte of the A∴A∴ [1]. There is a recording of their conversation that day [2]. That same month, “O Judoka” (The Judoka) premiered, a film Motta produced that is now considered lost [3].",
+   "categoria": "pessoa",
+   "brasil": true,
+   "pessoas": [
+    "Euclydes Lacerda de Almeida",
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "Recording Motta–Euclydes, December 18, 1973 (Koenig archive)",
+     "url": "https://www.parareligion.ch/2013/mottat_port.htm"
+    },
+    {
+     "titulo": "Wikipedia pt — O Judoka",
+     "url": "https://pt.wikipedia.org/wiki/O_Judoka"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "retrato-euclydes.jpg",
+   "credito": "Unknown · Unknown",
+   "imagem_alt": "Portrait of Euclydes Lacerda de Almeida",
+   "imagem_l": 417,
+   "imagem_a": 480
+  },
+  {
+   "ano": 1974,
+   "data": "1974-05-19",
+   "titulo": "Paulo Coelho takes the Probationer’s oath of the A∴A∴",
+   "texto": "Paulo Coelho signed the Probationer’s oath with the name Frater Luz Eterna [1]. According to the Astrum Argenteum website, his instructor was Euclydes, who was instructed by Motta [2]. In 1987, Motta wrote that Coelho had “given up” [3].",
+   "categoria": "pessoa",
+   "brasil": true,
+   "pessoas": [
+    "Paulo Coelho",
+    "Euclydes Lacerda de Almeida",
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia pt — Paulo Coelho",
+     "url": "https://pt.wikipedia.org/wiki/Paulo_Coelho"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "Motta’s letter about Paulo Coelho, June 14, 1987 (Koenig archive)",
+     "url": "https://www.parareligion.ch/2008/brasil/coelho.htm"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "juramento-paulo-coelho-1974.jpg",
+   "credito": "Archive of Euclydes Lacerda de Almeida, published on astruma · Unknown",
+   "imagem_alt": "Probationer’s oath signed by Paulo Coelho in 1974",
+   "imagem_l": 592,
+   "imagem_a": 790
+  },
+  {
+   "ano": 1974,
+   "data": "1974-05-28",
+   "titulo": "Paulo Coelho is arrested by the dictatorship",
+   "texto": "Armed men break into Paulo Coelho’s apartment in Rio. He is arrested and tortured by Brazil’s military dictatorship (1964–1985), as he told in 2019 [2] and in 2024 [1].",
+   "categoria": "brasil",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "G1 — Paulo Coelho relembra prisão na ditadura (July 21, 2024)",
+     "url": "https://g1.globo.com/pop-arte/noticia/2024/07/21/paulo-coelho-publicacao-golpe-militar-nao-vai-mudar-o-passado.ghtml"
+    },
+    {
+     "titulo": "The Washington Post — Paulo Coelho: I was tortured by Brazil's dictatorship (March 29, 2019)",
+     "url": "https://www.washingtonpost.com/opinions/2019/03/29/paulo-coelho-i-was-tortured-by-brazils-dictatorship-is-that-what-bolsonaro-wants-celebrate/"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "ditadura-1.jpg",
+   "credito": "Correio da Manhã · Public domain",
+   "imagem_l": 646,
+   "imagem_a": 499
+  },
+  {
+   "ano": 1974,
+   "data": "1974-07",
+   "titulo": "Cultural milestone: 'Sociedade Alternativa' on the LP Gita",
+   "texto": "Raul Seixas and Paulo Coelho released “Sociedade Alternativa” (Alternative Society), with lines taken from the Book of the Law (“Faz o que tu queres”, Do what thou wilt) [1]. That is when Thelema reached the wider Brazilian public.",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [
+    "Raul Seixas",
+    "Paulo Coelho"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia pt — Sociedade Alternativa",
+     "url": "https://pt.wikipedia.org/wiki/Sociedade_Alternativa"
+    },
+    {
+     "titulo": "Superinteressante — Raul Seixas, a verdade do universo (2004)",
+     "url": "https://super.abril.com.br/cultura/raul-seixas-a-verdade-do-universo/"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "raul-seixas-1972-colorized.jpg",
+   "credito": "UnknownUnknown · Public domain",
+   "imagem_l": 960,
+   "imagem_a": 1221
+  },
+  {
+   "ano": 1974,
+   "data": "1974-11-03",
+   "titulo": "The Sociedade Novo Aeon is born; Euclydes receives the X°",
+   "texto": "Motta and Euclydes created the Sociedade Novo Aeon (New Aeon Society, SNA) to bring together the Brazilian lodges [2]. According to Koenig, Euclydes received the IX° from Motta on March 25, 1974 and the X° on November 3, 1974. Soon after, he was suspended for five years [1]. The SNA says it was “conceived in the early 1970s” and registered in 1975 [3].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Euclydes Lacerda de Almeida",
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "Sociedade Novo Æon — Sobre nós",
+     "url": "http://www.sociedadenovoaeon.org/sobre-nos/"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "retrato-euclydes.jpg",
+   "credito": "Unknown · Unknown",
+   "imagem_alt": "Euclydes Lacerda de Almeida",
+   "imagem_l": 417,
+   "imagem_a": 480
+  },
+  {
+   "ano": 1975,
+   "data": "1975-09",
+   "titulo": "'The Commentaries of AL' (Equinox V:1)",
+   "texto": "The New York publisher Weiser published Crowley’s and Motta’s commentaries on the Book of the Law [1][2]. In the book, Motta presented himself as head of the O.T.O.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "James Wasserman"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia en — Marcelo Ramos Motta",
+     "url": "https://en.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    },
+    {
+     "titulo": "Aleister Crowley Timeline — Marcelo Ramos Motta",
+     "url": "https://aleistercrowleytimeline.com/People/Motta-Marcelo.html"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "commentaries-of-al-capa.jpg",
+   "credito": "Caretakers of Thelema (crowleycare.online) · Unknown",
+   "imagem_alt": "Dust jacket of The Commentaries of AL",
+   "imagem_l": 700,
+   "imagem_a": 933
+  },
+  {
+   "ano": 1975,
+   "data": "1975-11-12",
+   "titulo": "Cultural milestone: Motta as co-writer on the LP Novo Aeon",
+   "texto": "On Raul Seixas’s album “Novo Aeon” (New Aeon), Motta is credited as co-writer of five tracks, among them “Tente Outra Vez” (Try Again) and “A Maçã” (The Apple) [1][2].",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Raul Seixas",
+    "Paulo Coelho"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia pt — Novo Aeon",
+     "url": "https://pt.wikipedia.org/wiki/Novo_Aeon"
+    },
+    {
+     "titulo": "Discogs — Raul Seixas, Novo Aeon",
+     "url": "https://www.discogs.com/release/3681243-Raul-Seixas-Novo-Aeon"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "raul-seixas-capa-novo-aeon.jpg",
+   "credito": "Cover of the LP Novo Aeon (Philips, 1975)",
+   "imagem_alt": "Cover of the album Novo Aeon (1975), by Raul Seixas",
+   "imagem_l": 300,
+   "imagem_a": 300
+  },
+  {
+   "ano": 1975,
+   "data": null,
+   "titulo": "The SNA is registered; Motta creates the FAAOTO in São Paulo",
+   "texto": "Euclydes registered the Sociedade Novo Aeon. It calls itself the oldest legal Thelemic organization in Brazil still active [1]. That same year, according to Koenig, Motta and Oséas Saturnino de Almeida founded the FAAOTO (Fundação A∴A∴ e O.T.O., A∴A∴ and O.T.O. Foundation) in São Paulo. The foundation ended with Saturnino’s death, in 1979 [2].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Euclydes Lacerda de Almeida",
+    "Marcelo Ramos Motta",
+    "Oséas Saturnino de Almeida"
+   ],
+   "fontes": [
+    {
+     "titulo": "Sociedade Novo Æon — Sobre nós",
+     "url": "http://www.sociedadenovoaeon.org/sobre-nos/"
+    },
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Wikipedia pt — Thelema",
+     "url": "https://pt.wikipedia.org/wiki/Thelema"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "sao-paulo-1970s-1.jpg",
+   "credito": "Unknown author · Public domain",
+   "imagem_alt": "Avenida Paulista, in São Paulo, around 1970",
+   "imagem_l": 700,
+   "imagem_a": 449
+  },
+  {
+   "ano": 1976,
+   "data": "1976-03",
+   "titulo": "'O Equinócio dos Deuses' and 'Yoga e Magia' in Ribeirão Preto",
+   "texto": "Through the Sociedade O.T.O. of Ribeirão Preto (São Paulo state), Motta released parts of Crowley’s Book 4 in Portuguese [1][2]. In March came “O Equinócio dos Deuses” (The Equinox of the Gods), and in September, “Yoga e Magia” (Yoga and Magick). Then came “Magia e Misticismo” (Magick and Mysticism, 1982) and “Ataque e Defesa Astral” (Astral Attack and Defense, 1986). A 2021 reissue reproduces a note from the original edition. According to that note, “O Equinócio dos Deuses” came out before the other parts because it contains the Book of the Law and a copy of the manuscript [3]. This would be the first known edition of the Book of the Law in Portuguese. We found no earlier edition, but we have not checked a copy to see whether the text is complete.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia en — Marcelo Ramos Motta",
+     "url": "https://en.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    },
+    {
+     "titulo": "Aleister Crowley Timeline — Marcelo Ramos Motta",
+     "url": "https://aleistercrowleytimeline.com/People/Motta-Marcelo.html"
+    },
+    {
+     "titulo": "O Equinócio dos Deuses, 2021 reissue (synopsis with the edition’s note)",
+     "url": "https://literaryhighways.com/pt-br/livro/o-equinocio-dos-deuses-2"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "mateuszf-29-05-2011-5781508380.jpg",
+   "credito": "MateusZF Mateus Záccaro from Ribeirão Preto, BR · CC BY-SA 2.0",
+   "imagem_l": 960,
+   "imagem_a": 640
+  },
+  {
+   "ano": 1977,
+   "data": null,
+   "titulo": "Euclydes draws close to Kenneth Grant’s O.T.O.",
+   "texto": "According to Euclydes’s line, he exchanged letters with Kenneth Grant from 1975 [7]. On May 19, 1978, a letter from Grant sent Euclydes the magazine Mezla, with the notice that the Sociedade Novo Aeon was affiliated with Grant’s O.T.O. [5]. The SNÆ speaks of 1977 [1]. On July 3, 1989, Grant signed the document of Euclydes’s IX° in his O.T.O. [6]. According to Euclydes’s line, his request to leave was confirmed on November 30, 1992 [7]. On September 11, 1996, he broke with all branches of the O.T.O. [2]. In 2003, Michael Staley, of Grant’s line, said there was no Brazilian Typhonian O.T.O. He was speaking of that moment, not of the past link.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Euclydes Lacerda de Almeida",
+    "Kenneth Grant",
+    "Michael Staley"
+   ],
+   "fontes": [
+    {
+     "titulo": "Sociedade Novo Æon — Sobre nós",
+     "url": "http://www.sociedadenovoaeon.org/sobre-nos/"
+    },
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "parareligion.ch — Lacerda / Grant",
+     "url": "https://www.parareligion.ch/lacerda.html"
+    },
+    {
+     "titulo": "Letter from Kenneth Grant to Euclydes, May 19, 1978 (Koenig archive)",
+     "url": "https://www.parareligion.ch/2021/lacerda/1978-05-19(2).jpg"
+    },
+    {
+     "titulo": "Document of Euclydes’s IX° signed by Kenneth Grant, July 3, 1989 (Koenig archive)",
+     "url": "https://www.parareligion.ch/2021/lacerda/1989-07-03.jpg"
+    },
+    {
+     "titulo": "Frater Keron-ε, 'Frater Thor – Linha do Tempo' (ordoaa.com.br, Wayback 2019)",
+     "url": "https://web.archive.org/web/20190120161728/https://www.ordoaa.com.br/arquivos/ht/bios_thor_lt.html"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "retrato-kenneth-grant.jpg",
+   "credito": "Unknown · Non-free (fair use, Wikipedia)",
+   "imagem_alt": "Portrait of Kenneth Grant",
+   "imagem_l": 210,
+   "imagem_a": 266
+  },
+  {
+   "ano": 1978,
+   "data": null,
+   "titulo": "Motta registers the Society O.T.O. in the U.S.",
+   "texto": "Motta registered a Society Ordo Templi Orientis as a corporation in Tennessee [1]. In Brazil, he already had the “Sociedade Ordo Templi Orientis no Brasil”, an association that registered the O.T.O. lamen as a trademark [2].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Motta v. Samuel Weiser, 598 F.Supp. 941 (1984)",
+     "url": "https://static.case.law/f-supp/598/cases/0941-01.json"
+    },
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "motta-foto-crowleycare.jpg",
+   "credito": "Caretakers of Thelema (crowleycare.online) · Unknown",
+   "imagem_alt": "Marcelo Ramos Motta",
+   "imagem_l": 700,
+   "imagem_a": 1182
+  },
+  {
+   "ano": 1979,
+   "data": "1979-03-26",
+   "titulo": "The O.T.O. is registered in California",
+   "texto": "McMurtry’s O.T.O. is registered as a legal entity in the state of California (USA). It is the basis of the modern O.T.O.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Ordo Templi Orientis",
+     "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "grady-mcmurtry.jpg",
+   "credito": "United States Department of War · Public domain",
+   "imagem_alt": "Grady McMurtry in 1941",
+   "imagem_l": 217,
+   "imagem_a": 247
+  },
+  {
+   "ano": 1979,
+   "data": null,
+   "titulo": "Equinox V:2 includes texts by Pessoa",
+   "texto": "The 'Satan and Christ' issue of Motta’s magazine included texts by Fernando Pessoa, bringing together again the two Portuguese-speaking ends of Thelema.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Fernando Pessoa"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia en — Marcelo Ramos Motta",
+     "url": "https://en.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "equinox-v-volumes.jpg",
+   "credito": "Caretakers of Thelema (crowleycare.online) · Unknown",
+   "imagem_alt": "The four issues of the Equinox volume V",
+   "imagem_l": 700,
+   "imagem_a": 525
+  },
+  {
+   "ano": 1982,
+   "data": null,
+   "titulo": "The Sagrado Círculo de Thelema is born",
+   "texto": "According to its own website (nitcult.com.br), the Sagrado Círculo de Thelema (Sacred Circle of Thelema) was created in 1982. In 1983, it received at its headquarters the “Neo Liber Legis”, attributed to “Mestre Genelohim” (Master Genelohim) [1]. The website does not say which city the headquarters is in. In 2005, the group launched the deck “Oráculo de Thelema” (Oracle of Thelema) at the State Library of Niterói [2].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Sagrado Círculo de Thelema — SCT2014.htm (nitcult.com.br, Wayback 2019)",
+     "url": "https://web.archive.org/web/20190111075714/https://www.nitcult.com.br/SCT2014.htm"
+    },
+    {
+     "titulo": "Sagrado Círculo de Thelema — launch of the 'Oráculo de Thelema' (Wayback 2005)",
+     "url": "https://web.archive.org/web/20050211104714/https://www.nitcult.com.br/otl1.htm"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-nitcult-sct.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the Sagrado Círculo de Thelema website",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 1983,
+   "data": "1983-04-22",
+   "titulo": "Motta is deposed by Weiser’s lawyer",
+   "texto": "In the lawsuit against the publisher Weiser, Motta gave a deposition to its lawyer, James S. Erwin [1]. According to the website of the Caretakers of Thelema, William Barden’s group, the subject was Weiser’s refusal to release the rights to “The Commentaries of AL” and the sale of Crowley’s texts [1]. The group keeps two of four parts of the recording, about 48 minutes each [2][3]. The page gives the date as April 22, 1983; the file labels say 1985.",
+   "categoria": "justica",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "James S. Erwin"
+   ],
+   "fontes": [
+    {
+     "titulo": "Caretakers of Thelema — “Weiser Case Court Documents”, 2019 (copy in the mirror)",
+     "url": "espelhos/crowleycare.online/weiser-case-court-documents/index.html"
+    },
+    {
+     "titulo": "Recording: tape 1, side 1, 47:52 (copy in the mirror)",
+     "url": "espelhos/crowleycare.online/wp-content/uploads/2019/02/Weiser-Deposition-tape-Part-1.mp3"
+    },
+    {
+     "titulo": "Recording: tape 1, side 2, 47:33 (copy in the mirror)",
+     "url": "espelhos/crowleycare.online/wp-content/uploads/2019/02/Weiser-Deposition-tape-Part-2.mp3"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "motta-foto-crowleycare.jpg",
+   "credito": "Caretakers of Thelema (crowleycare.online) · Unknown",
+   "imagem_alt": "Marcelo Ramos Motta",
+   "imagem_l": 700,
+   "imagem_a": 1182
+  },
+  {
+   "ano": 1984,
+   "data": "1984-03-01",
+   "titulo": "Motta’s trial against Weiser, in Maine",
+   "texto": "The trial took place on March 1 and 2 and from March 13 to 15, 1984, in Portland, before Judge Gene Carter [1]. Motta, Martin P. Starr, Donald Weiser, Grady McMurtry and James Wasserman testified. Starr spoke in Motta’s favor. The summary is from Motta’s side, published in 1996 by Barden’s group [1]. It says the lawsuit was filed in 1983; the case number (81-0459-P) and the decision point to 1981 [2].",
+   "categoria": "justica",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Martin P. Starr",
+    "Grady McMurtry",
+    "James Wasserman"
+   ],
+   "fontes": [
+    {
+     "titulo": "“The New Court of Last Resort”, section 9: the Maine trial (copy in the Caretakers of Thelema mirror)",
+     "url": "espelhos/crowleycare.online/nclr-9/index.html"
+    },
+    {
+     "titulo": "Motta v. Samuel Weiser, 598 F.Supp. 941 (1984)",
+     "url": "https://static.case.law/f-supp/598/cases/0941-01.json"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "tribunal-federal-portland-maine.jpg",
+   "credito": "Carol M. Highsmith · Public domain",
+   "imagem_alt": "Federal courthouse in Portland, Maine",
+   "imagem_l": 700,
+   "imagem_a": 476
+  },
+  {
+   "ano": 1984,
+   "data": "1984-12-06",
+   "titulo": "Motta loses the lawsuit against Weiser (Maine)",
+   "texto": "Judge Gene Carter, of the federal court in Maine, ruled that Motta had not proved he was head of the O.T.O. or owner of Crowley’s rights [1]. The case was no. 81-0459-P, filed in 1981. The appeal (no. 85-1050, 1st Circuit) was denied on July 29, 1985 [2]. This court did not say which O.T.O. was the legitimate one: that was decided in California. There was no ruling against Motta in 1978. In 1978, he registered his Society O.T.O. in Tennessee.",
+   "categoria": "justica",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Motta v. Samuel Weiser, 598 F.Supp. 941",
+     "url": "https://static.case.law/f-supp/598/cases/0941-01.json"
+    },
+    {
+     "titulo": "Motta v. Samuel Weiser, 768 F.2d 481 (1st Circuit)",
+     "url": "https://static.case.law/f2d/768/cases/0481-01.json"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "tribunal-federal-portland-maine.jpg",
+   "credito": "Carol M. Highsmith · Public domain",
+   "imagem_alt": "Federal courthouse in Portland, Maine",
+   "imagem_l": 700,
+   "imagem_a": 476
+  },
+  {
+   "ano": 1985,
+   "data": "1985-05-13",
+   "titulo": "Five days of trial in San Francisco",
+   "texto": "The lawsuit of McMurtry and others against Motta (no. C-83-5434) was tried from May 13 to 17, 1985, without a jury, by Judge Charles Legge [1]. According to the summary from Motta’s side, McMurtry, Phyllis Seckler, Helen Parsons Smith, James Wasserman, Martin Starr, William Heidrick and Motta himself testified. Starr, who had testified in Motta’s favor in Maine, was now a witness for the plaintiffs [1].",
+   "categoria": "justica",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Grady McMurtry",
+    "Martin P. Starr"
+   ],
+   "fontes": [
+    {
+     "titulo": "“The New Court of Last Resort”, section 10: the California trial (old website of Barden’s group, Wayback)",
+     "url": "https://web.archive.org/web/20010520143348/http://members.ozemail.com.au/~realoto/nclr10.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "tribunal-federal-sao-francisco.jpg",
+   "credito": "Sam Wheeler · CC BY-SA 3.0",
+   "imagem_alt": "Federal courthouse in San Francisco",
+   "imagem_l": 700,
+   "imagem_a": 933
+  },
+  {
+   "ano": 1985,
+   "data": "1985-07-10",
+   "titulo": "California court gives the O.T.O. to McMurtry",
+   "texto": "In case no. C-83-5434-CAL, Judge Charles Legge ruled on July 10, 1985 that Grady McMurtry’s O.T.O. was the continuation of Crowley’s order. He also ruled that Motta was not its head [1]. The judgment of September 10, 1985 ordered Motta to pay damages for libel and barred him from using the name O.T.O. [1]. Motta’s society kept the right to use “Society Ordo Templi Orientis” and the initials SOTO, under item 3(k) of the judgment, which Barden’s group cites [3]. The case went to the court of appeals and came back. On April 6, 1987, the judge signed supplemental findings [1]. On January 11, 1988, the Supreme Court declined to review the case (no. 87-696) [2].",
+   "categoria": "justica",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Grady McMurtry"
+   ],
+   "fontes": [
+    {
+     "titulo": "McMurtry v. Society Ordo Templi Orientis (Koenig archive)",
+     "url": "https://www.parareligion.ch/dplanet/html/los.htm"
+    },
+    {
+     "titulo": "Society O.T.O. in America v. McMurtry, 484 U.S. 1006 (1988)",
+     "url": "https://static.case.law/us/484/cases/1006-09.json"
+    },
+    {
+     "titulo": "Caretakers of Thelema — “What is SOTO?”, 2018 (copy in the mirror)",
+     "url": "espelhos/crowleycare.online/2018/11/01/what-is-soto/index.html"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "grady-mcmurtry.jpg",
+   "credito": "United States Department of War · Public domain",
+   "imagem_l": 217,
+   "imagem_a": 247
+  },
+  {
+   "ano": 1985,
+   "data": "1985-07-12",
+   "titulo": "McMurtry dies; William Breeze takes over",
+   "texto": "Grady McMurtry dies in California. That same year the members of the IX degree elect William Breeze (Hymenaeus Beta), who leads the O.T.O. to this day.",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (en) — Grady Louis McMurtry",
+     "url": "https://en.wikipedia.org/wiki/Grady_Louis_McMurtry"
+    },
+    {
+     "titulo": "Wikipedia (en) — William Breeze",
+     "url": "https://en.wikipedia.org/wiki/William_Breeze"
+    },
+    {
+     "titulo": "Wikipedia (en) — Ordo Templi Orientis",
+     "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "grady-mcmurtry.jpg",
+   "credito": "United States Department of War · Public domain",
+   "imagem_l": 217,
+   "imagem_a": 247
+  },
+  {
+   "ano": 1986,
+   "data": "1986-03-30",
+   "titulo": "Motta’s letter to Barden divides the inheritance",
+   "texto": "From Rio, Motta wrote to William Barden, in Australia [1]. He said he had sent a sealed envelope to his lawyer and to three successors. Barden would get the English-speaking countries outside the U.S.; an American, the U.S.; a third, Crowley’s rights and the O.T.O. in the Latin-language countries. The other two names do not appear on the published page. The envelope also contained the expulsion of J. H. Cabaniss III and Martin P. Starr [1].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "William Barden"
+   ],
+   "fontes": [
+    {
+     "titulo": "Motta’s letter to Barden, March 30, 1986, page 1 (copy in the Caretakers of Thelema mirror)",
+     "url": "espelhos/crowleycare.online/wp-content/uploads/2018/11/MRM2WRB_86ev0330-p1.jpg"
+    },
+    {
+     "titulo": "Motta’s letter to Barden — original page",
+     "url": "https://crowleycare.online/mrm_86ev0330-p1/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "carta-motta-barden-1986.jpg",
+   "credito": "Caretakers of Thelema (crowleycare.online), copy from the mirror",
+   "imagem_alt": "First page of Motta’s typed letter to W. R. Barden, Rio de Janeiro, March 30, 1986",
+   "imagem_l": 700,
+   "imagem_a": 990
+  },
+  {
+   "ano": 1986,
+   "data": "1986-09-14",
+   "titulo": "Motta creates the Ordem de Télema",
+   "texto": "Through the “Termo de Estabelecimento de Organismo Maçônico Interno” (Deed of Establishment of an Internal Masonic Body), Motta, as Supervisor General of the Sociedade Ordo Templi Orientis no Brasil, created the Ordem de Télema (Order of Thelema) [1]. It is open to those who have reached Zelator in the A∴A∴, even if they are not members of the Society. Motta’s signature was notarized at the 23rd Notary Office of Rio on September 16, 1986 [1]. Barden’s group, in Australia, says it promotes this order today [2].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Termo de Estabelecimento de Organismo Maçônico Interno, September 14, 1986 (copy in the Caretakers of Thelema mirror)",
+     "url": "espelhos/crowleycare.online/wp-content/uploads/2018/09/86ev0916_OTO-OoT-improved.jpg"
+    },
+    {
+     "titulo": "Caretakers of Thelema — home page (copy in the mirror)",
+     "url": "espelhos/crowleycare.online/index.html"
+    },
+    {
+     "titulo": "1986 deed — original page",
+     "url": "https://crowleycare.online/new-thelemic-masonic-organisation/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "termo-ordem-de-telema-1986.jpg",
+   "credito": "Caretakers of Thelema (crowleycare.online), copy from the mirror",
+   "imagem_alt": "Termo de Estabelecimento de Organismo Maçônico Interno, of the Sociedade Ordo Templi Orientis no Brasil, September 14, 1986",
+   "imagem_l": 700,
+   "imagem_a": 1153
+  },
+  {
+   "ano": 1987,
+   "data": "1987-08-26",
+   "titulo": "Marcelo Ramos Motta dies",
+   "texto": "Motta died at 56. According to Euclydes, it was in Teresópolis (Rio de Janeiro state), and the death certificate records a heart attack [4]. Koenig gives the night of August 26 to 27. He says Motta was buried in Petrópolis, but does not say where he died [3]. An account by Euclydes to the journalist Marcio Beck mentions the cemetery of Teresópolis [5]. The certificate has not been found. The 1984 will named William Barden, Claudia Canuto de Menezes and Daniel Ben Stone [3]. The three soon fell out.",
+   "categoria": "pessoa",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta",
+    "Claudia Canuto de Menezes",
+    "William Barden",
+    "Daniel Ben Stone"
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia pt — Marcelo Ramos Motta",
+     "url": "https://pt.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    },
+    {
+     "titulo": "Aleister Crowley Timeline — Marcelo Ramos Motta",
+     "url": "https://aleistercrowleytimeline.com/People/Motta-Marcelo.html"
+    },
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Euclydes Lacerda de Almeida, 'Marcelo Ramos Motta: Um Enigma' (Koenig archive)",
+     "url": "https://www.parareligion.ch/sunrise/motta.htm"
+    },
+    {
+     "titulo": "Marcio Beck, interview with Euclydes, part 1 (Wayback 2013)",
+     "url": "https://web.archive.org/web/20131221051335/http://euclydeslacerda.org/parte1.html"
+    }
+   ],
+   "confianca": "disputed",
+   "imagem": "serra-dos-orgaos-dedo-de-deus-teresopolis-rj-1.jpg",
+   "credito": "Rafael Deminicis · CC BY 4.0",
+   "imagem_l": 960,
+   "imagem_a": 720
+  },
+  {
+   "ano": 1988,
+   "data": "1988-02-28",
+   "titulo": "Fight among Motta’s heirs",
+   "texto": "According to letters cited by Koenig, William Barden expelled Daniel Ben Stone for not disclosing Motta’s bank account. Claudia Canuto de Menezes had already distanced herself from both in December 1987. The group split. Barden gives another version: he states that, about ten days after Motta’s death, Stone took about 490 copies of “Thelemic Magick”, documents and the floppy disks with the commentaries of Part II [2]. Only Barden makes this accusation.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "William Barden",
+    "Daniel Ben Stone",
+    "Claudia Canuto de Menezes"
+   ],
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Caretakers of Thelema — “Proofreading Thelemic Magick”, Barden’s account (copy in the mirror)",
+     "url": "espelhos/crowleycare.online/proofreading-thelemick-magick/index.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "motta-foto-crowleycare.jpg",
+   "credito": "Caretakers of Thelema (crowleycare.online) · Unknown",
+   "imagem_alt": "Marcelo Ramos Motta, in a photo kept by Barden’s group",
+   "imagem_l": 700,
+   "imagem_a": 1182
+  },
+  {
+   "ano": 1988,
+   "data": "1988-08-22",
+   "titulo": "Raul records 'A Lei'",
+   "texto": "On Raul’s last solo album, A Pedra do Gênesis (The Genesis Stone), the song 'A Lei' (The Law) uses lines from the manifesto of the Sociedade Alternativa.",
+   "categoria": "musica",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (pt) — A Pedra do Gênesis",
+     "url": "https://pt.wikipedia.org/wiki/A_Pedra_do_G%C3%AAnesis"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "raul-seixas-capa-pedra-do-genesis.jpg",
+   "credito": "Album cover (label’s rights) · Unknown",
+   "imagem_alt": "Cover of the album A Pedra do Gênesis",
+   "imagem_l": 200,
+   "imagem_a": 200
+  },
+  {
+   "ano": 1989,
+   "data": "1989-08-21",
+   "titulo": "Death of Raul Seixas",
+   "texto": "Raul Seixas is found dead in his apartment in São Paulo, at 44, two days after releasing A Panela do Diabo (The Devil’s Pot).",
+   "categoria": "musica",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Wikipedia (pt) — Raul Seixas",
+     "url": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+    },
+    {
+     "titulo": "ABRAMUS — Morte de Raul Seixas completa 23 anos",
+     "url": "https://www.abramus.org.br/noticias/5733/morte-de-raul-seixas-completa-23-anos/"
+    },
+    {
+     "titulo": "G1 — Arquivo: Morre o cantor Raul Seixas",
+     "url": "https://g1.globo.com/Noticias/Musica/0,,MUL91196-7085,00.html"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "raul-seixas-3.jpg",
+   "credito": "Correio da Manhã (Arquivo Nacional) · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 859
+  },
+  {
+   "ano": 1992,
+   "data": null,
+   "titulo": "Barden launches the Journal of Thelemic Scholarship",
+   "texto": "In Canberra, Australia, William Barden (Frater Gilgamesh III° O.T.O.) published the “Journal of Thelemic Scholarship” from 1992 to 1996, for the Parzival XI° O.T.O. Foundation [1]. The 1996 issue carried “The New Court of Last Resort”, the defense of Motta in the U.S. lawsuits [2].",
+   "categoria": "livro",
+   "brasil": false,
+   "pessoas": [
+    "William Barden"
+   ],
+   "fontes": [
+    {
+     "titulo": "Journal of Thelemic Scholarship, vol. 1, no. 1, Canberra, 1992 (copy in the Caretakers of Thelema mirror)",
+     "url": "espelhos/crowleycare.online/jots-i-1/index.html"
+    },
+    {
+     "titulo": "Journal of Thelemic Scholarship, vol. 1, no. 5, Canberra, 1996 (copy in the Caretakers of Thelema mirror)",
+     "url": "espelhos/crowleycare.online/jots-i-5/index.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "jots-1992.jpg",
+   "credito": "Caretakers of Thelema (crowleycare.online) · Unknown",
+   "imagem_alt": "Copies of the Journal of Thelemic Scholarship",
+   "imagem_l": 700,
+   "imagem_a": 525
+  },
+  {
+   "ano": 1993,
+   "data": null,
+   "titulo": "SNA in Rio: Loja Therion and Loja Thelema",
+   "texto": "In mid-1993, the Sociedade Novo Aeon was working in Rio with two lodges [1][2]. Loja Therion (Therion Lodge) was linked to Frater P.A.N., and Loja Thelema (Thelema Lodge) to Frater Q.V.I.F. In 1993–1994, Loja Thelema broke with the SNA.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Euclydes Lacerda de Almeida",
+    "Frater Q.V.I.F.",
+    "Frater P.A.N. (Sorath)"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
+     "url": "https://www.parareligion.ch/sunrise/santos.htm"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "retrato-frater-qvif.jpg",
+   "credito": "Abadia de Thelema Het Heru (cover of the video Drops 01) · Unknown",
+   "imagem_alt": "Portrait of Frater Q.V.I.F.",
+   "imagem_l": 280,
+   "imagem_a": 340
+  },
+  {
+   "ano": 1994,
+   "data": "1994-10",
+   "titulo": "Founding of the Loja Nova Ísis",
+   "texto": "The founding dates do not match. According to Wikipedia, Frater ABO received the SNA degrees from Frater Q.V.I.F. and founded the Loja Nova Ísis (Nova Ísis Lodge) in October 1994 [1]. Q.V.I.F.’s biography says the two founded the Lodge after 1996 [4]. By March 1998, the Lodge’s website, novaisis.com.br, was already online, according to its own news page [5]. It is the oldest Brazilian Thelemic website found so far. In 2000, O.T.O. Brazil names Frater ABO as leader of Nova Ísis [2].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater ABO",
+    "Frater Q.V.I.F."
+   ],
+   "fontes": [
+    {
+     "titulo": "Wikipedia pt — Thelema",
+     "url": "https://pt.wikipedia.org/wiki/Thelema"
+    },
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Carlos Raposo, 'O Mago de Mil Faces' (note on the Loja Nova Ísis)",
+     "url": "http://www.geocities.ws/templodosaber/thelema/cultodassombras.htm"
+    },
+    {
+     "titulo": "Biography of Frater Q.V.I.F. (astrumargentum.org.br, Wayback 2006)",
+     "url": "https://web.archive.org/web/20060826032419/https://www.astrumargentum.org.br/arquivos/ht/bios_qvif.htm"
+    },
+    {
+     "titulo": "Loja Nova Isis — news page (Wayback 1999)",
+     "url": "https://web.archive.org/web/19990221035238/http://www.novaisis.com.br/novidad.htm"
+    }
+   ],
+   "confianca": "disputed",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 1995,
+   "data": "1995-03",
+   "titulo": "The magazine Safira Estrela no. 0 comes out",
+   "texto": "Issue 0 of the magazine Safira Estrela carried the article “O Mago de Mil Faces” (The Magician of a Thousand Faces), by Carlos Raposo, about Crowley’s life [1]. The text survived on a Geocities site, in the version revised in 1999 [1]. According to Marcelo A. C. Santos, it was Carlos Raposo’s magazine. He also mentions a volume I, prepared at the end of 1995, and O.T.O. ads in the magazine in 1997 [2]. It is not known how many issues came out.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Carlos Raposo"
+   ],
+   "fontes": [
+    {
+     "titulo": "Carlos Raposo, 'O Mago de Mil Faces' (Safira Estrela no. 0)",
+     "url": "http://www.geocities.ws/templodosaber/thelema/cultodassombras.htm"
+    },
+    {
+     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
+     "url": "https://www.parareligion.ch/sunrise/santos.htm"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "retrato-carlos-raposo.jpg",
+   "credito": "Author not given · Unknown",
+   "imagem_alt": "Portrait of Carlos Raposo",
+   "imagem_l": 303,
+   "imagem_a": 329
+  },
+  {
+   "ano": 1995,
+   "data": "1995-12-14",
+   "titulo": "The international O.T.O. performs its first initiations in Brazil",
+   "texto": "A team of three left the U.S. on December 8: Lon Milo DuQuette, Frater Sharash and Frater S. [1]. In Rio, it performed the first Minerval (December 14) and First Degree (December 16) initiations. It also performed the first baptisms of the Gnostic Church (December 17) [1]. Euclydes was initiated Minerval at the end of the month.\nFrater Sharash told of the trip in December 1995, in The Scarlet Letter, the newsletter of an O.T.O. lodge in Texas [4]. He says the team was made up of himself, Lon Milo DuQuette and “Fr. I.B.M.” [4]. They spent eleven days in Rio and performed sixteen initiations: ten Minerval and six First Degree. They also performed eight baptisms and eight confirmations [4]. The last Minerval initiation was at Euclydes’s house, on the night of their return trip [4].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Lon Milo DuQuette",
+    "Frater Sharash",
+    "Euclydes Lacerda de Almeida",
+    "Soror Shaitara",
+    "Frater Sorath"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
+     "url": "https://www.parareligion.ch/sunrise/santos.htm"
+    },
+    {
+     "titulo": "O.T.O. Brasil — home page (Section opened in 1995)",
+     "url": "https://otobr.com/"
+    },
+    {
+     "titulo": "Frater Sharash — \"Thelemites in the Tropic of Capricorn\", The Scarlet Letter v. 3, n. 2 (Dec. 1995)",
+     "url": "https://www.archive.scarletwoman-oto.org/scarletletter/v3n2/v3n2_outofmymind.html"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "scarlet-letter-1995-rio-grupo.jpg",
+   "credito": "The Scarlet Letter, v. 3, n. 2 (Dec. 1995), Scarlet Woman Lodge, O.T.O.",
+   "imagem_alt": "Group photo at Euclydes’s house, December 1995: Carlos, Lon, Marcello, Glenn, Euclydes with his wife and granddaughter, and Marisol; Haroldo seated",
+   "imagem_l": 400,
+   "imagem_a": 323
+  },
+  {
+   "ano": 1995,
+   "data": null,
+   "titulo": "End of the O.T.O.A.’s representation in Brazil",
+   "texto": "A note by Carlos Raposo says that J. R. R. Abrahão (Frater Potens) represented the O.T.O.A. (another order with a similar name) in Brazil until 1995. We found no other source.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "J. R. R. Abrahão"
+   ],
+   "fontes": [
+    {
+     "titulo": "Carlos Raposo, 'O Mago de Mil Faces'",
+     "url": "http://www.geocities.ws/templodosaber/thelema/cultodassombras.htm"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 1995,
+   "data": null,
+   "titulo": "The Ordem dos Cavaleiros de Thelema is born",
+   "texto": "The Sociedade Novo Æon created its initiatory branch, the Ordem Templária dos Cavaleiros de Thelema (Templar Order of the Knights of Thelema, later OCT). One of the founders was Tarcísio Oliveira Araújo (Frater BenHoor) [1]. Wikipedia places the founding in the late 1990s [3].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Euclydes Lacerda de Almeida",
+    "Tarcísio Oliveira Araújo"
+   ],
+   "fontes": [
+    {
+     "titulo": "Sociedade Novo Æon — Sobre nós",
+     "url": "http://www.sociedadenovoaeon.org/sobre-nos/"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "Wikipedia pt — Thelema",
+     "url": "https://pt.wikipedia.org/wiki/Thelema"
+    }
+   ],
+   "confianca": "disputed",
+   "imagem": "pessoa-tarcisio-oliveira-araujo.jpg",
+   "credito": null,
+   "imagem_alt": "Portrait of Tarcísio Oliveira Araújo, Frater BenHoor",
+   "imagem_l": 600,
+   "imagem_a": 750
+  },
+  {
+   "ano": 1996,
+   "data": "1996-04-08",
+   "titulo": "Barden’s group puts Motta on the internet",
+   "texto": "According to its own website, Barden’s group put the pages “The REAL OTO” online on April 8, 1996, with material authorized by Frater Gilgamesh III° [1]. There they published the full text of “The New Court of Last Resort”, with the California trial day by day [2], and Motta’s essay on the O.T.O. after Crowley [3]. The Wayback captures go up to 2006.",
+   "categoria": "internet",
+   "brasil": false,
+   "pessoas": [
+    "William Barden",
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "“The REAL OTO”, introduction to the old website of Barden’s group (Wayback)",
+     "url": "https://web.archive.org/web/20010502053003/http://members.ozemail.com.au/~realoto/index2.html"
+    },
+    {
+     "titulo": "“The New Court of Last Resort”, full text (old website, Wayback)",
+     "url": "https://web.archive.org/web/20010421084922/http://members.ozemail.com.au/~realoto/nclr.html"
+    },
+    {
+     "titulo": "Motta, “Intelligence Services Are Not Intelligent” (old website, Wayback)",
+     "url": "https://web.archive.org/web/20010417004142/http://members.ozemail.com.au/~realoto/intel1.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-crowleycare.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "The current website of Barden’s group, crowleycare.online (capture from our mirror)",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 1996,
+   "data": "1996-05-16",
+   "titulo": "First local body: Sol no Sul Camp (Rio de Janeiro)",
+   "texto": "O.T.O. Brazil gives May 16, 1996 as the founding date of the Sol no Sul Camp, in Rio [1]. Wikipedia says November 1995 [2]. Marcelo A. C. Santos’s account speaks of mid-1996 [3]. The first Master was Frater Iskuros Australis.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater Iskuros Australis",
+    "Soror Shaitara"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Wikipedia pt — Thelema",
+     "url": "https://pt.wikipedia.org/wiki/Thelema"
+    },
+    {
+     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
+     "url": "https://www.parareligion.ch/sunrise/santos.htm"
+    }
+   ],
+   "confianca": "disputed",
+   "imagem": "retrato-marcelo-a-c-santos.jpg",
+   "credito": "Author not given · Unknown",
+   "imagem_alt": "Portrait of Marcelo A. C. Santos",
+   "imagem_l": 230,
+   "imagem_a": 258
+  },
+  {
+   "ano": 1996,
+   "data": "1996-09-11",
+   "titulo": "Euclydes leaves the O.T.O.",
+   "texto": "Euclydes asked for the IX° and was turned down, because in the O.T.O. the degrees are worked from the beginning. Koenig cites a statement of his, dated September 11, 1996, breaking with all branches of the O.T.O. [1]. O.T.O. Brazil speaks of October 1996 [2].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Euclydes Lacerda de Almeida"
+   ],
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "disputed",
+   "imagem": "declaracao-euclydes-1996.jpg",
+   "credito": "Archive of Euclydes Lacerda de Almeida, published on astruma · Unknown",
+   "imagem_alt": "Euclydes’s 1996 statement, with notary stamps",
+   "imagem_l": 500,
+   "imagem_a": 633
+  },
+  {
+   "ano": 1996,
+   "data": "1996-11-23",
+   "titulo": "Therion Camp, the first in São Paulo",
+   "texto": "The O.T.O. opened its first group in the city of São Paulo, the Therion Camp, under Frater Piarus. It no longer exists.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater Piarus"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 1997,
+   "data": "1997-11",
+   "titulo": "Mediation visit and first official Gnostic Mass",
+   "texto": "After leadership disputes in Rio, Frater Orpheus came as Grand Inquisitor General, with Frater S., Frater Sharash and Soror Loa. The conflict was mediated and, during this visit, the first official Gnostic Mass in Brazil was celebrated.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater Orpheus",
+    "Soror Shaitara",
+    "Frater Sorath"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-ordotempliorientisbrasil.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the website ordotempliorientisbrasil.org",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 1998,
+   "data": "1998-11-07",
+   "titulo": "Sol no Sul becomes an Oasis; Shaitara takes over",
+   "texto": "Soror Shaitara, a physician, became Master of the local body, which went from Camp to Oasis [1]. Later, she represented the international head in Brazil for many years [1]. Marcelo A. C. Santos, an outsider to O.T.O. Brazil and a critic of it, confirms the change of leadership at the end of 1998 [3]. But the day does not match. O.T.O. Brazil gives November 7 [1]. The emails cited by Santos speak of a handover ceremony at the end of November [3].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Soror Shaitara"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Olho do Sol — A O.T.O. no Brasil",
+     "url": "https://olhodosoloto.org/a-o-t-o/a-o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
+     "url": "https://www.parareligion.ch/sunrise/santos.htm"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "pessoa-soror-shaitara-retrato.jpg",
+   "credito": null,
+   "imagem_alt": "Portrait of Soror Shaitara",
+   "imagem_l": 360,
+   "imagem_a": 360
+  },
+  {
+   "ano": 1998,
+   "data": null,
+   "titulo": "Loja Nova Isis (novaisis.com.br)",
+   "texto": "Website of the Loja Nova Isis. Its news page records updates since March 28, 1998, and the oldest capture of the home page is from December 1, 1998. It is the oldest Brazilian Thelemic website found so far; the free hosting services of the time have not yet been searched, so we cannot say it was the first.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/19981202042337/http://www.novaisis.com.br/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 1999,
+   "data": null,
+   "titulo": "Thelema (thelema.com.br, 1999 version)",
+   "texto": "Oldest capture of the domain thelema.com.br: a page in frames (criaback.htm + main.htm) with the title 'Thelema'. The inner frames were not archived in 1999; in 2001 the domain showed a 'Site em construção' (Site under construction) page from the provider i-Motion.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/19990208020840/http://www.thelema.com.br/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2000,
+   "data": "2000-03-21",
+   "titulo": "Quetzalcoatl Oasis (Rio de Janeiro) and Aldebaran Camp (Federal District)",
+   "texto": "In 2000 the Quetzalcoatl Oasis replaced Sol no Sul in Rio. At the equinox, the Aldebaran Camp opened in the Federal District (Brasília), and it closed in 2003. In São Paulo, the Laylah Camp (1999) worked until 2004.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Soror Shaitara",
+    "Frater Obscurus",
+    "Soror Kali"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-ordotempliorientisbrasil.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the website ordotempliorientisbrasil.org",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2001,
+   "data": null,
+   "titulo": "1st National Meeting of the O.T.O., in Paraty",
+   "texto": "The first ENOTO (National Meeting of the O.T.O.) brought together about 30 people for three days in Paraty (Rio de Janeiro state). At the time Quetzalcoatl had about 40 active members.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "paraty-05.jpg",
+   "credito": "Vani Ribeiro · CC BY-SA 3.0",
+   "imagem_l": 960,
+   "imagem_a": 640
+  },
+  {
+   "ano": 2001,
+   "data": null,
+   "titulo": "thelema.com.br under construction (provider i-Motion)",
+   "texto": "In March 2001 the domain thelema.com.br showed only the default 'Site em construção' (Site under construction) page of the provider i-Motion - Internet em Movimento. It shows the gap between the 1999 page and the 2006 portal.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20010302134513/http://www.thelema.com.br/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2001,
+   "data": null,
+   "titulo": "Thelema-Br · Fórum Brasileiro sobre a Lei de Thelema",
+   "texto": "Discussion list in Portuguese created on February 19, 2001. In December 2005 it had 648 members and 27 messages in the last week. It covered Crowley, the A∴A∴, the O.T.O., the E.G.C. and the 'Eon de Maat' (Aeon of Maat). The link bar of thelema.org.br still pointed to it in 2012.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20051206083648/http://br.groups.yahoo.com/group/Thelema-Br/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-yahoo-thelema-br.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the Thelema-Br group page on Yahoo Groups",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2001,
+   "data": null,
+   "titulo": "Aleister_Crowley · ALEISTER CROWLEY MAGIA",
+   "texto": "Group created on October 28, 2001 that had 124 members in 2007. The message history shows peak activity in 2005 and a description full of keywords (taro, cabala, caos, necronomicon, satanismo). It is the kind of generic occult list with Crowley in the name.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20070829122559/http://br.groups.yahoo.com/group/Aleister_Crowley"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-yahoo-aleister-crowley.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the Aleister_Crowley group page on Yahoo Groups",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2001,
+   "data": null,
+   "titulo": "Loja Therion (lojatherion.otobr.org → lojatherion.cjb.net)",
+   "texto": "The subdomain lojatherion.otobr.org redirected in 2001 to lojatherion.cjb.net (a free redirect service). The 'Intro' page, made in FrontPage 4.0, had only one image (magia0333.jpg) linking to Index2.htm, which was not archived.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20010616013425/http://lojatherion.otobr.org/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2001,
+   "data": null,
+   "titulo": "I-ENOTO – 1º Encontro Nacional da O.T.O. - Brasil (Paraty)",
+   "texto": "Minisite of the First National Meeting of the O.T.O. in Brazil, November 23 to 25, 2001, in Paraty. It has a letter to members, talks, a photo album and an English version; the capture is from 2004.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20041028083806/http://www.otobr.com/enoto/port/index.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "paraty-05.jpg",
+   "credito": "Vani Ribeiro · CC BY-SA 3.0",
+   "imagem_alt": "Paraty, town of the 1st ENOTO",
+   "imagem_l": 960,
+   "imagem_a": 640
+  },
+  {
+   "ano": 2003,
+   "data": null,
+   "titulo": "Frater BenHoor dies; the SNÆ goes silent",
+   "texto": "With the death of Tarcísio Oliveira Araújo, president of the OCT, the Order and the Sociedade Novo Æon stopped. The system was reworked in 2009 and the work resumed in mid-2015.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Tarcísio Oliveira Araújo"
+   ],
+   "fontes": [
+    {
+     "titulo": "Sociedade Novo Æon — Sobre nós",
+     "url": "http://www.sociedadenovoaeon.org/sobre-nos/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "pessoa-tarcisio-oliveira-araujo.jpg",
+   "credito": null,
+   "imagem_alt": "Portrait of Tarcísio Oliveira Araújo, Frater BenHoor",
+   "imagem_l": 600,
+   "imagem_a": 750
+  },
+  {
+   "ano": 2003,
+   "data": null,
+   "titulo": "Ordo Templi Orientis . Brasil - Divulgando Thelema e Magick no Brasil",
+   "texto": "The website ordotempliorientisbrasil.org, where otobr.com redirected in 2003. The archived text is mostly a long list of SEO keywords (califado, liber al, boleskine, cefalú, goécia…). There was an address /forum93, which already returned a 404 error in 2003.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20031205010134/http://www.ordotempliorientisbrasil.org/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-ordotempliorientisbrasil.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the website ordotempliorientisbrasil.org",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2003,
+   "data": null,
+   "titulo": "Aleister Crowley - Portal da Besta 666",
+   "texto": "The portal aleistercrowley.com.br, in PHP, with user registration and polls. The home page opened with a greeting from Liber Resh that changed with the time of day. In 2003 it announced Minerval initiation into the O.T.O. and the group 666_freedom; in 2004 otobr.org redirected to it.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20030112103826/http://www.aleistercrowley.com.br/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-aleistercrowley-com-br.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the website aleistercrowley.com.br",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2004,
+   "data": null,
+   "titulo": "otobrasil · Ordo Templi Orientis (Repr. Brasileira)",
+   "texto": "Official discussion list of the Brazilian Representation of the O.T.O., created on March 2, 2004. In March 2006 it had 347 members and 28 messages in the week. The description opened with the Thelemic greeting and extended it to magick, paganism, yoga and Freemasonry.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20060311070641/http://br.groups.yahoo.com/group/otobrasil/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-yahoo-otobrasil.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the otobrasil group page on Yahoo Groups",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2004,
+   "data": null,
+   "titulo": "O.T.O. x Motta - Fac Símile",
+   "texto": "Transcript published on otobr.com of the 1985 judgment (McMurtry v. Society Ordo Templi Orientis) against Marcelo Ramos Motta’s society. The website also had the page motta_weisser.html and historia_da_oto.doc.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20041025131441/http://www.otobr.com/arquivos/oto_motta.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2004,
+   "data": null,
+   "titulo": "Sobre Thelema, por Aleister Crowley (3 de 3) – Portal da Besta 666",
+   "texto": "Portuguese translation of Crowley’s text on Thelema, published in chapters on aleistercrowley.com.br and credited to 'Soror Ishtar - Ordo Templi Orientis'. The portal also had sections on vampires, The Matrix and European witchcraft.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Capture on the Wayback Machine",
+     "url": "https://web.archive.org/web/20040326092527/http://www.aleistercrowley.com.br/lu/thelema02.php"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-aleistercrowley-com-br.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the website aleistercrowley.com.br",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2006,
+   "data": "2006-08-08",
+   "titulo": "First doctoral thesis on the 'Sociedade Alternativa'",
+   "texto": "Luiz Alberto de Lima Boscato defended at the University of São Paulo (USP) the doctoral thesis 'Vivendo a sociedade alternativa: Raul Seixas no panorama da contracultura jovem' (Living the alternative society: Raul Seixas in the panorama of the youth counterculture). It opened the way for academic studies of the Thelemic side of Brazilian music.",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [
+    "Luiz Alberto de Lima Boscato"
+   ],
+   "fontes": [
+    {
+     "titulo": "Teses USP — Boscato (2006)",
+     "url": "https://teses.usp.br/teses/disponiveis/8/8138/tde-06072007-110745/pt-br.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "raul-seixas-capa-gita.jpg",
+   "credito": "Cover of the LP Gita (Philips, 1974)",
+   "imagem_alt": "Cover of the album Gita (1974), by Raul Seixas",
+   "imagem_l": 320,
+   "imagem_a": 320
+  },
+  {
+   "ano": 2008,
+   "data": null,
+   "titulo": "Quetzalcoatl becomes a Lodge; 'O Mago' comes out",
+   "texto": "The Quetzalcoatl Oasis was raised to Lodge, the highest rank of local body in Brazil [1]. That same year, Fernando Morais released “O Mago” (The Magus), a biography of Paulo Coelho [2]. The book covers his magick phase in the 1970s.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Fernando Morais",
+    "Paulo Coelho"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "G1 — interview with Fernando Morais (November 11, 2008)",
+     "url": "https://g1.globo.com/Noticias/PopArte/0,,MUL858661-7084,00.html"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "fernando-morais.jpg",
+   "credito": "Leandro Müller · Copyrighted free use",
+   "imagem_l": 480,
+   "imagem_a": 640
+  },
+  {
+   "ano": 2009,
+   "data": "2009-11-14",
+   "titulo": "Opus Solis Camp, in Belo Horizonte",
+   "texto": "Frater Pan Ain Soph founded the first O.T.O. body in Minas Gerais. The first Mass in the state was in January 2010, in Azurita [1]. The group became an Oasis in 2016, stopped in 2024 and was closed by the Supreme Council in 2025 [1].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater Pan Ain Soph",
+    "Soror Athena",
+    "Frater Tahuti"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Wikipedia pt — Thelema (cites Opus Solis)",
+     "url": "https://pt.wikipedia.org/wiki/Thelema"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "belo-horizonte-praca-da-liberdade.jpg",
+   "credito": "Tet · CC0",
+   "imagem_alt": "Praça da Liberdade, in Belo Horizonte",
+   "imagem_l": 700,
+   "imagem_a": 444
+  },
+  {
+   "ano": 2010,
+   "data": "2010-06-24",
+   "titulo": "Euclydes Lacerda de Almeida dies",
+   "texto": "Motta’s main Brazilian student died on June 24, 2010, at 74. The journalist Marcio Beck learned of the death on June 28, “four days before” [4]. Koenig and Frater Keron-ε give the same date [1][5]. The Astrum Argenteum website gives July 24, by mistake [2]. Euclydes had donated more than 280 documents to Koenig’s archive [3].",
+   "categoria": "pessoa",
+   "brasil": true,
+   "pessoas": [
+    "Euclydes Lacerda de Almeida"
+   ],
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "parareligion.ch — Lacerda documents",
+     "url": "https://www.parareligion.ch/lacerda.html"
+    },
+    {
+     "titulo": "Marcio Beck, 'Euclydes Lacerda de Almeida – Memórias & Reflexões' (introduction, Wayback 2011)",
+     "url": "https://web.archive.org/web/20110704025909/http://www.euclydeslacerda.org/intro.html"
+    },
+    {
+     "titulo": "Frater Keron-ε, 'Frater Thor – Linha do Tempo' (ordoaa.com.br, Wayback 2019)",
+     "url": "https://web.archive.org/web/20190120161728/https://www.ordoaa.com.br/arquivos/ht/bios_thor_lt.html"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "euclydes-entrevista.jpg",
+   "credito": "euclydeslacerda.org · Unknown",
+   "imagem_alt": "Euclydes Lacerda de Almeida in an interview",
+   "imagem_l": 381,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2010,
+   "data": "2010-11-13",
+   "titulo": "Estrela Rubi magazine and the 2nd ENOTO",
+   "texto": "The Quetzalcoatl Lodge launched the digital magazine Estrela Rubi (Star Ruby), which came out until 2013 (with a special print edition in 2015). In November, the 2nd National Meeting, in Queimados (Rio de Janeiro state), had the Gnostic Church as its theme.",
+   "categoria": "internet",
+   "brasil": true,
+   "pessoas": [
+    "Soror Shaitara"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-ordotempliorientisbrasil.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "Screenshot of the website ordotempliorientisbrasil.org",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2010,
+   "data": null,
+   "titulo": "Master’s thesis on ethics and morality in Crowley at PUC-SP",
+   "texto": "Ivan Alexander Mizanzuk defended his master’s thesis in the Graduate Program in the Study of Religion at PUC-SP (Pontifical Catholic University of São Paulo) [1][2]. The title is “\"Faze o que tu queres\": as noções de ética e moral nos escritos de Aleister Crowley em sua Thelema sob a luz da sociologia sensível de Michel Maffesoli” (“Do what thou wilt”: the notions of ethics and morality in Aleister Crowley’s writings on his Thelema in light of Michel Maffesoli’s sensitive sociology). The advisor was Frank Usarski [1].",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Ivan Alexander Mizanzuk"
+   ],
+   "fontes": [
+    {
+     "titulo": "BDTD/IBICT — Ivan Alexander Mizanzuk (PUC-SP, 2010)",
+     "url": "https://bdtd.ibict.br/vufind/Record/PUC_SP-1_6b5485df2207ffc3adf96c52e8611983"
+    },
+    {
+     "titulo": "PUC-SP repository (TEDE) — Ivan Alexander Mizanzuk’s thesis",
+     "url": "https://tede2.pucsp.br/handle/handle/2145"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "pessoa-ivan-alexander-mizanzuk.jpg",
+   "credito": null,
+   "imagem_alt": "Portrait of Ivan Mizanzuk",
+   "imagem_l": 600,
+   "imagem_a": 750
+  },
+  {
+   "ano": 2015,
+   "data": null,
+   "titulo": "The Sociedade Novo Æon becomes active again",
+   "texto": "After years at a standstill, the SNÆ resumed its work in mid-2015, with Frater Iskyros (Marcelo Alexandrino), Frater Teth Khan 777 (Tiago Cordeiro), Frater ΑΥΜΓΝ (Vitor Campos) and Frater Audere (Alan Willms). The Ordem dos Cavaleiros de Thelema (Order of the Knights of Thelema) offers distance study.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Alexandrino",
+    "Tiago Cordeiro",
+    "Vitor Campos",
+    "Alan Willms"
+   ],
+   "fontes": [
+    {
+     "titulo": "Sociedade Novo Æon — Sobre nós",
+     "url": "http://www.sociedadenovoaeon.org/sobre-nos/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "retrato-alan-willms.jpg",
+   "credito": "Unknown (photo from the author page on Hadnu) · Unknown",
+   "imagem_alt": "Portrait of Alan Willms",
+   "imagem_l": 240,
+   "imagem_a": 240
+  },
+  {
+   "ano": 2017,
+   "data": "2017-08-22",
+   "titulo": "Academic translation of 'Magick' at UEA",
+   "texto": "Luana Camila de Souza Lima defended at the State University of Amazonas (UEA) a master’s thesis with a direct translation of Crowley’s 'Magick in Theory and Practice'.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Luana Camila de Souza Lima"
+   ],
+   "fontes": [
+    {
+     "titulo": "UEA repository",
+     "url": "https://ri.uea.edu.br/handle/riuea/1898"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2017,
+   "data": "2017-12-27",
+   "titulo": "'O Livro da Lei' from Editora Chave",
+   "texto": "Chave released a bilingual hardcover edition of the Book of the Law (208 pp.), translated by Marina Della Valle [1][3]. According to the publisher’s text, the book includes Fernando Pessoa’s translation of Crowley’s poem “Hymn to Pan”, with a text by David Soares [3]. That is probably why Pessoa’s name appears as co-translator in a newspaper story and in some stores [1][2]. The credit in the book itself has not been checked.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Marina Della Valle",
+    "Fernando Pessoa"
+   ],
+   "fontes": [
+    {
+     "titulo": "Correio Braziliense, December 27, 2017",
+     "url": "https://www.correiobraziliense.com.br/app/noticia/diversao-e-arte/2017/12/27/interna_diversao_arte,650036/nova-edicao-de-o-livro-da-lei-de-aleister-crowley.shtml"
+    },
+    {
+     "titulo": "IstoÉ / Estadão — Livros exploram vida movimentada do influente bruxo Aleister Crowley",
+     "url": "https://istoe.com.br/livros-exploram-vida-movimentada-do-influente-bruxo-aleister-crowley"
+    },
+    {
+     "titulo": "Livraria da Travessa — O Livro da Lei (Chave, 2017)",
+     "url": "https://www.travessa.com.br/o-livro-da-lei-liber-al-vel-legis/artigo/5731c64b-bc03-4b36-b235-d446b6caa4b2"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "liber-al-vel-legis.jpg",
+   "credito": "Aleister Crowley · Public domain",
+   "imagem_l": 621,
+   "imagem_a": 1041
+  },
+  {
+   "ano": 2018,
+   "data": "2018-08-20",
+   "titulo": "Barden hands admissions to Frater Π",
+   "texto": "William Barden left the role of instructor and handed the admission of Probationers to the A∴A∴ to Frater Π, 2°=9□, the “Chief Caretaker of Thelema”, whose name has not been published [1]. Barden kept the title of Supervisor General of the O.T.O. The date of the admission period changes between versions of the website: April 8, 2016 on a page from October 2018 [2]; April 8, 2019 to April 8, 2024 in later versions [1].",
+   "categoria": "ordem",
+   "brasil": false,
+   "pessoas": [
+    "William Barden",
+    "Frater Π"
+   ],
+   "fontes": [
+    {
+     "titulo": "Caretakers of Thelema — home page (copy in the mirror)",
+     "url": "espelhos/crowleycare.online/index.html"
+    },
+    {
+     "titulo": "Caretakers of Thelema — home page on October 22, 2018 (copy in the mirror)",
+     "url": "espelhos/crowleycare.online/index.wayback-20181022120245.html"
+    },
+    {
+     "titulo": "Caretakers of Thelema — home page (original)",
+     "url": "https://crowleycare.online/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "print-crowleycare.jpg",
+   "credito": "Capture from the local mirror · Screenshot",
+   "imagem_alt": "The website of Barden’s group, crowleycare.online (capture from our mirror)",
+   "imagem_l": 640,
+   "imagem_a": 400
+  },
+  {
+   "ano": 2018,
+   "data": "2018-08-21",
+   "titulo": "Master’s thesis 'Thelema em Aleister Crowley' at UFJF",
+   "texto": "Humberto Miranda de Campos published, in the master’s program in the Study of Religion at UFJF (Federal University of Juiz de Fora), a study that asks whether Thelema can be called a religion [1]. The starting point is the book “Magick Without Tears”. The advisor was Clodomir Barros de Andrade [1]. The date of August 21, 2018 is that of the entry in the UFJF repository, not necessarily that of the defense [1]. The national catalog BDTD gives 2018 as the year of the defense [2].",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Humberto Miranda de Campos"
+   ],
+   "fontes": [
+    {
+     "titulo": "UFJF repository — Humberto Miranda de Campos",
+     "url": "https://repositorio.ufjf.br/jspui/handle/ufjf/8011"
+    },
+    {
+     "titulo": "BDTD/IBICT — Humberto Miranda de Campos (UFJF)",
+     "url": "https://bdtd.ibict.br/vufind/Record/UFJF_6de308313611b5f1067fee39c1dce893"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "vista-do-centro-de-juiz-de-fora-mg.jpg",
+   "credito": "Rcandre · CC BY-SA 4.0",
+   "imagem_l": 960,
+   "imagem_a": 720
+  },
+  {
+   "ano": 2018,
+   "data": null,
+   "titulo": "Madras releases 'Os Livros Sagrados de Thelema'",
+   "texto": "In August 2018, Madras released “Os Livros Sagrados de Thelema” (The Holy Books of Thelema), translated by Vitor Cei. He also wrote the introduction and notes [1]. A bookstore’s current listing (ISBN 978-85-370-1156-0) gives 2024 as the edition year and 2018 as the copyright, with the same translator.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Vitor Cei"
+   ],
+   "fontes": [
+    {
+     "titulo": "Whiplash.Net / Madras Editora — nova tradução de 'Os Livros Sagrados de Thelema' (August 26, 2018)",
+     "url": "https://whiplash.net/materias/news_764/288300-raulseixas.html"
+    },
+    {
+     "titulo": "Lattes CV of Vitor Cei Santos (via Escavador)",
+     "url": "https://www.escavador.com/sobre/5081086/vitor-cei-santos"
+    },
+    {
+     "titulo": "Livraria da Travessa — Os Livros Sagrados de Thelema (Madras)",
+     "url": "https://www.travessa.com.br/os-livros-sagrados-de-thelema/artigo/f29e3783-c41b-49eb-9aba-cb3946a987a4"
+    },
+    {
+     "titulo": "Martins Fontes Paulista — Os Livros Sagrados de Thelema",
+     "url": "https://www.martinsfontespaulista.com.br/os-livros-sagrados-de-thelema-849156/p"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "retrato-vitor-cei.jpg",
+   "credito": "Author not given · Unknown",
+   "imagem_alt": "Portrait of Vitor Cei",
+   "imagem_l": 480,
+   "imagem_a": 480
+  },
+  {
+   "ano": 2018,
+   "data": null,
+   "titulo": "Frater Hrw takes over the O.T.O. in Brazil",
+   "texto": "Soror Shaitara retired in 2017. In 2018 Frater Hrw became Master of the Quetzalcoatl Oasis and Representative of the Frater Superior in Brazil; in 2025 he appears as National Director.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater Hrw",
+    "Soror Shaitara"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "pessoa-paulo-de-loyola.jpg",
+   "credito": null,
+   "imagem_alt": "Portrait of Paulo de Loyola, Frater Hrw",
+   "imagem_l": 440,
+   "imagem_a": 550
+  },
+  {
+   "ano": 2019,
+   "data": null,
+   "titulo": "The O.T.O. reaches Paraná",
+   "texto": "The Olho do Sol Camp is born in Curitiba, the first local body of the O.T.O. in the South of Brazil.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Olho do Sol (O.T.O.) — A O.T.O. no Brasil",
+     "url": "https://olhodosoloto.org/a-o-t-o/a-o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Wikipedia (pt) — Ordo Templi Orientis (local bodies in Brazil)",
+     "url": "https://pt.wikipedia.org/wiki/Ordo_Templi_Orientis"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "tangua-curitiba.jpg",
+   "credito": "Vitor Hirota · CC BY-SA 2.0",
+   "imagem_alt": "Tanguá Park, in Curitiba",
+   "imagem_l": 960,
+   "imagem_a": 638
+  },
+  {
+   "ano": 2020,
+   "data": "2020-03",
+   "titulo": "Olho do Sol Camp, in Curitiba",
+   "texto": "O.T.O. Brazil says Olho do Sol was founded at the equinox and Thelemic New Year of 2020 (March), under Frater Dionysos [1]. Olho do Sol’s own page gives 2019 [2]. In 2023, Frater AMRITA took over.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater Dionysos",
+    "Frater AMRITA"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Olho do Sol — A O.T.O. no Brasil",
+     "url": "https://olhodosoloto.org/a-o-t-o/a-o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "disputed",
+   "imagem": "tangua-curitiba.jpg",
+   "credito": "Vitor Hirota · CC BY-SA 2.0",
+   "imagem_l": 960,
+   "imagem_a": 638
+  },
+  {
+   "ano": 2020,
+   "data": null,
+   "titulo": "1st Conference of Scientific Illuminism",
+   "texto": "The first Conference of Scientific Illuminism was held in São Paulo in March 2020 and was the project’s first in-person event. The Conference describes itself as a volunteer social project that supports academic and scientific work on spirituality around Scientific Illuminism, as defined in the official publications of the A∴A∴ and in the classics of the Golden Dawn, the Rosicrucians and Hermeticism. The 2nd and 3rd editions (March 2021 and March 2022) were online.",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Conferência do Iluminismo Científico, História",
+     "url": "https://www.iluminismocientifico.com.br/história",
+     "lido_em": "2026-11-05"
+    },
+    {
+     "titulo": "Conferência do Iluminismo Científico, Institucional",
+     "url": "https://www.iluminismocientifico.com.br/institucional",
+     "lido_em": "2026-11-05"
+    },
+    {
+     "titulo": "Playlist of the 1st edition on YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLoQsCeobxQ3lCVz2V-tNKhK_ynkOC199_",
+     "lido_em": "2026-11-05"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2022,
+   "data": null,
+   "titulo": "Anthropology of the Gnostic Mass (Unifesp)",
+   "texto": "Beatriz Parisi (Unifesp, Federal University of São Paulo) published in the journal GIS (USP) the article “Visões de liberdade, práticas da carne” (Visions of freedom, practices of the flesh), on the Thelemic Gnostic Mass. She says the research grew out of the lack of Brazilian studies on esotericism. The fieldwork began in 2018. Because of the pandemic, much of it was done online. It included an online Mass of the Ecclesia Babalon, a group that, according to her, has a presence in Brazil.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Beatriz Parisi"
+   ],
+   "fontes": [
+    {
+     "titulo": "Revista GIS (USP), v. 7, 2022 — Parisi (PDF)",
+     "url": "http://revistas.usp.br/gis/article/download/185695/183067/560703"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2023,
+   "data": "2023-03-04",
+   "titulo": "4th Conference of Scientific Illuminism",
+   "texto": "The fourth edition was held on March 4, 2023, at the temple of the Concordia et Humanitas lodge, in Rio de Janeiro, and was organized by Pedro Lamarão and Vinicius Rosa. Videos and photos were published.",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Conferência do Iluminismo Científico, História",
+     "url": "https://www.iluminismocientifico.com.br/história",
+     "lido_em": "2026-11-05"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2023,
+   "data": null,
+   "titulo": "Johann Heyss releases a biography of Crowley; 3rd ENOTO",
+   "texto": "The writer and translator Johann Heyss, from Rio de Janeiro, published “Aleister Crowley: a biografia de um mago” (Aleister Crowley: the biography of a magician; Alfabeto, 288 pp.) [1]. That same year, the 3rd National Meeting of the O.T.O., near Macaé (Rio de Janeiro state), had the theme “Ancestralidade” (Ancestry) [2].",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Johann Heyss"
+   ],
+   "fontes": [
+    {
+     "titulo": "Martins Fontes Paulista — Aleister Crowley: a biografia de um mago",
+     "url": "https://www.martinsfontespaulista.com.br/aleister-crowley---a-biografia-de-um-mago-1062043/p"
+    },
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "retrato-johann-heyss.jpg",
+   "credito": "Author not given · Unknown",
+   "imagem_alt": "Portrait of Johann Heyss",
+   "imagem_l": 447,
+   "imagem_a": 447
+  },
+  {
+   "ano": 2024,
+   "data": "2024-03-02",
+   "titulo": "5th Conference of Scientific Illuminism",
+   "texto": "The fifth edition was held on March 2, 2024, at the Golden Tower Pinheiros hotel, in São Paulo, and its organizers included Débora Chabes and Pedro Lamarão. It was the first edition with published proceedings (volume 1).",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Conferência do Iluminismo Científico, História",
+     "url": "https://www.iluminismocientifico.com.br/história",
+     "lido_em": "2026-11-05"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2025,
+   "data": "2025-02-15",
+   "titulo": "First Gnostic Mass in Brasília",
+   "texto": "A team from Quetzalcoatl, with Frater Dianus Luciferus, celebrated the first Mass in Brasília [1]. About four months later, the first initiations in the city followed [2]. Today the city has the Sothis Camp.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater Dianus Luciferus"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "O.T.O. Brasil — Novos Minervais em Brasília",
+     "url": "https://otobr.com/novos-minervais-grau-0o-em-brasilia/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "esplanada-dos-ministerios-a-noite.jpg",
+   "credito": "Dasfour2022 · CC BY-SA 4.0",
+   "imagem_l": 960,
+   "imagem_a": 640
+  },
+  {
+   "ano": 2025,
+   "data": "2025-03-08",
+   "titulo": "6th Conference of Scientific Illuminism",
+   "texto": "The sixth edition was held on March 8, 2025, at the Windsor Florida hotel, in Rio de Janeiro, and was organized by Pedro Lamarão, Rodolpho Toledo and Vinicius Rosa. The proceedings came out in volume 2.",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Conferência do Iluminismo Científico, História",
+     "url": "https://www.iluminismocientifico.com.br/história",
+     "lido_em": "2026-11-05"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2025,
+   "data": "2025-05-13",
+   "titulo": "Ethnography of the Quetzalcoatl Oasis (UFF)",
+   "texto": "Thaís Gomes Pinheiro presented at UFF (Fluminense Federal University) an undergraduate thesis in anthropology based on observation of the Quetzalcoatl Oasis between 2018 and 2021.",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Thaís Gomes Pinheiro"
+   ],
+   "fontes": [
+    {
+     "titulo": "EduCAPES — Ritos, linguagem e significados",
+     "url": "https://educapes.capes.gov.br/handle/capes/1057878?mode=full"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2025,
+   "data": "2025-06-26",
+   "titulo": "The series 'Raul Seixas: Eu Sou' premieres",
+   "texto": "Globoplay, the Brazilian streaming service, releases the miniseries about Raul’s life, on the 80th anniversary of his birth. The series shows the partnership with Paulo Coelho, occultism and the dictatorship’s repression.",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Gshow — Raul Seixas: Eu Sou estreia dia 26 de junho no Globoplay",
+     "url": "https://gshow.globo.com/globoplay/noticia/raul-seixas-eu-sou-estreia-dia-26-de-junho-no-globoplay-saiba-mais-sobre-a-serie-biografica.ghtml"
+    },
+    {
+     "titulo": "Wikipedia (pt) — Raul Seixas: Eu Sou",
+     "url": "https://pt.wikipedia.org/wiki/Raul_Seixas:_Eu_Sou"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "raul-seixas-1.jpg",
+   "credito": "Correio da Manhã (Arquivo Nacional) · Public domain",
+   "imagem_l": 700,
+   "imagem_a": 890
+  },
+  {
+   "ano": 2025,
+   "data": "2025-09-06",
+   "titulo": "1st Festival of the Great Work",
+   "texto": "The Festival da Grande Obra (Festival of the Great Work) presents itself as an artistic and spiritual celebration born from the union of members of several magickal collectives in Brazil, run by volunteers, with no sponsorship and not for profit. The first edition is said to have been on September 6, 2025, at the Espaço Cultural Alvenaria, in Perdizes, São Paulo, with an art exhibition and performances such as 'Iniciação' (Initiation), by the Templo de Andramelec, and 'A Consecução' (The Attainment), by the Oluas Companhia Uniarte. The festival’s website was offline when we checked (November 2026); these details come from the pages kept by the search engine.",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Festival da Grande Obra, official website. It did not open: Cloudflare 522 and connection closed in several attempts by curl, WebFetch and r.jina.ai. Details read only in the search engine snippets",
+     "url": "https://www.grandeobra.art.br/",
+     "lido_em": "2026-11-05"
+    },
+    {
+     "titulo": "Wayback Machine CDX: the only capture of the domain, on 2025-04-06 (301 redirect, no content)",
+     "url": "https://web.archive.org/cdx/search/cdx?url=grandeobra.art.br*&output=json",
+     "lido_em": "2026-11-05"
+    },
+    {
+     "titulo": "Instagram @alvenaria.art (Alvenaria Espaço Cultural Colaborativo; confirms the space exists)",
+     "url": "https://www.instagram.com/alvenaria.art/",
+     "lido_em": "2026-11-05"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2025,
+   "data": "2025-12-06",
+   "titulo": "30 years of the O.T.O. in Brazil",
+   "texto": "The National Section celebrated 30 years with a visit from David Shoemaker, who celebrated the Mass as bishop. According to the Section, there were 27 baptisms and 24 confirmations.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "David Shoemaker",
+    "Frater Hrw"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — 30 Anos de Luz, Vida, Amor e Liberdade",
+     "url": "https://otobr.com/30-anos-de-luz-vida-amor-e-liberdade-uma-celebracao-historica-na-secao-nacional-brasileira-da-o-t-o/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "retrato-david-shoemaker.jpg",
+   "credito": "Publicity photo (Llewellyn Worldwide) · Unknown",
+   "imagem_alt": "Portrait of David Shoemaker",
+   "imagem_l": 200,
+   "imagem_a": 200
+  },
+  {
+   "ano": 2025,
+   "data": null,
+   "titulo": "New bodies in Niterói and in Pará",
+   "texto": "The Supreme Council opened the Pantagruel Camp, in Niterói (Frater XPRW), and Amaru Mach'ay, in Ananindeua (Frater Azoth) [2]. Amaru Mach'ay is the first in the North region [1]. That same year, it closed Opus Solis, in Belo Horizonte [1].",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [
+    "Frater XPRW",
+    "Frater Azoth"
+   ],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "O.T.O. Brasil — Resoluções do Supremo Conselho (June 2025)",
+     "url": "https://otobr.com/resolucoes-do-supremo-conselho-jun-2025/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "mac-niteroi.jpg",
+   "credito": "Phx (Wikimedia Commons) · CC BY-SA 2.5",
+   "imagem_alt": "Niterói Contemporary Art Museum",
+   "imagem_l": 700,
+   "imagem_a": 525
+  },
+  {
+   "ano": 2025,
+   "data": null,
+   "titulo": "Penumbra reissues Motta: Book of the Law and Liber ABA",
+   "texto": "For Crowley’s 150th anniversary, Penumbra Livros published “Liber ABA – Magia em Quatro Partes” (Liber ABA – Magick in Four Parts), translated and annotated by Motta [3]. A bookstore listing gives this edition as the 2nd, from 2025 (832 pp.), made with the Sociedade Novo Aeon [2]. The same bookstore lists a bilingual Book of the Law with Motta’s translation (Penumbra, 2025, 144 pp.) [1].",
+   "categoria": "livro",
+   "brasil": true,
+   "pessoas": [
+    "Marcelo Ramos Motta"
+   ],
+   "fontes": [
+    {
+     "titulo": "Martins Fontes Paulista — O Livro da Lei (Penumbra, 2025)",
+     "url": "https://www.martinsfontespaulista.com.br/o-livro-da-lei-1132488/p"
+    },
+    {
+     "titulo": "Martins Fontes Paulista — Liber ABA (Penumbra/SNA, 2025)",
+     "url": "https://www.martinsfontespaulista.com.br/liber-aba---magia-em-quatro-partes-1132486/p"
+    },
+    {
+     "titulo": "Penumbra Livros — Liber ABA",
+     "url": "https://penumbralivros.com.br/nossos-livros/liber-aba/"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": "marcelo-ramos-motta-retrato.jpg",
+   "credito": null,
+   "imagem_alt": "Portrait of Marcelo Ramos Motta",
+   "imagem_l": 667,
+   "imagem_a": 1000
+  },
+  {
+   "ano": 2026,
+   "data": "2026-03-07",
+   "titulo": "7th Conference of Scientific Illuminism",
+   "texto": "The seventh edition was held on March 7, 2026, from 9 a.m. to 8 p.m., at the Golden Tower Pinheiros hotel, in São Paulo, and its organizers included Débora Chabes and Pedro Lamarão. The program had four papers: by Vinicius Pereira de Mesquita (Solve et Coagula and the formula 0 = 2), Cissa Melo (the pantacle of a Neophyte of the A∴A∴), Debora Chabes (Yoga93) and João Nahum (Crowley and Vivekananda). The proceedings came out in volume 3.",
+   "categoria": "cultura",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "Conferência do Iluminismo Científico, História",
+     "url": "https://www.iluminismocientifico.com.br/história",
+     "lido_em": "2026-11-05"
+    },
+    {
+     "titulo": "Sympla, Sétima Conferência do Iluminismo Científico",
+     "url": "https://www.sympla.com.br/evento/setima-conferencia-do-iluminismo-cientifico/3164292",
+     "lido_em": "2026-11-05"
+    }
+   ],
+   "confianca": "confirmed",
+   "imagem": null,
+   "credito": null
+  },
+  {
+   "ano": 2026,
+   "data": "2026-05",
+   "titulo": "The O.T.O. reaches Santos",
+   "texto": "Pansofia Camp opens in Santos, one more local body of the O.T.O. in Brazil [2]. The order also has bodies in Rio de Janeiro (Quetzalcoatl), Curitiba (Olho do Sol), Mairiporã (Sub Lege Libertas), Niterói (Pantagruel), Brasília (Sothis) and Ananindeua (Amaru Mach'ay) [1]. Brazil remains a National Section, without a Grand Lodge.",
+   "categoria": "ordem",
+   "brasil": true,
+   "pessoas": [],
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — home page",
+     "url": "https://otobr.com/"
+    },
+    {
+     "titulo": "Pansofia Camp",
+     "url": "https://pansofia-oto.com.br/"
+    }
+   ],
+   "confianca": "single source",
+   "imagem": "mairipora-sp-brasil.jpg",
+   "credito": "Own work, Humberto Do Lago Müller. · CC BY-SA 3.0",
+   "imagem_l": 800,
+   "imagem_a": 600
+  }
+ ]
+}

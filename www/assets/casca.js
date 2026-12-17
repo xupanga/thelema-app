@@ -36,6 +36,7 @@
         (i > 0 ? ls[i - 1] : b).focus(); e.preventDefault();
       }
     });
+    g.addEventListener('focusin', function (e) { if (!aberto(g) && e.target.matches && e.target.matches('input')) abre(g); });
     g.addEventListener('focusout', function (e) {
       if (!e.relatedTarget || !g.contains(e.relatedTarget)) fecha(g);
     });
@@ -67,7 +68,7 @@
     'archive.scarletwoman-oto.org', 'bdtd.ibict.br', 'ordemaa.org', 'quetzalcoatl-oto.org', 'scribatus.wordpress.com',
     'tarrdaniel.com', 'totss.org', 'thelema.com.br', 'iluminismocientifico.com.br', 'euclydeslacerda.org'
   ];
-  var NOSSO = /(^|\.)seuchaos\.com\.br$/i;
+  var NOSSO = /(^|\.)thelema\.wiki$/i;
   var ARQUIVO = /\.(pdf|epub|mobi|djvu?|txt|zip|rar|7z|json|xml|csv|jpe?g|png|gif|webp|svg|tiff?|mp3|mp4|ogg|webm|wav)$/i;
 
   function host(u) { return u.hostname.toLowerCase().replace(/^www\./, ''); }
@@ -121,7 +122,8 @@
     if (!u) return;
     // abre em nova aba, como os outros links: esta página fica aberta onde estava
     e.preventDefault();
-    var aqui = location.pathname.split('/').pop() || 'index.html';
+    // a página de volta, com a pasta da língua (en/...): fora.html fica na raiz
+    var aqui = location.pathname.replace(/^\/+/, '') || 'index.html';
     var dest = 'fora.html?u=' + encodeURIComponent(u.href) + '&de=' + encodeURIComponent(aqui + location.search + location.hash) + '&aba=1';
     var aba = window.open(dest, '_blank');
     if (aba) aba.opener = null; else location.href = dest.replace('&aba=1', '');
@@ -156,6 +158,14 @@
   var topo = document.querySelector('.topo');
   var ITENS = null, NOMES = {}, ORDEM = [], carregando = null, ativo = -1, abertos = {};
   var POR_GRUPO = 5;
+  // nas páginas em inglês, o índice só das páginas em inglês (assets/busca.en.json)
+  var EN = !/^pt/i.test(document.documentElement.lang);
+  // cada língua tem o índice das próprias páginas (assets/busca.en.json, busca.es.json…)
+  var LINGUA = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+  var T = EN ? { carregando: 'Loading…', erro: 'Search did not load. Check your connection and try again.', nada: 'Nothing found for',
+    um: '1 result', varios: ' results', mais: 'More ', em: ' in ', indice: 'assets/busca.' + LINGUA + '.json', loc: LINGUA }
+    : { carregando: 'Carregando…', erro: 'A busca não carregou. Confira a internet e tente de novo.', nada: 'Nada encontrado para',
+    um: '1 resultado', varios: ' resultados', mais: 'Mais ', em: ' em ', indice: 'assets/busca.json', loc: 'pt-BR' };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
   // "A∴A∴" vira "aa", "O.T.O." vira "oto", "Thelêmico" vira "thelemico"
@@ -189,8 +199,8 @@
 
   function carrega() {
     if (carregando) return carregando;
-    estado.textContent = 'Carregando…';
-    carregando = fetch('assets/busca.json', { cache: 'no-cache' }).then(function (r) {
+    estado.textContent = T.carregando;
+    carregando = fetch(T.indice, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
     }).then(function (d) {
@@ -202,7 +212,7 @@
       busca();
     }).catch(function () {
       carregando = null;
-      estado.textContent = 'A busca não carregou. Confira a internet e tente de novo.';
+      estado.textContent = T.erro;
     });
     return carregando;
   }
@@ -242,16 +252,16 @@
       if (p) (grupos[it.tipo] = grupos[it.tipo] || []).push({ it: it, p: p });
     });
     var tipos = Object.keys(grupos), total = 0;
-    tipos.forEach(function (t) { grupos[t].sort(function (a, b) { return b.p - a.p || a.it.titulo.localeCompare(b.it.titulo, 'pt-BR'); }); total += grupos[t].length; });
+    tipos.forEach(function (t) { grupos[t].sort(function (a, b) { return b.p - a.p || a.it.titulo.localeCompare(b.it.titulo, T.loc); }); total += grupos[t].length; });
     // o grupo com o resultado mais forte vem primeiro; empate segue a ordem fixa dos tipos
     tipos.sort(function (a, b) { return grupos[b][0].p - grupos[a][0].p || ORDEM.indexOf(a) - ORDEM.indexOf(b); });
     if (!total) {
       lista.innerHTML = '';
-      estado.textContent = 'Nada encontrado para “' + bruto + '”.';
+      estado.textContent = T.nada + ' “' + bruto + '”.';
       campo.setAttribute('aria-expanded', 'false');
       return;
     }
-    estado.textContent = total === 1 ? '1 resultado' : total + ' resultados';
+    estado.textContent = total === 1 ? T.um : total + T.varios;
     var n = 0;
     lista.innerHTML = tipos.map(function (t) {
       var g = grupos[t], mostra = abertos[t] ? g : g.slice(0, POR_GRUPO);
@@ -259,7 +269,7 @@
         return '<a class="busca-item" role="option" aria-selected="false" id="busca-op-' + (n++) + '" href="' + esc(r.it.url) + '"><b>' + realca(r.it.titulo, termos) + '</b>' +
           (r.it.trecho ? '<small>' + esc(r.it.trecho) + '</small>' : '') + '</a>';
       }).join('');
-      if (g.length > mostra.length) itens += '<button type="button" class="busca-mais" role="option" aria-selected="false" id="busca-op-' + (n++) + '" data-tipo="' + esc(t) + '">Mais ' + (g.length - mostra.length) + ' em ' + esc(NOMES[t] || t) + '</button>';
+      if (g.length > mostra.length) itens += '<button type="button" class="busca-mais" role="option" aria-selected="false" id="busca-op-' + (n++) + '" data-tipo="' + esc(t) + '">' + T.mais + (g.length - mostra.length) + T.em + esc(NOMES[t] || t) + '</button>';
       return '<div class="busca-grupo" role="group" aria-labelledby="busca-g-' + esc(t) + '"><h3 id="busca-g-' + esc(t) + '">' + esc(NOMES[t] || t) + ' <span aria-hidden="true">· ' + g.length + '</span></h3>' + itens + '</div>';
     }).join('');
     campo.setAttribute('aria-expanded', 'true');
@@ -322,6 +332,30 @@
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
     e.preventDefault(); abre();
   });
+})();
+
+/* ---------- rodapé: no celular, cada coluna abre e fecha pelo título; no computador fica tudo aberto ---------- */
+(function () {
+  var rod = document.querySelector('.rodape'); if (!rod || !window.matchMedia) return;
+  var bts = [].slice.call(rod.querySelectorAll('.rodape-abre')); if (!bts.length) return;
+  var mq = window.matchMedia('(max-width: 760px)');
+  function col(b) { return b.closest('.rodape-col'); }
+  function arruma() {
+    bts.forEach(function (b) {
+      if (mq.matches) b.setAttribute('aria-expanded', col(b).classList.contains('aberta') ? 'true' : 'false');
+      else b.removeAttribute('aria-expanded');
+    });
+  }
+  rod.classList.add('dobra');
+  bts.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!mq.matches) return;
+      var c = col(b), abre = !c.classList.contains('aberta');
+      c.classList.toggle('aberta', abre); b.setAttribute('aria-expanded', abre ? 'true' : 'false');
+    });
+  });
+  if (mq.addEventListener) mq.addEventListener('change', arruma); else if (mq.addListener) mq.addListener(arruma);
+  arruma();
 })();
 
 /* Doar: o link do topo, da gaveta e do rodapé só aparece se /api/doar/cripto tiver pelo menos uma moeda com endereço.

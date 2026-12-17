@@ -3,80 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Mapa mundial da A∴A∴ e da O.T.O.: linhagens, corpos e contatos | thelema.wiki</title>
-  <meta name="description" content="Mapa interativo das linhagens ativas da A∴A∴ e dos corpos da O.T.O. no mundo, com história, site e contato público de cada um. Também mostra outras ordens thelêmicas.">
+  <!-- casca:cabeca -->
+  <meta name="apple-itunes-app" content="app-id=6845907540">
+  <script>(function(){function v(){if(window.Capacitor)document.documentElement.classList.add('em-app');}v();document.addEventListener('DOMContentLoaded',v);})();</script>
+  <style>.em-app .so-fora-do-app{display:none!important}</style>
+  <!-- /casca:cabeca -->
+  <title>Mapa astral thelêmico: o seu céu no 777 e no Tarô de Thoth | thelema.wiki</title>
+  <meta name="description" content="Faça o seu mapa astral thelêmico: Sol, Lua, Ascendente e planetas com as cartas do Tarô de Thoth, as cores e os deuses do Liber 777 e a sua data de nascimento…">
   <meta name="theme-color" content="#050506">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' rx='22' fill='%23050506'/%3E%3Ccircle r='26' fill='none' stroke='%23d9b36c' stroke-width='5'/%3E%3Cpath d='M-26 0H26M0-26C-14-10-14 10 0 26 14 10 14-10 0-26' fill='none' stroke='%23d9b36c' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' rx='22' fill='%23050506'/%3E%3Ccircle r='22' fill='%23d9b36c'/%3E%3C/svg%3E">
   <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/vendor/leaflet-1.9.4/leaflet.css">
-  <link rel="stylesheet" href="assets/site.css?v=20261128b">
-  <link rel="stylesheet" href="assets/ferramentas.css?v=20261113a">
-  <script src="assets/site.js?v=20261111a" defer></script>
-  <script src="assets/vendor/leaflet-1.9.4/leaflet.js" defer></script>
-  <script src="assets/mapa.js?v=20261127g" defer></script>
-  <style>
-    .mapa-casca { display: grid; grid-template-columns: 380px 1fr; gap: 0; border: 1px solid var(--linha); border-radius: var(--raio); overflow: hidden; height: min(78vh, 760px); min-height: 520px; background: var(--bg-2); }
-    @media (max-width: 900px) { .mapa-casca { grid-template-columns: 1fr; grid-template-rows: 55vh auto; height: auto; } .mapa-lado { order: 2; max-height: none; } }
-    #mapa { width: 100%; height: 100%; min-height: 55vh; background: var(--bg-2); }
-    .mapa-lado { display: grid; grid-template-rows: auto auto 1fr; min-height: 0; border-right: 1px solid var(--linha); }
-    .mapa-lado .topo-lado { padding: 16px; border-bottom: 1px solid var(--linha); display: grid; gap: 10px; }
-    .mapa-lado .campo { margin: 0; }
-    .lista-mapa { list-style: none; margin: 0; padding: 6px; overflow: auto; min-height: 0; max-height: 100%; }
-    @media (max-width: 900px) { .lista-mapa { max-height: 60vh; } }
-    .lista-mapa li button { width: 100%; text-align: left; display: grid; grid-template-columns: 12px 1fr; gap: 10px; align-items: start; padding: 10px; border: 0; background: none; border-radius: 10px; cursor: pointer; transition: background .2s; }
-    .lista-mapa li button:hover, .lista-mapa li button:focus-visible, .lista-mapa li button[aria-current] { background: rgba(217, 179, 108, .09); }
-    .lista-mapa .ponto { width: 10px; height: 10px; border-radius: 50%; margin-top: 6px; }
-    .lista-mapa b { font-weight: 500; display: block; }
-    .lista-mapa small { color: var(--apagado); }
-    .ficha-org { padding: 18px; border-bottom: 1px solid var(--linha); display: none; gap: 8px; max-height: 46vh; overflow: auto; }
-    .ficha-org.aberta { display: grid; animation: janela-entra .35s var(--ease) both; }
-    .ficha-org h3 { font-family: var(--serif); font-size: 1.6rem; margin: 0; line-height: 1.05; }
-    .ficha-org p { margin: 0; color: var(--tinta-2); font-size: .92rem; }
-    .ficha-org .links { display: flex; flex-wrap: wrap; gap: 8px; }
-    .ficha-org .links a { font-size: .8rem; padding: 7px 12px; border-radius: 99px; border: 1px solid var(--linha-forte); text-decoration: none; transition: border-color .2s, background .2s; }
-    .ficha-org .links a:hover { border-color: var(--ouro); background: rgba(217, 179, 108, .08); }
-    .marca-fonte { display: inline; font-size: .72em; line-height: 1; vertical-align: super; padding: 6px 1px; color: var(--ouro-claro); text-decoration: none; white-space: nowrap; }
-    .marca-fonte:hover, .marca-fonte:focus-visible { text-decoration: underline; }
-    .fontes-tit { margin: .6em 0 0 !important; font-size: .74rem !important; letter-spacing: .08em; text-transform: uppercase; color: var(--apagado) !important; }
-    .lista-fontes { margin: .2em 0 0; padding-left: 1.7em; font-size: .84rem; color: var(--tinta-2); }
-    .lista-fontes li, .fontes-um { margin: .15em 0; padding: 2px 4px; border-radius: 6px; transition: background .3s; overflow-wrap: anywhere; }
-    .fontes-um { font-size: .84rem; color: var(--tinta-2); }
-    .lista-fontes li.realce, .fontes-um.realce { background: rgba(217, 179, 108, .2); }
-    .legenda { display: flex; flex-wrap: wrap; gap: 14px; font-size: .8rem; color: var(--tinta-2); margin-top: 14px; }
-    .legenda i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
-    /* leaflet no tema escuro */
-    .leaflet-container { font-family: var(--sans); }
-    html:not([data-tema="claro"]) .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.35); }
-    .ficha-org, .ficha-org * { min-width: 0; overflow-wrap: anywhere; }
-    .ficha-org { overflow-x: hidden; }
-    .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--bg-3); color: var(--tinta); border: 1px solid var(--linha-forte); }
-    .leaflet-popup-content { margin: 12px 14px; font-size: .86rem; }
-    .leaflet-popup-content b { font-family: var(--serif); font-size: 1.15rem; }
-    .leaflet-control-zoom a { background: var(--bg-3) !important; color: var(--tinta) !important; border-color: var(--linha-forte) !important; }
-    .leaflet-control-attribution { background: rgba(var(--fundo-rgb), .7) !important; color: var(--apagado) !important; }
-    .leaflet-control-attribution a { color: var(--tinta-2) !important; }
-    .marca-org { border-radius: 50%; border: 2px solid rgba(var(--fundo-rgb), .9); box-shadow: 0 0 0 1px rgba(var(--claro-rgb), .35); transition: transform .2s; }
-    .marca-org:hover { transform: scale(1.35); }
-    .grupo-org { display: grid; place-items: center; border-radius: 50%; font: 600 .75rem var(--mono); color: #140e04; background: var(--grad-ouro); box-shadow: 0 0 0 4px rgba(217, 179, 108, .25); }
-  </style>
+  <link rel="stylesheet" href="assets/site.css?v=20261218a">
+  <link rel="stylesheet" href="assets/ferramentas.css?v=20261212a">
+  <link rel="stylesheet" href="assets/redes.css?v=20261214a">
+  <link rel="stylesheet" href="assets/mapa-astral.css?v=20261214a">
+  <script src="assets/site.js?v=20261218b" defer></script>
+  <script src="assets/thelema-calc.js?v=20261218a" defer></script>
+  <script src="assets/mapa-astral-calc.js?v=20261212a" defer></script>
+  <script src="assets/thoth-cartas.js?v=20261105" defer></script>
+  <script src="assets/redes.js?v=20261218a" defer></script>
+  <script src="assets/mapa-astral.js?v=20261218a" defer></script>
   <!-- seo -->
-  <link rel="canonical" href="https://thelema.wiki/mapa.html">
+  <link rel="canonical" href="https://thelema.wiki/mapa">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="thelema.wiki">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Mapa mundial da A∴A∴ e da O.T.O.: linhagens, corpos e contatos">
-  <meta property="og:description" content="Mapa interativo das linhagens ativas da A∴A∴ e dos corpos da O.T.O. no mundo, com história, site e contato público de cada um. Também mostra outras ordens thelêmicas.">
-  <meta property="og:url" content="https://thelema.wiki/mapa.html">
+  <meta property="og:title" content="Mapa astral thelêmico: o seu céu no 777 e no Tarô de Thoth">
+  <meta property="og:description" content="Faça o seu mapa astral thelêmico: Sol, Lua, Ascendente e planetas com as cartas do Tarô de Thoth, as cores e os deuses do Liber 777 e a sua data de nascimento…">
+  <meta property="og:url" content="https://thelema.wiki/mapa">
   <meta property="og:image" content="https://thelema.wiki/img/web/aleister-crowley-2-700.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "thelema.wiki", "item": "https://thelema.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Mapa mundial da A∴A∴ e da O.T.O.: linhagens, corpos e contatos", "item": "https://thelema.wiki/mapa.html"}]}</script>
+  <link rel="alternate" hreflang="pt-BR" href="https://thelema.wiki/mapa">
+  <link rel="alternate" hreflang="en" href="https://thelema.wiki/en/mapa">
+  <link rel="alternate" hreflang="es" href="https://thelema.wiki/es/mapa">
+  <link rel="alternate" hreflang="fr" href="https://thelema.wiki/fr/mapa">
+  <link rel="alternate" hreflang="de" href="https://thelema.wiki/de/mapa">
+  <link rel="alternate" hreflang="it" href="https://thelema.wiki/it/mapa">
+  <link rel="alternate" hreflang="x-default" href="https://thelema.wiki/mapa">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "thelema.wiki", "item": "https://thelema.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Mapa astral thelêmico: o seu céu no 777 e no Tarô de Thoth", "item": "https://thelema.wiki/mapa"}]}</script>
   <!-- /seo -->
 </head>
-<body>
+<body class="pg-ferramenta">
   <!-- casca:topo -->
-  <link rel="stylesheet" href="assets/casca.css?v=20261211a">
-  <script src="assets/casca.js?v=20261211a" defer></script>
-  <script>try{var q=/[?&]tema=(claro|escuro)/.exec(location.search);var t=q?q[1]:localStorage.getItem('thelema.tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='claro';if(t==='claro')document.documentElement.setAttribute('data-tema','claro');}catch(e){}</script>
+  <link rel="stylesheet" href="assets/casca.css?v=20261217c">
+  <script src="assets/casca.js?v=20261217c" defer></script>
+  <script>try{var q=/[?&]tema=(claro|medio|escuro)/.exec(location.search);var t=q?q[1]:localStorage.getItem('thelema.tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='claro';if(t==='claro'||t==='medio')document.documentElement.setAttribute('data-tema',t);}catch(e){}</script>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
   <div class="progresso" aria-hidden="true"></div>
   <header class="topo">
@@ -84,12 +55,12 @@
       <a class="marca" href="index.html" aria-label="thelema.wiki, início"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
       <nav class="nav" aria-label="Menu principal">
         <div class="nav-grupo">
-          <a class="nav-g" href="ferramentas.html">Ferramentas</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ferramentas" aria-label="Ferramentas: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="nav-g atual" href="ferramentas.html">Ferramentas</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ferramentas" aria-label="Ferramentas: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <ul class="nav-sub nav-mega" id="sub-ferramentas">
-            <li class="mega-grupo"><p class="sub-titulo" id="m-arvore">Árvore da Vida e Cabala</p><ul aria-labelledby="m-arvore"><li><a href="777.html">Árvore da Vida</a></li><li><a href="ferramenta_gematria.html">Gematria</a></li></ul></li>
-            <li class="mega-grupo"><p class="sub-titulo" id="m-taro">Tarô</p><ul aria-labelledby="m-taro"><li><a href="oraculo.html">Oráculo de Thoth</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-arvore">Árvore da Vida e Cabala</p><ul aria-labelledby="m-arvore"><li><a href="777.html">Árvore da Vida</a></li><li><a href="gematria.html">Gematria do seu nome</a></li><li><a href="mote.html">Mote mágico</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-taro">Tarô</p><ul aria-labelledby="m-taro"><li><a href="oraculo.html">Oráculo de Thoth</a></li><li><a href="guia-tarot.html">Guia do Tarô de Thoth</a></li></ul></li>
             <li class="mega-grupo"><p class="sub-titulo" id="m-rituais">Rituais</p><ul aria-labelledby="m-rituais"><li><a href="ritual.html">Ritual do Pentagrama</a></li><li><a href="ritual-resh.html">Liber Resh</a></li><li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li><li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li></ul></li>
-            <li class="mega-grupo"><p class="sub-titulo" id="m-dia">Dia mágico e astrologia</p><ul aria-labelledby="m-dia"><li><a href="agora.html">O dia mágico, agora</a></li><li><a href="data-magica.html">Data mágica</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-dia">Dia mágico e astrologia</p><ul aria-labelledby="m-dia"><li><a href="mapa.html" aria-current="page">Mapa astral thelêmico</a></li><li><a href="agora.html">O dia mágico, agora</a></li><li><a href="data-magica.html">Data mágica</a></li><li><a href="feriados.html">Feriados thelêmicos</a></li></ul></li>
             <li class="mega-grupo"><p class="sub-titulo" id="m-pratica">Prática</p><ul aria-labelledby="m-pratica"><li><a href="silencio.html">Silêncio e diário</a></li><li><a href="sigilo.html">Gerador de sigilos</a></li><li><a href="pratica.html">Cronômetro de prática</a></li></ul></li>
             <li class="mega-mais"><ul><li><a href="artigos.html">Rituais e artigos em texto</a></li><li><a href="ferramentas.html">Todas as ferramentas</a></li></ul></li>
           </ul>
@@ -97,42 +68,74 @@
         <div class="nav-grupo">
           <a class="nav-g" href="historia.html">História</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-historia" aria-label="História: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <ul class="nav-sub" id="sub-historia">
-            <li><a href="historia.html">A história no Brasil</a></li>
-            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+            <li><a href="thelema-no-mundo.html">Thelema no mundo</a></li>
+            <li><a href="historia.html">Thelema no Brasil</a></li>
+            <li><a href="marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
             <li><a href="thelemitas.html">Thelemitas</a></li>
+            <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
             <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
             <li><a href="internet-br.html">Thelema na internet antiga</a></li>
           </ul>
         </div>
         <div class="nav-grupo">
-          <a class="nav-g atual" href="mapa.html">Ordens</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ordens" aria-label="Ordens: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="nav-g" href="mapa-ordens.html">Ordens</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ordens" aria-label="Ordens: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <ul class="nav-sub" id="sub-ordens">
             <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
             <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
             <li><a href="oto.html">O.T.O. no Brasil</a></li>
-            <li><a href="mapa.html" aria-current="page">Mapa das ordens</a></li>
+            <li><a href="mapa-ordens.html">Mapa das ordens</a></li>
           </ul>
         </div>
-        <div class="nav-grupo">
-          <a class="nav-g" href="textos.html">Livros</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-livros" aria-label="Livros: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <ul class="nav-sub" id="sub-livros">
-            <li><a href="textos.html">Livros sagrados</a></li>
-            <li><a href="biblioteca.html">Biblioteca</a></li>
-            <li><a href="magick_tp.html">Guia do livro Magick</a></li>
-            <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
-            <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
-            <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
-            <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
-            <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
-            <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
-            <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
-          </ul>
+        <div class="nav-grupo ml-grupo-livros">
+          <a class="nav-g" href="estante.html">Livros</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-livros" aria-label="Livros: abrir o submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-sub ml-mega" id="sub-livros">
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-ler">Ler no site</p>
+              <ul aria-labelledby="mm-ler">
+                <li><a class="ml-mega-grande" href="estante.html#sagrados" data-ml-cat="sagrados"><span class="ml-mini-num" aria-hidden="true">CCXX</span><span><b>Livros sagrados</b><small>Em português e inglês</small></span></a></li>
+                <li><a class="ml-mega-grande" href="estante.html#livro-texto-liber-al" data-ml-livro="texto-liber-al"><span class="ml-mini-num" aria-hidden="true">AL</span><span><b>Liber AL vel Legis</b><small>Português e inglês, PDF para baixar</small></span></a></li>
+                <li><a class="ml-mega-grande" href="magick_tp.html"><span class="ml-mini-num" aria-hidden="true">M</span><span><b>Guia do livro Magick</b><small>Capítulo por capítulo, com glossário</small></span></a></li>
+              </ul>
+              <p class="sub-titulo" id="mm-niv">Por nível</p>
+              <ul class="ml-mega-chips" aria-labelledby="mm-niv">
+                <li><a href="estante.html?nivel=1#estante" data-ml-filtro="nivel=1"><i class="ml-pontos" aria-hidden="true"><b></b><b class="v"></b><b class="v"></b></i>Iniciante</a></li><li><a href="estante.html?nivel=2#estante" data-ml-filtro="nivel=2"><i class="ml-pontos" aria-hidden="true"><b></b><b></b><b class="v"></b></i>Intermediário</a></li><li><a href="estante.html?nivel=3#estante" data-ml-filtro="nivel=3"><i class="ml-pontos" aria-hidden="true"><b></b><b></b><b></b></i>Avançado</a></li>
+              </ul>
+              <p class="sub-titulo" id="mm-tema">Por tema</p>
+              <ul class="ml-mega-chips" aria-labelledby="mm-tema">
+                <li><a href="estante.html?tema=aa#estante" data-ml-filtro="tema=aa">A∴A∴</a></li><li><a href="estante.html?tema=oto#estante" data-ml-filtro="tema=oto">O.T.O.</a></li><li><a href="estante.html?tema=pratica#estante" data-ml-filtro="tema=pratica">Prática</a></li><li><a href="estante.html?tema=literatura#estante" data-ml-filtro="tema=literatura">Literatura</a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-est">Estantes</p>
+              <ul class="ml-mega-estantes" aria-labelledby="mm-est">
+                <li><a href="estante.html?estante=sagrados#estante" data-ml-cat="sagrados"><i class="ml-cor-sagrados" aria-hidden="true"></i>Livros sagrados</a></li><li><a href="estante.html?estante=thelema#estante" data-ml-cat="thelema"><i class="ml-cor-thelema" aria-hidden="true"></i>Thelema</a></li><li><a href="estante.html?estante=magia#estante" data-ml-cat="magia"><i class="ml-cor-magia" aria-hidden="true"></i>Magia</a></li><li><a href="estante.html?estante=yoga#estante" data-ml-cat="yoga"><i class="ml-cor-yoga" aria-hidden="true"></i>Yoga e meditação</a></li><li><a href="estante.html?estante=tarot#estante" data-ml-cat="tarot"><i class="ml-cor-tarot" aria-hidden="true"></i>Tarô</a></li><li><a href="estante.html?estante=cabala#estante" data-ml-cat="cabala"><i class="ml-cor-cabala" aria-hidden="true"></i>Cabala</a></li><li><a href="estante.html?estante=poesia#estante" data-ml-cat="poesia"><i class="ml-cor-poesia" aria-hidden="true"></i>Poesia</a></li><li><a href="estante.html?estante=romance#estante" data-ml-cat="romance"><i class="ml-cor-romance" aria-hidden="true"></i>Romances</a></li><li><a href="estante.html?estante=relacionados#estante" data-ml-cat="relacionados"><i class="ml-cor-relacionados" aria-hidden="true"></i>Clássicos relacionados</a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-pac">Pacotes de leitura</p>
+              <ul aria-labelledby="mm-pac">
+                <li><a class="ml-mega-pac" href="estante.html#pacote-estudante-aa"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/liber-lxi-pt.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/relato-aa-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Estudante da A∴A∴</span></a></li><li><a class="ml-mega-pac" href="estante.html#pacote-essenciais"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/law-of-liberty.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/liber-legis-1909.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Essenciais de Thelema</span></a></li><li><a class="ml-mega-pac" href="estante.html#pacote-yoga-meditacao"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/book-four.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/equinox-i-1.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Yoga e meditação</span></a></li><li><a class="ml-mega-pac" href="estante.html#pacote-cabala-777"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/liber-777-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Cabala e 777</span></a></li><li><a class="ml-mega-pac" href="estante.html#pacote-taro-thoth"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/equinox-i-8.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/liber-777-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Tarô de Thoth</span></a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col ml-mega-baixar">
+              <p class="sub-titulo" id="mm-bx">Baixar sem abrir</p>
+              <ul aria-labelledby="mm-bx">
+                <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF · 187 KB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF · 187 KB</small></a></li><li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li><li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+              </ul>
+            </div>
+            <form class="ml-mega-pe" action="estante.html" method="get" role="search">
+              <span class="ml-mega-leque" aria-hidden="true"><img src="img/capas/book-four.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/equinox-i-1.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/book-of-lies.jpg" alt="" width="260" height="334" loading="lazy"></span>
+              <label class="sr" for="ml-mega-busca">Buscar livro</label>
+              <input id="ml-mega-busca" name="q" type="search" placeholder="Buscar livro: Equinox, Goetia, Pessoa…" autocomplete="off">
+              <a class="ml-mega-todos" href="estante.html">Ver todos os livros <span aria-hidden="true">→</span></a>
+            </form>
+          </div>
         </div>
         <a class="nav-d" href="espelhos.html">Espelhos</a>
         <a class="nav-d" href="doar.html" data-doar hidden>Doar</a>
       </nav>
       <button class="busca-botao" type="button" aria-expanded="false" aria-controls="busca-painel" aria-label="Buscar no site"><svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar</span></button>
-      <button class="tema-botao" type="button" aria-label="Mudar para o tema claro" title="Tema claro ou escuro"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <details class="lingua-menu"><summary class="lingua-botao" aria-label="Idioma · Language" title="Idioma · Language">PT</summary><div class="lingua-lista"><a href="/mapa.html" hreflang="pt-BR" lang="pt-BR" data-lingua="pt" aria-current="page"><b>PT</b>Português</a><a href="/en/mapa.html" hreflang="en" lang="en" data-lingua="en"><b>EN</b>English</a><a href="/es/mapa.html" hreflang="es" lang="es" data-lingua="es"><b>ES</b>Español</a><a href="/fr/mapa.html" hreflang="fr" lang="fr" data-lingua="fr"><b>FR</b>Français</a><a href="/de/mapa.html" hreflang="de" lang="de" data-lingua="de"><b>DE</b>Deutsch</a><a href="/it/mapa.html" hreflang="it" lang="it" data-lingua="it"><b>IT</b>Italiano</a></div></details><button class="tema-botao" type="button" aria-label="Mudar para o tema claro" title="Tema: claro (Hadit), crepúsculo ou escuro (Nuit)"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="meio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 5a7 7 0 0 0 0 14Z" fill="currentColor"/></svg></button>
       <button class="menu-botao" type="button" aria-expanded="false" aria-controls="gaveta"><i aria-hidden="true"></i>Menu</button>
     </div>
     <div class="busca-painel" id="busca-painel" hidden>
@@ -161,17 +164,21 @@
         <ul>
           <li class="sub-titulo">Árvore da Vida e Cabala</li>
           <li><a href="777.html">Árvore da Vida</a></li>
-          <li><a href="ferramenta_gematria.html">Gematria</a></li>
+          <li><a href="gematria.html">Gematria do seu nome</a></li>
+          <li><a href="mote.html">Mote mágico</a></li>
           <li class="sub-titulo">Tarô</li>
           <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+          <li><a href="guia-tarot.html">Guia do Tarô de Thoth</a></li>
           <li class="sub-titulo">Rituais</li>
           <li><a href="ritual.html">Ritual do Pentagrama</a></li>
           <li><a href="ritual-resh.html">Liber Resh</a></li>
           <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
           <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
           <li class="sub-titulo">Dia mágico e astrologia</li>
+          <li><a href="mapa.html" aria-current="page">Mapa astral thelêmico</a></li>
           <li><a href="agora.html">O dia mágico, agora</a></li>
           <li><a href="data-magica.html">Data mágica</a></li>
+          <li><a href="feriados.html">Feriados thelêmicos</a></li>
           <li class="sub-titulo">Prática</li>
           <li><a href="silencio.html">Silêncio e diário</a></li>
           <li><a href="sigilo.html">Gerador de sigilos</a></li>
@@ -184,9 +191,11 @@
       <section>
         <h2>História</h2>
         <ul>
-          <li><a href="historia.html">A história no Brasil</a></li>
-          <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
+          <li><a href="thelema-no-mundo.html">Thelema no mundo</a></li>
+          <li><a href="historia.html">Thelema no Brasil</a></li>
+          <li><a href="marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
           <li><a href="thelemitas.html">Thelemitas</a></li>
+          <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
           <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
           <li><a href="internet-br.html">Thelema na internet antiga</a></li>
         </ul>
@@ -197,22 +206,20 @@
           <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
           <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
           <li><a href="oto.html">O.T.O. no Brasil</a></li>
-          <li><a href="mapa.html" aria-current="page">Mapa das ordens</a></li>
+          <li><a href="mapa-ordens.html">Mapa das ordens</a></li>
         </ul>
       </section>
-      <section>
+      <section class="ml-gaveta">
         <h2>Livros</h2>
         <ul>
-          <li><a href="textos.html">Livros sagrados</a></li>
-          <li><a href="biblioteca.html">Biblioteca</a></li>
+          <li><a href="estante.html">Todos os livros</a></li>
+          <li><a href="estante.html#sagrados" data-ml-cat="sagrados">Livros sagrados</a></li>
+          <li><a href="estante.html#livro-texto-liber-al" data-ml-livro="texto-liber-al">Liber AL vel Legis</a></li>
           <li><a href="magick_tp.html">Guia do livro Magick</a></li>
-          <li class="sub-titulo" aria-hidden="true">Baixar sem abrir</li>
-          <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF</small></a></li>
-          <li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li>
-          <li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li>
-          <li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li>
-          <li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li>
-          <li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
+          <li class="sub-titulo">Estantes</li>
+          <li class="ml-gaveta-chips"><a href="estante.html?estante=thelema#estante" data-ml-cat="thelema"><i class="ml-cor-thelema" aria-hidden="true"></i>Thelema</a><a href="estante.html?estante=magia#estante" data-ml-cat="magia"><i class="ml-cor-magia" aria-hidden="true"></i>Magia</a><a href="estante.html?estante=yoga#estante" data-ml-cat="yoga"><i class="ml-cor-yoga" aria-hidden="true"></i>Yoga e meditação</a><a href="estante.html?estante=tarot#estante" data-ml-cat="tarot"><i class="ml-cor-tarot" aria-hidden="true"></i>Tarô</a><a href="estante.html?estante=cabala#estante" data-ml-cat="cabala"><i class="ml-cor-cabala" aria-hidden="true"></i>Cabala</a><a href="estante.html?estante=poesia#estante" data-ml-cat="poesia"><i class="ml-cor-poesia" aria-hidden="true"></i>Poesia</a><a href="estante.html?estante=romance#estante" data-ml-cat="romance"><i class="ml-cor-romance" aria-hidden="true"></i>Romances</a><a href="estante.html?estante=relacionados#estante" data-ml-cat="relacionados"><i class="ml-cor-relacionados" aria-hidden="true"></i>Clássicos relacionados</a></li>
+          <li class="sub-titulo">Baixar sem abrir</li>
+          <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Baixar: O Livro da Lei (PDF · 187 KB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>O Livro da Lei</span> <small>PDF · 187 KB</small></a></li><li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Baixar: Magick em Teoria e Prática (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick em Teoria e Prática</span> <small>PDF · 2,9 MB</small></a></li><li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Baixar: Os livros sagrados (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Os livros sagrados</span> <small>ZIP · 1,2 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Baixar: Tudo em português (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em português</span> <small>ZIP · 65 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Baixar: Tudo em inglês, 1 de 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 1 de 2</span> <small>ZIP · 173 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Baixar: Tudo em inglês, 2 de 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tudo em inglês, 2 de 2</span> <small>ZIP · 219 MB</small></a></li>
         </ul>
       </section>
     </div>
@@ -222,45 +229,79 @@
     <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Início</a>
     <a href="ferramentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14.2 9.8 20.5 12 14.2 14.2 12 20.5 9.8 14.2 3.5 12 9.8 9.8Z"/></svg>Ferramentas</a>
     <a href="historia.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>História</a>
-    <a href="textos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>Livros</a>
+    <a href="estante.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>Livros</a>
     <button type="button" onclick="document.querySelector('.menu-botao').click()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Mais</button>
   </nav>
   <nav class="migalha" aria-label="Você está em">
-    <ol class="caixa"><li><a href="index.html">Início</a></li><li><span aria-current="page">Mapa das ordens</span></li></ol>
+    <ol class="caixa"><li><a href="index.html">Início</a></li><li><a href="ferramentas.html">Ferramentas</a></li><li><span aria-current="page">Mapa astral thelêmico</span></li></ol>
   </nav>
   <!-- /casca:topo -->
+
   <main id="conteudo">
-    <section class="abertura">
+    <section class="abertura m-abertura">
       <div class="caixa">
-        <h1 class="sr">Thelema no <em>mundo</em></h1>
-        <div class="pilulas" id="camadas" role="group" aria-label="Camadas do mapa" style="margin-top:20px">
-          <button type="button" data-camada="todas" aria-pressed="true">Tudo</button>
-          <button type="button" data-camada="aa" aria-pressed="false">A∴A∴</button>
-          <button type="button" data-camada="oto" aria-pressed="false">O.T.O.</button>
-          <button type="button" data-camada="outras" aria-pressed="false">Outras ordens</button>
-        </div>
-        <div class="legenda"><span><i style="background:#f0c040"></i>A∴A∴ (linhagens)</span><span><i style="background:#e0874a"></i>O.T.O. · Grandes Lojas e seções</span><span><i style="background:#c9734a"></i>O.T.O. · corpos locais</span><span><i style="background:#8fa6c9"></i>Outras ordens</span></div>
-      </div>
-    </section>
-    <section class="caixa" style="padding-bottom:30px">
-      <div class="mapa-casca">
-        <aside class="mapa-lado">
-          <div class="topo-lado">
-            <div class="campo"><label for="busca-mapa" class="sr">Buscar</label><input id="busca-mapa" type="search" placeholder="Buscar país, cidade ou nome…"></div>
-            <p class="nota-pe" id="contagem" aria-live="polite" style="margin:0"></p>
+        <h1 class="sr">Mapa astral thelêmico</h1>
+        <p class="m-ordens nota-pe"><a href="mapa-ordens.html">Procurava o mapa das ordens? →</a></p>
+
+        <form class="painel m-form" id="form-mapa" novalidate autocomplete="off">
+          <div class="m-campos">
+            <div class="campo m-c-nome"><label for="nome">Nome</label><input id="nome" type="text" maxlength="60" placeholder="Pode deixar em branco"></div>
+            <div class="campo m-c-data"><label for="data">Data de nascimento</label><input id="data" type="text" inputmode="numeric" placeholder="dd/mm/aaaa" aria-describedby="data-msg" spellcheck="false" required><small class="m-msg" id="data-msg" aria-live="polite"></small></div>
+            <div class="campo m-c-hora"><label for="hora">Hora</label><input id="hora" type="text" inputmode="numeric" placeholder="hh:mm" aria-describedby="hora-msg" spellcheck="false" required><small class="m-msg" id="hora-msg" aria-live="polite"></small>
+              <label class="m-sem"><input type="checkbox" id="sem-hora"> Não sei a hora</label></div>
+            <div class="campo m-c-cidade"><label for="cidade">Cidade onde nasceu</label>
+              <div class="m-cidade"><input id="cidade" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cidade-lista" placeholder="Escreva e escolha na lista" spellcheck="false">
+                <ul id="cidade-lista" role="listbox" hidden></ul></div>
+              <small class="nota-pe" id="fuso-info"></small></div>
           </div>
-          <div class="ficha-org" id="ficha" aria-live="polite"></div>
-          <ul class="lista-mapa" id="lista"></ul>
-        </aside>
-        <div id="mapa" role="application" aria-label="Mapa mundial"></div>
+          <p class="m-erro" id="form-erro" role="alert" hidden></p>
+          <div class="linha-botoes m-form-botoes">
+            <button class="botao cheio principal" type="submit"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1" opacity=".6"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>Ver o meu mapa</button>
+          </div>
+          <p class="nota-pe m-privado"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2M3.5 7h9v6.5h-9z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg> A conta é feita aqui no aparelho. A data, a hora e a cidade não saem dele.</p>
+        </form>
+
+        <div class="m-listas">
+          <section class="m-lista" id="guardados" hidden aria-labelledby="t-guardados">
+            <h2 class="passo-num" id="t-guardados">Guardados neste aparelho</h2>
+            <div class="pilulas" id="guardados-lista"></div>
+          </section>
+          <section class="m-lista" aria-labelledby="t-exemplos">
+            <h2 class="passo-num" id="t-exemplos">Exemplos: o mapa de thelemitas e ocultistas</h2>
+            <div class="m-exemplos" id="exemplos"></div>
+          </section>
+        </div>
       </div>
-      <p class="nota-pe" style="margin-top:14px">Os pontos ficam no centro da cidade, não no endereço. Só aparecem contatos públicos das organizações. Pertencer ou não a uma linhagem é assunto de cada ordem: as disputas de legitimidade são citadas, sem tomar partido. Dados conferidos em novembro de 2026; contatos mudam, então confira no site oficial.</p>
     </section>
-    <section class="caixa" style="padding-bottom:80px" id="aa-historias">
-      <div class="cabeca-secao"><span class="olho">As linhagens</span><h2 class="titulo">A A∴A∴ e seus <em>ramos</em></h2></div>
-      <div class="pessoas-grade" id="cartoes-aa"></div>
+
+    <section class="caixa m-resultado-caixa">
+      <div id="resultado" class="m-resultado" hidden></div>
+      <aside class="m-cta-print"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges"><rect width="33" height="33" fill="#fff"/><path d="M4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM7,4h1v1h-1zM8,4h1v1h-1zM9,4h1v1h-1zM10,4h1v1h-1zM13,4h1v1h-1zM14,4h1v1h-1zM15,4h1v1h-1zM16,4h1v1h-1zM17,4h1v1h-1zM20,4h1v1h-1zM22,4h1v1h-1zM23,4h1v1h-1zM24,4h1v1h-1zM25,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM4,5h1v1h-1zM10,5h1v1h-1zM13,5h1v1h-1zM15,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM22,5h1v1h-1zM28,5h1v1h-1zM4,6h1v1h-1zM6,6h1v1h-1zM7,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM25,6h1v1h-1zM26,6h1v1h-1zM28,6h1v1h-1zM4,7h1v1h-1zM6,7h1v1h-1zM7,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM12,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM19,7h1v1h-1zM20,7h1v1h-1zM22,7h1v1h-1zM24,7h1v1h-1zM25,7h1v1h-1zM26,7h1v1h-1zM28,7h1v1h-1zM4,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM15,8h1v1h-1zM17,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM28,8h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM12,9h1v1h-1zM14,9h1v1h-1zM17,9h1v1h-1zM19,9h1v1h-1zM22,9h1v1h-1zM28,9h1v1h-1zM4,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM12,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM25,10h1v1h-1zM26,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM12,11h1v1h-1zM13,11h1v1h-1zM15,11h1v1h-1zM18,11h1v1h-1zM20,11h1v1h-1zM4,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM10,12h1v1h-1zM13,12h1v1h-1zM15,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM18,12h1v1h-1zM22,12h1v1h-1zM23,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM5,13h1v1h-1zM6,13h1v1h-1zM7,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM17,13h1v1h-1zM23,13h1v1h-1zM27,13h1v1h-1zM5,14h1v1h-1zM8,14h1v1h-1zM10,14h1v1h-1zM12,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM15,14h1v1h-1zM16,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM25,14h1v1h-1zM27,14h1v1h-1zM28,14h1v1h-1zM4,15h1v1h-1zM6,15h1v1h-1zM7,15h1v1h-1zM12,15h1v1h-1zM16,15h1v1h-1zM18,15h1v1h-1zM19,15h1v1h-1zM22,15h1v1h-1zM23,15h1v1h-1zM28,15h1v1h-1zM4,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM11,16h1v1h-1zM12,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM17,16h1v1h-1zM19,16h1v1h-1zM21,16h1v1h-1zM22,16h1v1h-1zM23,16h1v1h-1zM24,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM28,16h1v1h-1zM4,17h1v1h-1zM5,17h1v1h-1zM6,17h1v1h-1zM7,17h1v1h-1zM13,17h1v1h-1zM17,17h1v1h-1zM20,17h1v1h-1zM23,17h1v1h-1zM25,17h1v1h-1zM27,17h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM10,18h1v1h-1zM11,18h1v1h-1zM12,18h1v1h-1zM13,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM16,18h1v1h-1zM17,18h1v1h-1zM18,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM24,18h1v1h-1zM25,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM4,19h1v1h-1zM6,19h1v1h-1zM7,19h1v1h-1zM12,19h1v1h-1zM15,19h1v1h-1zM18,19h1v1h-1zM19,19h1v1h-1zM20,19h1v1h-1zM21,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM28,19h1v1h-1zM4,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM10,20h1v1h-1zM11,20h1v1h-1zM13,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM17,20h1v1h-1zM18,20h1v1h-1zM20,20h1v1h-1zM21,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM12,21h1v1h-1zM13,21h1v1h-1zM16,21h1v1h-1zM17,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM24,21h1v1h-1zM25,21h1v1h-1zM4,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM9,22h1v1h-1zM10,22h1v1h-1zM13,22h1v1h-1zM18,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM24,22h1v1h-1zM26,22h1v1h-1zM27,22h1v1h-1zM28,22h1v1h-1zM4,23h1v1h-1zM10,23h1v1h-1zM12,23h1v1h-1zM16,23h1v1h-1zM18,23h1v1h-1zM20,23h1v1h-1zM24,23h1v1h-1zM25,23h1v1h-1zM27,23h1v1h-1zM28,23h1v1h-1zM4,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM12,24h1v1h-1zM14,24h1v1h-1zM16,24h1v1h-1zM17,24h1v1h-1zM18,24h1v1h-1zM19,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM23,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM4,25h1v1h-1zM6,25h1v1h-1zM7,25h1v1h-1zM8,25h1v1h-1zM10,25h1v1h-1zM12,25h1v1h-1zM15,25h1v1h-1zM21,25h1v1h-1zM22,25h1v1h-1zM24,25h1v1h-1zM25,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM28,25h1v1h-1zM4,26h1v1h-1zM6,26h1v1h-1zM7,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM12,26h1v1h-1zM16,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM4,27h1v1h-1zM10,27h1v1h-1zM16,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM21,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM25,27h1v1h-1zM28,27h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM7,28h1v1h-1zM8,28h1v1h-1zM9,28h1v1h-1zM10,28h1v1h-1zM12,28h1v1h-1zM14,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1z" fill="#000"/></svg><div><p class="m-cta-t">Faça o seu mapa astral thelêmico</p><p class="m-cta-u">thelema.wiki/mapa</p><p class="m-cta-s">De graça. A data, a hora e a cidade ficam no seu aparelho.</p></div></aside>
+
+      <div class="m-acoes" id="acoes" hidden>
+        <button type="button" class="m-acao" id="bt-guardar" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.5-6 4.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Guardar</span></button>
+        <button type="button" class="m-acao" id="bt-baixar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7 11l5 5 5-5M4.5 20.5h15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Imagem</span></button>
+        <button type="button" class="m-acao" id="bt-compartilhar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1" stroke="currentColor" stroke-width="1.6"/></svg><span>Redes</span></button>
+        <button type="button" class="m-acao" id="bt-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Link</span></button>
+        <button type="button" class="m-acao" id="bt-texto"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 8V5.5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2V16a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Texto</span></button>
+        <button type="button" class="m-acao" id="bt-pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9V3.5h11V9M6.5 17h-3v-8h17v8h-3M6.5 14h11v6.5h-11z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>PDF</span></button>
+        <button type="button" class="m-acao" id="bt-novo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Outro</span></button>
+      </div>
+
+      <details class="como-calcula m-como"><summary>De onde vem o mapa</summary>
+        <p class="nota-pe">O céu é calculado aqui no aparelho, com fórmulas de astronomia. A diferença para as tabelas da NASA fica abaixo de um décimo de grau (só Plutão, antes de 1885, erra mais). O fuso e o horário de verão da cidade, na data do nascimento, entram na conta.</p>
+        <p class="nota-pe">O sentido vem dos livros de Crowley: o <a href="777.html">Liber 777</a> (letras, caminhos, cores, deuses, pedras, plantas, perfumes e o que cada planeta é no mapa de nascimento), o Livro de Thoth (as cartas) e o <a href="texto-liber-al.html">Liber AL</a>. Quando os livros não dizem, o mapa também não diz.</p>
+      </details>
     </section>
+
+    <dialog class="m-janela" id="janela-link">
+      <p class="m-janela-t">Copiar o link do mapa?</p>
+      <p>O link leva a data, a hora e a cidade de nascimento. Quem abrir vê o mapa.</p>
+      <div class="linha-botoes"><button type="button" class="botao cheio peq" id="link-sim">Copiar o link</button><button type="button" class="botao peq" id="link-nao">Agora não</button></div>
+    </dialog>
+    <p class="m-aviso" id="m-aviso" role="status" aria-live="polite"></p>
   </main>
+
   <!-- casca:rodape -->
   <footer class="rodape">
     <div class="caixa">
@@ -268,11 +309,14 @@
       <div class="rodape-colunas">
         <div>
           <a class="marca" href="index.html"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
-          <p style="margin-top:16px">Um guia independente sobre Thelema, em português. Não fala em nome de nenhuma ordem. Cada fato tem fonte.</p>
+          <div class="rodape-apps so-fora-do-app">
+            <p class="rodape-apps-t">Baixe o aplicativo</p>
+            <div class="rodape-lojas"><a class="loja-selo" href="https://apps.apple.com/app/thelema-wiki/id6845907540" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Baixar na</small><b>App Store</b></span></a><a class="loja-selo" href="https://play.google.com/store/apps/details?id=wiki.thelema.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17l14-8.5z"/></svg><span><small>Disponível no</small><b>Google Play</b></span></a></div>
+          </div>
         </div>
-        <div>
-          <h4>Comece aqui</h4>
-          <ul>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-0">Comece aqui<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-0">
             <li><a href="o-que-e-thelema.html">O que é Thelema</a></li>
             <li><a href="como-entrar-na-aa.html">Como entrar na A∴A∴</a></li>
             <li><a href="o-que-e-oto.html">O que é a O.T.O.</a></li>
@@ -281,43 +325,50 @@
             <li><a href="fontes.html">Fontes e créditos</a></li>
           </ul>
         </div>
-        <div>
-          <h4>História e ordens</h4>
-          <ul>
-            <li><a href="historia.html">A história de Thelema no Brasil</a></li>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-1">História e ordens<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-1">
+            <li><a href="thelema-no-mundo.html">Thelema no mundo</a></li>
+            <li><a href="historia.html">Thelema no Brasil</a></li>
+            <li><a href="marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
+            <li><a href="thelemitas.html">Thelemitas</a></li>
             <li><a href="linha-do-tempo.html">Linha do tempo</a></li>
-            <li><a href="thelemitas.html">Thelemitas brasileiros</a></li>
             <li><a href="raul-seixas.html">Raul e a Sociedade Alternativa</a></li>
             <li><a href="internet-br.html">Thelema na internet antiga</a></li>
             <li><a href="espelhos.html">Espelhos de sites thelêmicos</a></li>
             <li><a href="aa.html">A∴A∴: graus e contatos</a></li>
             <li><a href="linhagens-aa.html">Linhagens da A∴A∴</a></li>
             <li><a href="oto.html">O.T.O. no Brasil</a></li>
-            <li><a href="mapa.html">Mapa das ordens</a></li>
+            <li><a href="mapa-ordens.html">Mapa das ordens</a></li>
           </ul>
         </div>
-        <div>
-          <h4>Livros</h4>
-          <ul>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-2">Livros<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-2">
+            <li><a href="estante.html">Todos os livros</a></li>
             <li><a href="textos.html">Livros sagrados (inglês e português)</a></li>
             <li><a href="baixar-livro-da-lei.html">Baixar o Livro da Lei</a></li>
             <li><a href="biblioteca.html">Biblioteca para baixar</a></li>
             <li><a href="magick_tp.html">Guia do livro Magick</a></li>
-            <li><a href="textos.html#baixar">Baixar tudo de uma vez</a></li>
+            <li><a href="estante.html#baixar-tudo">Baixar tudo de uma vez</a></li>
           </ul>
         </div>
-        <div>
-          <h4>Ferramentas</h4>
-          <ul>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-3">Ferramentas<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-3">
             <li><a href="777.html">Árvore da Vida</a></li>
-            <li><a href="ferramenta_gematria.html">Gematria</a></li>
+            <li><a href="gematria.html">Gematria do seu nome</a></li>
+            <li><a href="mote.html">Mote mágico</a></li>
             <li><a href="oraculo.html">Oráculo de Thoth</a></li>
+            <li><a href="guia-tarot.html">Guia do Tarô de Thoth</a></li>
             <li><a href="ritual.html">Ritual do Pentagrama</a></li>
             <li><a href="ritual-resh.html">Liber Resh</a></li>
             <li><a href="ritual-estrela-rubi.html">Estrela Rubi</a></li>
             <li><a href="ritual-hexagrama.html">Ritual do Hexagrama</a></li>
+            <li><a href="mapa.html">Mapa astral thelêmico</a></li>
             <li><a href="agora.html">O dia mágico, agora</a></li>
             <li><a href="data-magica.html">Data mágica</a></li>
+            <li><a href="feriados.html">Feriados thelêmicos</a></li>
             <li><a href="silencio.html">Silêncio e diário</a></li>
             <li><a href="sigilo.html">Gerador de sigilos</a></li>
             <li><a href="pratica.html">Cronômetro de prática</a></li>

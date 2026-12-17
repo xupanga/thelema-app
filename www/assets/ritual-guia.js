@@ -30,6 +30,24 @@
     cruz: { D: [312, 230], E: [88, 230] },
     traco: { D: null, E: [168, 312] }
   };
+  var EN = !/^pt/i.test(document.documentElement.lang);
+  // a voz fala na língua da página (en-US no inglês; es-ES, fr-FR, de-DE, it-IT nas outras: window.LOC_SITE vem de assets/i18n.js)
+  var VOZ_LINGUA = window.LOC_SITE || 'en-US';
+  var T = EN ? {
+    dirs: { 0: 'North', 90: 'East', 180: 'South', 270: 'West' }, cima: 'seen from above', letras: ['N', 'E', 'S', 'W'], frente: ' · AHEAD',
+    passo: 'Step ', de: ' of ', irPara: 'Go to step ', virado: 'facing ', recomecar: 'Start again ↺', proximo: 'Next step →',
+    vozOn: 'Voice on: turn off', vozOff: 'Voice off: turn on', pausar: '❚❚ Pause', pausarA: 'Pause the ritual', continuar: '▶ Resume', continuarA: 'Resume the ritual',
+    deNovo: '▶ Watch again', deNovoA: 'Watch the whole ritual again', ok: '✓ You are facing ', nao1: 'The ', nao2: ' is where the gold arrow points',
+    ligada: 'Compass on. It works with the phone lying flat in your hand.', semResp: 'The compass did not respond. This device may not have the sensor.',
+    negada: 'Permission denied. Without the compass, use the position of the cardinal points.', falhou: 'Could not turn on the compass.', semSensor: 'This device has no compass.'
+  } : {
+    dirs: { 0: 'Norte', 90: 'Leste', 180: 'Sul', 270: 'Oeste' }, cima: 'visto de cima', letras: ['N', 'L', 'S', 'O'], frente: ' · À FRENTE',
+    passo: 'Passo ', de: ' de ', irPara: 'Ir para o passo ', virado: 'virado para o ', recomecar: 'Recomeçar ↺', proximo: 'Próximo passo →',
+    vozOn: 'Voz ligada: desligar', vozOff: 'Voz desligada: ligar', pausar: '❚❚ Pausar', pausarA: 'Pausar o ritual', continuar: '▶ Continuar', continuarA: 'Continuar o ritual',
+    deNovo: '▶ Ver de novo', deNovoA: 'Ver o ritual inteiro de novo', ok: '✓ Você está virado para o ', nao1: 'O ', nao2: ' está na direção da seta dourada',
+    ligada: 'Bússola ligada. Funciona com o celular deitado na mão.', semResp: 'A bússola não respondeu. Este aparelho pode não ter o sensor.',
+    negada: 'Permissão negada. Sem bússola, vale a posição dos pontos cardeais.', falhou: 'Não foi possível ligar a bússola.', semSensor: 'Este aparelho não tem bússola.'
+  };
   window.RitualGuia = function (cfg) {
     var NS = 'http://www.w3.org/2000/svg';
     var mq = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : null;
@@ -52,7 +70,7 @@
 
     /* ---------- passos ---------- */
     var P = cfg.passos;
-    var NOMEDIR = { 0: 'Norte', 90: 'Leste', 180: 'Sul', 270: 'Oeste' };
+    var NOMEDIR = T.dirs;
     function prepara(lista) {
       lista.forEach(function (p) {
         p.total = p.b.reduce(function (s, b) { return s + b.d; }, 0);
@@ -186,9 +204,9 @@
     var gMapa = $('rt-mapa'), MP = { x: 356, y: 104, r: 25 }, mapa = {};
     if (gMapa) {
       el('rect', { x: 314, y: 50, width: 84, height: 96, rx: 12 }, gMapa);
-      var tt = el('text', { x: 356, y: 62, 'class': 'rt-mapa-t' }, gMapa); tt.textContent = 'visto de cima';
+      var tt = el('text', { x: 356, y: 62, 'class': 'rt-mapa-t' }, gMapa); tt.textContent = T.cima;
       el('circle', { cx: MP.x, cy: MP.y, r: MP.r, 'class': 'rt-mapa-c' }, gMapa);
-      [['N', 0], ['L', 90], ['S', 180], ['O', 270]].forEach(function (v) {
+      [[T.letras[0], 0], [T.letras[1], 90], [T.letras[2], 180], [T.letras[3], 270]].forEach(function (v) {
         var a = v[1] * Math.PI / 180, t = el('text', { x: f1(MP.x + (MP.r + 8) * Math.sin(a)), y: f1(MP.y - (MP.r + 8) * Math.cos(a) + 3), 'class': 'rt-mapa-t' + (v[0] === 'N' ? ' n' : '') }, gMapa);
         t.textContent = v[0];
       });
@@ -254,7 +272,7 @@
       // chão
       [0, 90, 180, 270].forEach(function (w) {
         var rel = ((w - s.facing) % 360 + 540) % 360 - 180, q = noChao(rel), fr = Math.abs(rel) < 45, o = PIL[w];
-        var txt = fr ? NOMEDIR[w].toUpperCase() + ' · À FRENTE' : NOMEDIR[w].toUpperCase();
+        var txt = fr ? NOMEDIR[w].toUpperCase() + T.frente : NOMEDIR[w].toUpperCase();
         if (ultimoTxt[w] !== txt) { o.t.textContent = txt; o.r.setAttribute('width', txt.length * 7.4 + 16); o.r.setAttribute('x', -(txt.length * 7.4 + 16) / 2); ultimoTxt[w] = txt; o.g.setAttribute('class', 'rt-pilula' + (fr ? ' frente' : '')); }
         o.g.setAttribute('transform', 'translate(' + f1(q.x) + ' ' + f1(q.y + (fr ? -6 : 4)) + ')');
         var m = s.marcas[w];
@@ -292,9 +310,9 @@
     var linhas = $('rt-linhas'), ind = $('indice'), barra = $('rt-barra'), palavra = $('rt-palavra'), pron = $('rt-pron');
     barra.style.setProperty('--n', P.length);
     P.forEach(function (p, n) {
-      var b1 = document.createElement('button'); b1.type = 'button'; b1.textContent = n + 1; b1.setAttribute('aria-label', 'Passo ' + (n + 1) + ': ' + p.t);
+      var b1 = document.createElement('button'); b1.type = 'button'; b1.innerHTML = '<span class="ip-n">' + (n + 1) + '</span><span class="ip-t"></span>'; b1.lastChild.textContent = p.t; b1.setAttribute('aria-label', T.passo + (n + 1) + ': ' + p.t);
       b1.addEventListener('click', function () { comeca(n); }); ind.appendChild(b1);
-      var b2 = document.createElement('button'); b2.type = 'button'; b2.setAttribute('aria-label', 'Ir para o passo ' + (n + 1) + ': ' + p.t); b2.appendChild(document.createElement('i'));
+      var b2 = document.createElement('button'); b2.type = 'button'; b2.setAttribute('aria-label', T.irPara + (n + 1) + ': ' + p.t); b2.appendChild(document.createElement('i'));
       b2.addEventListener('click', function () { comeca(n); }); barra.appendChild(b2);
     });
 
@@ -304,14 +322,15 @@
     function achaVoz() {
       if (!window.speechSynthesis) return;
       var vs = speechSynthesis.getVoices() || [];
-      vozBR = vs.filter(function (v) { return /^pt[-_]BR/i.test(v.lang); })[0] || vs.filter(function (v) { return /^pt/i.test(v.lang); })[0] || null;
+      vozBR = EN ? (vs.filter(function (v) { return v.lang.replace('_', '-').toLowerCase() === VOZ_LINGUA.toLowerCase(); })[0] || vs.filter(function (v) { return v.lang.slice(0, 2).toLowerCase() === VOZ_LINGUA.slice(0, 2).toLowerCase(); })[0] || vs.filter(function (v) { return !/^pt/i.test(v.lang); })[0] || null)
+        : (vs.filter(function (v) { return /^pt[-_]BR/i.test(v.lang); })[0] || vs.filter(function (v) { return /^pt/i.test(v.lang); })[0] || null);
     }
     if (window.speechSynthesis) { achaVoz(); if ('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged = achaVoz; }
     function somAtivo() { return somOn && interagiu; }
     function fala(txt) {
       if (!window.speechSynthesis || !txt) return;
       var id = ++falaId, u = new SpeechSynthesisUtterance(txt);
-      u.lang = 'pt-BR'; if (vozBR) u.voice = vozBR; u.rate = .85; u.pitch = .8; falando = true;
+      u.lang = EN ? VOZ_LINGUA : 'pt-BR'; if (vozBR) u.voice = vozBR; u.rate = .85; u.pitch = .8; falando = true;
       u.onend = u.onerror = function () { if (id === falaId) falando = false; };
       speechSynthesis.speak(u);
     }
@@ -319,7 +338,7 @@
     function somDaBatida(b) { D = b.d; if (somAtivo()) fala(b.fa); }
     function poeSom(v) {
       somOn = v; $('bt-som').setAttribute('aria-pressed', v ? 'true' : 'false');
-      $('bt-som').setAttribute('aria-label', v ? 'Voz ligada: desligar' : 'Voz desligada: ligar');
+      $('bt-som').setAttribute('aria-label', v ? T.vozOn : T.vozOff);
       try { localStorage.setItem(CHAVE, v ? '1' : '0'); } catch (e) {}
       if (!v) calaSom();
     }
@@ -338,16 +357,21 @@
     function marcaLinha(n) { Array.prototype.forEach.call(linhas.children, function (li, j) { if (j === n) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current'); }); }
     function nomeDir(a) { return NOMEDIR[norm(a)] || ''; }
     function montaPasso() {
-      var p = P[k], onde = p.onde || (nomeDir(p.dir) ? 'virado para o ' + nomeDir(p.dir) : '');
-      $('rt-num').textContent = 'Passo ' + (k + 1) + ' de ' + P.length + (onde ? ' · ' + onde : '');
+      var p = P[k], onde = p.onde || (nomeDir(p.dir) ? T.virado + nomeDir(p.dir) : '');
+      $('rt-num').textContent = T.passo + (k + 1) + T.de + P.length + (onde ? ' · ' + onde : '');
       $('rt-titulo').textContent = p.t;
-      $('rt-anuncio').textContent = 'Passo ' + (k + 1) + ': ' + p.t;
+      $('rt-anuncio').textContent = T.passo + (k + 1) + ': ' + p.t;
       linhas.innerHTML = '';
       p.b.forEach(function (b) { var li = document.createElement('li'); li.textContent = b.l; linhas.appendChild(li); });
       $('rt-nota').innerHTML = p.nota || '';
-      Array.prototype.forEach.call(ind.children, function (b, n) { if (n === k) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+      Array.prototype.forEach.call(ind.children, function (b, n) {
+        if (P[n] && b.lastChild) { b.lastChild.textContent = P[n].t; b.setAttribute('aria-label', T.passo + (n + 1) + ': ' + P[n].t); }
+        if (n === k) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+      });
+      // a fila de passos rola sozinha até o passo atual (sem mexer na página)
+      var atual = ind.children[k]; if (atual && !ind.hidden && ind.scrollWidth > ind.clientWidth) ind.scrollTo({ left: atual.offsetLeft - (ind.clientWidth - atual.offsetWidth) / 2, behavior: reduz ? 'auto' : 'smooth' });
       Array.prototype.forEach.call(barra.children, function (b, n) { if (n === k) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
-      $('bt-prox').textContent = k === P.length - 1 ? 'Recomeçar ↺' : 'Próximo →';
+      $('bt-prox').textContent = k === P.length - 1 ? T.recomecar : T.proximo;
       bussola();
       if (cfg.aoMudarPasso) cfg.aoMudarPasso(k, P[k]);
     }
@@ -393,9 +417,9 @@
     }
     function botaoPlay() {
       var bt = $('bt-play');
-      if (vivo && !pausa) { bt.textContent = '❚❚ Pausar'; bt.setAttribute('aria-label', 'Pausar o ritual'); }
-      else if (vivo && pausa) { bt.textContent = '▶ Continuar'; bt.setAttribute('aria-label', 'Continuar o ritual'); }
-      else { bt.textContent = '▶ Ver de novo'; bt.setAttribute('aria-label', 'Ver o ritual inteiro de novo'); }
+      if (vivo && !pausa) { bt.textContent = T.pausar; bt.setAttribute('aria-label', T.pausarA); }
+      else if (vivo && pausa) { bt.textContent = T.continuar; bt.setAttribute('aria-label', T.continuarA); }
+      else { bt.textContent = T.deNovo; bt.setAttribute('aria-label', T.deNovoA); }
     }
     function alternaPlay() {
       if (!vivo) { comeca(acabou && k === P.length - 1 ? 0 : k); return; }
@@ -435,7 +459,7 @@
       if (rumo == null) return;
       $('rosa-ventos').style.transform = 'rotate(' + (-rumo) + 'deg)';
       var dif = Math.abs(((alvo - rumo) % 360 + 540) % 360 - 180);
-      st.innerHTML = dif < 20 ? '<b class="alvo-ok">✓ Você está virado para o ' + NOMEDIR[alvo] + '</b>' : '<b class="alvo-nao">O ' + NOMEDIR[alvo] + ' está na direção da seta dourada</b>';
+      st.innerHTML = dif < 20 ? '<b class="alvo-ok">' + T.ok + NOMEDIR[alvo] + '</b>' : '<b class="alvo-nao">' + T.nao1 + NOMEDIR[alvo] + T.nao2 + '</b>';
     }
     function semBussola(txt) {
       $('status-bussola').textContent = txt;
@@ -448,14 +472,14 @@
           var h = e.webkitCompassHeading != null ? e.webkitCompassHeading : (e.absolute || tipo === 'deviceorientationabsolute') && e.alpha != null ? 360 - e.alpha : null;
           if (h == null) return; rumo = h; bussola();
         });
-        $('status-bussola').textContent = 'Bússola ligada. Funciona com o celular deitado na mão.';
+        $('status-bussola').textContent = T.ligada;
         // aparelho sem sensor: nenhum rumo chega
-        setTimeout(function () { if (rumo == null) semBussola('A bússola não respondeu. Este aparelho pode não ter o sensor.'); }, 4000);
+        setTimeout(function () { if (rumo == null) semBussola(T.semResp); }, 4000);
       }
       if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission === 'function') {
-        DeviceOrientationEvent.requestPermission().then(function (r) { if (r === 'granted') ouvir(); else semBussola('Permissão negada. Sem bússola, vale a posição dos pontos cardeais.'); }).catch(function () { semBussola('Não foi possível ligar a bússola.'); });
+        DeviceOrientationEvent.requestPermission().then(function (r) { if (r === 'granted') ouvir(); else semBussola(T.negada); }).catch(function () { semBussola(T.falhou); });
       } else if (window.DeviceOrientationEvent) ouvir();
-      else semBussola('Este aparelho não tem bússola.');
+      else semBussola(T.semSensor);
     }
     $('bt-bussola').addEventListener('click', liga);
 

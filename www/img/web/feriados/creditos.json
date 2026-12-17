@@ -1,0 +1,105 @@
+[
+ {
+  "arquivo": "ritual-supremo-g.jpg",
+  "tambem": [
+   "ritual-supremo-g.webp",
+   "ritual-supremo-p.jpg",
+   "ritual-supremo-p.webp"
+  ],
+  "festa": "ritual-supremo",
+  "descricao": "Estela da Revelação (estela de Ankh-ef-en-Khonsu, XXVI dinastia), frente pintada",
+  "autor": "Autor desconhecido (artefato egípcio antigo)",
+  "licenca": "Domínio público (PD-art, PD-US)",
+  "fonteUrl": "https://commons.wikimedia.org/wiki/File:Bulaq-Stele-full.png",
+  "original": "1606 × 2535",
+  "uso": "reduzida para 1000 e 600 px de largura"
+ },
+ {
+  "arquivo": "equinocio-dos-deuses-g.jpg",
+  "tambem": [
+   "equinocio-dos-deuses-g.webp",
+   "equinocio-dos-deuses-p.jpg",
+   "equinocio-dos-deuses-p.webp"
+  ],
+  "festa": "equinocio-dos-deuses",
+  "descricao": "Ra-Hoor-Khuit (Hórus) no trono, detalhe da Estela da Revelação",
+  "autor": "Autor desconhecido (artefato egípcio antigo)",
+  "licenca": "Domínio público (PD-art, PD-US)",
+  "fonteUrl": "https://commons.wikimedia.org/wiki/File:Bulaq-Stele-full.png",
+  "original": "1606 × 2535",
+  "uso": "recorte (150,520)–(990,1570)"
+ },
+ {
+  "arquivo": "tres-dias-g.jpg",
+  "tambem": [
+   "tres-dias-g.webp",
+   "tres-dias-p.jpg",
+   "tres-dias-p.webp"
+  ],
+  "festa": "tres-dias",
+  "descricao": "Folha de rosto do Liber AL vel Legis",
+  "autor": "Aleister Crowley",
+  "licenca": "Domínio público",
+  "fonteUrl": "https://commons.wikimedia.org/wiki/File:Liber_AL_Vel_Legis.png",
+  "original": "621 × 1041",
+  "uso": "ampliada para 1000 e 600 px; liberada pelo jurídico em 14/12/2026, sem citar fonte no site"
+ },
+ {
+  "arquivo": "profeta-e-noiva-g.jpg",
+  "tambem": [
+   "profeta-e-noiva-g.webp",
+   "profeta-e-noiva-p.jpg",
+   "profeta-e-noiva-p.webp"
+  ],
+  "festa": "profeta-e-noiva",
+  "descricao": "Rose Edith Kelly, recorte de foto de família de 1910",
+  "autor": "Autor desconhecido",
+  "licenca": "Domínio público (PD-old)",
+  "fonteUrl": "https://commons.wikimedia.org/wiki/File:Crowley_Family.png",
+  "original": "1835 × 2590",
+  "uso": "recorte (20,560)–(840,1585)"
+ },
+ {
+  "arquivo": "nascimento-crowley-g.jpg",
+  "tambem": [
+   "nascimento-crowley-g.webp",
+   "nascimento-crowley-p.jpg",
+   "nascimento-crowley-p.webp"
+  ],
+  "festa": "nascimento-crowley",
+  "descricao": "Aleister Crowley, \"o pensador\" (c. 1925)",
+  "autor": "Aleister Crowley",
+  "licenca": "Domínio público",
+  "fonteUrl": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley,_thinker.jpg",
+  "original": "1206 × 1507",
+  "uso": "a partir de img/aleister-crowley-1.jpg (já em img/creditos.json)"
+ },
+ {
+  "arquivo": "festa-maior-g.jpg",
+  "festa": "festa-maior-morte",
+  "descricao": "Aleister Crowley já velho, de chapéu",
+  "autor": "Autor desconhecido",
+  "licenca": "Domínio público",
+  "fonteUrl": "https://commons.wikimedia.org/wiki/File:Pictures_of_Aleister_Crowley_from_Book_of_the_Law_p37.jpg",
+  "original": "recorte 821 × 1087 de 2012 × 3160",
+  "uso": "821 e 600 px; liberada pelo jurídico em 14/12/2026, sem citar fonte no site",
+  "tambem": [
+   "festa-maior-g.webp",
+   "festa-maior-p.jpg",
+   "festa-maior-p.webp"
+  ]
+ },
+ {
+  "arquivo": "solsticio-junho.svg",
+  "tambem": [
+   "equinocio-setembro.svg",
+   "solsticio-dezembro.svg"
+  ],
+  "festa": "solsticio-junho, equinocio-setembro, solsticio-dezembro",
+  "descricao": "O caminho do Sol no céu do Brasil em cada estação (arte do site)",
+  "autor": "thelema.wiki",
+  "licenca": "Arte própria do site",
+  "fonteUrl": "",
+  "uso": "desenho vetorial"
+ }
+]

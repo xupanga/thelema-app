@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <base href="/">
+  <script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey)return;var h=a.getAttribute("href");e.preventDefault();if(h.length>1)location.hash=h;else scrollTo(0,0);});</script>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- casca:cabeca -->
+  <meta name="apple-itunes-app" content="app-id=6845907540">
+  <script>(function(){function v(){if(window.Capacitor)document.documentElement.classList.add('em-app');}v();document.addEventListener('DOMContentLoaded',v);})();</script>
+  <style>.em-app .so-fora-do-app{display:none!important}</style>
+  <!-- /casca:cabeca -->
+  <title>Thelema : ce que c’est, ce que cela signifie et comment commencer | thelema.wiki</title>
+  <meta name="description" content="Thelema est la philosophie spirituelle d’Aleister Crowley, née du Livre de la Loi (1904). Comprendre la Loi, la Vraie Volonté, les pratiques et comment commencer.">
+  <meta name="theme-color" content="#050506">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' rx='22' fill='%23050506'/%3E%3Cpath d='M0-36L31.2 18-31.2-18 0 36 31.2-18-31.2 18Z' fill='none' stroke='%23d9b36c' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=20261218a">
+  <link rel="stylesheet" href="assets/ferramentas.css?v=20261212a">
+  <script src="assets/site.js?v=20261218b" defer></script>
+  <style>
+    .entrada { max-width: 780px; }
+    .entrada h2 { font-family: var(--serif); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem); margin: 2.2em 0 .5em; line-height: 1.1; }
+    .entrada p, .entrada li { font-size: 1.06rem; line-height: 1.75; color: var(--tinta); }
+    .entrada ol, .entrada ul { padding-left: 1.3em; }
+    .entrada li { margin-bottom: .5em; }
+    .resposta { padding: 18px 22px; border-left: 3px solid var(--ouro); background: var(--bg-2); border-radius: 0 12px 12px 0; font-size: 1.12rem; }
+    .lista-contatos { list-style: none; padding: 0; display: grid; gap: 10px; }
+    .lista-contatos li { padding: 14px 18px; border: 1px solid var(--linha); border-radius: 12px; background: var(--bg-2); overflow-wrap: anywhere; }
+    .lista-contatos b { font-family: var(--serif); font-size: 1.2rem; }
+    .faq-item { border: 1px solid var(--linha); border-radius: 12px; padding: 4px 18px; margin-bottom: 10px; background: var(--bg-2); }
+    .faq-item summary { cursor: pointer; padding: 12px 0; font-weight: 500; min-height: 44px; display: flex; align-items: center; }
+    .faq-item summary:hover { color: var(--ouro-claro); }
+    .faq-item p { margin: 0 0 14px; }
+    .fig-txt { margin: 1.8em auto; }
+    .fig-txt img { display: block; width: auto; max-width: 100%; height: auto; margin: 0 auto; border-radius: 12px; border: 1px solid var(--linha); background: #f4efe4; }
+    .fig-txt.estreita { max-width: 340px; }
+    .fig-txt figcaption { margin-top: 8px; font-size: .84rem; line-height: 1.5; color: var(--apagado); }
+    .rel { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .nesta { margin: 1.6em 0 0; padding: 16px 20px 12px; border: 1px solid var(--linha); border-radius: 12px; background: var(--bg-2); }
+    .nesta b { display: block; font-family: var(--serif); font-size: 1.25rem; margin-bottom: 6px; }
+    .nesta ol { margin: 0; columns: 2 220px; column-gap: 28px; }
+    .nesta li { margin-bottom: .3em; break-inside: avoid; font-size: 1rem; }
+    .nesta a { color: var(--ouro-claro); }
+    .passos li { padding-left: .2em; }
+    .linha-tempo { list-style: none; padding: 0 !important; margin: 0; border-left: 2px solid var(--linha); }
+    .linha-tempo li { position: relative; display: grid; grid-template-columns: 3.4em 1fr; gap: 12px; padding: 0 0 0 16px; margin-bottom: .7em; }
+    .linha-tempo li::before { content: ""; position: absolute; left: -6px; top: .55em; width: 10px; height: 10px; border-radius: 50%; background: var(--ouro); }
+    .linha-tempo b { font-family: var(--serif); font-size: 1.15rem; color: var(--ouro-claro); }
+    .entrada blockquote { margin: 1.2em 0; padding: 4px 0 4px 18px; border-left: 2px solid var(--ouro); font-family: var(--serif); font-size: 1.25rem; line-height: 1.5; }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qu’est-ce que Thelema, en quelques mots ?", "acceptedAnswer": {"@type": "Answer", "text": "C’est la philosophie spirituelle qu’Aleister Crowley a bâtie à partir du Livre de la Loi, écrit au Caire en 1904. Le mot est grec et signifie volonté. L’idée centrale est que chaque personne doit découvrir et accomplir sa Vraie Volonté."}}, {"@type": "Question", "name": "Qui a créé Thelema ?", "acceptedAnswer": {"@type": "Answer", "text": "Aleister Crowley (1875–1947), occultiste, poète et alpiniste anglais. Il disait que le Livre de la Loi lui avait été dicté par un être appelé Aiwass."}}, {"@type": "Question", "name": "Thelema est-il une religion ?", "acceptedAnswer": {"@type": "Answer", "text": "Thelema a des livres saints, des rituels et une Église gnostique (l’E.G.C., au sein de l’O.T.O.), mais beaucoup de thélémites y voient une philosophie et un système de pratique. Aucune autorité unique ne le définit pour tous."}}, {"@type": "Question", "name": "Thelema est-il du satanisme ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Thelema n’adore pas Satan. Crowley disait ne pas être sataniste, parce qu’il n’acceptait pas la vision chrétienne du monde dans laquelle Satan existe."}}, {"@type": "Question", "name": "Que signifie “Fais ce que tu veux” ?", "acceptedAnswer": {"@type": "Answer", "text": "C’est la première phrase de la Loi de Thelema (Liber AL I:40). Elle parle de la Vraie Volonté, le but le plus profond de chaque personne, et non d’agir selon n’importe quel caprice."}}, {"@type": "Question", "name": "Comment répondre à “Do what thou wilt shall be the whole of the Law” ?", "acceptedAnswer": {"@type": "Answer", "text": "La réponse traditionnelle est “Love is the law, love under will” (L’amour est la loi, l’amour sous la volonté) (Liber AL I:57). Les thélémites abrègent le salut en 93, le nombre des mots grecs Thelema (volonté) et Agapè (amour)."}}, {"@type": "Question", "name": "Faut-il entrer dans un ordre pour être thélémite ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Toute personne qui accepte la Loi de Thelema et cherche sa Vraie Volonté peut se dire thélémite. Des ordres comme l’A∴A∴ et l’O.T.O. offrent un chemin par grades à ceux qui en veulent un."}}, {"@type": "Question", "name": "Par où commencer ?", "acceptedAnswer": {"@type": "Answer", "text": "Lisez le Livre de la Loi, puis les textes du pack Essentiels de la bibliothèque, et commencez Liber Resh et un journal. Ce site a tout cela."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Qu’est-ce que Thelema ?", "description": "Thelema est la philosophie spirituelle d’Aleister Crowley, née du Livre de la Loi (1904). Comprendre la Loi, la Vraie Volonté, les pratiques et comment commencer.", "inLanguage": "fr", "image": "https://thelema.wiki/img/web/aleister-crowley-2-700.jpg", "about": {"@type": "Thing", "name": "Thelema", "sameAs": "https://en.wikipedia.org/wiki/Thelema"}, "publisher": {"@type": "Organization", "name": "thelema.wiki", "url": "https://thelema.wiki/"}, "mainEntityOfPage": "https://thelema.wiki/fr/o-que-e-thelema"}</script>
+  <!-- seo -->
+  <link rel="canonical" href="https://thelema.wiki/fr/o-que-e-thelema">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="thelema.wiki">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Thelema : ce que c’est, ce que cela signifie et comment commencer">
+  <meta property="og:description" content="Thelema est la philosophie spirituelle d’Aleister Crowley, née du Livre de la Loi (1904). Comprendre la Loi, la Vraie Volonté, les pratiques et comment commencer.">
+  <meta property="og:url" content="https://thelema.wiki/fr/o-que-e-thelema">
+  <meta property="og:image" content="https://thelema.wiki/img/web/aleister-crowley-2-700.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "thelema.wiki", "item": "https://thelema.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Thelema : ce que c’est, ce que cela signifie et comment commencer", "item": "https://thelema.wiki/fr/o-que-e-thelema"}]}</script>
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="pt-BR" href="https://thelema.wiki/o-que-e-thelema">
+  <link rel="alternate" hreflang="en" href="https://thelema.wiki/en/o-que-e-thelema">
+  <link rel="alternate" hreflang="es" href="https://thelema.wiki/es/o-que-e-thelema">
+  <link rel="alternate" hreflang="fr" href="https://thelema.wiki/fr/o-que-e-thelema">
+  <link rel="alternate" hreflang="de" href="https://thelema.wiki/de/o-que-e-thelema">
+  <link rel="alternate" hreflang="it" href="https://thelema.wiki/it/o-que-e-thelema">
+  <link rel="alternate" hreflang="x-default" href="https://thelema.wiki/o-que-e-thelema">
+  <!-- /seo -->
+  <script src="assets/i18n.js?v=6261a40585" data-dados="assets/777-fotos,assets/777/tabela,assets/biblioteca,assets/busca,assets/espelhos,assets/gematria-dados,assets/glossario,assets/glossario-textos,assets/internet-br,assets/linha-do-tempo,assets/linhagens-aa,assets/mapa,assets/motes-famosos,assets/thelemitas,assets/thoth-cartas"></script>
+</head>
+<body>
+  <!-- casca:topo -->
+  <link rel="stylesheet" href="assets/casca.css?v=20261217c">
+  <script src="assets/casca.js?v=20261217c" defer></script>
+  <script>try{var q=/[?&]tema=(claro|medio|escuro)/.exec(location.search);var t=q?q[1]:localStorage.getItem('thelema.tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='claro';if(t==='claro'||t==='medio')document.documentElement.setAttribute('data-tema',t);}catch(e){}</script>
+  <a class="pular" href="#conteudo">Aller au contenu</a>
+  <div class="progresso" aria-hidden="true"></div>
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="marca" href="fr/index.html" aria-label="thelema.wiki, accueil"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+      <nav class="nav" aria-label="Menu principal">
+        <div class="nav-grupo">
+          <a class="nav-g" href="fr/ferramentas.html">Outils</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ferramentas" aria-label="Outils : ouvrir le sous-menu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub nav-mega" id="sub-ferramentas">
+            <li class="mega-grupo"><p class="sub-titulo" id="m-arvore">Arbre de Vie et Kabbale</p><ul aria-labelledby="m-arvore"><li><a href="fr/777.html">Arbre de Vie</a></li><li><a href="fr/gematria.html">Gématrie de votre nom</a></li><li><a href="fr/mote.html">Devise magique</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-taro">Tarot</p><ul aria-labelledby="m-taro"><li><a href="fr/oraculo.html">Oracle de Thoth</a></li><li><a href="fr/guia-tarot.html">Guide du Tarot de Thoth</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-rituais">Rituels</p><ul aria-labelledby="m-rituais"><li><a href="fr/ritual.html">Rituel du Pentagramme</a></li><li><a href="fr/ritual-resh.html">Liber Resh</a></li><li><a href="fr/ritual-estrela-rubi.html">Étoile de Rubis</a></li><li><a href="fr/ritual-hexagrama.html">Rituel de l’Hexagramme</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-dia">Jour magique et astrologie</p><ul aria-labelledby="m-dia"><li><a href="fr/mapa.html">Thème astral thélémite</a></li><li><a href="fr/agora.html">Le jour magique, maintenant</a></li><li><a href="fr/data-magica.html">Date magique</a></li><li><a href="fr/feriados.html">Fêtes thélémites</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-pratica">Pratique</p><ul aria-labelledby="m-pratica"><li><a href="fr/silencio.html">Silence et journal</a></li><li><a href="fr/sigilo.html">Générateur de sigils</a></li><li><a href="fr/pratica.html">Chronomètre de pratique</a></li></ul></li>
+            <li class="mega-mais"><ul><li><a href="fr/artigos.html">Rituels et articles en texte</a></li><li><a href="fr/ferramentas.html">Tous les outils</a></li></ul></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="fr/historia.html">Histoire</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-historia" aria-label="Histoire : ouvrir le sous-menu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-historia">
+            <li><a href="fr/thelema-no-mundo.html">Thelema dans le monde</a></li>
+            <li><a href="fr/historia.html">Thelema au Brésil</a></li>
+            <li><a href="fr/marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
+            <li><a href="fr/thelemitas.html">Thélémites</a></li>
+            <li><a href="fr/linha-do-tempo.html">Chronologie</a></li>
+            <li><a href="fr/raul-seixas.html">Raul Seixas et la Sociedade Alternativa</a></li>
+            <li><a href="fr/internet-br.html">Thelema sur l’Internet des débuts</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="fr/mapa-ordens.html">Ordres</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ordens" aria-label="Ordres : ouvrir le sous-menu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-ordens">
+            <li><a href="fr/aa.html">A∴A∴ : grades et contacts</a></li>
+            <li><a href="fr/linhagens-aa.html">Lignées de l’A∴A∴</a></li>
+            <li><a href="fr/oto.html">L’O.T.O. au Brésil</a></li>
+            <li><a href="fr/mapa-ordens.html">Carte des ordres</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo ml-grupo-livros">
+          <a class="nav-g" href="fr/estante.html">Livres</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-livros" aria-label="Livres : ouvrir le sous-menu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-sub ml-mega" id="sub-livros">
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-ler">Lire sur le site</p>
+              <ul aria-labelledby="mm-ler">
+                <li><a class="ml-mega-grande" href="fr/estante.html#sagrados" data-ml-cat="sagrados"><span class="ml-mini-num" aria-hidden="true">CCXX</span><span><b>Livres saints</b><small>En portugais et en anglais</small></span></a></li>
+                <li><a class="ml-mega-grande" href="fr/estante.html#livro-texto-liber-al" data-ml-livro="texto-liber-al"><span class="ml-mini-num" aria-hidden="true">AL</span><span><b>Liber AL vel Legis</b><small>Portugais et anglais, PDF à télécharger</small></span></a></li>
+                <li><a class="ml-mega-grande" href="fr/magick_tp.html"><span class="ml-mini-num" aria-hidden="true">M</span><span><b>Guide du livre Magick</b><small>Chapitre par chapitre, avec un glossaire</small></span></a></li>
+              </ul>
+              <p class="sub-titulo" id="mm-niv">Par niveau</p>
+              <ul class="ml-mega-chips" aria-labelledby="mm-niv">
+                <li><a href="fr/estante.html?nivel=1#estante" data-ml-filtro="nivel=1"><i class="ml-pontos" aria-hidden="true"><b></b><b class="v"></b><b class="v"></b></i>Débutant</a></li><li><a href="fr/estante.html?nivel=2#estante" data-ml-filtro="nivel=2"><i class="ml-pontos" aria-hidden="true"><b></b><b></b><b class="v"></b></i>Intermédiaire</a></li><li><a href="fr/estante.html?nivel=3#estante" data-ml-filtro="nivel=3"><i class="ml-pontos" aria-hidden="true"><b></b><b></b><b></b></i>Avancé</a></li>
+              </ul>
+              <p class="sub-titulo" id="mm-tema">Par thème</p>
+              <ul class="ml-mega-chips" aria-labelledby="mm-tema">
+                <li><a href="fr/estante.html?tema=aa#estante" data-ml-filtro="tema=aa">A∴A∴</a></li><li><a href="fr/estante.html?tema=oto#estante" data-ml-filtro="tema=oto">O.T.O.</a></li><li><a href="fr/estante.html?tema=pratica#estante" data-ml-filtro="tema=pratica">Pratique</a></li><li><a href="fr/estante.html?tema=literatura#estante" data-ml-filtro="tema=literatura">Littérature</a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-est">Étagères</p>
+              <ul class="ml-mega-estantes" aria-labelledby="mm-est">
+                <li><a href="fr/estante.html?estante=sagrados#estante" data-ml-cat="sagrados"><i class="ml-cor-sagrados" aria-hidden="true"></i>Livres saints</a></li><li><a href="fr/estante.html?estante=thelema#estante" data-ml-cat="thelema"><i class="ml-cor-thelema" aria-hidden="true"></i>Thelema</a></li><li><a href="fr/estante.html?estante=magia#estante" data-ml-cat="magia"><i class="ml-cor-magia" aria-hidden="true"></i>Magick</a></li><li><a href="fr/estante.html?estante=yoga#estante" data-ml-cat="yoga"><i class="ml-cor-yoga" aria-hidden="true"></i>Yoga et méditation</a></li><li><a href="fr/estante.html?estante=tarot#estante" data-ml-cat="tarot"><i class="ml-cor-tarot" aria-hidden="true"></i>Tarot</a></li><li><a href="fr/estante.html?estante=cabala#estante" data-ml-cat="cabala"><i class="ml-cor-cabala" aria-hidden="true"></i>Kabbale</a></li><li><a href="fr/estante.html?estante=poesia#estante" data-ml-cat="poesia"><i class="ml-cor-poesia" aria-hidden="true"></i>Poésie</a></li><li><a href="fr/estante.html?estante=romance#estante" data-ml-cat="romance"><i class="ml-cor-romance" aria-hidden="true"></i>Romans</a></li><li><a href="fr/estante.html?estante=relacionados#estante" data-ml-cat="relacionados"><i class="ml-cor-relacionados" aria-hidden="true"></i>Classiques liés</a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-pac">Lots de lecture</p>
+              <ul aria-labelledby="mm-pac">
+                <li><a class="ml-mega-pac" href="fr/estante.html#pacote-estudante-aa"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/liber-lxi-pt.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/relato-aa-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Étudiant de l’A∴A∴</span></a></li><li><a class="ml-mega-pac" href="fr/estante.html#pacote-essenciais"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/law-of-liberty.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/liber-legis-1909.jpg" alt="" width="260" height="334" loading="lazy"></span><span>L’essentiel de Thelema</span></a></li><li><a class="ml-mega-pac" href="fr/estante.html#pacote-yoga-meditacao"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/book-four.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/equinox-i-1.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Yoga et méditation</span></a></li><li><a class="ml-mega-pac" href="fr/estante.html#pacote-cabala-777"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/liber-777-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Kabbale et 777</span></a></li><li><a class="ml-mega-pac" href="fr/estante.html#pacote-taro-thoth"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/equinox-i-8.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/liber-777-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Tarot de Thoth</span></a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col ml-mega-baixar">
+              <p class="sub-titulo" id="mm-bx">Télécharger directement</p>
+              <ul aria-labelledby="mm-bx">
+                <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Télécharger: Le Livre de la Loi (PDF · 187 KB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Le Livre de la Loi</span> <small>PDF · 187 KB</small></a></li><li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Télécharger: Magick in Theory and Practice (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick in Theory and Practice</span> <small>PDF · 2,9 MB</small></a></li><li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Télécharger: Les Livres saints (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Les Livres saints</span> <small>ZIP · 1,2 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Télécharger: Tout en portugais (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tout en portugais</span> <small>ZIP · 65 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Télécharger: Tout en anglais, 1 sur 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tout en anglais, 1 sur 2</span> <small>ZIP · 173 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Télécharger: Tout en anglais, 2 sur 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tout en anglais, 2 sur 2</span> <small>ZIP · 219 MB</small></a></li>
+              </ul>
+            </div>
+            <form class="ml-mega-pe" action="estante.html" method="get" role="search">
+              <span class="ml-mega-leque" aria-hidden="true"><img src="img/capas/book-four.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/equinox-i-1.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/book-of-lies.jpg" alt="" width="260" height="334" loading="lazy"></span>
+              <label class="sr" for="ml-mega-busca">Chercher un livre</label>
+              <input id="ml-mega-busca" name="q" type="search" placeholder="Chercher un livre : Equinox, Goetia, Pessoa…" autocomplete="off">
+              <a class="ml-mega-todos" href="fr/estante.html">Voir tous les livres <span aria-hidden="true">→</span></a>
+            </form>
+          </div>
+        </div>
+        <a class="nav-d" href="fr/espelhos.html">Miroirs</a>
+        <a class="nav-d" href="fr/doar.html" data-doar hidden>Faire un don</a>
+      </nav>
+      <button class="busca-botao" type="button" aria-expanded="false" aria-controls="busca-painel" aria-label="Rechercher sur le site"><svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Rechercher</span></button>
+      <details class="lingua-menu"><summary class="lingua-botao" aria-label="Idioma · Language" title="Idioma · Language">FR</summary><div class="lingua-lista"><a href="/o-que-e-thelema.html" hreflang="pt-BR" lang="pt-BR" data-lingua="pt"><b>PT</b>Português</a><a href="/en/o-que-e-thelema.html" hreflang="en" lang="en" data-lingua="en"><b>EN</b>English</a><a href="/es/o-que-e-thelema.html" hreflang="es" lang="es" data-lingua="es"><b>ES</b>Español</a><a href="/fr/o-que-e-thelema.html" hreflang="fr" lang="fr" data-lingua="fr" aria-current="page"><b>FR</b>Français</a><a href="/de/o-que-e-thelema.html" hreflang="de" lang="de" data-lingua="de"><b>DE</b>Deutsch</a><a href="/it/o-que-e-thelema.html" hreflang="it" lang="it" data-lingua="it"><b>IT</b>Italiano</a></div></details><button class="tema-botao" type="button" aria-label="Passer au thème clair" title="Thème : clair (Hadit), crépuscule ou sombre (Nuit)"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="meio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 5a7 7 0 0 0 0 14Z" fill="currentColor"/></svg></button>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="gaveta"><i aria-hidden="true"></i>Menu</button>
+    </div>
+    <div class="busca-painel" id="busca-painel" hidden>
+      <div class="busca-campo">
+        <svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="sr" for="busca-site">Rechercher sur le site</label>
+        <input id="busca-site" type="search" placeholder="Motta, Liber AL, Nuit, Rio de Janeiro…" autocomplete="off" spellcheck="false" enterkeyhint="go"
+               role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list">
+        <button class="busca-fecha" type="button" aria-label="Fermer la recherche">Fermer</button>
+      </div>
+      <p class="busca-estado" id="busca-estado" aria-live="polite"></p>
+      <div class="busca-lista" id="busca-lista" role="listbox" aria-label="Résultats de la recherche"></div>
+    </div>
+  </header>
+  <div class="gaveta" id="gaveta" aria-hidden="true">
+    <div class="gaveta-destaques" role="group" aria-label="Raccourcis">
+      <a href="fr/index.html">Accueil</a>
+      <a href="fr/ferramentas.html">Outils</a>
+      <a href="fr/o-que-e-thelema.html" aria-current="page">Qu’est-ce que Thelema</a>
+      <a href="fr/espelhos.html">Miroirs</a>
+      <a href="fr/doar.html" data-doar hidden>Faire un don</a>
+    </div>
+    <div class="gaveta-grupos">
+      <section>
+        <h2>Outils</h2>
+        <ul>
+          <li class="sub-titulo">Arbre de Vie et Kabbale</li>
+          <li><a href="fr/777.html">Arbre de Vie</a></li>
+          <li><a href="fr/gematria.html">Gématrie de votre nom</a></li>
+          <li><a href="fr/mote.html">Devise magique</a></li>
+          <li class="sub-titulo">Tarot</li>
+          <li><a href="fr/oraculo.html">Oracle de Thoth</a></li>
+          <li><a href="fr/guia-tarot.html">Guide du Tarot de Thoth</a></li>
+          <li class="sub-titulo">Rituels</li>
+          <li><a href="fr/ritual.html">Rituel du Pentagramme</a></li>
+          <li><a href="fr/ritual-resh.html">Liber Resh</a></li>
+          <li><a href="fr/ritual-estrela-rubi.html">Étoile de Rubis</a></li>
+          <li><a href="fr/ritual-hexagrama.html">Rituel de l’Hexagramme</a></li>
+          <li class="sub-titulo">Jour magique et astrologie</li>
+          <li><a href="fr/mapa.html">Thème astral thélémite</a></li>
+          <li><a href="fr/agora.html">Le jour magique, maintenant</a></li>
+          <li><a href="fr/data-magica.html">Date magique</a></li>
+          <li><a href="fr/feriados.html">Fêtes thélémites</a></li>
+          <li class="sub-titulo">Pratique</li>
+          <li><a href="fr/silencio.html">Silence et journal</a></li>
+          <li><a href="fr/sigilo.html">Générateur de sigils</a></li>
+          <li><a href="fr/pratica.html">Chronomètre de pratique</a></li>
+          <li class="sub-titulo">Plus</li>
+          <li><a href="fr/artigos.html">Rituels et articles en texte</a></li>
+          <li><a href="fr/ferramentas.html">Tous les outils</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Histoire</h2>
+        <ul>
+          <li><a href="fr/thelema-no-mundo.html">Thelema dans le monde</a></li>
+          <li><a href="fr/historia.html">Thelema au Brésil</a></li>
+          <li><a href="fr/marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
+          <li><a href="fr/thelemitas.html">Thélémites</a></li>
+          <li><a href="fr/linha-do-tempo.html">Chronologie</a></li>
+          <li><a href="fr/raul-seixas.html">Raul Seixas et la Sociedade Alternativa</a></li>
+          <li><a href="fr/internet-br.html">Thelema sur l’Internet des débuts</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Ordres</h2>
+        <ul>
+          <li><a href="fr/aa.html">A∴A∴ : grades et contacts</a></li>
+          <li><a href="fr/linhagens-aa.html">Lignées de l’A∴A∴</a></li>
+          <li><a href="fr/oto.html">L’O.T.O. au Brésil</a></li>
+          <li><a href="fr/mapa-ordens.html">Carte des ordres</a></li>
+        </ul>
+      </section>
+      <section class="ml-gaveta">
+        <h2>Livres</h2>
+        <ul>
+          <li><a href="fr/estante.html">Tous les livres</a></li>
+          <li><a href="fr/estante.html#sagrados" data-ml-cat="sagrados">Livres saints</a></li>
+          <li><a href="fr/estante.html#livro-texto-liber-al" data-ml-livro="texto-liber-al">Liber AL vel Legis</a></li>
+          <li><a href="fr/magick_tp.html">Guide du livre Magick</a></li>
+          <li class="sub-titulo">Étagères</li>
+          <li class="ml-gaveta-chips"><a href="fr/estante.html?estante=thelema#estante" data-ml-cat="thelema"><i class="ml-cor-thelema" aria-hidden="true"></i>Thelema</a><a href="fr/estante.html?estante=magia#estante" data-ml-cat="magia"><i class="ml-cor-magia" aria-hidden="true"></i>Magick</a><a href="fr/estante.html?estante=yoga#estante" data-ml-cat="yoga"><i class="ml-cor-yoga" aria-hidden="true"></i>Yoga et méditation</a><a href="fr/estante.html?estante=tarot#estante" data-ml-cat="tarot"><i class="ml-cor-tarot" aria-hidden="true"></i>Tarot</a><a href="fr/estante.html?estante=cabala#estante" data-ml-cat="cabala"><i class="ml-cor-cabala" aria-hidden="true"></i>Kabbale</a><a href="fr/estante.html?estante=poesia#estante" data-ml-cat="poesia"><i class="ml-cor-poesia" aria-hidden="true"></i>Poésie</a><a href="fr/estante.html?estante=romance#estante" data-ml-cat="romance"><i class="ml-cor-romance" aria-hidden="true"></i>Romans</a><a href="fr/estante.html?estante=relacionados#estante" data-ml-cat="relacionados"><i class="ml-cor-relacionados" aria-hidden="true"></i>Classiques liés</a></li>
+          <li class="sub-titulo">Télécharger directement</li>
+          <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Télécharger: Le Livre de la Loi (PDF · 187 KB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Le Livre de la Loi</span> <small>PDF · 187 KB</small></a></li><li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Télécharger: Magick in Theory and Practice (PDF · 2,9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick in Theory and Practice</span> <small>PDF · 2,9 MB</small></a></li><li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Télécharger: Les Livres saints (ZIP · 1,2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Les Livres saints</span> <small>ZIP · 1,2 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Télécharger: Tout en portugais (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tout en portugais</span> <small>ZIP · 65 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Télécharger: Tout en anglais, 1 sur 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tout en anglais, 1 sur 2</span> <small>ZIP · 173 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Télécharger: Tout en anglais, 2 sur 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tout en anglais, 2 sur 2</span> <small>ZIP · 219 MB</small></a></li>
+        </ul>
+      </section>
+    </div>
+    <p>thelema.wiki — Thelema, avec les sources.</p>
+  </div>
+  <nav class="barra-cel" aria-label="Raccourcis">
+    <a href="fr/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Accueil</a>
+    <a href="fr/ferramentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14.2 9.8 20.5 12 14.2 14.2 12 20.5 9.8 14.2 3.5 12 9.8 9.8Z"/></svg>Outils</a>
+    <a href="fr/historia.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>Histoire</a>
+    <a href="fr/estante.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>Livres</a>
+    <button type="button" onclick="document.querySelector('.menu-botao').click()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Plus</button>
+  </nav>
+  <nav class="migalha" aria-label="Vous êtes ici">
+    <ol class="caixa"><li><a href="fr/index.html">Accueil</a></li><li><span aria-current="page">Qu’est-ce que Thelema ?</span></li></ol>
+  </nav>
+  <!-- /casca:topo -->
+  <main id="conteudo">
+    <section class="abertura">
+      <div class="caixa">
+        <h1 class="sr">Qu’est-ce que <em>Thelema</em> ?</h1>
+      </div>
+    </section>
+    <article class="caixa entrada" style="padding-bottom:40px">
+      <p class="resposta"><b>Thelema</b> est une philosophie spirituelle et un nouveau mouvement religieux fondé par l’Anglais Aleister Crowley (1875–1947). Il est né du <a href="fr/o-que-e-o-livro-da-lei.html">Livre de la Loi</a>, que Crowley a écrit au Caire en avril 1904. Le mot vient du grec θέλημα (<i>thelema</i>), “volonté”. Sa loi est “Do what thou wilt shall be the whole of the Law” (Fais ce que tu veux sera le tout de la Loi) : chacun doit découvrir et accomplir sa Vraie Volonté.</p>
+      <nav class="nesta" aria-label="Sur cette page"><b>Sur cette page</b><ol><li><a href="#palavra">Le mot</a></li><li><a href="#livro-da-lei">Le Livre de la Loi</a></li><li><a href="#lei">La Loi de Thelema</a></li><li><a href="#nao-e">Ce que la Loi ne veut pas dire</a></li><li><a href="#vontade">La Vraie Volonté</a></li><li><a href="#deuses">Nuit, Hadit et Ra-Hoor-Khuit</a></li><li><a href="#aeon">L’Éon d’Horus</a></li><li><a href="#praticas">Les pratiques</a></li><li><a href="#ordens">A∴A∴ et O.T.O.</a></li><li><a href="#religiao">Religion, satanisme ou secte ?</a></li><li><a href="#brasil">Thelema au Brésil</a></li><li><a href="#comecar">Comment commencer</a></li><li><a href="#linha-do-tempo">Chronologie</a></li><li><a href="#perguntas">Questions fréquentes</a></li></ol></nav>
+      <figure class="fig-txt estreita"><img src="img/web/aleister-crowley-2-700.jpg" alt="Portrait d’Aleister Crowley en 1913" width="700" height="976" loading="lazy" decoding="async"><figcaption>Aleister Crowley en 1913. Il a écrit le Livre de la Loi en 1904 et a donné sa forme à Thelema.</figcaption></figure>
+      <h2 id="palavra">Le mot Thelema</h2>
+      <p>Thelema est un mot du grec ancien, θέλημα, qui signifie volonté. Il vient du verbe θέλω : vouloir, désirer. Crowley ne l’a pas inventé. Le Nouveau Testament grec l’emploie plus de soixante fois, presque toujours pour la volonté de Dieu. Dans le Notre Père, dans “que ta volonté soit faite”, le mot pour “volonté” est thelema.</p>
+      <p>Au XVIe siècle, l’écrivain français François Rabelais imagina, dans son livre Gargantua, une <a href="fr/abadia-de-theleme-rabelais.html">abbaye de Thélème</a>. Sa seule règle était “fais ce que voudras”. Crowley connaissait Rabelais et choisit le mot comme nom de sa philosophie. L’histoire complète est dans <a href="fr/origem-da-palavra-thelema.html">d’où vient le mot Thelema</a>.</p>
+      <p>On appelle <a href="fr/o-que-e-um-thelemita.html">thélémite</a> celui qui suit Thelema.</p>
+      <h2 id="livro-da-lei">Le Livre de la Loi et Le Caire, 1904</h2>
+      <p>En 1904, Crowley était en lune de miel au Caire, en Égypte, avec sa femme, Rose Edith Kelly. En mars, Rose entra dans une sorte de transe et dit que le dieu Horus l’attendait. Elle l’emmena dans un musée et lui montra une stèle égyptienne avec la figure d’Horus. Son numéro d’inventaire était 666. Crowley l’appela la <a href="fr/simbolos-de-thelema.html">Stèle de la Révélation</a>.</p>
+      <p>Les 8, 9 et 10 avril, Crowley entra dans une pièce à midi et écrivit pendant une heure chaque jour. Un chapitre sortit chaque jour. Il disait n’avoir fait que noter ce que dictait une voix, celle d’un être appelé <a href="fr/aiwass-quem-e.html">Aiwass</a>. Ainsi est né le Liber AL vel Legis, le <b>Livre de la Loi</b>. Il a trois chapitres et 220 versets, et c’est le texte central de Thelema. Voir <a href="fr/como-o-livro-da-lei-foi-escrito.html">comment le Livre de la Loi a été écrit</a>.</p>
+      <p>Pour les thélémites, ces trois jours ouvrent un nouvel âge spirituel. C’est pourquoi, du 8 au 10 avril, beaucoup lisent un chapitre par jour à midi. Cette date et les autres sont dans les <a href="fr/feriados.html">fêtes thélémites</a>.</p>
+      <figure class="fig-txt estreita"><img src="img/web/liber-al-vel-legis-700.jpg" alt="Page de titre du Liber AL vel Legis, sub figura CCXX, le Livre de la Loi" width="621" height="1041" loading="lazy" decoding="async"><figcaption>Liber AL vel Legis, le Livre de la Loi.</figcaption></figure>
+      <p>Vous pouvez <a href="fr/texto-liber-al.html">lire le Livre de la Loi en ligne</a>, en anglais et en portugais, ou <a href="fr/baixar-livro-da-lei.html">télécharger le PDF</a> gratuitement.</p>
+      <h2 id="lei">La Loi de Thelema</h2>
+      <p>Le Livre de la Loi résume la Loi en deux phrases. La première est au chapitre I, verset 40 :</p>
+      <blockquote>Do what thou wilt shall be the whole of the Law. (Fais ce que tu veux sera le tout de la Loi.)</blockquote>
+      <p>La seconde, au verset 57, complète la première : “Love is the law, love under will.” (L’amour est la loi, l’amour sous la volonté.) Les thélémites utilisent les deux comme salut. L’un dit la phrase sur la volonté et l’autre répond par celle sur l’amour. Par écrit, ils l’abrègent par le nombre <a href="fr/numero-93-thelema-significado.html">93</a>, parce qu’en grec thelema (volonté) et agape (amour) font tous deux 93.</p>
+      <p>Une troisième phrase du même chapitre explique le reste : “Every man and every woman is a star” (Tout homme et toute femme est une étoile) (I:3). Chaque personne a sa propre orbite, un chemin qui n’appartient qu’à elle. Voir <a href="fr/todo-homem-e-toda-mulher-e-uma-estrela.html">ce que signifie cette phrase</a>.</p>
+      <p>Lisez plus dans <a href="fr/faze-o-que-tu-queres-significado.html">ce que signifie “Fais ce que tu veux”</a> et dans <a href="fr/amor-e-a-lei-amor-sob-vontade.html">ce que signifie “L’amour est la loi, l’amour sous la volonté”</a>.</p>
+      <h2 id="nao-e">Ce que la Loi ne veut pas dire</h2>
+      <p>Ceux qui lisent “Fais ce que tu veux” pour la première fois pensent souvent qu’elle permet tout. Crowley a dit le contraire.</p>
+      <ul>
+        <li><b>Ce n’est pas “faites ce qui vous chante”.</b> La volonté de la Loi n’est ni le caprice du moment ni le goût de l’ego. C’est la Vraie Volonté, le but le plus profond de chaque personne.</li>
+        <li><b>Ce n’est pas de la paresse.</b> Trouver sa propre volonté demande de l’étude, de la pratique et de la connaissance de soi. Dans un court texte, Liber II, Crowley résume la Loi ainsi : faites votre volonté et rien d’autre.</li>
+        <li><b>Ce n’est pas écraser les autres.</b> Si chaque personne est une étoile, chacune a sa propre orbite. Dans l’essai “Duty”, Crowley demande que personne n’interfère avec la volonté des autres. Dans <a href="fr/liber-oz-o-que-diz.html">Liber Oz</a>, de 1941, il énumère les droits qui, pour lui, découlent de la Loi.</li>
+      </ul>
+      <h2 id="vontade">La Vraie Volonté</h2>
+      <p>Pour Crowley, chaque personne a une <b>Vraie Volonté</b> : sa vocation, son but dans la vie. Elle est différente des désirs ordinaires, qui viennent souvent de l’habitude, d’une émotion passagère ou de ce que les autres attendent de nous.</p>
+      <p>Crowley comparait la Volonté à une orbite. Celui qui suit la sienne avance sans frottement. Celui qui essaie de faire autre chose se heurte à des obstacles. Dans Magick in Theory and Practice, il a écrit qu’un homme qui fait sa Vraie Volonté a l’inertie de l’Univers pour l’aider.</p>
+      <p>Découvrir et accomplir cette volonté, c’est ce que les thélémites appellent le Grand Œuvre. Crowley a lié cette recherche au <a href="fr/santo-anjo-guardiao-o-que-e.html">Saint Ange Gardien</a>, un daimôn propre à chaque personne. Voir <a href="fr/vontade-verdadeira-o-que-e.html">ce qu’est la Vraie Volonté</a>.</p>
+      <h2 id="deuses">Nuit, Hadit et Ra-Hoor-Khuit</h2>
+      <p>Chaque chapitre du Livre de la Loi a sa propre voix. Ce sont les trois dieux de Thelema, avec des noms tirés de l’Égypte ancienne :</p>
+      <ul>
+        <li><b>Nuit</b> parle au chapitre I. Elle est l’espace infini, le ciel étoilé, la source de toute possibilité. Son nom vient de la déesse égyptienne Nout. Voir la carte <a href="fr/carta-a-estrela-tarot-de-thoth.html">L’Étoile</a>.</li>
+        <li><b>Hadit</b> parle au chapitre II. Il est le point infiniment petit au centre de tout : chaque point de vue, chaque vie. Voir <a href="fr/hadit-o-que-e.html">ce qu’est Hadit</a>.</li>
+        <li><b>Ra-Hoor-Khuit</b> parle au chapitre III. C’est une forme d’<a href="fr/horus-deus-egipcio.html">Horus</a>, l’Enfant couronné et conquérant, lié au Soleil et à l’action.</li>
+      </ul>
+      <figure class="fig-txt estreita"><img src="img/web/estela-revelacao-1-700.jpg" alt="La Stèle de la Révélation, une stèle égyptienne en bois peint" width="480" height="640" loading="lazy" decoding="async"><figcaption>La Stèle de la Révélation (stèle d’Ankh-ef-en-Khonsou, XXVIe dynastie). Les thélémites relient ses figures à Nuit, Hadit et Ra-Hoor-Khuit.</figcaption></figure>
+      <p>Beaucoup de thélémites traitent ces dieux comme des symboles d’idées, et il n’y a pas de lecture officielle unique. Plus dans <a href="fr/nuit-hadit-ra-hoor-khuit.html">qui sont Nuit, Hadit et Ra-Hoor-Khuit</a>.</p>
+      <h2 id="aeon">L’Éon d’Horus</h2>
+      <p>Les thélémites divisent l’histoire en grands âges appelés éons. D’abord vint l’<b>Éon d’Isis</b>, l’âge de la Mère et de la nature. Puis l’<b>Éon d’Osiris</b>, l’âge du Père, du sacrifice et de l’obéissance. Pour Crowley, 1904 a ouvert l’<b>Éon d’Horus</b>, l’âge de l’Enfant.</p>
+      <p>Dans cet éon, le centre est la personne qui grandit et découvre sa propre volonté. Le mot de sa loi est Thelema, volonté, complété par Agapè, amour. Le Livre de la Loi lui-même dit qu’un jour viendra un autre âge, avec un autre prophète. Lisez <a href="fr/aeon-de-horus-o-que-e.html">ce qu’est l’Éon d’Horus</a>.</p>
+      <figure class="fig-txt estreita"><img src="img/thoth/M20.jpg" alt="L’Éon (XX), une carte du Tarot de Thoth" width="175" height="257" loading="lazy" decoding="async"><figcaption>L’Éon (XX), une carte du Tarot de Thoth.</figcaption></figure>
+      <h2 id="praticas">Les pratiques</h2>
+      <p>Thelema n’a pas de règle de pratique fixe, mais certaines pratiques sont courantes. Crowley demandait une attitude de scientifique : faire, noter et regarder le résultat d’un œil sceptique. Il écrivait <a href="fr/magick-com-k-por-que.html">magick, avec un k</a>, pour distinguer cette magie de la magie de scène.</p>
+      <ul>
+        <li><b>Liber Resh :</b> quatre adorations du Soleil par jour, au lever, à midi, au coucher et à minuit. C’est la pratique la plus simple. Faites-la avec le <a href="fr/ritual-resh.html">Resh guidé</a>, qui calcule les heures pour votre ville, ou lisez <a href="fr/liber-resh-como-fazer.html">comment faire Liber Resh</a>.</li>
+        <li><b>Rituel mineur de bannissement du Pentagramme :</b> il vient de la Golden Dawn et c’est le premier rituel que la plupart des gens apprennent. Il nettoie le lieu et l’esprit avant un autre travail. Faites-le avec le <a href="fr/ritual.html">rituel guidé</a>. La version thélémite est l’<a href="fr/ritual-estrela-rubi.html">Étoile de Rubis</a>.</li>
+        <li><b>Yoga et méditation :</b> rester immobile, régler la respiration et fixer l’esprit sur un point, comme l’enseigne <a href="fr/yoga-de-crowley-liber-e.html">Liber E</a>. Le <a href="fr/pratica.html">chronomètre de pratique</a> mesure le temps. Voir <a href="fr/meditacao-em-thelema.html">la méditation en Thelema</a>.</li>
+        <li><b>Journal magique :</b> noter tout ce que l’on fait et tout ce qui arrive. Mettez en tête de chaque page la <a href="fr/data-magica.html">date magique</a> et utilisez la page <a href="fr/silencio.html">silence et journal</a>.</li>
+        <li><b>Étude :</b> le Livre de la Loi et les autres <a href="fr/livros-sagrados-de-thelema.html">Livres saints</a>, qui sont sur le site en <a href="fr/textos.html">anglais et en portugais</a>.</li>
+      </ul>
+      <p>La liste complète est dans <a href="fr/rituais-de-thelema-principais.html">les principaux rituels de Thelema</a>. Pour les correspondances magiques, utilisez l’<a href="fr/777.html">outil 777</a>, la <a href="fr/gematria.html">gématrie</a> et les <a href="fr/agora.html">heures planétaires</a>.</p>
+      <figure class="fig-txt estreita"><img src="img/web/hexagrama-unicursal-1-700.jpg" alt="L’hexagramme unicursal, une étoile à six branches tracée d’un seul trait" width="700" height="797" loading="lazy" decoding="async"><figcaption>L’hexagramme unicursal, l’un des <a href="fr/simbolos-de-thelema.html">symboles de Thelema</a>.</figcaption></figure>
+      <h2 id="ordens">A∴A∴ et O.T.O.</h2>
+      <p>Deux ordres sont les plus liés à Thelema. Personne n’est obligé d’entrer dans l’un ou l’autre pour étudier ou pratiquer. Beaucoup de thélémites travaillent seuls.</p>
+      <ul>
+        <li><b>A∴A∴ (Astrum Argentum) :</b> fondée par Crowley et George Cecil Jones en 1907. Le travail est individuel, d’instructeur à instruit, par grades. Elle n’a ni siège ni réunions. Voir <a href="fr/o-que-e-a-a-astrum-argentum.html">ce qu’est l’A∴A∴</a> et <a href="fr/como-entrar-na-aa.html">comment entrer dans l’A∴A∴</a>.</li>
+        <li><b>O.T.O. (Ordo Templi Orientis) :</b> un ordre fraternel né en Allemagne. Crowley y entra en 1910, et l’ordre en vint à suivre la Loi de Thelema. Il travaille en groupes, avec des initiations par degrés, et célèbre la <a href="fr/missa-gnostica-o-que-e.html">Messe gnostique</a>. Voir <a href="fr/o-que-e-oto.html">ce qu’est l’O.T.O.</a> et <a href="fr/onde-tem-oto.html">où trouver l’O.T.O. au Brésil</a>.</li>
+      </ul>
+      <p>Après la mort de Crowley, plusieurs lignées et groupes se sont dits ses héritiers, et certains ne sont pas d’accord entre eux. Ce site montre ce que chacun dit de lui-même, sans prendre parti. Comparez-les sur la <a href="fr/mapa-ordens.html">carte des ordres</a> et sur les pages <a href="fr/aa.html">A∴A∴</a> et <a href="fr/oto.html">O.T.O.</a>.</p>
+      <h2 id="religiao">Thelema est-il une religion ? Du satanisme ? Une secte ?</h2>
+      <p><b>Est-ce une religion ?</b> Cela dépend de qui l’on interroge. Les chercheurs appellent Thelema un nouveau mouvement religieux : il a des livres saints, des dieux, des rites et des jours de fête. Mais beaucoup de thélémites y voient une philosophie et un chemin de pratique, et aucune autorité unique n’en décide. Voir <a href="fr/thelema-e-religiao.html">Thelema est-il une religion ?</a></p>
+      <p><b>Est-ce du satanisme ?</b> Non. Thelema n’adore pas Satan. Crowley disait ne pas être sataniste, parce qu’il n’acceptait pas la vision chrétienne du monde dans laquelle Satan existe. La confusion vient des images de l’Apocalypse qu’il utilisait, comme la <a href="fr/numero-666-aleister-crowley.html">Bête 666</a>, et de la réputation que lui a faite la presse. Voir <a href="fr/thelema-e-satanismo.html">Thelema est-il du satanisme ?</a></p>
+      <p><b>Est-ce une secte ?</b> Les chercheurs préfèrent “nouveau mouvement religieux”, justement pour éviter le ton négatif de “secte”. Thelema n’a pas de chef qui parle pour tous, et Crowley disait ne pas vouloir de troupeau de moutons. Voir <a href="fr/thelema-e-uma-seita.html">Thelema est-il une secte ?</a></p>
+      <h2 id="brasil">Thelema au Brésil</h2>
+      <p>Crowley n’est jamais allé au Brésil. En 1930, il se rendit à Lisbonne pour rencontrer le poète Fernando Pessoa, qui avait traduit l’un de ses poèmes, et il projetait de continuer jusqu’à Rio, mais le voyage s’est arrêté au Portugal.</p>
+      <p>Le premier grand thélémite brésilien fut <a href="fr/marcelo-ramos-motta.html">Marcelo Ramos Motta</a>, de Rio de Janeiro. Vers 1952, il découvrit Thelema et commença à être instruit dans l’A∴A∴ par Karl Germer, le successeur de Crowley. En 1962, il publia à Rio le premier texte thélémite imprimé dans le pays. En 1976, il fit paraître O Equinócio dos Deuses (L’Équinoxe des Dieux), avec la première publication connue du Livre de la Loi en portugais. Voir <a href="fr/livros-de-marcelo-ramos-motta.html">les livres de Motta</a>.</p>
+      <figure class="fig-txt estreita"><img src="img/web/raul-seixas-1-700.jpg" alt="Raul Seixas en 1972" width="700" height="890" loading="lazy" decoding="async"><figcaption>Raul Seixas en 1972 (Correio da Manhã, Arquivo Nacional).</figcaption></figure>
+      <p>Le grand public a connu Thelema par la musique. Paulo Coelho a découvert la Loi par Motta et l’a fait connaître à <a href="fr/raul-seixas.html">Raul Seixas</a>, l’une des plus grandes stars du rock brésilien. En 1974 sortit l’album Gita, avec “Sociedade Alternativa” (Société alternative), qui mettait une phrase du Livre de la Loi dans son refrain. Lisez <a href="fr/raul-seixas-e-aleister-crowley.html">Raul Seixas et Aleister Crowley</a> et <a href="fr/musicas-de-raul-seixas-sobre-thelema.html">les chansons de Raul sur Thelema</a>.</p>
+      <p>L’O.T.O. internationale a fait ses premières initiations au Brésil en décembre 1995, à Rio. Toute l’histoire, année par année, est dans <a href="fr/historia.html">Thelema au Brésil</a> et dans <a href="fr/quando-thelema-chegou-ao-brasil.html">quand Thelema est arrivé au Brésil</a>. Les noms sont dans <a href="fr/thelemitas.html">Thélémites</a>.</p>
+      <h2 id="comecar">Comment commencer</h2>
+      <p>Il ne faut ni cérémonie ni permission. Un chemin simple, avec ce que le site propose :</p>
+      <ol class="passos">
+        <li><b>Lisez le Livre de la Loi.</b> Il est court. <a href="fr/texto-liber-al.html">Lisez-le en ligne</a> ou <a href="fr/baixar-livro-da-lei.html">téléchargez le PDF</a>. Ne vous inquiétez pas de tout comprendre : beaucoup de versets sont des énigmes.</li>
+        <li><b>Lisez des textes qui expliquent la Loi.</b> Commencez par The Law of Liberty, dans le <a href="fr/biblioteca.html#pacotes">pack Essentiels</a> de la bibliothèque. Voir aussi <a href="fr/livros-de-crowley-para-comecar.html">quels livres de Crowley lire en premier</a>.</li>
+        <li><b>Faites Liber Resh.</b> Quatre courtes pauses par jour. Le <a href="fr/ritual-resh.html">Resh guidé</a> montre les heures et le texte.</li>
+        <li><b>Commencez un journal.</b> Notez ce que vous faites et ce que vous ressentez, avec la <a href="fr/data-magica.html">date magique</a>. C’est le premier pas pour distinguer la volonté du désir.</li>
+        <li><b>Méditez un peu chaque jour.</b> Posture, respiration et attention, avec le <a href="fr/pratica.html">chronomètre de pratique</a>.</li>
+        <li><b>Apprenez un rituel.</b> Le <a href="fr/ritual.html">Rituel mineur de bannissement du Pentagramme</a> est le point de départ le plus courant.</li>
+        <li><b>Utilisez le glossaire.</b> Un mot vous arrête ? Cherchez-le dans le <a href="fr/glossario.html">glossaire</a>.</li>
+        <li><b>Si vous voulez de la compagnie ou une instruction,</b> voyez <a href="fr/onde-tem-oto.html">où trouver l’O.T.O.</a> et <a href="fr/como-entrar-na-aa.html">comment entrer dans l’A∴A∴</a>.</li>
+      </ol>
+      <p>Envie d’une devise personnelle pour le chemin ? Créez votre <a href="fr/mote.html">devise magique</a>. Pour voir le ciel le jour de votre naissance, utilisez le <a href="fr/mapa.html">thème natal</a>.</p>
+      <h2 id="linha-do-tempo">Chronologie</h2>
+      <ul class="linha-tempo">
+        <li><b>1875</b><span>Aleister Crowley naît le 12 octobre, en Angleterre. <a href="fr/quem-foi-aleister-crowley.html">Qui était Crowley</a>.</span></li>
+        <li><b>1898</b><span>Crowley entre dans la <a href="fr/golden-dawn-o-que-e.html">Golden Dawn</a>, où il apprend la magie cérémonielle.</span></li>
+        <li><b>1904</b><span>Au Caire, les 8, 9 et 10 avril, Crowley écrit le Livre de la Loi.</span></li>
+        <li><b>1907</b><span>Crowley et George Cecil Jones fondent l’<a href="fr/o-que-e-a-a-astrum-argentum.html">A∴A∴</a>.</span></li>
+        <li><b>1909</b><span>Le premier numéro de <a href="fr/the-equinox-revista-crowley.html">The Equinox</a> paraît, et le Livre de la Loi est imprimé.</span></li>
+        <li><b>1910</b><span>Crowley entre dans l’O.T.O., qui en vient ensuite à suivre la Loi de Thelema.</span></li>
+        <li><b>1913</b><span>Crowley écrit la <a href="fr/missa-gnostica-o-que-e.html">Messe gnostique</a>.</span></li>
+        <li><b>1920</b><span>Il ouvre l’<a href="fr/abadia-de-thelema-cefalu.html">Abbaye de Thelema</a> à Cefalù, en Sicile. En 1923, le gouvernement de Mussolini expulse Crowley d’Italie.</span></li>
+        <li><b>1930</b><span>Crowley se rend à Lisbonne pour rencontrer <a href="fr/crowley-e-fernando-pessoa-boca-do-inferno.html">Fernando Pessoa</a>.</span></li>
+        <li><b>1947</b><span>Crowley meurt à Hastings le 1er décembre. Karl Germer devient son successeur.</span></li>
+        <li><b>1962</b><span>Marcelo Ramos Motta publie à Rio le premier texte thélémite imprimé au Brésil.</span></li>
+        <li><b>1974</b><span>Raul Seixas sort l’album Gita, avec <a href="fr/sociedade-alternativa-significado.html">“Sociedade Alternativa”</a>.</span></li>
+        <li><b>1976</b><span>Motta fait paraître O Equinócio dos Deuses, avec le Livre de la Loi en portugais.</span></li>
+        <li><b>1995</b><span>Premières initiations de l’O.T.O. internationale au Brésil, à Rio de Janeiro.</span></li>
+      </ul>
+      <p>La chronologie complète, avec les sources, est dans la <a href="fr/linha-do-tempo.html">chronologie de Thelema</a>.</p>
+      <h2 id="perguntas">Questions fréquentes</h2>
+        <details class="faq-item"><summary>Qu’est-ce que Thelema, en quelques mots ?</summary><p>C’est la philosophie spirituelle qu’Aleister Crowley a bâtie à partir du Livre de la Loi, écrit au Caire en 1904. Le mot est grec et signifie volonté. L’idée centrale est que chaque personne doit découvrir et accomplir sa Vraie Volonté.</p></details>
+        <details class="faq-item"><summary>Qui a créé Thelema ?</summary><p>Aleister Crowley (1875–1947), occultiste, poète et alpiniste anglais. Il disait que le Livre de la Loi lui avait été dicté par un être appelé Aiwass.</p></details>
+        <details class="faq-item"><summary>Thelema est-il une religion ?</summary><p>Thelema a des livres saints, des rituels et une Église gnostique (l’E.G.C., au sein de l’O.T.O.), mais beaucoup de thélémites y voient une philosophie et un système de pratique. Aucune autorité unique ne le définit pour tous.</p></details>
+        <details class="faq-item"><summary>Thelema est-il du satanisme ?</summary><p>Non. Thelema n’adore pas Satan. Crowley disait ne pas être sataniste, parce qu’il n’acceptait pas la vision chrétienne du monde dans laquelle Satan existe.</p></details>
+        <details class="faq-item"><summary>Que signifie “Fais ce que tu veux” ?</summary><p>C’est la première phrase de la Loi de Thelema (Liber AL I:40). Elle parle de la Vraie Volonté, le but le plus profond de chaque personne, et non d’agir selon n’importe quel caprice.</p></details>
+        <details class="faq-item"><summary>Comment répondre à “Do what thou wilt shall be the whole of the Law” ?</summary><p>La réponse traditionnelle est “Love is the law, love under will” (L’amour est la loi, l’amour sous la volonté) (Liber AL I:57). Les thélémites abrègent le salut en 93, le nombre des mots grecs Thelema (volonté) et Agapè (amour).</p></details>
+        <details class="faq-item"><summary>Faut-il entrer dans un ordre pour être thélémite ?</summary><p>Non. Toute personne qui accepte la Loi de Thelema et cherche sa Vraie Volonté peut se dire thélémite. Des ordres comme l’A∴A∴ et l’O.T.O. offrent un chemin par grades à ceux qui en veulent un.</p></details>
+        <details class="faq-item"><summary>Par où commencer ?</summary><p>Lisez le Livre de la Loi, puis les textes du pack Essentiels de la bibliothèque, et commencez Liber Resh et un journal. Ce site a tout cela.</p></details>
+      <h2>Continuer</h2>
+      <div class="rel"><a class="botao peq" href="fr/texto-liber-al.html">Lire le Livre de la Loi</a><a class="botao peq" href="fr/baixar-livro-da-lei.html">Télécharger le Livre de la Loi</a><a class="botao peq" href="fr/historia.html">L’histoire au Brésil</a><a class="botao peq" href="fr/biblioteca.html#pacotes">Pack Essentiels</a><a class="botao peq" href="fr/ferramentas.html">Outils</a></div>
+    </article>
+  </main>
+  <!-- casca:rodape -->
+  <footer class="rodape">
+    <div class="caixa">
+      <p class="rodape-grande" aria-hidden="true">93 · 93/93</p>
+      <div class="rodape-colunas">
+        <div>
+          <a class="marca" href="fr/index.html"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+          <div class="rodape-apps so-fora-do-app">
+            <p class="rodape-apps-t">Téléchargez l’application</p>
+            <div class="rodape-lojas"><a class="loja-selo" href="https://apps.apple.com/app/thelema-wiki/id6845907540" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Télécharger dans l’</small><b>App Store</b></span></a><a class="loja-selo" href="https://play.google.com/store/apps/details?id=wiki.thelema.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17l14-8.5z"/></svg><span><small>Disponible sur</small><b>Google Play</b></span></a></div>
+          </div>
+        </div>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-0">Commencez ici<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-0">
+            <li><a href="fr/o-que-e-thelema.html">Qu’est-ce que Thelema</a></li>
+            <li><a href="fr/como-entrar-na-aa.html">Comment entrer dans l’A∴A∴</a></li>
+            <li><a href="fr/o-que-e-oto.html">Qu’est-ce que l’O.T.O.</a></li>
+            <li><a href="fr/onde-tem-oto.html">Où trouver l’O.T.O. au Brésil</a></li>
+            <li><a href="fr/glossario.html">Glossaire</a></li>
+            <li><a href="fr/fontes.html">Sources et crédits</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-1">Histoire et ordres<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-1">
+            <li><a href="fr/thelema-no-mundo.html">Thelema dans le monde</a></li>
+            <li><a href="fr/historia.html">Thelema au Brésil</a></li>
+            <li><a href="fr/marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
+            <li><a href="fr/thelemitas.html">Thélémites</a></li>
+            <li><a href="fr/linha-do-tempo.html">Chronologie</a></li>
+            <li><a href="fr/raul-seixas.html">Raul Seixas et la Sociedade Alternativa</a></li>
+            <li><a href="fr/internet-br.html">Thelema sur l’Internet des débuts</a></li>
+            <li><a href="fr/espelhos.html">Miroirs de sites thélémites</a></li>
+            <li><a href="fr/aa.html">A∴A∴ : grades et contacts</a></li>
+            <li><a href="fr/linhagens-aa.html">Lignées de l’A∴A∴</a></li>
+            <li><a href="fr/oto.html">L’O.T.O. au Brésil</a></li>
+            <li><a href="fr/mapa-ordens.html">Carte des ordres</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-2">Livres<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-2">
+            <li><a href="fr/estante.html">Tous les livres</a></li>
+            <li><a href="fr/textos.html">Livres saints (anglais et portugais)</a></li>
+            <li><a href="fr/baixar-livro-da-lei.html">Télécharger le Livre de la Loi</a></li>
+            <li><a href="fr/biblioteca.html">Bibliothèque à télécharger</a></li>
+            <li><a href="fr/magick_tp.html">Guide du livre Magick</a></li>
+            <li><a href="fr/estante.html#baixar-tudo">Tout télécharger d’un coup</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-3">Outils<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-3">
+            <li><a href="fr/777.html">Arbre de Vie</a></li>
+            <li><a href="fr/gematria.html">Gématrie de votre nom</a></li>
+            <li><a href="fr/mote.html">Devise magique</a></li>
+            <li><a href="fr/oraculo.html">Oracle de Thoth</a></li>
+            <li><a href="fr/guia-tarot.html">Guide du Tarot de Thoth</a></li>
+            <li><a href="fr/ritual.html">Rituel du Pentagramme</a></li>
+            <li><a href="fr/ritual-resh.html">Liber Resh</a></li>
+            <li><a href="fr/ritual-estrela-rubi.html">Étoile de Rubis</a></li>
+            <li><a href="fr/ritual-hexagrama.html">Rituel de l’Hexagramme</a></li>
+            <li><a href="fr/mapa.html">Thème astral thélémite</a></li>
+            <li><a href="fr/agora.html">Le jour magique, maintenant</a></li>
+            <li><a href="fr/data-magica.html">Date magique</a></li>
+            <li><a href="fr/feriados.html">Fêtes thélémites</a></li>
+            <li><a href="fr/silencio.html">Silence et journal</a></li>
+            <li><a href="fr/sigilo.html">Générateur de sigils</a></li>
+            <li><a href="fr/pratica.html">Chronomètre de pratique</a></li>
+            <li><a href="fr/artigos.html">Rituels et articles en texte</a></li>
+            <li><a href="fr/ferramentas.html">Tous les outils</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-base">
+        <a href="#conteudo">Retour en haut ↑</a>
+        <a href="fr/doar.html" data-doar hidden>Faire un don</a>
+      </div>
+    </div>
+  </footer>
+  <!-- /casca:rodape -->
+</body>
+</html>

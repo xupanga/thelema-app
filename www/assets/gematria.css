@@ -1,0 +1,81 @@
+/* Gematria do seu nome (gematria.html). O resto do visual vem de mapa-astral.css e redes.css. */
+.g-modo { margin-bottom: 6px; }
+.g-classes h3, .g-ceu h3 { font-family: var(--serif); font-weight: 600; font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem); margin: 4px 0 6px; line-height: 1.05; }
+.g-nome { font-family: var(--serif) !important; font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem) !important; padding: 14px 18px !important; }
+.g-letras { margin: 6px 0 4px; display: grid; gap: 10px; }
+.g-linha { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.g-rot { font: 500 .68rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--apagado); }
+.g-chips { display: flex; flex-wrap: wrap; gap: 6px; min-height: 58px; align-items: center; }
+.g-chip { all: unset; cursor: pointer; display: grid; justify-items: center; min-width: 42px; padding: 6px 6px 4px; border-radius: 10px; border: 1px solid var(--linha-forte);
+  background: rgba(var(--claro-rgb), .03); transition: border-color .2s, background .2s, transform .2s var(--ease-mola); }
+.g-chip b { font-family: "Times New Roman", serif; font-size: 1.6rem; line-height: 1.1; color: var(--ouro-claro); font-weight: 400; }
+.g-chip small { font: 500 .66rem var(--mono); color: var(--apagado); letter-spacing: .04em; }
+.g-chip:hover:not([disabled]), .g-chip:focus-visible { border-color: var(--ouro); background: rgba(217, 179, 108, .1); transform: translateY(-2px); }
+.g-chip[disabled] { cursor: default; }
+.g-chip.vazio b { color: var(--apagado); }
+.g-esp { width: 14px; }
+.g-total { font-family: var(--serif); font-size: 2rem; color: var(--ouro); min-width: 3ch; text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+.g-dica { margin: 0; }
+.g-modo-livre .g-linha-gre, .g-modo-livre .m-listas #guardados { display: none; }
+
+.g-heb-grande { font-family: "Times New Roman", serif; font-size: clamp(2.6rem, 2rem + 3vw, 4.4rem); color: var(--ouro-claro); margin: 6px 0 4px; line-height: 1.2; }
+.g-valores { display: flex; justify-content: center; gap: clamp(24px, 6vw, 70px); margin-top: 10px; }
+.g-valores div { display: grid; justify-items: center; }
+.g-num { font-family: var(--serif); font-size: clamp(3.4rem, 2.4rem + 4vw, 5.6rem); line-height: 1; color: var(--ouro); font-variant-numeric: lining-nums tabular-nums; }
+.g-valores small { color: var(--apagado); font-size: .85rem; }
+
+.g-numero { margin: clamp(22px, 3vw, 36px) 0; }
+.g-numero h3 { font-family: var(--serif); font-size: 2.4rem; margin: 2px 0 10px; color: var(--ouro-claro); }
+.g-nota { margin: 0 0 14px; padding: 14px 18px; border-left: 2px solid var(--ouro); background: rgba(217, 179, 108, .06); border-radius: 0 12px 12px 0; }
+.g-nota p { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.25rem; line-height: 1.45; }
+.g-nota cite { display: block; margin-top: 6px; font: 500 .68rem var(--mono); letter-spacing: .1em; text-transform: uppercase; font-style: normal; color: var(--apagado); }
+.g-iguais-t { margin: 10px 0 6px; color: var(--tinta-2); }
+.g-iguais { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+.g-iguais li { padding: 8px 12px; border: 1px solid var(--linha); border-radius: 10px; }
+.g-sem { color: var(--tinta-2); }
+.g-crowley { margin-top: 10px; }
+.g-crowley > summary { cursor: pointer; color: var(--ouro); min-height: 40px; display: flex; align-items: center; }
+.g-nums { margin: 8px 0; }
+.g-nums button { min-width: 3.4rem; justify-content: center; font-variant-numeric: tabular-nums; }
+.g-num-texto { color: var(--tinta-2); min-height: 1.4em; }
+
+.g-cartas-sec { margin: 0 0 clamp(26px, 4vw, 44px); }
+.g-cartas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 12px; }
+.g-carta { all: unset; cursor: pointer; display: grid; justify-items: center; gap: 2px; width: clamp(84px, 13vw, 120px); text-align: center; }
+.g-carta img { width: 100%; height: auto; aspect-ratio: 175 / 257; object-fit: cover; border-radius: 8px; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .9), 0 0 0 1px rgba(217, 179, 108, .3);
+  transition: transform .35s var(--ease), box-shadow .35s; }
+.g-carta:hover img, .g-carta.on img, .g-carta:focus-visible img { transform: translateY(-5px); box-shadow: 0 20px 40px -16px rgba(0, 0, 0, .9), 0 0 0 1px var(--ouro); }
+.g-carta .heb { font-size: 1.5rem; margin-top: 4px; }
+.g-carta b { font-size: .85rem; }
+.g-carta small { color: var(--apagado); font-size: .72rem; line-height: 1.25; }
+.entra .g-carta { animation: m-vira .8s var(--ease) both; animation-delay: calc(.2s + var(--i) * .1s); }
+.g-carta-det { max-width: 760px; margin: 16px auto 0; padding: 14px 18px; border: 1px solid var(--linha-forte); border-radius: 14px; animation: m-surge .35s var(--ease) both; }
+
+.g-classe { display: grid; grid-template-columns: 52px 1fr; column-gap: 12px; padding: 10px 0; border-top: 1px solid var(--linha); }
+.g-classe > b { grid-row: span 2; font-family: var(--serif); font-size: 2.2rem; color: var(--ouro); line-height: 1; }
+.g-classe > span { font-weight: 600; }
+.g-classe > small { color: var(--tinta-2); font-size: .85rem; }
+.g-ceu { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--linha); }
+.g-ceu h3 { font-size: 1.5rem !important; }
+.g-ceu-sel { max-width: 320px; }
+.g-encontros { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; }
+.g-encontros li { display: grid; grid-template-columns: 40px 1fr; align-items: center; gap: 10px; padding: 8px 12px; border: 1px solid rgba(217, 179, 108, .35); border-radius: 12px; background: rgba(217, 179, 108, .05); }
+.g-encontros .heb { font-size: 1.7rem; text-align: center; }
+
+.g-livre { margin-top: 10px; text-align: center; }
+.g-livre-v b { font-family: var(--serif); font-size: 4rem; color: var(--ouro); }
+.g-tabela { margin: 10px auto 18px; text-align: left; }
+.g-tabela td.heb { font-size: 1.4rem; }
+.g-livre .g-nota, .g-livre .g-iguais, .g-livre .g-crowley { text-align: left; }
+
+@media (max-width: 560px) {
+  .g-linha { grid-template-columns: 1fr auto; }
+  .g-rot { grid-column: span 2; }
+}
+@media print {
+  @page { @bottom-left { content: "thelema.wiki/gematria"; font: 500 8pt "Inter", sans-serif; color: #8a5f17; } }
+  .g-form, .g-carta-det, .g-crowley, .g-ceu-sel { display: none !important; }
+  .g-heb-grande, .g-num, .g-numero h3 { color: #6b4a12 !important; }
+  .g-carta { width: 70px; }
+  .g-cartas-sec, .g-numero, .g-classes { break-inside: avoid; }
+}

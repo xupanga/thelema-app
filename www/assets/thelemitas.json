@@ -25,7 +25,8 @@
    ],
    "foto": "img/pessoas/marcelo-ramos-motta.jpg",
    "credito": "Autor não informado · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "trouxe"
   },
   {
    "nome": "Euclydes Lacerda de Almeida (Frater Aster / Frater Thor)",
@@ -60,7 +61,8 @@
    ],
    "foto": "img/pessoas/euclydes-lacerda-de-almeida.jpg",
    "credito": "Desconhecido · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "trouxe"
   },
   {
    "nome": "Raul Seixas",
@@ -79,7 +81,8 @@
    ],
    "foto": "img/web/raul-seixas-1972-colorized-700.jpg",
    "credito": "UnknownUnknown · Public domain",
-   "foto_livre": true
+   "foto_livre": true,
+   "secao": "trouxe"
   },
   {
    "nome": "Paulo Coelho (Frater Luz Eterna)",
@@ -102,7 +105,128 @@
    ],
    "foto": "img/web/paulo-coelho-june-2024-700.jpg",
    "credito": "Lula Oficial · CC BY-SA 2.0",
-   "foto_livre": true
+   "foto_livre": true,
+   "secao": "trouxe"
+  },
+  {
+   "nome": "Carlos Raposo",
+   "anos": "não informado",
+   "papel": "Autor thelêmico dos anos 1990",
+   "resumo": "Escreveu “O Mago de Mil Faces”, uma biografia de Crowley. O texto saiu na revista Safira Estrela nº 0, em março de 1995 [1]. Ele editava essa revista. Segundo Marcelo A. C. Santos, ela circulou pelo menos até 1997 [2]. Em 1999, ele revisou o texto [1]. A cópia num site do Geocities é um dos poucos registros da cena thelêmica brasileira dos anos 1990.",
+   "fontes": [
+    {
+     "titulo": "Carlos Raposo, 'O Mago de Mil Faces'",
+     "url": "http://www.geocities.ws/templodosaber/thelema/cultodassombras.htm"
+    },
+    {
+     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
+     "url": "https://www.parareligion.ch/sunrise/santos.htm"
+    }
+   ],
+   "foto": "img/pessoas/carlos-raposo.jpg",
+   "credito": "Autor não informado · Desconhecida",
+   "foto_livre": false,
+   "secao": "trouxe"
+  },
+  {
+   "nome": "Claudia Canuto de Menezes",
+   "anos": "não informado",
+   "papel": "Instruída por Motta e uma das herdeiras no testamento de 1984",
+   "resumo": "Acompanhou Motta até o fim. No testamento de 1984, foi apontada como herdeira, junto com William Barden e Daniel Ben Stone [1]. Em dezembro de 1987, rompeu com os dois [2]. Depois, se afastou da vida pública.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Claudia Canuto de Menezes, carta de out/2000",
+     "url": "https://www.parareligion.ch/sunrise/s2.htm"
+    }
+   ],
+   "foto": "img/web/pessoa-claudia-canuto-de-menezes-700.jpg",
+   "credito": "declaração assinada por ela, dez/1987 (P.-R. Koenig, parareligion.ch)",
+   "foto_livre": false,
+   "secao": "trouxe"
+  },
+  {
+   "nome": "Marcelo A. C. Santos (Frater Iskuros Australis)",
+   "anos": "não informado",
+   "papel": "Primeiro Mestre do Acampamento do Rio; autor de história crítica da O.T.O. no Brasil",
+   "resumo": "Diz que foi ele quem escreveu aos ramos da O.T.O., o que levou à vinda da equipe de 1995 [1]. Foi o primeiro Mestre do corpo do Rio e saiu em 1998 [1][2]. Escreveu “A Verdadeira História do Califado no Brasil”, publicada no arquivo de Koenig [1]. O próprio texto o apresenta como membro da Fraternitas Rosicruciana Antiqua [1]. Não está confirmado se ele é o mesmo Marcelo Alexandrino (Frater Iskyros) da SNÆ.",
+   "fontes": [
+    {
+     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
+     "url": "https://www.parareligion.ch/sunrise/santos.htm"
+    },
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    }
+   ],
+   "foto": "img/pessoas/marcelo-a-c-santos.jpg",
+   "credito": "Autor não informado · Desconhecida",
+   "foto_livre": false,
+   "secao": "trouxe"
+  },
+  {
+   "nome": "Oséas Saturnino de Almeida",
+   "anos": "?–1979",
+   "papel": "Cofundador da FAAOTO (São Paulo)",
+   "resumo": "Segundo Koenig, ele fundou com Motta a Fundação A∴A∴ e O.T.O. (FAAOTO), em São Paulo, em 1975. A fundação acabou com a morte dele, em 1979. Não achamos outra fonte.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Brazil",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    }
+   ],
+   "foto": "img/web/pessoa-oseas-saturnino-de-almeida-700.jpg",
+   "credito": "brasão da Sociedade Novo Æon (sociedadenovoaeon.org); Euclydes (thor_15) o lista no grupo de 1974 que formou a SNA",
+   "foto_livre": false,
+   "secao": "trouxe"
+  },
+  {
+   "nome": "Soror Shaitara (Marisol Seabra)",
+   "anos": "não informado",
+   "papel": "Médica; primeira grande liderança da O.T.O. no Brasil",
+   "resumo": "Com Frater Sorath, recebeu o contato para trazer a O.T.O. ao Brasil [1]. Em dezembro de 1995, com Carlos Raposo, recebeu no Rio a equipe da O.T.O. americana que fez as primeiras iniciações [1][4]. Em 1998, virou Mestre do Sol no Sul [1]. Depois foi Mestre do Quetzalcoatl e representou o chefe internacional no país [1]. Em 2012, escreveu a história oficial da O.T.O. no Brasil, na revista Estrela Rubi [1]. Em 2017, se aposentou [1]. Também assinou como O. Naob, Legião e Hathor [2]. O nome civil, Marisol Seabra, aparece num texto de Marcelo A. C. Santos, crítico da gestão dela [3]. No site antigo da O.T.O. Brasil, as telas de O. Naob na galeria e no templo do Quetzalcoatl têm o nome de Marisol Seabra.",
+   "fontes": [
+    {
+     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
+     "url": "https://otobr.com/o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Olho do Sol — A O.T.O. no Brasil (motes de Soror Babalon)",
+     "url": "https://olhodosoloto.org/a-o-t-o/a-o-t-o-no-brasil/"
+    },
+    {
+     "titulo": "Marcelo A. C. Santos, no arquivo de P. R. Koenig",
+     "url": "https://www.parareligion.ch/sunrise/santos.htm"
+    },
+    {
+     "titulo": "The Scarlet Letter, v. 3, n. 2 (dez. 1995) — Thelemites in the Tropic of Capricorn",
+     "url": "https://www.archive.scarletwoman-oto.org/scarletletter/v3n2/v3n2_outofmymind.html"
+    }
+   ],
+   "foto": "img/web/pessoa-soror-shaitara-retrato-700.jpg",
+   "credito": "foto de perfil",
+   "foto_livre": false,
+   "secao": "trouxe"
+  },
+  {
+   "nome": "Tarcísio Oliveira Araújo (Frater BenHoor)",
+   "anos": "?–2003",
+   "papel": "Cofundador e presidente da Ordem dos Cavaleiros de Thelema",
+   "resumo": "Em 1995, ajudou a fundar a Ordem Templária dos Cavaleiros de Thelema, o braço iniciático da SNÆ. Presidiu a ordem até morrer, em 2003. Com a morte dele, a Ordem e a Sociedade ficaram paradas até 2015.",
+   "fontes": [
+    {
+     "titulo": "Sociedade Novo Æon — Sobre nós",
+     "url": "http://www.sociedadenovoaeon.org/sobre-nos/"
+    }
+   ],
+   "foto": "img/pessoas/tarcisio-oliveira-araujo.jpg",
+   "credito": "mesma foto da ficha em thelemitas · Uso autorizado (imagem da internet)",
+   "foto_livre": false,
+   "secao": "trouxe"
   },
   {
    "nome": "Alexandre Nascimento (Frater B.)",
@@ -133,7 +257,8 @@
    ],
    "foto": "img/pessoas/alexandre-nascimento.jpg",
    "credito": "Desconhecido (página de perfil no Projeto Mayhem Cursos) · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Alan Willms",
@@ -160,45 +285,8 @@
    ],
    "foto": "img/pessoas/alan-willms.jpg",
    "credito": "Desconhecido (foto da página de autor no Hadnu) · Desconhecida",
-   "foto_livre": false
-  },
-  {
-   "nome": "Carlos Raposo",
-   "anos": "não informado",
-   "papel": "Autor thelêmico dos anos 1990",
-   "resumo": "Escreveu “O Mago de Mil Faces”, uma biografia de Crowley. O texto saiu na revista Safira Estrela nº 0, em março de 1995 [1]. Ele editava essa revista. Segundo Marcelo A. C. Santos, ela circulou pelo menos até 1997 [2]. Em 1999, ele revisou o texto [1]. A cópia num site do Geocities é um dos poucos registros da cena thelêmica brasileira dos anos 1990.",
-   "fontes": [
-    {
-     "titulo": "Carlos Raposo, 'O Mago de Mil Faces'",
-     "url": "http://www.geocities.ws/templodosaber/thelema/cultodassombras.htm"
-    },
-    {
-     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
-     "url": "https://www.parareligion.ch/sunrise/santos.htm"
-    }
-   ],
-   "foto": "img/pessoas/carlos-raposo.jpg",
-   "credito": "Autor não informado · Desconhecida",
-   "foto_livre": false
-  },
-  {
-   "nome": "Claudia Canuto de Menezes",
-   "anos": "não informado",
-   "papel": "Instruída por Motta e uma das herdeiras no testamento de 1984",
-   "resumo": "Acompanhou Motta até o fim. No testamento de 1984, foi apontada como herdeira, junto com William Barden e Daniel Ben Stone [1]. Em dezembro de 1987, rompeu com os dois [2]. Depois, se afastou da vida pública.",
-   "fontes": [
-    {
-     "titulo": "P.-R. Koenig — Brazil",
-     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
-    },
-    {
-     "titulo": "Claudia Canuto de Menezes, carta de out/2000",
-     "url": "https://www.parareligion.ch/sunrise/s2.htm"
-    }
-   ],
-   "foto": "img/web/pessoa-claudia-canuto-de-menezes-700.jpg",
-   "credito": "declaração assinada por ela, dez/1987 (P.-R. Koenig, parareligion.ch)",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Débora Chabes (Débora Chabes dos Santos)",
@@ -233,7 +321,8 @@
    ],
    "foto": "img/pessoas/debora-chabes.jpg",
    "credito": "Autor não informado · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Frater F. 418",
@@ -252,7 +341,8 @@
    ],
    "foto": "img/pessoas/frater-f-418.jpg",
    "credito": "Desconhecido (foto da página de autor no Hadnu) · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Frater Hoor 418 (Frater Hoor)",
@@ -275,7 +365,8 @@
    ],
    "foto": "img/pessoas/frater-hoor.jpg",
    "credito": "Abadia de Thelema Het Heru (capa do vídeo Diálogos Thelemita · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Frater QVIF (Q.V.I.F.)",
@@ -302,7 +393,8 @@
    ],
    "foto": "img/pessoas/frater-qvif.jpg",
    "credito": "Abadia de Thelema Het Heru (capa do vídeo Drops 01) · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Frater zG132 (Frater zG; canal Estrada de Tijolos Amarelos (YBR212))",
@@ -329,7 +421,8 @@
    ],
    "foto": "img/web/pessoa-frater-zg132-retrato-700.jpg",
    "credito": "recorte de vídeo do canal Estrada de Tijolos Amarelos (YBR212), YouTube",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Ivan Alexander Mizanzuk",
@@ -348,7 +441,8 @@
    ],
    "foto": "img/web/pessoa-ivan-alexander-mizanzuk-700.jpg",
    "credito": "TEDxPUCPR 2021 · Wikimedia Commons",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Johann Heyss",
@@ -363,26 +457,8 @@
    ],
    "foto": "img/pessoas/johann-heyss.jpg",
    "credito": "Autor não informado · Desconhecida",
-   "foto_livre": false
-  },
-  {
-   "nome": "Marcelo A. C. Santos (Frater Iskuros Australis)",
-   "anos": "não informado",
-   "papel": "Primeiro Mestre do Acampamento do Rio; autor de história crítica da O.T.O. no Brasil",
-   "resumo": "Diz que foi ele quem escreveu aos ramos da O.T.O., o que levou à vinda da equipe de 1995 [1]. Foi o primeiro Mestre do corpo do Rio e saiu em 1998 [1][2]. Escreveu “A Verdadeira História do Califado no Brasil”, publicada no arquivo de Koenig [1]. O próprio texto o apresenta como membro da Fraternitas Rosicruciana Antiqua [1]. Não está confirmado se ele é o mesmo Marcelo Alexandrino (Frater Iskyros) da SNÆ.",
-   "fontes": [
-    {
-     "titulo": "Marcelo A.C. Santos — A Verdadeira História do 'Califado' no Brasil",
-     "url": "https://www.parareligion.ch/sunrise/santos.htm"
-    },
-    {
-     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
-     "url": "https://otobr.com/o-t-o-no-brasil/"
-    }
-   ],
-   "foto": "img/pessoas/marcelo-a-c-santos.jpg",
-   "credito": "Autor não informado · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Max Sirius (Sirius93)",
@@ -401,22 +477,8 @@
    ],
    "foto": "img/pessoas/max-sirius.jpg",
    "credito": "Canal Estrada de Tijolos Amarelos (capa do Templo Aberto nº  · Desconhecida",
-   "foto_livre": false
-  },
-  {
-   "nome": "Oséas Saturnino de Almeida",
-   "anos": "?–1979",
-   "papel": "Cofundador da FAAOTO (São Paulo)",
-   "resumo": "Segundo Koenig, ele fundou com Motta a Fundação A∴A∴ e O.T.O. (FAAOTO), em São Paulo, em 1975. A fundação acabou com a morte dele, em 1979. Não achamos outra fonte.",
-   "fontes": [
-    {
-     "titulo": "P.-R. Koenig — Brazil",
-     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
-    }
-   ],
-   "foto": "img/web/pessoa-oseas-saturnino-de-almeida-700.jpg",
-   "credito": "brasão da Sociedade Novo Æon (sociedadenovoaeon.org); Euclydes (thor_15) o lista no grupo de 1974 que formou a SNA",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Paulo de Loyola (O Mago Ranzinza; Frater Hrw; Frater Nihil)",
@@ -451,7 +513,8 @@
    ],
    "foto": "img/web/pessoa-paulo-de-loyola-700.jpg",
    "credito": "miniatura do canal O Mago Ranzinza, YouTube",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Pedro Lamarão (Peu Lamarão; frater K. 39)",
@@ -494,7 +557,8 @@
    ],
    "foto": "img/pessoas/pedro-lamarao.jpg",
    "credito": "Do site do próprio Pedro Lamarão · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Rodolpho Dutra (Rodolpho Dutra Toledo Siqueira; Rodolpho Toledo; Frater L.45)",
@@ -549,84 +613,8 @@
    ],
    "foto": "img/pessoas/rodolpho-dutra.jpg",
    "credito": "Avatar do canal Thelema • Frater L.45 · Desconhecida",
-   "foto_livre": false
-  },
-  {
-   "nome": "Seu Chaos",
-   "anos": "atuante desde 2023",
-   "papel": "Canal brasileiro de Thelema e ocultismo; restauração de áudios, imagens e documentos históricos",
-   "resumo": "Seu Chaos é um canal brasileiro no YouTube, criado em 27 de janeiro de 2023 [1]. Ele se descreve como de “um Thelemita brasileiro e artista, dedicado à restauração de Áudios, Imagens e Documentos Históricos do Ocultismo” [1]. Em novembro de 2026, tinha cerca de 2 mil inscritos, 72 vídeos e cerca de 247 mil visualizações [1][2]. O destaque é a playlist “Áudios Recuperados” [3]. Ela traz gravações restauradas de Marcelo Ramos Motta e de Euclydes Lacerda, como a aceitação de Lacerda como Neófito e instruções sobre a O.T.O. [3]. Traz também Aleister Crowley recitando “O Pentagrama” e Raul Seixas falando sobre Crowley e o Livro da Lei [3]. O canal publica ainda a série “FAQ Mágicko” e conversas com convidados (Frater Magog, Breno Zaccaro, Johann Heyss, Rodrigo Vignoli) [4]. Publica também entrevistas legendadas (Lon Milo DuQuette, Alan Moore, Jimmy Page) e vídeos curtos [2][5]. Tem perfil no Instagram (@seuchaos, cerca de 2,5 mil seguidores) [6].",
-   "fontes": [
-    {
-     "titulo": "YouTube – Seu Chaos (sobre)",
-     "url": "https://www.youtube.com/@SeuChaos/about"
-    },
-    {
-     "titulo": "YouTube – Seu Chaos (vídeos)",
-     "url": "https://www.youtube.com/@SeuChaos/videos"
-    },
-    {
-     "titulo": "YouTube – playlist Áudios Recuperados",
-     "url": "https://www.youtube.com/playlist?list=PLBa2a1MdI4phPUxUQq2-L1vzFdVV_c968"
-    },
-    {
-     "titulo": "YouTube – Seu Chaos (playlists)",
-     "url": "https://www.youtube.com/@SeuChaos/playlists"
-    },
-    {
-     "titulo": "YouTube – Jimmy Page fala de Ocultismo, Golden Dawn e Satanás (links das redes do canal)",
-     "url": "https://www.youtube.com/watch?v=rz9WCVscZU4"
-    },
-    {
-     "titulo": "Instagram – @seuchaos",
-     "url": "https://www.instagram.com/seuchaos/"
-    }
-   ],
-   "foto": "img/pessoas/seu-chaos.jpg",
-   "credito": "Autor não informado · Desconhecida",
-   "foto_livre": false
-  },
-  {
-   "nome": "Soror Shaitara (Marisol Seabra)",
-   "anos": "não informado",
-   "papel": "Médica; primeira grande liderança da O.T.O. no Brasil",
-   "resumo": "Com Frater Sorath, recebeu o contato para trazer a O.T.O. ao Brasil [1]. Em dezembro de 1995, com Carlos Raposo, recebeu no Rio a equipe da O.T.O. americana que fez as primeiras iniciações [1][4]. Em 1998, virou Mestre do Sol no Sul [1]. Depois foi Mestre do Quetzalcoatl e representou o chefe internacional no país [1]. Em 2012, escreveu a história oficial da O.T.O. no Brasil, na revista Estrela Rubi [1]. Em 2017, se aposentou [1]. Também assinou como O. Naob, Legião e Hathor [2]. O nome civil, Marisol Seabra, aparece num texto de Marcelo A. C. Santos, crítico da gestão dela [3]. No site antigo da O.T.O. Brasil, as telas de O. Naob na galeria e no templo do Quetzalcoatl têm o nome de Marisol Seabra.",
-   "fontes": [
-    {
-     "titulo": "O.T.O. Brasil — A O.T.O. no Brasil",
-     "url": "https://otobr.com/o-t-o-no-brasil/"
-    },
-    {
-     "titulo": "Olho do Sol — A O.T.O. no Brasil (motes de Soror Babalon)",
-     "url": "https://olhodosoloto.org/a-o-t-o/a-o-t-o-no-brasil/"
-    },
-    {
-     "titulo": "Marcelo A. C. Santos, no arquivo de P. R. Koenig",
-     "url": "https://www.parareligion.ch/sunrise/santos.htm"
-    },
-    {
-     "titulo": "The Scarlet Letter, v. 3, n. 2 (dez. 1995) — Thelemites in the Tropic of Capricorn",
-     "url": "https://www.archive.scarletwoman-oto.org/scarletletter/v3n2/v3n2_outofmymind.html"
-    }
-   ],
-   "foto": "img/web/pessoa-soror-shaitara-retrato-700.jpg",
-   "credito": "foto de perfil",
-   "foto_livre": false
-  },
-  {
-   "nome": "Tarcísio Oliveira Araújo (Frater BenHoor)",
-   "anos": "?–2003",
-   "papel": "Cofundador e presidente da Ordem dos Cavaleiros de Thelema",
-   "resumo": "Em 1995, ajudou a fundar a Ordem Templária dos Cavaleiros de Thelema, o braço iniciático da SNÆ. Presidiu a ordem até morrer, em 2003. Com a morte dele, a Ordem e a Sociedade ficaram paradas até 2015.",
-   "fontes": [
-    {
-     "titulo": "Sociedade Novo Æon — Sobre nós",
-     "url": "http://www.sociedadenovoaeon.org/sobre-nos/"
-    }
-   ],
-   "foto": "img/pessoas/tarcisio-oliveira-araujo.jpg",
-   "credito": "mesma foto da ficha em thelemitas · Uso autorizado (imagem da internet)",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   },
   {
    "nome": "Vitor Cei (Vitor Cei Santos)",
@@ -657,7 +645,8 @@
    ],
    "foto": "img/pessoas/vitor-cei.jpg",
    "credito": "Autor não informado · Desconhecida",
-   "foto_livre": false
+   "foto_livre": false,
+   "secao": "hoje"
   }
  ],
  "de_fora": [
@@ -1176,5 +1165,23 @@
    "credito": "mesma foto da árvore de linhagens · Uso autorizado (imagem da internet)",
    "foto_livre": false
   }
- ]
+ ],
+ "ordem": {
+  "trouxe": [
+   "Fernando Pessoa",
+   "Arnold Krumm-Heller",
+   "Marcelo Ramos Motta (Frater Parzival)",
+   "Euclydes Lacerda de Almeida (Frater Aster / Frater Thor)",
+   "Raul Seixas",
+   "Paulo Coelho (Frater Luz Eterna)",
+   "Claudia Canuto de Menezes",
+   "Oséas Saturnino de Almeida",
+   "Grady McMurtry (Hymenaeus Alpha)",
+   "Marcelo A. C. Santos (Frater Iskuros Australis)",
+   "Soror Shaitara (Marisol Seabra)",
+   "Carlos Raposo",
+   "Lon Milo DuQuette",
+   "Tarcísio Oliveira Araújo (Frater BenHoor)"
+  ]
+ }
 }

@@ -1,0 +1,1048 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="/">
+  <script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey)return;var h=a.getAttribute("href");e.preventDefault();if(h.length>1)location.hash=h;else scrollTo(0,0);});</script>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- casca:cabeca -->
+  <meta name="apple-itunes-app" content="app-id=6845907540">
+  <script>(function(){function v(){if(window.Capacitor)document.documentElement.classList.add('em-app');}v();document.addEventListener('DOMContentLoaded',v);})();</script>
+  <style>.em-app .so-fora-do-app{display:none!important}</style>
+  <!-- /casca:cabeca -->
+  <title>Guided Lesser Ritual of the Pentagram, with compass and voice | thelema.wiki</title>
+  <meta name="description" content="The Lesser Banishing Ritual of the Pentagram step by step, as Crowley published it in Liber O, with an animation of each gesture: your phone’s compass shows…">
+  <meta name="theme-color" content="#050506">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' rx='22' fill='%23050506'/%3E%3Cpath d='M0-34L20 28-32-10H32L-20 28Z' fill='none' stroke='%23d9b36c' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=20261218a">
+  <link rel="stylesheet" href="assets/ferramentas.css?v=20261212a">
+  <script src="assets/site.js?v=20261218b" defer></script>
+  <style>
+    .rt-controles { display: grid; gap: 12px; justify-items: center; margin-top: 12px; padding: 14px 4px 2px; border-top: 1px solid var(--linha); }
+    .rt-modos { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--linha-forte); border-radius: 99px; background: var(--bg-2); max-width: 100%; }
+    .rt-modos button { min-height: 40px; padding: 8px 16px; border-radius: 99px; border: 0; background: none; color: var(--tinta-2); font: 500 .9rem var(--sans); cursor: pointer; white-space: nowrap; }
+    .rt-modos button:hover { color: var(--tinta); }
+    .rt-modos button[aria-pressed="true"] { background: rgba(217, 179, 108, .16); color: var(--ouro-claro); box-shadow: inset 0 0 0 1px var(--ouro); }
+    .rt-ctrl-linha { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+    .rt-grupo { display: flex; gap: 8px; }
+    .rt-grupo[hidden] { display: none; }
+    .rt-bt { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; min-width: 42px; justify-content: center; padding: 8px 16px; border-radius: 99px; border: 1px solid var(--linha-forte); background: none; color: var(--tinta); font: 500 .9rem var(--sans); cursor: pointer; }
+    .rt-bt:hover { border-color: var(--ouro); }
+    .rt-bt-forte { background: var(--ouro); border-color: var(--ouro); color: #140e04; }
+    .rt-bt-forte:hover { background: var(--ouro-claro); }
+    #bt-som .mudo { display: none; }
+    #bt-som[aria-pressed="false"] .mudo { display: inline; }
+    #bt-som[aria-pressed="false"] .ondas { display: none; }
+    #bt-som[aria-pressed="false"] { color: var(--apagado); }
+    @media (max-width: 480px) { .rt-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } .rt-bt { padding: 8px 14px; } }
+    .rt-costas { text-align: center; margin: 0 auto 4px; font-size: .84rem; color: var(--apagado); }
+    .rt-modos button:focus-visible, .rt-bt:focus-visible, .rt-barra button:focus-visible, .indice-passos button:focus-visible { outline: 2px solid var(--ouro-claro); outline-offset: 3px; }
+    .ritual-grade { display: grid; gap: 24px; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: start; }
+    @media (max-width: 900px) { .ritual-grade { grid-template-columns: 1fr; } }
+    .palco { padding: 14px 14px 16px; }
+    @media (min-width: 901px) { .palco { position: sticky; top: 90px; } }
+    .rt-palavra { text-align: center; min-height: 4.8rem; display: grid; align-content: center; gap: 6px; }
+    .rt-palavra b { font-family: var(--serif); font-weight: 600; font-size: clamp(2rem, 1.4rem + 3vw, 3.5rem); line-height: 1; color: var(--ouro-claro); letter-spacing: .06em; overflow-wrap: anywhere; }
+    .rt-palavra small { font: 400 .92rem var(--sans); color: var(--tinta-2); }
+    .rt-palavra b.vibra { animation: rt-vibra 1.6s var(--ease) both; }
+    @keyframes rt-vibra { 0% { transform: scale(.94); text-shadow: none; } 35% { transform: scale(1.06); text-shadow: 0 0 24px rgba(240, 200, 105, .75); } 100% { transform: scale(1); text-shadow: 0 0 8px rgba(240, 200, 105, .25); } }
+    #rt-svg { width: 100%; height: auto; display: block; max-height: min(50vh, 540px); margin: 0 auto; }
+    .rt-agora { text-align: center; margin: 4px auto 8px; max-width: 34em; font-size: 1.02rem; color: var(--tinta); min-height: 2.9em; }
+    .rt-legenda { display: flex; gap: 6px 16px; justify-content: center; flex-wrap: wrap; font-size: .84rem; color: var(--tinta-2); margin-top: 6px; }
+    .rt-legenda i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: -1px; margin-right: 6px; }
+    .rt-legenda .leg-d { background: var(--mao-d); } .rt-legenda .leg-e { background: var(--mao-e); }
+    .palco, .rt-doc { --contorno: #e6d6b0; --manto: #2c2633; --manto-borda: rgba(236, 222, 190, .38); --cabeca: #3a3242; --mao-d: #e8b84a; --mao-e: #c5ccd8; --risco: #f2cd72; --chao: rgba(217, 179, 108, .32); --txt: #c9c1b1; }
+    html[data-tema="claro"] .palco { --contorno: #241a12; --manto: #6b5d52; --manto-borda: rgba(40, 30, 20, .55); --cabeca: #5b4e45; --mao-d: #b07d12; --mao-e: #6c7787; --risco: #a8730c; --chao: rgba(138, 95, 23, .45); --txt: #463d31; }
+    .rt-anel { fill: none; stroke: var(--chao); stroke-width: 1.4; stroke-dasharray: 3 5; transition: stroke .6s, stroke-width .6s; }
+    .rt-anel.flama { stroke: var(--risco); stroke-width: 2.6; stroke-dasharray: none; filter: url(#rt-brilho); }
+    .rt-marca { fill: none; stroke: var(--risco); stroke-width: 1.6; stroke-linejoin: round; }
+    .rt-giro { fill: none; stroke: var(--risco); stroke-width: 2.4; stroke-linecap: round; opacity: 0; transition: opacity .3s; }
+    .rt-giro.ve { opacity: 1; }
+    .rt-seg { fill: none; stroke: var(--risco); stroke-width: 3.6; stroke-linecap: round; }
+    .rt-seta { fill: var(--risco); opacity: 0; }
+    .rt-num circle { fill: var(--bg-2); stroke: var(--risco); stroke-width: 1.2; }
+    .rt-num text { fill: var(--risco); font: 700 11px var(--sans); text-anchor: middle; }
+    .rt-num { opacity: 0; }
+    .rt-pena { fill: #fff6d8; filter: url(#rt-brilho); opacity: 0; }
+    .rt-raio { stroke: var(--risco); stroke-width: 1.2; stroke-dasharray: 2 3; opacity: 0; }
+    .rt-pe { fill: var(--cabeca); stroke: var(--contorno); stroke-width: 1.6; }
+    .rt-manto { fill: var(--manto); stroke: var(--contorno); stroke-width: 2.2; stroke-linejoin: round; }
+    .rt-costura { stroke: var(--manto-borda); stroke-width: 1; opacity: .5; }
+    .rt-cabeca { fill: var(--cabeca); stroke: var(--contorno); stroke-width: 2.2; }
+    .rt-capuz { fill: var(--manto); stroke: var(--contorno); stroke-width: 1.6; }
+    .rt-hex { fill: none; stroke: var(--risco); stroke-width: 2; opacity: 0; transition: opacity .8s; filter: url(#rt-brilho); }
+    .rt-hex.ve { opacity: 1; }
+    .rt-braco { fill: none; stroke: var(--manto); stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+    .rt-braco-c { fill: none; stroke: var(--contorno); stroke-width: 14.4; stroke-linecap: round; stroke-linejoin: round; }
+    .rt-mao-d { fill: var(--mao-d); stroke: rgba(0, 0, 0, .35); }
+    .rt-mao-e { fill: var(--mao-e); stroke: rgba(0, 0, 0, .35); }
+    .rt-rot { font: 600 10.5px var(--sans); paint-order: stroke; stroke: var(--bg-2); stroke-width: 3px; }
+    .rt-rot-d { fill: var(--mao-d); } .rt-rot-e { fill: var(--mao-e); }
+    .rt-ini { fill: var(--risco); }
+    .rt-pilula rect { fill: var(--bg-2); stroke: var(--chao); }
+    .rt-pilula text { font: 600 10.5px var(--mono); letter-spacing: .08em; fill: var(--txt); text-anchor: middle; }
+    .rt-pilula.frente rect { stroke: var(--risco); }
+    .rt-pilula.frente text { fill: var(--risco); }
+    .rt-anjos g { opacity: 0; transition: opacity .6s; }
+    .rt-anjos g.ve { opacity: 1; }
+    .rt-anjo-n { font: 600 15px var(--serif); letter-spacing: .12em; fill: var(--risco); text-anchor: middle; }
+    .rt-anjo-p { font: 400 9.5px var(--sans); fill: var(--txt); text-anchor: middle; }
+    .rt-virar { opacity: 0; transition: opacity .3s; }
+    .rt-virar.ve { opacity: 1; }
+    .rt-virar rect { fill: var(--bg-2); stroke: var(--risco); }
+    .rt-virar text { font: 600 12px var(--sans); fill: var(--risco); }
+    .rt-lado { opacity: 0; transition: opacity .3s; }
+    .rt-lado.ve { opacity: 1; }
+    .rt-lado > rect { fill: var(--bg-2); stroke: var(--chao); }
+    .rt-lado g { display: none; }
+    .rt-lado g.ve { display: inline; }
+    .rt-lado-t { font: 500 8.5px var(--sans); fill: var(--txt); }
+    .rt-lado-manto { fill: var(--manto); stroke: var(--manto-borda); }
+    .rt-lado-cab { fill: var(--cabeca); stroke: var(--manto-borda); }
+    .rt-lado-braco { fill: none; stroke: var(--manto-borda); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .rt-lado-perna { stroke: var(--manto-borda); stroke-width: 3.5; stroke-linecap: round; }
+    .rt-lado-dedo { stroke: var(--mao-d); stroke-width: 2; stroke-linecap: round; }
+    .rt-lado-vento { stroke: var(--risco); stroke-width: 1.4; stroke-dasharray: 3 3; }
+    .rt-linhas { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 8px; counter-reset: l; }
+    .rt-linhas li { padding: 9px 14px; border-left: 2px solid var(--linha-forte); color: var(--tinta-2); border-radius: 0 10px 10px 0; transition: background .3s, border-color .3s, color .3s; }
+    .rt-linhas li[aria-current] { border-left-color: var(--ouro); color: var(--tinta); background: rgba(217, 179, 108, .09); }
+    .rt-nota { font-size: .88rem; color: var(--apagado); margin: 0; }
+    .rt-barra { display: grid; grid-template-columns: repeat(13, 1fr); gap: 4px; margin: 0; width: 100%; }
+    .rt-barra[hidden], .indice-passos[hidden] { display: none; }
+    .rt-barra button { height: 32px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; align-items: center; }
+    .rt-barra button i { display: block; height: 7px; border-radius: 99px; background: var(--linha-forte); overflow: hidden; position: relative; }
+    .rt-barra button i::after { content: ""; position: absolute; inset: 0; background: var(--ouro); transform-origin: left; transform: scaleX(var(--v, 0)); }
+    .rt-barra button[aria-current] i { outline: 1px solid var(--ouro); outline-offset: 2px; }
+    .bussola { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--linha); }
+    .bussola svg { width: 120px; height: auto; }
+    #rosa-ventos { transition: transform .25s linear; transform-origin: 0 0; }
+    .alvo-ok { color: #a9e3b6; } .alvo-nao { color: var(--brasa); }
+    #rt-titulo { font-family: var(--serif); font-size: clamp(1.9rem, 1.4rem + 2vw, 2.8rem); margin: 4px 0 0; line-height: 1.05; }
+    .indice-passos { display: flex; gap: 5px; flex-wrap: wrap; justify-content: center; margin: 0; }
+    .indice-passos button { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--linha-forte); background: none; color: var(--tinta-2); cursor: pointer; font: 500 .85rem var(--mono); }
+    .indice-passos button:hover { border-color: var(--ouro); }
+    .indice-passos button[aria-current] { background: var(--ouro); color: #140e04; border-color: var(--ouro); }
+    .check { display: flex; gap: 8px; align-items: center; min-height: 44px; cursor: pointer; color: var(--tinta-2); margin-top: 6px; }
+    .check input { width: 18px; height: 18px; accent-color: var(--ouro); }
+    .rt-doc { margin-top: 48px; max-width: 760px; }
+    .rt-doc h2 { font-family: var(--serif); font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.3rem); margin: 32px 0 10px; line-height: 1.1; }
+    .rt-doc h3 { font-family: var(--serif); font-size: 1.4rem; margin: 26px 0 8px; }
+    .rt-doc p, .rt-lista { color: var(--tinta-2); }
+    .rt-lista { display: grid; gap: 10px; padding-left: 1.2em; }
+    .rt-diagramas { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; margin: 18px 0; }
+    .rt-diagramas figure { margin: 0; border: 1px solid var(--linha); border-radius: var(--raio); padding: 18px; display: grid; justify-items: center; gap: 12px; }
+    .rt-diagramas figcaption { font-size: .92rem; color: var(--tinta-2); }
+    @media (prefers-reduced-motion: reduce) {
+      .rt-palavra b.vibra { animation: none; }
+      .rt-anjos g, .rt-hex, .rt-virar, .rt-lado, .rt-giro, .rt-anel, .rt-linhas li, #rosa-ventos { transition: none; }
+    }
+    /* ---------- 12/2026: passos com nome, setas com nome, bússola no alto, botões sem cara de etiqueta ---------- */
+    .rt-bt { border-radius: 12px; }
+    .rt-modos { border-radius: 14px; }
+    .rt-modos button { border-radius: 10px; }
+    #bt-ant, #bt-prox { padding-inline: 16px; }
+    .indice-passos { min-width: 0; max-width: 100%; position: relative; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; gap: 6px; padding: 4px 2px 10px; scroll-snap-type: x proximity; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+    .indice-passos button {
+      flex: none; width: auto; height: auto; min-height: 44px; max-width: 240px; display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px 6px 6px; border-radius: 12px; border: 1px solid var(--linha-forte); background: rgba(var(--claro-rgb), .03);
+      color: var(--tinta-2); font: 600 .84rem/1.2 var(--sans); white-space: nowrap; text-align: left; scroll-snap-align: center;
+    }
+    .indice-passos button > * { pointer-events: none; }
+    .indice-passos .ip-n { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--linha-forte); font: 500 .8rem var(--mono); color: var(--tinta-2); }
+    .indice-passos .ip-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+    .indice-passos button:hover { border-color: color-mix(in srgb, var(--ouro) 60%, transparent); color: var(--tinta); background: color-mix(in srgb, var(--ouro) 7%, transparent); }
+    .indice-passos button[aria-current] { background: color-mix(in srgb, var(--ouro) 13%, transparent); color: var(--ouro-claro); border-color: var(--ouro); box-shadow: 0 0 0 1px var(--ouro), 0 0 22px -6px color-mix(in srgb, var(--ouro) 75%, transparent); }
+    .indice-passos button[aria-current] .ip-n { background: var(--ouro); color: #140e04; border-color: var(--ouro); }
+    .bussola.bussola-topo { grid-template-columns: 76px 1fr; gap: 14px; margin: 0 0 16px; padding: 12px 16px; border: 1px solid var(--linha); border-radius: var(--raio); background: rgba(var(--claro-rgb), .02); }
+    .bussola.bussola-topo > svg { width: 76px; }
+    .bussola.bussola-topo #bt-bussola { gap: 8px; }
+  </style>
+  <!-- seo -->
+  <link rel="canonical" href="https://thelema.wiki/en/ritual">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="thelema.wiki">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Guided Lesser Ritual of the Pentagram, with compass and voice">
+  <meta property="og:description" content="The Lesser Banishing Ritual of the Pentagram step by step, as Crowley published it in Liber O, with an animation of each gesture: your phone’s compass shows…">
+  <meta property="og:url" content="https://thelema.wiki/en/ritual">
+  <meta property="og:image" content="https://thelema.wiki/img/web/aleister-crowley-2-700.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "thelema.wiki", "item": "https://thelema.wiki/"}, {"@type": "ListItem", "position": 2, "name": "Guided Lesser Ritual of the Pentagram, with compass and voice", "item": "https://thelema.wiki/en/ritual"}]}</script>
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="pt-BR" href="https://thelema.wiki/ritual">
+  <link rel="alternate" hreflang="en" href="https://thelema.wiki/en/ritual">
+  <link rel="alternate" hreflang="es" href="https://thelema.wiki/es/ritual">
+  <link rel="alternate" hreflang="fr" href="https://thelema.wiki/fr/ritual">
+  <link rel="alternate" hreflang="de" href="https://thelema.wiki/de/ritual">
+  <link rel="alternate" hreflang="it" href="https://thelema.wiki/it/ritual">
+  <link rel="alternate" hreflang="x-default" href="https://thelema.wiki/ritual">
+  <!-- /seo -->
+</head>
+<body class="pg-ferramenta">
+  <!-- casca:topo -->
+  <link rel="stylesheet" href="assets/casca.css?v=20261217c">
+  <script src="assets/casca.js?v=20261217c" defer></script>
+  <script>try{var q=/[?&]tema=(claro|medio|escuro)/.exec(location.search);var t=q?q[1]:localStorage.getItem('thelema.tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='claro';if(t==='claro'||t==='medio')document.documentElement.setAttribute('data-tema',t);}catch(e){}</script>
+  <a class="pular" href="#conteudo">Skip to content</a>
+  <div class="progresso" aria-hidden="true"></div>
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="marca" href="en/index.html" aria-label="thelema.wiki, home"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+      <nav class="nav" aria-label="Main menu">
+        <div class="nav-grupo">
+          <a class="nav-g atual" href="en/ferramentas.html">Tools</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ferramentas" aria-label="Tools: open the submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub nav-mega" id="sub-ferramentas">
+            <li class="mega-grupo"><p class="sub-titulo" id="m-arvore">Tree of Life and Qabalah</p><ul aria-labelledby="m-arvore"><li><a href="en/777.html">Tree of Life</a></li><li><a href="en/gematria.html">Gematria of your name</a></li><li><a href="en/mote.html">Magical motto</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-taro">Tarot</p><ul aria-labelledby="m-taro"><li><a href="en/oraculo.html">Thoth oracle</a></li><li><a href="en/guia-tarot.html">Thoth Tarot guide</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-rituais">Rituals</p><ul aria-labelledby="m-rituais"><li><a href="en/ritual.html" aria-current="page">Ritual of the Pentagram</a></li><li><a href="en/ritual-resh.html">Liber Resh</a></li><li><a href="en/ritual-estrela-rubi.html">Star Ruby</a></li><li><a href="en/ritual-hexagrama.html">Ritual of the Hexagram</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-dia">Magical day and astrology</p><ul aria-labelledby="m-dia"><li><a href="en/mapa.html">Thelemic birth chart</a></li><li><a href="en/agora.html">The magical day, now</a></li><li><a href="en/data-magica.html">Magical date</a></li><li><a href="en/feriados.html">Thelemic holy days</a></li></ul></li>
+            <li class="mega-grupo"><p class="sub-titulo" id="m-pratica">Practice</p><ul aria-labelledby="m-pratica"><li><a href="en/silencio.html">Silence and diary</a></li><li><a href="en/sigilo.html">Sigil maker</a></li><li><a href="en/pratica.html">Practice stopwatch</a></li></ul></li>
+            <li class="mega-mais"><ul><li><a href="en/artigos.html">Rituals and articles in text</a></li><li><a href="en/ferramentas.html">All tools</a></li></ul></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="en/historia.html">History</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-historia" aria-label="History: open the submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-historia">
+            <li><a href="en/thelema-no-mundo.html">Thelema in the world</a></li>
+            <li><a href="en/historia.html">Thelema in Brazil</a></li>
+            <li><a href="en/marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
+            <li><a href="en/thelemitas.html">Thelemites</a></li>
+            <li><a href="en/linha-do-tempo.html">Timeline</a></li>
+            <li><a href="en/raul-seixas.html">Raul Seixas and the Alternative Society</a></li>
+            <li><a href="en/internet-br.html">Thelema on the early internet</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo">
+          <a class="nav-g" href="en/mapa-ordens.html">Orders</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-ordens" aria-label="Orders: open the submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="nav-sub" id="sub-ordens">
+            <li><a href="en/aa.html">A∴A∴: grades and contacts</a></li>
+            <li><a href="en/linhagens-aa.html">A∴A∴ lineages</a></li>
+            <li><a href="en/oto.html">O.T.O. in Brazil</a></li>
+            <li><a href="en/mapa-ordens.html">Map of the orders</a></li>
+          </ul>
+        </div>
+        <div class="nav-grupo ml-grupo-livros">
+          <a class="nav-g" href="en/estante.html">Books</a><button class="nav-seta" type="button" aria-expanded="false" aria-controls="sub-livros" aria-label="Books: open the submenu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-sub ml-mega" id="sub-livros">
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-ler">Read on the site</p>
+              <ul aria-labelledby="mm-ler">
+                <li><a class="ml-mega-grande" href="en/estante.html#sagrados" data-ml-cat="sagrados"><span class="ml-mini-num" aria-hidden="true">CCXX</span><span><b>Holy Books</b><small>In Portuguese and English</small></span></a></li>
+                <li><a class="ml-mega-grande" href="en/estante.html#livro-texto-liber-al" data-ml-livro="texto-liber-al"><span class="ml-mini-num" aria-hidden="true">AL</span><span><b>Liber AL vel Legis</b><small>Portuguese and English, PDF to download</small></span></a></li>
+                <li><a class="ml-mega-grande" href="en/magick_tp.html"><span class="ml-mini-num" aria-hidden="true">M</span><span><b>Guide to the book Magick</b><small>Chapter by chapter, with a glossary</small></span></a></li>
+              </ul>
+              <p class="sub-titulo" id="mm-niv">By level</p>
+              <ul class="ml-mega-chips" aria-labelledby="mm-niv">
+                <li><a href="en/estante.html?nivel=1#estante" data-ml-filtro="nivel=1"><i class="ml-pontos" aria-hidden="true"><b></b><b class="v"></b><b class="v"></b></i>Beginner</a></li><li><a href="en/estante.html?nivel=2#estante" data-ml-filtro="nivel=2"><i class="ml-pontos" aria-hidden="true"><b></b><b></b><b class="v"></b></i>Intermediate</a></li><li><a href="en/estante.html?nivel=3#estante" data-ml-filtro="nivel=3"><i class="ml-pontos" aria-hidden="true"><b></b><b></b><b></b></i>Advanced</a></li>
+              </ul>
+              <p class="sub-titulo" id="mm-tema">By theme</p>
+              <ul class="ml-mega-chips" aria-labelledby="mm-tema">
+                <li><a href="en/estante.html?tema=aa#estante" data-ml-filtro="tema=aa">A∴A∴</a></li><li><a href="en/estante.html?tema=oto#estante" data-ml-filtro="tema=oto">O.T.O.</a></li><li><a href="en/estante.html?tema=pratica#estante" data-ml-filtro="tema=pratica">Practice</a></li><li><a href="en/estante.html?tema=literatura#estante" data-ml-filtro="tema=literatura">Literature</a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-est">Shelves</p>
+              <ul class="ml-mega-estantes" aria-labelledby="mm-est">
+                <li><a href="en/estante.html?estante=sagrados#estante" data-ml-cat="sagrados"><i class="ml-cor-sagrados" aria-hidden="true"></i>Holy Books</a></li><li><a href="en/estante.html?estante=thelema#estante" data-ml-cat="thelema"><i class="ml-cor-thelema" aria-hidden="true"></i>Thelema</a></li><li><a href="en/estante.html?estante=magia#estante" data-ml-cat="magia"><i class="ml-cor-magia" aria-hidden="true"></i>Magick</a></li><li><a href="en/estante.html?estante=yoga#estante" data-ml-cat="yoga"><i class="ml-cor-yoga" aria-hidden="true"></i>Yoga and meditation</a></li><li><a href="en/estante.html?estante=tarot#estante" data-ml-cat="tarot"><i class="ml-cor-tarot" aria-hidden="true"></i>Tarot</a></li><li><a href="en/estante.html?estante=cabala#estante" data-ml-cat="cabala"><i class="ml-cor-cabala" aria-hidden="true"></i>Qabalah</a></li><li><a href="en/estante.html?estante=poesia#estante" data-ml-cat="poesia"><i class="ml-cor-poesia" aria-hidden="true"></i>Poetry</a></li><li><a href="en/estante.html?estante=romance#estante" data-ml-cat="romance"><i class="ml-cor-romance" aria-hidden="true"></i>Novels</a></li><li><a href="en/estante.html?estante=relacionados#estante" data-ml-cat="relacionados"><i class="ml-cor-relacionados" aria-hidden="true"></i>Related classics</a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col">
+              <p class="sub-titulo" id="mm-pac">Reading packs</p>
+              <ul aria-labelledby="mm-pac">
+                <li><a class="ml-mega-pac" href="en/estante.html#pacote-estudante-aa"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/liber-lxi-pt.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/relato-aa-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>A∴A∴ Student</span></a></li><li><a class="ml-mega-pac" href="en/estante.html#pacote-essenciais"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/law-of-liberty.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/liber-legis-1909.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Thelema essentials</span></a></li><li><a class="ml-mega-pac" href="en/estante.html#pacote-yoga-meditacao"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/book-four.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/equinox-i-1.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Yoga and meditation</span></a></li><li><a class="ml-mega-pac" href="en/estante.html#pacote-cabala-777"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/liber-777-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Qabalah and 777</span></a></li><li><a class="ml-mega-pac" href="en/estante.html#pacote-taro-thoth"><span class="ml-mega-pac-capas" aria-hidden="true"><img src="img/capas/equinox-i-8.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/liber-777-pt.jpg" alt="" width="260" height="334" loading="lazy"></span><span>Thoth Tarot</span></a></li>
+              </ul>
+            </div>
+            <div class="ml-mega-col ml-mega-baixar">
+              <p class="sub-titulo" id="mm-bx">Download directly</p>
+              <ul aria-labelledby="mm-bx">
+                <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Download: The Book of the Law (PDF · 187 KB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The Book of the Law</span> <small>PDF · 187 KB</small></a></li><li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Download: Magick in Theory and Practice (PDF · 2.9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick in Theory and Practice</span> <small>PDF · 2.9 MB</small></a></li><li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Download: The Holy Books (ZIP · 1.2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The Holy Books</span> <small>ZIP · 1.2 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Download: Everything in Portuguese (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Everything in Portuguese</span> <small>ZIP · 65 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Download: Everything in English, 1 of 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Everything in English, 1 of 2</span> <small>ZIP · 173 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Download: Everything in English, 2 of 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Everything in English, 2 of 2</span> <small>ZIP · 219 MB</small></a></li>
+              </ul>
+            </div>
+            <form class="ml-mega-pe" action="estante.html" method="get" role="search">
+              <span class="ml-mega-leque" aria-hidden="true"><img src="img/capas/book-four.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/equinox-i-1.jpg" alt="" width="260" height="334" loading="lazy"><img src="img/capas/book-of-lies.jpg" alt="" width="260" height="334" loading="lazy"></span>
+              <label class="sr" for="ml-mega-busca">Search books</label>
+              <input id="ml-mega-busca" name="q" type="search" placeholder="Search books: Equinox, Goetia, Pessoa…" autocomplete="off">
+              <a class="ml-mega-todos" href="en/estante.html">See all books <span aria-hidden="true">→</span></a>
+            </form>
+          </div>
+        </div>
+        <a class="nav-d" href="en/espelhos.html">Mirrors</a>
+        <a class="nav-d" href="en/doar.html" data-doar hidden>Donate</a>
+      </nav>
+      <button class="busca-botao" type="button" aria-expanded="false" aria-controls="busca-painel" aria-label="Search the site"><svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></button>
+      <details class="lingua-menu"><summary class="lingua-botao" aria-label="Idioma · Language" title="Idioma · Language">EN</summary><div class="lingua-lista"><a href="/ritual.html" hreflang="pt-BR" lang="pt-BR" data-lingua="pt"><b>PT</b>Português</a><a href="/en/ritual.html" hreflang="en" lang="en" data-lingua="en" aria-current="page"><b>EN</b>English</a><a href="/es/ritual.html" hreflang="es" lang="es" data-lingua="es"><b>ES</b>Español</a><a href="/fr/ritual.html" hreflang="fr" lang="fr" data-lingua="fr"><b>FR</b>Français</a><a href="/de/ritual.html" hreflang="de" lang="de" data-lingua="de"><b>DE</b>Deutsch</a><a href="/it/ritual.html" hreflang="it" lang="it" data-lingua="it"><b>IT</b>Italiano</a></div></details><button class="tema-botao" type="button" aria-label="Switch to the light theme" title="Theme: light (Hadit), twilight or dark (Nuit)"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="meio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 5a7 7 0 0 0 0 14Z" fill="currentColor"/></svg></button>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="gaveta"><i aria-hidden="true"></i>Menu</button>
+    </div>
+    <div class="busca-painel" id="busca-painel" hidden>
+      <div class="busca-campo">
+        <svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <label class="sr" for="busca-site">Search the site</label>
+        <input id="busca-site" type="search" placeholder="Motta, Liber AL, Nuit, Rio de Janeiro…" autocomplete="off" spellcheck="false" enterkeyhint="go"
+               role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list">
+        <button class="busca-fecha" type="button" aria-label="Close search">Close</button>
+      </div>
+      <p class="busca-estado" id="busca-estado" aria-live="polite"></p>
+      <div class="busca-lista" id="busca-lista" role="listbox" aria-label="Search results"></div>
+    </div>
+  </header>
+  <div class="gaveta" id="gaveta" aria-hidden="true">
+    <div class="gaveta-destaques" role="group" aria-label="Shortcuts">
+      <a href="en/index.html">Home</a>
+      <a href="en/ferramentas.html">Tools</a>
+      <a href="en/o-que-e-thelema.html">What is Thelema</a>
+      <a href="en/espelhos.html">Mirrors</a>
+      <a href="en/doar.html" data-doar hidden>Donate</a>
+    </div>
+    <div class="gaveta-grupos">
+      <section>
+        <h2>Tools</h2>
+        <ul>
+          <li class="sub-titulo">Tree of Life and Qabalah</li>
+          <li><a href="en/777.html">Tree of Life</a></li>
+          <li><a href="en/gematria.html">Gematria of your name</a></li>
+          <li><a href="en/mote.html">Magical motto</a></li>
+          <li class="sub-titulo">Tarot</li>
+          <li><a href="en/oraculo.html">Thoth oracle</a></li>
+          <li><a href="en/guia-tarot.html">Thoth Tarot guide</a></li>
+          <li class="sub-titulo">Rituals</li>
+          <li><a href="en/ritual.html" aria-current="page">Ritual of the Pentagram</a></li>
+          <li><a href="en/ritual-resh.html">Liber Resh</a></li>
+          <li><a href="en/ritual-estrela-rubi.html">Star Ruby</a></li>
+          <li><a href="en/ritual-hexagrama.html">Ritual of the Hexagram</a></li>
+          <li class="sub-titulo">Magical day and astrology</li>
+          <li><a href="en/mapa.html">Thelemic birth chart</a></li>
+          <li><a href="en/agora.html">The magical day, now</a></li>
+          <li><a href="en/data-magica.html">Magical date</a></li>
+          <li><a href="en/feriados.html">Thelemic holy days</a></li>
+          <li class="sub-titulo">Practice</li>
+          <li><a href="en/silencio.html">Silence and diary</a></li>
+          <li><a href="en/sigilo.html">Sigil maker</a></li>
+          <li><a href="en/pratica.html">Practice stopwatch</a></li>
+          <li class="sub-titulo">More</li>
+          <li><a href="en/artigos.html">Rituals and articles in text</a></li>
+          <li><a href="en/ferramentas.html">All tools</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>History</h2>
+        <ul>
+          <li><a href="en/thelema-no-mundo.html">Thelema in the world</a></li>
+          <li><a href="en/historia.html">Thelema in Brazil</a></li>
+          <li><a href="en/marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
+          <li><a href="en/thelemitas.html">Thelemites</a></li>
+          <li><a href="en/linha-do-tempo.html">Timeline</a></li>
+          <li><a href="en/raul-seixas.html">Raul Seixas and the Alternative Society</a></li>
+          <li><a href="en/internet-br.html">Thelema on the early internet</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Orders</h2>
+        <ul>
+          <li><a href="en/aa.html">A∴A∴: grades and contacts</a></li>
+          <li><a href="en/linhagens-aa.html">A∴A∴ lineages</a></li>
+          <li><a href="en/oto.html">O.T.O. in Brazil</a></li>
+          <li><a href="en/mapa-ordens.html">Map of the orders</a></li>
+        </ul>
+      </section>
+      <section class="ml-gaveta">
+        <h2>Books</h2>
+        <ul>
+          <li><a href="en/estante.html">All books</a></li>
+          <li><a href="en/estante.html#sagrados" data-ml-cat="sagrados">Holy Books</a></li>
+          <li><a href="en/estante.html#livro-texto-liber-al" data-ml-livro="texto-liber-al">Liber AL vel Legis</a></li>
+          <li><a href="en/magick_tp.html">Guide to the book Magick</a></li>
+          <li class="sub-titulo">Shelves</li>
+          <li class="ml-gaveta-chips"><a href="en/estante.html?estante=thelema#estante" data-ml-cat="thelema"><i class="ml-cor-thelema" aria-hidden="true"></i>Thelema</a><a href="en/estante.html?estante=magia#estante" data-ml-cat="magia"><i class="ml-cor-magia" aria-hidden="true"></i>Magick</a><a href="en/estante.html?estante=yoga#estante" data-ml-cat="yoga"><i class="ml-cor-yoga" aria-hidden="true"></i>Yoga and meditation</a><a href="en/estante.html?estante=tarot#estante" data-ml-cat="tarot"><i class="ml-cor-tarot" aria-hidden="true"></i>Tarot</a><a href="en/estante.html?estante=cabala#estante" data-ml-cat="cabala"><i class="ml-cor-cabala" aria-hidden="true"></i>Qabalah</a><a href="en/estante.html?estante=poesia#estante" data-ml-cat="poesia"><i class="ml-cor-poesia" aria-hidden="true"></i>Poetry</a><a href="en/estante.html?estante=romance#estante" data-ml-cat="romance"><i class="ml-cor-romance" aria-hidden="true"></i>Novels</a><a href="en/estante.html?estante=relacionados#estante" data-ml-cat="relacionados"><i class="ml-cor-relacionados" aria-hidden="true"></i>Related classics</a></li>
+          <li class="sub-titulo">Download directly</li>
+          <li><a class="baixar" href="livros/livro-da-lei-portugues-ingles.pdf" download aria-label="Download: The Book of the Law (PDF · 187 KB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The Book of the Law</span> <small>PDF · 187 KB</small></a></li><li><a class="baixar" href="livros/magick-teoria-e-pratica-pt.pdf" download aria-label="Download: Magick in Theory and Practice (PDF · 2.9 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Magick in Theory and Practice</span> <small>PDF · 2.9 MB</small></a></li><li><a class="baixar" href="livros/pacotes/livros-sagrados.zip" download aria-label="Download: The Holy Books (ZIP · 1.2 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The Holy Books</span> <small>ZIP · 1.2 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-portugues.zip" download aria-label="Download: Everything in Portuguese (ZIP · 65 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Everything in Portuguese</span> <small>ZIP · 65 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-1.zip" download aria-label="Download: Everything in English, 1 of 2 (ZIP · 173 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Everything in English, 1 of 2</span> <small>ZIP · 173 MB</small></a></li><li><a class="baixar" href="livros/pacotes/tudo-ingles-2.zip" download aria-label="Download: Everything in English, 2 of 2 (ZIP · 219 MB)"><svg class="ico-baixar" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Everything in English, 2 of 2</span> <small>ZIP · 219 MB</small></a></li>
+        </ul>
+      </section>
+    </div>
+    <p>thelema.wiki — Thelema, with sources.</p>
+  </div>
+  <nav class="barra-cel" aria-label="Shortcuts">
+    <a href="en/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+    <a href="en/ferramentas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 14.2 9.8 20.5 12 14.2 14.2 12 20.5 9.8 14.2 3.5 12 9.8 9.8Z"/></svg>Tools</a>
+    <a href="en/historia.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>History</a>
+    <a href="en/estante.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7.2 4.5 4 5v13c3.2-.5 6 0 8 1.5 2-1.5 4.8-2 8-1.5V5c-3.2-.5-6 0-8 1.5zM12 6.5v13"/></svg>Books</a>
+    <button type="button" onclick="document.querySelector('.menu-botao').click()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</button>
+  </nav>
+  <nav class="migalha" aria-label="You are here">
+    <ol class="caixa"><li><a href="en/index.html">Home</a></li><li><a href="en/ferramentas.html">Tools</a></li><li><span aria-current="page">Ritual of the Pentagram</span></li></ol>
+  </nav>
+  <!-- /casca:topo -->
+  <main id="conteudo">
+    <section class="abertura">
+      <div class="caixa">
+        <h1 class="sr">Lesser Ritual of the <em>Pentagram</em></h1>
+      </div>
+    </section>
+    <section class="caixa" style="padding-bottom:80px">
+      <div class="bussola bussola-topo">
+        <svg viewBox="-110 -110 220 220" aria-hidden="true">
+          <circle r="104" fill="none" stroke="rgba(217,179,108,.25)"/>
+          <g id="rosa-ventos">
+            <g font-family="Mono, monospace" font-size="13" fill="#c9c1b1" text-anchor="middle">
+              <text y="-84" fill="#f6e2ae">N</text><text x="86" y="5">E</text><text y="94">S</text><text x="-86" y="5">W</text>
+            </g>
+            <g id="seta-alvo"><path d="M0-100L8-82H-8Z" fill="#d9b36c"/></g>
+            <g stroke="rgba(217,179,108,.2)"><path d="M0-70V70M-70 0H70"/></g>
+          </g>
+          <path d="M0-60L10-20H-10Z" fill="#efe8da"/><circle r="5" fill="#efe8da"/>
+        </svg>
+        <div>
+          <p class="nota-pe" id="status-bussola" aria-live="polite" style="margin:0 0 8px">The gold arrow shows which way to face in this step.</p>
+          <button class="botao peq" type="button" id="bt-bussola" title="Uses your phone’s compass"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Turn on the compass</button>
+        </div>
+      </div>
+      <div class="ritual-grade">
+        <div class="painel palco">
+          <div class="rt-palavra"><b id="rt-palavra">EAST</b><small id="rt-pron">&nbsp;</small></div>
+          <svg id="rt-svg" viewBox="0 44 400 408" role="img" aria-labelledby="rt-svg-titulo">
+            <title id="rt-svg-titulo">Figure seen from behind, doing the step of the ritual</title>
+            <defs>
+              <filter id="rt-brilho" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <g id="rt-chao">
+              <ellipse id="rt-anel" class="rt-anel" cx="200" cy="380" rx="136" ry="28"/>
+              <g id="rt-marcas"></g>
+              <path id="rt-giro" class="rt-giro" d=""/>
+            </g>
+            <g id="rt-fig">
+              <ellipse id="rt-peE" class="rt-pe" cx="190" cy="386" rx="9" ry="4.5"/>
+              <ellipse id="rt-peD" class="rt-pe" cx="210" cy="386" rx="9" ry="4.5"/>
+              <path class="rt-manto" d="M184 222Q200 214 216 222L228 234L252 380Q200 392 148 380L172 234Z"/>
+              <path class="rt-costura" d="M200 236V378"/>
+              <circle class="rt-cabeca" cx="200" cy="203" r="17"/>
+              <path class="rt-capuz" d="M183 206Q184 184 200 184Q216 184 217 206Q209 214 200 214Q191 214 183 206Z"/>
+              <path id="rt-hex" class="rt-hex" d="M200 249L211.3 268.5H188.7ZM200 275L188.7 255.5H211.3Z"/>
+              <path id="rt-braEc" class="rt-braco-c" d=""/>
+              <path id="rt-braDc" class="rt-braco-c" d=""/>
+              <path id="rt-braE" class="rt-braco" d=""/>
+              <path id="rt-braD" class="rt-braco" d=""/>
+              <circle id="rt-maoE" class="rt-mao-e" r="6.5"/>
+              <circle id="rt-maoD" class="rt-mao-d" r="6.5"/>
+              <text id="rt-rotE" class="rt-rot rt-rot-e" text-anchor="end">left hand</text>
+              <text id="rt-rotD" class="rt-rot rt-rot-d">right hand</text>
+            </g>
+            <g id="rt-pent" filter="url(#rt-brilho)"></g>
+            <line id="rt-raio" class="rt-raio" x1="0" y1="0" x2="0" y2="0"/>
+            <circle id="rt-pena" class="rt-pena" r="4.5" cx="-20" cy="-20"/>
+            <g id="rt-rotulos"></g>
+            <g id="rt-anjos" class="rt-anjos">
+              <g data-anjo="frente"><text x="200" y="128" class="rt-anjo-n">RAPHAEL</text><text x="200" y="142" class="rt-anjo-p">before me</text></g>
+              <g data-anjo="direita"><text x="340" y="290" class="rt-anjo-n">MICHAEL</text><text x="340" y="303" class="rt-anjo-p">on my right hand</text></g>
+              <g data-anjo="esquerda"><text x="60" y="290" class="rt-anjo-n">AURIEL</text><text x="60" y="303" class="rt-anjo-p">on my left hand</text></g>
+              <g data-anjo="atras"><text x="200" y="434" class="rt-anjo-n">GABRIEL</text><text x="200" y="447" class="rt-anjo-p">behind me</text></g>
+            </g>
+            <g id="rt-virar" class="rt-virar"><rect x="96" y="112" width="208" height="28" rx="14"/><text x="200" y="131" text-anchor="middle" id="rt-virar-txt"></text></g>
+            <g id="rt-lado" class="rt-lado" transform="translate(0 46)">
+              <rect x="6" y="6" width="104" height="132" rx="12"/>
+              <text x="58" y="20" text-anchor="middle" class="rt-lado-t">seen from the side</text>
+              <g data-lado="olhos">
+                <path class="rt-lado-manto" d="M48 42H58L66 120H38Z"/><circle class="rt-lado-cab" cx="54" cy="34" r="7"/>
+                <path class="rt-lado-braco" d="M55 46L64 52L62 33"/><circle class="rt-mao-d" cx="62" cy="33" r="3"/>
+                <text x="58" y="132" text-anchor="middle" class="rt-lado-t">hands by the eyes</text>
+              </g>
+              <g data-lado="entrante">
+                <path class="rt-lado-manto" d="M54 44L64 46L60 120H34Z"/><circle class="rt-lado-cab" cx="64" cy="36" r="7"/>
+                <path class="rt-lado-braco" d="M60 50L80 47L100 44"/><circle class="rt-mao-d" cx="100" cy="44" r="3"/>
+                <path class="rt-lado-perna" d="M54 104L74 119"/><path class="rt-lado-perna" d="M48 104L40 119"/>
+                <path class="rt-lado-vento" d="M84 38H102M86 52H104"/>
+                <text x="58" y="132" text-anchor="middle" class="rt-lado-t">Enterer: left foot forward</text>
+              </g>
+              <g data-lado="silencio">
+                <path class="rt-lado-manto" d="M48 42H58L66 120H38Z"/><circle class="rt-lado-cab" cx="54" cy="34" r="7"/>
+                <path class="rt-lado-braco" d="M55 46L66 55L62 37"/><path class="rt-lado-dedo" d="M62 37L62 31"/><circle class="rt-mao-d" cx="62" cy="38" r="3"/>
+                <text x="58" y="132" text-anchor="middle" class="rt-lado-t">Silence: finger on lips</text>
+              </g>
+            </g>
+          </svg>
+          <p class="rt-agora" id="rt-agora"></p>
+          <p class="rt-costas">The figure has its back to you: its right is your right.</p>
+          <div class="rt-legenda" aria-hidden="true"><span><i class="leg-d"></i>right hand</span><span><i class="leg-e"></i>left hand</span></div>
+          <div class="rt-controles">
+            <div class="rt-modos" role="group" aria-label="How to view the ritual">
+              <button type="button" id="modo-inteiro" aria-pressed="false">▶ Watch the whole ritual</button>
+              <button type="button" id="modo-passo" aria-pressed="true">Step by step</button>
+            </div>
+            <div class="rt-ctrl-linha">
+              <div class="rt-grupo" id="ctrl-inteiro" hidden>
+                <button class="rt-bt rt-bt-forte" type="button" id="bt-play">❚❚ Pause</button>
+              </div>
+              <div class="rt-grupo" id="ctrl-passo">
+                <button class="rt-bt" type="button" id="bt-ant">← Back</button>
+                <button class="rt-bt" type="button" id="bt-rep" aria-label="Repeat this step">↻ <span class="rt-txt">Repeat</span></button>
+                <button class="rt-bt rt-bt-forte" type="button" id="bt-prox">Next step →</button>
+              </div>
+              <button class="rt-bt" type="button" id="bt-som" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="ondas" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="mudo" d="M16 9l6 6M22 9l-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="rt-txt">Sound</span></button>
+            </div>
+            <div class="rt-barra" id="rt-barra" role="group" aria-label="Progress: go to a step" hidden></div>
+            <div class="indice-passos" id="indice" role="group" aria-label="The steps of the ritual"></div>
+          </div>
+        </div>
+        <div class="painel">
+          <span class="passo-num" id="rt-num">Step 1 of 13</span>
+          <h2 id="rt-titulo">Preparation</h2>
+          <p class="sr" id="rt-anuncio" aria-live="polite"></p>
+          <ol class="rt-linhas" id="rt-linhas"></ol>
+          <p class="rt-nota" id="rt-nota"></p>
+          <p class="aviso" style="margin-top:18px">To “vibrate” a name is to say it in a deep, drawn-out voice, with all your strength, feeling the sound run through the body. Liber O teaches you to do it with two gestures: the sign of the Enterer (advance the left foot and throw the hands forward) and the sign of Silence (the right forefinger on the lips). The pronunciations are approximations for English speakers; schools differ.</p>
+        </div>
+      </div>
+
+      <div class="rt-doc">
+        <h2>The ritual</h2>
+        <p>The Lesser Ritual of the Pentagram is a banishing ritual (to banish means to drive away), done standing, turning through the four cardinal points. Here it follows the text Crowley published in <a href="livros/magick-teoria-e-pratica-pt.pdf#page=359">Liber O</a> (1909). There are 13 steps.</p>
+        <h2>How to trace the pentagram of Earth</h2>
+        <p>The pentagram hangs in the air in front of you, the size of your body: the top point at the height of the top of your head and the two lower points at the height of your hips. The drawings below show the pentagram as you see it, facing it. The rule comes from the plate of the <a href="livros/magick-teoria-e-pratica-pt.pdf#page=363">Pentagrams of Earth</a> in Liber O.</p>
+        <div class="rt-diagramas">
+          <figure>
+            <svg viewBox="-80 -74 160 158" width="220" role="img" aria-label="Banishing pentagram of Earth: starts at the lower left point and goes up to the top" style="max-width:100%;height:auto;overflow:visible"><title>Banishing pentagram of Earth: starts at the lower left point and goes up to the top</title><circle r="62" fill="none" style="stroke:var(--linha-forte)" stroke-dasharray="2 4"/><line x1="-30.6" y1="42.1" x2="0" y2="-52" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(-11.6 -16.3) rotate(-72)"/><circle cx="-27.6" cy="-9" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="-27.6" y="-5.6" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">1</text><line x1="0" y1="-52" x2="30.6" y2="42.1" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(19 6.3) rotate(72)"/><circle cx="27.6" cy="-9" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="27.6" y="-5.6" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">2</text><line x1="30.6" y1="42.1" x2="-49.5" y2="-16.1" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(-19 6) rotate(-144)"/><circle cx="-17.1" cy="23.5" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="-17.1" y="26.9" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">3</text><line x1="-49.5" y1="-16.1" x2="49.5" y2="-16.1" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(11.9 -16.1) rotate(-0)"/><circle cx="-0" cy="-29.1" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="-0" y="-25.7" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">4</text><line x1="49.5" y1="-16.1" x2="-30.6" y2="42.1" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(-0.2 20) rotate(144)"/><circle cx="17.1" cy="23.5" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="17.1" y="26.9" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">5</text><circle cx="-30.6" cy="42.1" r="4.5" style="fill:var(--ouro-claro)"/><text x="-30.6" y="59.1" text-anchor="middle" font-size="8.5" style="fill:var(--tinta-2);font-family:var(--sans)">start: left hip</text><text x="-78" y="82" font-size="8" style="fill:var(--apagado);font-family:var(--sans)">your left</text><text x="78" y="82" text-anchor="end" font-size="8" style="fill:var(--apagado);font-family:var(--sans)">your right</text></svg>
+            <figcaption><b>Banishing</b> (the one in this ritual): start at the lower left point, at the height of your left hip, and go up to the top. Then go down to the right, across to the left, over to the right and back to the start.</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="-80 -74 160 158" width="220" role="img" aria-label="Invoking pentagram of Earth: starts at the top and goes down to the lower left point" style="max-width:100%;height:auto;overflow:visible"><title>Invoking pentagram of Earth: starts at the top and goes down to the lower left point</title><circle r="62" fill="none" style="stroke:var(--linha-forte)" stroke-dasharray="2 4"/><line x1="0" y1="-52" x2="-30.6" y2="42.1" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(-19 6.3) rotate(108)"/><circle cx="-27.6" cy="-9" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="-27.6" y="-5.6" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">1</text><line x1="-30.6" y1="42.1" x2="49.5" y2="-16.1" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(19 6) rotate(-36)"/><circle cx="17.1" cy="23.5" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="17.1" y="26.9" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">2</text><line x1="49.5" y1="-16.1" x2="-49.5" y2="-16.1" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(-11.9 -16.1) rotate(180)"/><circle cx="-0" cy="-29.1" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="-0" y="-25.7" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">3</text><line x1="-49.5" y1="-16.1" x2="30.6" y2="42.1" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(0.2 20) rotate(36)"/><circle cx="-17.1" cy="23.5" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="-17.1" y="26.9" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">4</text><line x1="30.6" y1="42.1" x2="0" y2="-52" style="stroke:var(--ouro)" stroke-width="2.6" stroke-linecap="round"/><path d="M7 0L-4 -5L-4 5Z" style="fill:var(--ouro-claro)" transform="translate(11.6 -16.3) rotate(-108)"/><circle cx="27.6" cy="-9" r="7" style="fill:var(--bg-2);stroke:var(--ouro)" stroke-width="1"/><text x="27.6" y="-5.6" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:var(--ouro-claro);font-family:var(--sans)">5</text><circle cx="0" cy="-52" r="4.5" style="fill:var(--ouro-claro)"/><text x="0" y="-63" text-anchor="middle" font-size="8.5" style="fill:var(--tinta-2);font-family:var(--sans)">start: top of the head</text><text x="-78" y="82" font-size="8" style="fill:var(--apagado);font-family:var(--sans)">your left</text><text x="78" y="82" text-anchor="end" font-size="8" style="fill:var(--apagado);font-family:var(--sans)">your right</text></svg>
+            <figcaption><b>Invoking</b>: the same path in reverse. Start at the top and go down first to the lower left point.</figcaption>
+          </figure>
+        </div>
+        <h2>What is in Liber O and what is custom</h2>
+        <p>Crowley’s text is short. Much of what is taught along with it comes from the Golden Dawn, the order the ritual came from, or from later teachers. None of that is wrong, but it is not the text.</p>
+        <ul class="rt-lista">
+          <li><b>In Liber O:</b> the Qabalistic Cross at the beginning and the end (forehead, breast, right shoulder, left shoulder, hands clasped on the breast); a pentagram of Earth in each quarter, starting in the East and going on to the South, the West and the North; the names IHVH, ADNI, AHIH and AGLA, with the pronunciation “Ye-ho-wau, Adonai, Eheieh, Agla”; the arms in a cross; Raphael before, Gabriel behind, Michael on the right, Auriel on the left; “For about me flames the Pentagram, And in the Column stands the six-rayed Star” (<a href="livros/magick-teoria-e-pratica-pt.pdf#page=359">p. 359</a>).</li>
+          <li><b>Also from Liber O, in another part:</b> the way to vibrate a name, with the sign of the Enterer and the sign of Silence (<a href="livros/magick-teoria-e-pratica-pt.pdf#page=358">p. 358</a>), and the rule for tracing to banish and to invoke (<a href="livros/magick-teoria-e-pratica-pt.pdf#page=363">p. 363</a>).</li>
+          <li><b>Custom, not in the text:</b> the size of the pentagram (from the top of the head to the hips), hence the “start at the left hip”: the plate only shows that banishing starts at the lower left point and goes up to the top; tracing with the right hand; imagining a sphere of light above the head and the light coming down through the body in the Qabalistic Cross; pointing to the feet or the groin at Malkuth; pointing to the center of each pentagram; keeping the arm extended from one quarter to the next, drawing a circle of light; saying “before me flames the pentagram, behind me shines the six-rayed star”, which is the Golden Dawn phrase. Liber O asks for “the proper weapon (usually the Wand)”; without one, many people use the forefinger and middle finger of the right hand.</li>
+          <li><b>Turning to the right:</b> from East to South, West and North, you turn clockwise, seen from above. Liber O only gives the order of the quarters; coming back to the East at the end is needed so that Raphael is “before” you.</li>
+        </ul>
+        <p class="nota-pe">An editorial note: the 1929 edition of <i>Magick in Theory and Practice</i>, which is in the PDF, has “ve-Geburah (and the Glory)”, repeating by mistake the translation of the next line. The first edition, in <i>The Equinox</i> I, 2 (1909), says “and the Power”, and Geburah means strength, power. That is why it says “and the Power” here.</p>
+        <h3>Sources</h3>
+        <ul class="rt-lista">
+          <li>Aleister Crowley, <i>Liber O vel Manus et Sagittae</i>, <i>The Equinox</i> I, 2, 1909; reissued as an appendix to <i>Magick in Theory and Practice</i>, 1929. In Portuguese on this site: <a href="livros/magick-teoria-e-pratica-pt.pdf#page=358">the vibration of names, p. 358</a>; <a href="livros/magick-teoria-e-pratica-pt.pdf#page=359">the Lesser Ritual of the Pentagram, p. 359</a>; <a href="livros/magick-teoria-e-pratica-pt.pdf#page=360">the signs of the grades, p. 360</a>; <a href="livros/magick-teoria-e-pratica-pt.pdf#page=363">the Pentagrams of Earth, p. 363</a>.</li>
+          <li>For the next ritual: <a href="en/artigo-rmh-brasileiro.html">the Lesser Ritual of the Hexagram</a>. For the commented version in Portuguese, with the incense and the colors of 777: <a href="en/artigo-rmp-brasileiro.html">the Brazilian Lesser Ritual of the Pentagram</a>.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <!-- casca:rodape -->
+  <footer class="rodape">
+    <div class="caixa">
+      <p class="rodape-grande" aria-hidden="true">93 · 93/93</p>
+      <div class="rodape-colunas">
+        <div>
+          <a class="marca" href="en/index.html"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><path d="M0-40L34.64 20-34.64-20 0 40 34.64-20-34.64 20Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg><span>thelema<b>.wiki</b></span></a>
+          <div class="rodape-apps so-fora-do-app">
+            <p class="rodape-apps-t">Get the app</p>
+            <div class="rodape-lojas"><a class="loja-selo" href="https://apps.apple.com/app/thelema-wiki/id6845907540" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="loja-selo" href="https://play.google.com/store/apps/details?id=wiki.thelema.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17l14-8.5z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
+          </div>
+        </div>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-0">Start here<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-0">
+            <li><a href="en/o-que-e-thelema.html">What is Thelema</a></li>
+            <li><a href="en/como-entrar-na-aa.html">How to join the A∴A∴</a></li>
+            <li><a href="en/o-que-e-oto.html">What is the O.T.O.</a></li>
+            <li><a href="en/onde-tem-oto.html">Where to find the O.T.O. in Brazil</a></li>
+            <li><a href="en/glossario.html">Glossary</a></li>
+            <li><a href="en/fontes.html">Sources and credits</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-1">History and orders<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-1">
+            <li><a href="en/thelema-no-mundo.html">Thelema in the world</a></li>
+            <li><a href="en/historia.html">Thelema in Brazil</a></li>
+            <li><a href="en/marcelo-ramos-motta.html">Marcelo Ramos Motta</a></li>
+            <li><a href="en/thelemitas.html">Thelemites</a></li>
+            <li><a href="en/linha-do-tempo.html">Timeline</a></li>
+            <li><a href="en/raul-seixas.html">Raul Seixas and the Alternative Society</a></li>
+            <li><a href="en/internet-br.html">Thelema on the early internet</a></li>
+            <li><a href="en/espelhos.html">Mirrors of Thelemic websites</a></li>
+            <li><a href="en/aa.html">A∴A∴: grades and contacts</a></li>
+            <li><a href="en/linhagens-aa.html">A∴A∴ lineages</a></li>
+            <li><a href="en/oto.html">O.T.O. in Brazil</a></li>
+            <li><a href="en/mapa-ordens.html">Map of the orders</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-2">Books<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-2">
+            <li><a href="en/estante.html">All books</a></li>
+            <li><a href="en/textos.html">Holy Books (English and Portuguese)</a></li>
+            <li><a href="en/baixar-livro-da-lei.html">Download the Book of the Law</a></li>
+            <li><a href="en/biblioteca.html">Library to download</a></li>
+            <li><a href="en/magick_tp.html">Guide to the book Magick</a></li>
+            <li><a href="en/estante.html#baixar-tudo">Download everything at once</a></li>
+          </ul>
+        </div>
+        <div class="rodape-col">
+          <h4><button class="rodape-abre" type="button" aria-controls="rod-3">Tools<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h4>
+          <ul id="rod-3">
+            <li><a href="en/777.html">Tree of Life</a></li>
+            <li><a href="en/gematria.html">Gematria of your name</a></li>
+            <li><a href="en/mote.html">Magical motto</a></li>
+            <li><a href="en/oraculo.html">Thoth oracle</a></li>
+            <li><a href="en/guia-tarot.html">Thoth Tarot guide</a></li>
+            <li><a href="en/ritual.html">Ritual of the Pentagram</a></li>
+            <li><a href="en/ritual-resh.html">Liber Resh</a></li>
+            <li><a href="en/ritual-estrela-rubi.html">Star Ruby</a></li>
+            <li><a href="en/ritual-hexagrama.html">Ritual of the Hexagram</a></li>
+            <li><a href="en/mapa.html">Thelemic birth chart</a></li>
+            <li><a href="en/agora.html">The magical day, now</a></li>
+            <li><a href="en/data-magica.html">Magical date</a></li>
+            <li><a href="en/feriados.html">Thelemic holy days</a></li>
+            <li><a href="en/silencio.html">Silence and diary</a></li>
+            <li><a href="en/sigilo.html">Sigil maker</a></li>
+            <li><a href="en/pratica.html">Practice stopwatch</a></li>
+            <li><a href="en/artigos.html">Rituals and articles in text</a></li>
+            <li><a href="en/ferramentas.html">All tools</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="rodape-base">
+        <a href="#conteudo">Back to top ↑</a>
+        <a href="en/doar.html" data-doar hidden>Donate</a>
+      </div>
+    </div>
+  </footer>
+  <!-- /casca:rodape -->
+  <script>
+  (function () {
+    'use strict';
+    // Lesser Ritual of the Pentagram according to Liber O (Equinox I, 2, 1909; appendix to Magick in Theory and Practice, 1929). Original English.
+    // A single table (P) feeds the text, the voice, the compass and the animation.
+    var NS = 'http://www.w3.org/2000/svg';
+    var PDF = 'livros/magick-teoria-e-pratica-pt.pdf#page=';
+    var mq = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : null;
+    var reduz = !!(mq && mq.matches);
+    function $(id) { return document.getElementById(id); }
+
+    /* ---------- geometria ---------- */
+    var C = { x: 200, y: 236 }, RP = 78;                        // pentagrama grande, à frente da figura
+    function ponta(k) { var a = k * 72 * Math.PI / 180; return { x: C.x + RP * Math.sin(a), y: C.y - RP * Math.cos(a) }; }
+    // pontas: 0 topo, 1 meio-direita, 2 baixo-direita, 3 baixo-esquerda, 4 meio-esquerda (vistas por quem faz o ritual)
+    var BANIR = [3, 0, 2, 4, 1, 3];                               // banimento da Terra: do quadril esquerdo ao topo (prancha da p. 363)
+    function penPos(prog) {
+      var s = Math.min(4, Math.floor(prog)), f = prog >= 5 ? 1 : prog - s;
+      var a = ponta(BANIR[s]), b = ponta(BANIR[s + 1]);
+      return { x: a.x + (b.x - a.x) * f, y: a.y + (b.y - a.y) * f };
+    }
+    function proj(p) { return { x: C.x + (p.x - C.x) * 0.85, y: C.y + (p.y - C.y) * 0.85 }; }   // a mão traça um pouco à frente do corpo
+    var OMBRO = { D: { x: 220, y: 230 }, E: { x: 180, y: 230 } }, L1 = 44, L2 = 44;
+    function braco(S, H, lado, reto) {
+      var dx = H.x - S.x, dy = H.y - S.y, d = Math.hypot(dx, dy) || 1, max = L1 + L2 - .5;
+      if (d > max) { H = { x: S.x + dx / d * max, y: S.y + dy / d * max }; dx = H.x - S.x; dy = H.y - S.y; d = max; }
+      if (reto) return { E: { x: (S.x + H.x) / 2, y: (S.y + H.y) / 2 }, H: H };
+      var a = (L1 * L1 - L2 * L2 + d * d) / (2 * d), h = Math.sqrt(Math.max(0, L1 * L1 - a * a));
+      var px = S.x + dx / d * a, py = S.y + dy / d * a, nx = -dy / d, ny = dx / d;
+      var e1 = { x: px + nx * h, y: py + ny * h }, e2 = { x: px - nx * h, y: py - ny * h };
+      function nota(e) { return lado * (e.x - S.x) + .4 * (e.y - S.y); }   // cotovelo para fora e para baixo
+      return { E: nota(e1) >= nota(e2) ? e1 : e2, H: H };
+    }
+    var POSE = {
+      repouso: { D: [232, 312], E: [168, 312] },
+      testa: { D: [205, 197], E: [168, 312] },
+      peito: { D: [204, 252], E: [168, 312] },
+      ombroD: { D: [217, 236], E: [168, 312] },
+      ombroE: { D: [185, 234], E: [168, 312] },
+      juntas: { D: [204, 254], E: [196, 254] },
+      olhos: { D: [214, 201], E: [186, 201] },
+      entrante: { D: [210, 214], E: [190, 214], pe: 1, reto: 1 },
+      silencio: { D: [201, 211], E: [168, 312] },
+      cruz: { D: [312, 230], E: [88, 230] },
+      traco: { D: null, E: [168, 312] }
+    };
+    function xy(a) { return { x: a[0], y: a[1] }; }
+
+    /* ---------- os 13 passos ---------- */
+    var NOMEDIR = { 0: 'North', 90: 'East', 180: 'South', 270: 'West' };
+    function fonte(pag, txt) { return '<a href="' + PDF + pag + '">' + txt + '</a>'; }
+    function cruz(t, linha1, pose, palavra, pron, falaNome, nota, falaGesto) {
+      return { t: t, dir: 90, nota: nota, fala: falaGesto + ' Vibrate: ' + falaNome + '.', b: [
+        { l: linha1, p: pose, d: 1800, w: palavra, pr: pron },
+        { l: 'Vibrate ' + palavra + '.', p: pose, d: 2300, vib: 1 }
+      ] };
+    }
+    function quarto(n, dir, vira, nome, pron, falaNome, item) {
+      var b = [];
+      if (vira) b.push({ l: 'Turn right, to the ' + n + '.', p: 'repouso', vira: vira, d: 2200, w: n.toUpperCase(), pr: 'turn clockwise', virar: 'Turn right, to the ' + n });
+      else b.push({ l: 'Keep facing East.', p: 'repouso', d: 1500, w: 'EAST', pr: 'the first quarter' });
+      b.push({ l: vira ? 'Trace the same pentagram, again starting from the left hip.' : 'With your right hand, trace the banishing pentagram of Earth: start at the left hip and go up to the top of the head.', p: 'traco', trace: 1, d: 6200, w: nome, pr: pron });
+      b.push({ l: 'Bring your hands to the sides of your eyes and breathe in.', p: 'olhos', lado: 'olhos', d: 1700 });
+      b.push({ l: 'Advance the left foot, throw the hands forward and vibrate ' + nome + ' (sign of the Enterer).', p: 'entrante', lado: 'entrante', d: 2400, vib: 1 });
+      b.push({ l: 'Withdraw the foot and place the right forefinger on the lips (sign of Silence).', p: 'silencio', lado: 'silencio', d: 2100 });
+      return { t: n + ': ' + nome, dir: dir, b: b,
+        nota: 'Liber O, IV, ' + item + ' (' + fonte(359, 'p. 359') + '). The banishing stroke is the one in the plate of the ' + fonte(362, 'Pentagrams of Earth') + '; the Enterer and Silence are the way to vibrate from Liber O, III, 4 (' + fonte(358, 'p. 358') + ').',
+        fala: (vira ? 'Turn right, to the ' + n + '. Trace the same pentagram, again starting from the left hip. ' : 'Keep facing East. With your right hand, trace the banishing pentagram of Earth: start at the left hip and go up to the top of the head. ') +
+          'Hands by the eyes. Advance the left foot and vibrate: ' + falaNome + '. Withdraw the foot and place your finger on your lips.' };
+    }
+    var P = [
+      { t: 'Preparation', dir: 90, nota: 'Liber O starts straight away with the Qabalistic Cross. Standing a moment in silence first is custom; it is not in the text.',
+        fala: 'Preparation. Stand facing East. Breathe deeply a few times, slowly.', b: [
+        { l: 'Stand facing East.', p: 'repouso', d: 2200, w: 'EAST', pr: 'standing, in silence' },
+        { l: 'Breathe deeply a few times, slowly.', p: 'repouso', d: 2600 }] },
+      cruz('Qabalistic Cross: Ateh', 'With your right hand, touch your forehead.', 'testa', 'ATEH', 'ah-TAH · “Unto Thee”', 'ah-tah',
+        'Liber O, IV, i: “Touching the forehead say Ateh (Unto Thee)” (' + fonte(359, 'p. 359') + ').', 'With your right hand, touch your forehead.'),
+      cruz('Malkuth', 'Bring your right hand down and touch your breast.', 'peito', 'MALKUTH', 'mahl-KOOTH · “The Kingdom”', 'mahl-kooth',
+        'Liber O, IV, ii: the hand touches the breast. Pointing to the feet or the groin is a Golden Dawn variant.', 'Bring your right hand down and touch your breast.'),
+      cruz('Ve-Geburah', 'Touch your right shoulder.', 'ombroD', 'VE-GEBURAH', 'veh-geh-voo-RAH · “and the Power”', 'veh geh-voo-rah',
+        'Liber O, IV, iii. The Equinox (1909) has “and the Power”; the 1929 edition repeats “and the Glory” by mistake.', 'Touch your right shoulder.'),
+      cruz('Ve-Gedulah', 'Still with your right hand, touch your left shoulder.', 'ombroE', 'VE-GEDULAH', 'veh-geh-doo-LAH · “and the Glory”', 'veh geh-doo-lah',
+        'Liber O, IV, iv.', 'Still with your right hand, touch your left shoulder.'),
+      cruz('Le-Olahm, Amen', 'Clasp your hands upon your breast.', 'juntas', 'LE-OLAHM, AMEN', 'leh-oh-LAHM, ah-MEN · “To the Ages, Amen”', 'leh oh-lahm, ah-men',
+        'Liber O, IV, v. This is the end of the Qabalistic Cross.', 'Clasp your hands upon your breast.'),
+      quarto('East', 90, 0, 'IHVH', 'yeh-ho-WOW · Liber O: “Ye-ho-wau”', 'yeh-ho-wow', 'vi'),
+      quarto('South', 180, 180, 'ADNI', 'ah-doh-NYE · “Adonai”', 'ah-doh-nye', 'vii'),
+      quarto('West', 270, 270, 'AHIH', 'eh-heh-YEH · “Eheieh”', 'eh-heh-yeh', 'viii'),
+      quarto('North', 0, 360, 'AGLA', 'ah-GLAH · “Agla”', 'ah-glah', 'ix'),
+      { t: 'The archangels', dir: 90, nota: 'Liber O, IV, x–xiv (' + fonte(359, 'p. 359') + ').',
+        fala: 'Turn right and return to the East. Extend your arms in the form of a cross and say: Before me Raphael; Behind me Gabriel; On my right hand, Michael; On my left hand, Auriel.', b: [
+        { l: 'Turn right and return to the East.', p: 'repouso', vira: 450, d: 2200, w: 'EAST', pr: 'back to the start', virar: 'Turn right, back to the East' },
+        { l: 'Extend your arms in the form of a cross.', p: 'cruz', d: 1700, w: '', pr: '' },
+        { l: 'Say: “Before me Raphael;', p: 'cruz', anjo: 'frente', d: 2300, w: 'RAPHAEL', pr: 'before me' },
+        { l: 'Behind me Gabriel;', p: 'cruz', anjo: 'atras', d: 2300, w: 'GABRIEL', pr: 'behind me' },
+        { l: 'On my right hand, Michael.', p: 'cruz', anjo: 'direita', d: 2300, w: 'MICHAEL', pr: 'on my right hand' },
+        { l: 'On my left hand, Auriel;”', p: 'cruz', anjo: 'esquerda', d: 2300, w: 'AURIEL', pr: 'on my left hand' }] },
+      { t: 'The Pentagram and the Star', dir: 90, nota: 'Liber O, IV, xv–xvi. The Golden Dawn says “before me flames the pentagram, behind me shines the six-rayed star”; Crowley wrote “about me” and “in the Column”.',
+        fala: 'Still with your arms in a cross, say: For about me flames the Pentagram, And in the Column stands the six-rayed Star.', b: [
+        { l: 'Still with your arms in a cross, say: “For about me flames the Pentagram,', p: 'cruz', estrela: 1, d: 3000, w: 'THE PENTAGRAM', pr: 'flames about me' },
+        { l: 'And in the Column stands the six-rayed Star.”', p: 'cruz', estrela: 2, d: 3000, w: 'THE STAR', pr: 'six-rayed, in the Column of the body' }] },
+      { t: 'Closing Qabalistic Cross', dir: 90, nota: 'Liber O, IV, xvii–xxi: repeat the Qabalistic Cross (' + fonte(359, 'p. 359') + ').',
+        fala: 'Repeat the Qabalistic Cross. Forehead: ah-tah. Breast: mahl-kooth. Right shoulder: veh geh-voo-rah. Left shoulder: veh geh-doo-lah. Hands clasped: leh oh-lahm, ah-men. The ritual ends. Note in your diary how it went.', b: [
+        { l: 'Touch your forehead and vibrate ATEH.', p: 'testa', d: 2000, w: 'ATEH', pr: 'ah-TAH', vib: 1 },
+        { l: 'Touch your breast and vibrate MALKUTH.', p: 'peito', d: 2000, w: 'MALKUTH', pr: 'mahl-KOOTH', vib: 1 },
+        { l: 'Touch your right shoulder and vibrate VE-GEBURAH.', p: 'ombroD', d: 2000, w: 'VE-GEBURAH', pr: 'veh-geh-voo-RAH', vib: 1 },
+        { l: 'Touch your left shoulder and vibrate VE-GEDULAH.', p: 'ombroE', d: 2000, w: 'VE-GEDULAH', pr: 'veh-geh-doo-LAH', vib: 1 },
+        { l: 'Clasp your hands on your breast and vibrate LE-OLAHM, AMEN.', p: 'juntas', d: 2400, w: 'LE-OLAHM, AMEN', pr: 'leh-oh-LAHM, ah-MEN', vib: 1 },
+        { l: 'The ritual ends. Note in your diary how it went.', p: 'repouso', d: 2400, w: '', pr: 'end of the ritual' }] }
+    ];
+    P.forEach(function (p) { p.total = p.b.reduce(function (s, b) { return s + b.d; }, 0); });
+    // The recordings in assets/ritual-audio/ are in Portuguese, so the English page uses the device voice.
+    // b.fa = instruction text for the voice; b.vz = file of the vibrated name; b.wdiz = how the voice says the name.
+    var DIZ = { 'ATEH': 'Ah-tah', 'MALKUTH': 'Mahl-kooth', 'VE-GEBURAH': 'Veh geh-voo-rah', 'VE-GEDULAH': 'Veh geh-doo-lah', 'LE-OLAHM, AMEN': 'Leh oh-lahm, ah-men', 'IHVH': 'Yeh-ho-wow', 'ADNI': 'Ah-doh-nye', 'AHIH': 'Eh-heh-yeh', 'AGLA': 'Ah-glah' };
+    function chave(s) { var h = 5381; for (var i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(36); }
+    function nomeVib(w) { return 'v-' + w.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, ''); }
+    P.forEach(function (p) {
+      var w = '';
+      p.b.forEach(function (b) {
+        if (b.w) w = b.w;
+        var f = b.l.replace(/[“”]/g, '').replace(/\s*\(/g, ', ').replace(/\)/g, '');
+        if (b.vib) f = f.replace(/([Vv]ibrate)\s+[A-Z].*$/, '$1.');
+        b.fa = f; b.fid = 'f-' + chave(f);
+        b.vz = b.vib ? nomeVib(w) : ''; b.wdiz = b.vib ? DIZ[w] : '';
+      });
+    });
+
+    /* ---------- estado ---------- */
+    var S0 = { hD: xy(POSE.repouso.D), hE: xy(POSE.repouso.E), pe: 0, reto: 0, facing: 90, pen: 0, pentQ: 90, alfa: 1, marcas: {}, anjos: {}, estrela: 0, lado: '', virar: '', pena: 0 };
+    function copia(s) { var n = JSON.parse(JSON.stringify(s)); return n; }
+    function aplica(s, b) {
+      var n = copia(s); n.lado = b.lado || ''; n.virar = b.virar || ''; n.pena = 0; n.alfa = 1;
+      if (b.vira != null) { if (n.pen >= 5) n.marcas[n.pentQ % 360] = 1; n.pen = 0; n.facing = b.vira; }
+      if (b.p) { var q = POSE[b.p]; n.hD = q.D ? xy(q.D) : proj(ponta(BANIR[5])); n.hE = xy(q.E); n.pe = q.pe || 0; n.reto = q.reto || 0; }
+      if (b.trace) { n.pen = 5; n.pentQ = n.facing; }
+      if (b.anjo) n.anjos[b.anjo] = 1;
+      if (b.estrela) n.estrela = b.estrela;
+      return n;
+    }
+    var INICIO = [S0];
+    P.forEach(function (p, k) { var s = INICIO[k]; p.b.forEach(function (b) { s = aplica(s, b); }); INICIO[k + 1] = s; });
+    function ease(x) { return x < 0 ? 0 : x > 1 ? 1 : 1 - Math.pow(1 - x, 3); }
+    function mix(a, b, e) { return { x: a.x + (b.x - a.x) * e, y: a.y + (b.y - a.y) * e }; }
+    function quadro(b, ini, fim, t, D) {
+      var s = copia(fim), T = Math.min(650, D * .45), e = ease(t / T);
+      s.hD = mix(ini.hD, fim.hD, e); s.hE = mix(ini.hE, fim.hE, e); s.pe = ini.pe + (fim.pe - ini.pe) * e;
+      s.reto = e > .5 ? fim.reto : ini.reto;
+      if (b.vira != null) {
+        var g = ease(t / (D * .8));
+        s.facing = ini.facing + (fim.facing - ini.facing) * g;
+        s.pen = ini.pen; s.pentQ = ini.pentQ; s.alfa = 1 - g;
+        s.marcas = g >= 1 ? fim.marcas : ini.marcas;
+        if (ini.pen >= 5 && g > .6) { s.marcas = copia(ini.marcas); s.marcas[ini.pentQ % 360] = 1; }
+      }
+      if (b.trace) {
+        if (t < 450) { s.pen = 0; s.hD = mix(ini.hD, proj(ponta(BANIR[0])), ease(t / 450)); }
+        else { var p = Math.min(1, (t - 450) / (D - 950)); s.pen = 5 * p; s.hD = proj(penPos(s.pen)); s.pena = p < 1 ? 1 : 0; }
+      }
+      return s;
+    }
+
+    /* ---------- desenho ---------- */
+    var svg = $('rt-svg'), gPent = $('rt-pent'), seg = [], setas = [], nums = [], LEN = [];
+    function el(nome, at, pai) { var e = document.createElementNS(NS, nome); for (var k in at) e.setAttribute(k, at[k]); if (pai) pai.appendChild(e); return e; }
+    for (var i = 0; i < 5; i++) {
+      var a = ponta(BANIR[i]), b = ponta(BANIR[i + 1]), len = Math.hypot(b.x - a.x, b.y - a.y);
+      LEN.push(len);
+      seg.push(el('path', { 'class': 'rt-seg', d: 'M' + a.x.toFixed(1) + ' ' + a.y.toFixed(1) + 'L' + b.x.toFixed(1) + ' ' + b.y.toFixed(1), 'stroke-dasharray': len.toFixed(1), 'stroke-dashoffset': len.toFixed(1) }, gPent));
+      var t = .62, ang = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+      setas.push(el('path', { 'class': 'rt-seta', d: 'M9 0L-5 -6.5L-5 6.5Z', transform: 'translate(' + (a.x + (b.x - a.x) * t).toFixed(1) + ' ' + (a.y + (b.y - a.y) * t).toFixed(1) + ') rotate(' + ang.toFixed(1) + ')' }, gPent));
+      var mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, dd = Math.hypot(mx - C.x, my - C.y) || 1;
+      var g = el('g', { 'class': 'rt-num', transform: 'translate(' + (mx + (mx - C.x) / dd * 17).toFixed(1) + ' ' + (my + (my - C.y) / dd * 17).toFixed(1) + ')' }, gPent);
+      el('circle', { r: 8.5 }, g); var tx = el('text', { y: 4 }, g); tx.textContent = i + 1; nums.push(g);
+    }
+    var inicio = ponta(BANIR[0]);
+    var pIni = el('text', { x: (inicio.x - 7).toFixed(1), y: (inicio.y - 3).toFixed(1), 'class': 'rt-rot rt-ini', 'text-anchor': 'end' }, gPent);
+    pIni.textContent = 'start:';
+    var pIni2 = el('text', { x: (inicio.x - 7).toFixed(1), y: (inicio.y + 9).toFixed(1), 'class': 'rt-rot rt-ini', 'text-anchor': 'end' }, gPent);
+    pIni2.textContent = 'left hip';
+    // chão: rótulos dos quartos, marcas de pentagrama e seta de giro
+    var CH = { x: 200, y: 380, rx: 136, ry: 28 };
+    function noChao(rel) { var a = rel * Math.PI / 180; return { x: CH.x + CH.rx * Math.sin(a), y: CH.y - CH.ry * Math.cos(a) }; }
+    var gRot = $('rt-rotulos'), gMarcas = $('rt-marcas'), PIL = {}, MAR = {};
+    [0, 90, 180, 270].forEach(function (w) {
+      var g = el('g', { 'class': 'rt-pilula' }, gRot), r = el('rect', { height: 20, rx: 10, y: -14 }, g), t = el('text', { y: 0 }, g);
+      PIL[w] = { g: g, r: r, t: t };
+      var m = el('path', { 'class': 'rt-marca', d: (function () { var s = ''; [3, 0, 2, 4, 1, 3].forEach(function (k, n) { var a = k * 72 * Math.PI / 180; s += (n ? 'L' : 'M') + (9 * Math.sin(a)).toFixed(1) + ' ' + (-9 * Math.cos(a)).toFixed(1); }); return s; })() }, gMarcas);
+      MAR[w] = m;
+    });
+    (function () { var s = ''; for (var a = -14; a <= 62; a += 4) { var p = noChao(a); s += (s ? 'L' : 'M') + p.x.toFixed(1) + ' ' + p.y.toFixed(1); } var f = noChao(62), q = noChao(55);
+      var ang = Math.atan2(f.y - q.y, f.x - q.x), h = 9; s += 'M' + f.x.toFixed(1) + ' ' + f.y.toFixed(1) + 'l' + (-h * Math.cos(ang - .5)).toFixed(1) + ' ' + (-h * Math.sin(ang - .5)).toFixed(1) +
+      'M' + f.x.toFixed(1) + ' ' + f.y.toFixed(1) + 'l' + (-h * Math.cos(ang + .5)).toFixed(1) + ' ' + (-h * Math.sin(ang + .5)).toFixed(1); $('rt-giro').setAttribute('d', s); })();
+    var ultimoTxt = {};
+    function desenha(s) {
+      [['D', 1, s.hD], ['E', -1, s.hE]].forEach(function (v) {
+        var S = OMBRO[v[0]], r = braco(S, v[2], v[1], s.reto);
+        $('rt-bra' + v[0]).setAttribute('d', 'M' + S.x + ' ' + S.y + 'L' + r.E.x.toFixed(1) + ' ' + r.E.y.toFixed(1) + 'L' + r.H.x.toFixed(1) + ' ' + r.H.y.toFixed(1));
+        var m = $('rt-mao' + v[0]); m.setAttribute('cx', r.H.x.toFixed(1)); m.setAttribute('cy', r.H.y.toFixed(1));
+        var rot = $('rt-rot' + v[0]), baixo = r.H.y > 282;
+        rot.setAttribute('x', (r.H.x + (baixo ? -v[1] * 6 : v[1] * 9)).toFixed(1)); rot.setAttribute('y', (r.H.y + (baixo ? 16 : 4)).toFixed(1));
+        rot.setAttribute('text-anchor', v[1] > 0 ? 'start' : 'end');
+        $('rt-bra' + v[0] + 'c').setAttribute('d', 'M' + S.x + ' ' + S.y + 'L' + r.E.x.toFixed(1) + ' ' + r.E.y.toFixed(1) + 'L' + r.H.x.toFixed(1) + ' ' + r.H.y.toFixed(1));
+        if (v[0] === 'D') s._mao = r.H;
+      });
+      $('rt-peE').setAttribute('cy', (386 - 12 * s.pe).toFixed(1)); $('rt-peE').setAttribute('rx', (9 - 2 * s.pe).toFixed(1));
+      $('rt-fig').setAttribute('transform', 'translate(0 ' + (-4 * s.pe).toFixed(1) + ')');
+      // pentagrama
+      gPent.style.opacity = s.pen > 0 ? s.alfa.toFixed(2) : 0;
+      for (var i = 0; i < 5; i++) {
+        var p = Math.max(0, Math.min(1, s.pen - i));
+        seg[i].setAttribute('stroke-dashoffset', (LEN[i] * (1 - p)).toFixed(1));
+        setas[i].style.opacity = p > .62 ? 1 : 0; nums[i].style.opacity = p > 0 ? 1 : 0;
+      }
+      var pena = $('rt-pena'), raio = $('rt-raio');
+      if (s.pena) { var pp = penPos(s.pen); pena.setAttribute('cx', pp.x.toFixed(1)); pena.setAttribute('cy', pp.y.toFixed(1)); pena.style.opacity = 1;
+        raio.setAttribute('x1', s._mao.x.toFixed(1)); raio.setAttribute('y1', s._mao.y.toFixed(1)); raio.setAttribute('x2', pp.x.toFixed(1)); raio.setAttribute('y2', pp.y.toFixed(1)); raio.style.opacity = .8; }
+      else { pena.style.opacity = 0; raio.style.opacity = 0; }
+      // chão
+      [0, 90, 180, 270].forEach(function (w) {
+        var rel = ((w - s.facing) % 360 + 540) % 360 - 180, q = noChao(rel), fr = Math.abs(rel) < 45, o = PIL[w];
+        var txt = fr ? NOMEDIR[w].toUpperCase() + ' · AHEAD' : NOMEDIR[w].toUpperCase();
+        if (ultimoTxt[w] !== txt) { o.t.textContent = txt; o.r.setAttribute('width', txt.length * 7.4 + 16); o.r.setAttribute('x', -(txt.length * 7.4 + 16) / 2); ultimoTxt[w] = txt; o.g.setAttribute('class', 'rt-pilula' + (fr ? ' frente' : '')); }
+        o.g.setAttribute('transform', 'translate(' + q.x.toFixed(1) + ' ' + (q.y + (fr ? -6 : 4)).toFixed(1) + ')');
+        var mq2 = noChao(rel); MAR[w].setAttribute('transform', 'translate(' + mq2.x.toFixed(1) + ' ' + (mq2.y - 22).toFixed(1) + ') scale(' + (s.estrela ? 1.5 : 1) + ')');
+        MAR[w].style.opacity = s.marcas[w] ? 1 : 0;
+      });
+      $('rt-anel').setAttribute('class', 'rt-anel' + (s.estrela ? ' flama' : ''));
+      $('rt-hex').setAttribute('class', 'rt-hex' + (s.estrela >= 2 ? ' ve' : ''));
+      Array.prototype.forEach.call($('rt-anjos').children, function (g) { g.setAttribute('class', s.anjos[g.getAttribute('data-anjo')] ? 've' : ''); });
+      $('rt-lado').setAttribute('class', 'rt-lado' + (s.lado ? ' ve' : ''));
+      Array.prototype.forEach.call($('rt-lado').querySelectorAll('g[data-lado]'), function (g) { g.setAttribute('class', g.getAttribute('data-lado') === s.lado ? 've' : ''); });
+      $('rt-virar').setAttribute('class', 'rt-virar' + (s.virar ? ' ve' : ''));
+      $('rt-giro').setAttribute('class', 'rt-giro' + (s.virar ? ' ve' : ''));
+      if (s.virar) $('rt-virar-txt').textContent = s.virar;
+    }
+
+    /* ---------- texto, som, controles ---------- */
+    var modo = 'passo', k = 0, bi = 0, t0 = 0, D = 1000, vivo = false, pausa = false, pausaEm = 0, ini = S0, fim = S0, raf = 0, acabou = false;
+    var linhas = $('rt-linhas'), ind = $('indice'), barra = $('rt-barra'), palavra = $('rt-palavra'), pron = $('rt-pron');
+    P.forEach(function (p, n) {
+      var b1 = document.createElement('button'); b1.type = 'button'; b1.innerHTML = '<span class="ip-n">' + (n + 1) + '</span><span class="ip-t"></span>'; b1.lastChild.textContent = p.t; b1.setAttribute('aria-label', 'Step ' + (n + 1) + ': ' + p.t);
+      b1.addEventListener('click', function () { comeca(n); }); ind.appendChild(b1);
+      var b2 = document.createElement('button'); b2.type = 'button'; b2.setAttribute('aria-label', 'Go to step ' + (n + 1) + ': ' + p.t); b2.appendChild(document.createElement('i'));
+      b2.addEventListener('click', function () { comeca(n); }); barra.appendChild(b2);
+    });
+
+    // sound: the device voice, in English (the recorded files are in Portuguese)
+    var AUD = null, somOn = true, interagiu = false, CACHE = {}, tocando = null, tocaId = 0, falando = false, falaId = 0;
+    // the voice starts off
+    somOn = false;
+    try { somOn = localStorage.getItem('thelema.ritual.som') === '1'; } catch (e) {}
+    var vozEN = null;
+    function achaVoz() { if (!window.speechSynthesis) return; var vs = speechSynthesis.getVoices() || []; vozEN = vs.filter(function (v) { return /^en[-_]US/i.test(v.lang); })[0] || vs.filter(function (v) { return /^en/i.test(v.lang); })[0] || null; }
+    if (window.speechSynthesis) { achaVoz(); if ('onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged = achaVoz; }
+    function somAtivo() { return somOn && interagiu; }
+    function clipes(b) { var c = []; if (!AUD) return c; if (AUD[b.fid]) c.push(b.fid); if (b.vz && AUD[b.vz]) c.push(b.vz); return c; }
+    function audio(id) { if (!CACHE[id]) { var a = new Audio('assets/ritual-audio/' + id + '.mp3'); a.preload = 'auto'; CACHE[id] = a; } return CACHE[id]; }
+    function preCarrega(n) { if (!AUD || !somAtivo()) return; [n, n + 1].forEach(function (q) { if (P[q]) P[q].b.forEach(function (b) { clipes(b).forEach(audio); }); }); }
+    function fala(txt) {
+      if (!window.speechSynthesis || !txt) return;
+      var id = ++falaId, u = new SpeechSynthesisUtterance(txt);
+      u.lang = 'en-US'; if (vozEN) u.voice = vozEN; u.rate = .85; u.pitch = .6; falando = true;
+      u.onend = u.onerror = function () { if (id === falaId) falando = false; };
+      speechSynthesis.speak(u);
+    }
+    function toca(lista, b) {
+      var id = ++tocaId;
+      (function prox(i) {
+        if (id !== tocaId) return;
+        if (i >= lista.length) { tocando = null; return; }
+        var a = audio(lista[i]); tocando = a;
+        a.onended = function () { if (id === tocaId) setTimeout(function () { prox(i + 1); }, 250); };
+        a.onerror = function () { if (id === tocaId) { tocando = null; AUD = null; fala(b.fa + (b.wdiz ? ' ' + b.wdiz : '')); } };
+        try { a.currentTime = 0; } catch (e) {}
+        var pr = a.play(); if (pr && pr.catch) pr.catch(function () { if (id === tocaId) tocando = null; });
+      })(0);
+    }
+    function calaSom() {
+      tocaId++; if (tocando) { try { tocando.pause(); } catch (e) {} } tocando = null;
+      falaId++; falando = false; if (window.speechSynthesis) { speechSynthesis.resume(); speechSynthesis.cancel(); }
+    }
+    function somDaBatida(b) {
+      D = b.d;
+      if (!somAtivo()) return;
+      var c = clipes(b);
+      if (c.length) {
+        var ms = c.reduce(function (s, id) { return s + AUD[id] * 1000; }, 0) + 250 * (c.length - 1) + 450;
+        D = Math.max(b.d, ms); toca(c, b);
+      } else if (!AUD) fala(b.fa + (b.wdiz ? ' ' + b.wdiz : ''));
+    }
+    function poeSom(v) {
+      somOn = v; $('bt-som').setAttribute('aria-pressed', v ? 'true' : 'false');
+      $('bt-som').setAttribute('aria-label', v ? 'Sound on: turn off' : 'Sound off: turn on');
+      try { localStorage.setItem('thelema.ritual.som', v ? '1' : '0'); } catch (e) {}
+      if (!v) calaSom();
+    }
+    function marcaInteracao() { interagiu = true; }
+    document.addEventListener('pointerdown', marcaInteracao, true);
+    document.addEventListener('keydown', marcaInteracao, true);
+
+    function mostraPalavra(b) {
+      if (b.w !== undefined) { palavra.textContent = b.w || '✦'; pron.innerHTML = b.pr ? b.pr : '&nbsp;'; }
+      palavra.classList.remove('vibra');
+      if (b.vib && !reduz) { void palavra.offsetWidth; palavra.classList.add('vibra'); }
+    }
+    function marcaLinha(n) { Array.prototype.forEach.call(linhas.children, function (li, j) { if (j === n) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current'); }); }
+    function montaPasso() {
+      var p = P[k];
+      $('rt-num').textContent = 'Step ' + (k + 1) + ' of ' + P.length + ' · facing ' + NOMEDIR[p.dir];
+      $('rt-titulo').textContent = p.t;
+      $('rt-anuncio').textContent = 'Step ' + (k + 1) + ': ' + p.t;
+      linhas.innerHTML = '';
+      p.b.forEach(function (b) { var li = document.createElement('li'); li.textContent = b.l; linhas.appendChild(li); });
+      $('rt-nota').innerHTML = p.nota;
+      Array.prototype.forEach.call(ind.children, function (b, n) {
+        if (P[n] && b.lastChild) { b.lastChild.textContent = P[n].t; b.setAttribute('aria-label', 'Step ' + (n + 1) + ': ' + P[n].t); }
+        if (n === k) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+      });
+      // the row of steps scrolls by itself to the current step (without moving the page)
+      var atual = ind.children[k]; if (atual && !ind.hidden && ind.scrollWidth > ind.clientWidth) ind.scrollTo({ left: atual.offsetLeft - (ind.clientWidth - atual.offsetWidth) / 2, behavior: reduz ? 'auto' : 'smooth' });
+      Array.prototype.forEach.call(barra.children, function (b, n) { if (n === k) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+      $('bt-prox').textContent = k === P.length - 1 ? 'Start again ↺' : 'Next step →';
+      bussola();
+    }
+    function progresso(t) {
+      var feito = 0; for (var j = 0; j < bi; j++) feito += P[k].b[j].d;
+      var f = acabou ? 1 : Math.min(1, (feito + Math.min(1, t / D) * P[k].b[bi].d) / P[k].total);
+      Array.prototype.forEach.call(barra.children, function (b, n) { b.firstChild.style.setProperty('--v', n < k ? 1 : n === k ? f.toFixed(3) : 0); });
+    }
+    function comecaBatida(agora) {
+      var b = P[k].b[bi]; fim = aplica(ini, b); t0 = agora; marcaLinha(bi); mostraPalavra(b);
+      $('rt-agora').textContent = b.l;
+      somDaBatida(b);
+      if (reduz) desenha(INICIO[k + 1]);
+    }
+    function comeca(n) {
+      k = (n + P.length) % P.length; bi = 0; ini = INICIO[k]; acabou = false; pausa = false;
+      montaPasso(); calaSom(); preCarrega(k);
+      if (reduz) desenha(INICIO[k + 1]); else desenha(ini);
+      comecaBatida(performance.now()); vivo = true; botaoPlay();
+      agenda();
+    }
+    // frame by frame with requestAnimationFrame; a backup timer keeps the voice going with the screen off or the tab in the background
+    var relogio = 0;
+    function agenda() {
+      if (!raf) raf = requestAnimationFrame(function (t) { tick(t); });
+      if (!relogio) relogio = setTimeout(function () { relogio = 0; if (raf) { cancelAnimationFrame(raf); raf = 0; } tick(performance.now()); }, 250);
+    }
+    function tick(agora) {
+      raf = 0; if (relogio) { clearTimeout(relogio); relogio = 0; }
+      if (!vivo || pausa) return;
+      var b = P[k].b[bi], t = agora - t0;
+      if (!reduz) desenha(quadro(b, ini, fim, Math.min(t, D), D));
+      progresso(t);
+      var esperaVoz = (falando || tocando) && t < D + 12000;
+      if (t >= D && !esperaVoz) {
+        if (bi < P[k].b.length - 1) { ini = fim; bi++; comecaBatida(agora); }
+        else {
+          if (modo === 'inteiro' && k < P.length - 1) { comeca(k + 1); return; }
+          vivo = false; acabou = true; progresso(0); desenha(fim); botaoPlay(); return;
+        }
+      }
+      agenda();
+    }
+    function botaoPlay() {
+      var bt = $('bt-play');
+      if (vivo && !pausa) { bt.textContent = '❚❚ Pause'; bt.setAttribute('aria-label', 'Pause the ritual'); }
+      else if (vivo && pausa) { bt.textContent = '▶ Resume'; bt.setAttribute('aria-label', 'Resume the ritual'); }
+      else { bt.textContent = '▶ Watch again'; bt.setAttribute('aria-label', 'Watch the whole ritual again'); }
+    }
+    function alternaPlay() {
+      if (!vivo) { comeca(acabou && k === P.length - 1 ? 0 : k); return; }
+      if (!pausa) {
+        pausa = true; pausaEm = performance.now();
+        if (tocando) { try { tocando.pause(); } catch (e) {} }
+        if (window.speechSynthesis) speechSynthesis.pause();
+      } else {
+        pausa = false; t0 += performance.now() - pausaEm;
+        if (tocando) { var pr = tocando.play(); if (pr && pr.catch) pr.catch(function () {}); }
+        if (window.speechSynthesis) speechSynthesis.resume();
+        agenda();
+      }
+      botaoPlay();
+    }
+    function poeModo(m) {
+      modo = m;
+      $('modo-inteiro').setAttribute('aria-pressed', m === 'inteiro'); $('modo-passo').setAttribute('aria-pressed', m === 'passo');
+      $('ctrl-inteiro').hidden = m !== 'inteiro'; $('ctrl-passo').hidden = m !== 'passo';
+      barra.hidden = m !== 'inteiro'; ind.hidden = m !== 'passo';
+      comeca(m === 'inteiro' ? 0 : k);
+    }
+    $('modo-inteiro').addEventListener('click', function () { poeModo('inteiro'); });
+    $('modo-passo').addEventListener('click', function () { poeModo('passo'); });
+    $('bt-play').addEventListener('click', alternaPlay);
+    $('bt-prox').addEventListener('click', function () { comeca(k + 1); });
+    $('bt-ant').addEventListener('click', function () { comeca(Math.max(0, k - 1)); });
+    $('bt-rep').addEventListener('click', function () { comeca(k); });
+    $('bt-som').addEventListener('click', function () { poeSom(!somOn); });
+    poeSom(somOn);
+    document.addEventListener('keydown', function (e) {
+      if (e.target.closest && e.target.closest('input,textarea,select,[contenteditable]')) return;
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); comeca(Math.min(P.length - 1, k + 1)); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); comeca(Math.max(0, k - 1)); }
+      else if (e.key === ' ' && modo === 'inteiro' && e.target === document.body) { e.preventDefault(); alternaPlay(); }
+    });
+    if (mq) { var muda = function (e) { reduz = e.matches; comeca(k); }; if (mq.addEventListener) mq.addEventListener('change', muda); else if (mq.addListener) mq.addListener(muda); }
+
+    /* ---------- bússola do celular ---------- */
+    var rumo = null;
+    function bussola() {
+      var alvo = P[k].dir, st = $('status-bussola');
+      $('seta-alvo').setAttribute('transform', 'rotate(' + alvo + ')');
+      if (rumo == null) return;
+      $('rosa-ventos').style.transform = 'rotate(' + (-rumo) + 'deg)';
+      var dif = Math.abs(((alvo - rumo) % 360 + 540) % 360 - 180);
+      st.innerHTML = dif < 20 ? '<b class="alvo-ok">✓ You are facing ' + NOMEDIR[alvo] + '</b>' : '<b class="alvo-nao">' + NOMEDIR[alvo] + ' is where the gold arrow points</b>';
+    }
+    function liga() {
+      function ouvir() {
+        var tipo = 'ondeviceorientationabsolute' in window ? 'deviceorientationabsolute' : 'deviceorientation';
+        window.addEventListener(tipo, function (e) {
+          var h = e.webkitCompassHeading != null ? e.webkitCompassHeading : (e.absolute || tipo === 'deviceorientationabsolute') && e.alpha != null ? 360 - e.alpha : null;
+          if (h == null) return; rumo = h; bussola();
+        });
+        $('status-bussola').textContent = 'Compass on. It works with the phone lying flat in your hand.';
+      }
+      if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission === 'function') {
+        DeviceOrientationEvent.requestPermission().then(function (r) { if (r === 'granted') ouvir(); else $('status-bussola').textContent = 'Permission denied. Without the compass, use the position of the cardinal points.'; }).catch(function () {});
+      } else if (window.DeviceOrientationEvent) ouvir();
+      else $('status-bussola').textContent = 'This device has no compass.';
+    }
+    $('bt-bussola').addEventListener('click', liga);
+
+    comeca(0);
+  })();
+  </script>
+</body>
+</html>

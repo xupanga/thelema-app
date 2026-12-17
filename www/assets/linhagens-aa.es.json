@@ -1,0 +1,3225 @@
+{
+ "gerado": "2026-12-17",
+ "com_pesquisa": true,
+ "credito": "Árbol basado en el diagrama “A∴A∴ Lineage History” (2020) y en las fuentes citadas en cada vínculo.",
+ "fontes_diagrama": [
+  {
+   "titulo": "AlanWillms.com/thelema",
+   "url": "https://alanwillms.com/thelema/"
+  },
+  {
+   "titulo": "AstrumArgenteum.org",
+   "url": "https://www.astrumargenteum.org/"
+  },
+  {
+   "titulo": "Ordo Astron Argon: a note on lineages in A∴A∴",
+   "url": "https://ordoaa.wixsite.com/ordoastronargon/a-note-on-lineages-in-a-a"
+  },
+  {
+   "titulo": "cornelius93.com",
+   "url": "http://www.cornelius93.com/bullshit-meter.html"
+  }
+ ],
+ "pessoas": [
+  {
+   "id": "aleister-crowley",
+   "nome": "Aleister Crowley",
+   "mottos": [
+    "Perdurabo"
+   ],
+   "graus": [
+    "Magus, 9°=2□ A∴A∴"
+   ],
+   "pos": [
+    4059,
+    420
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Edward Alexander Crowley",
+   "anos": "1875–1947",
+   "resumo": "Escritor inglés que recibió el Libro de la Ley en 1904 y creó Thelema. Fundó la A∴A∴ con George Cecil Jones en 1906–1907.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Aleister Crowley",
+     "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    },
+    {
+     "titulo": "Wikipedia (portugués) — Aleister Crowley",
+     "url": "https://pt.wikipedia.org/wiki/Aleister_Crowley"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/aleister-crowley.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley,_thinker.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "george-cecil-jones",
+   "nome": "George Cecil Jones",
+   "mottos": [
+    "Volo Nescere"
+   ],
+   "graus": [],
+   "pos": [
+    4415,
+    420
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1873–1960",
+   "resumo": "Químico inglés que llevó a Crowley a la Golden Dawn. Creó la A∴A∴ junto con él.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — George Cecil Jones",
+     "url": "https://en.wikipedia.org/wiki/George_Cecil_Jones"
+    }
+   ],
+   "foto": "img/linhagens/george-cecil-jones.jpg",
+   "foto_origem": "https://aleistercrowleytimeline.com/People/Jones-George-Cecil.html",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "a-d-doyle-oz-xxi",
+   "nome": "A. D. Doyle (\"OZ xxi\")",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5938,
+    424
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen en un recuadro suelto, sin vínculo. No se encontró ninguna fuente pública sobre él.",
+   "fontes": [],
+   "foto": "img/linhagens/a-d-doyle-oz-xxi.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "j-f-c-fuller",
+   "nome": "J. F. C. Fuller",
+   "mottos": [
+    "Per Ardua"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Per Ardua."
+   ],
+   "pos": [
+    1000,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "John Frederick Charles Fuller",
+   "anos": "1878–1966",
+   "resumo": "Oficial e historiador militar inglés. Fue el Probacionista n.º 2 de la A∴A∴ y firmó el juramento de C. S. Jones; dejó la orden en 1910.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — J. F. C. Fuller",
+     "url": "https://en.wikipedia.org/wiki/J._F._C._Fuller"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/j-f-c-fuller.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:JFC_Fuller.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "gerald-joseph-yorke",
+   "nome": "Gerald Yorke",
+   "mottos": [
+    "Volo Intellegere"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Volo Intellegere",
+    "1°=10□ A∴A∴"
+   ],
+   "pos": [
+    1396,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Gerald Joseph Yorke",
+   "anos": "1901–1983",
+   "resumo": "Inglés que ayudó a Crowley con dinero y negocios y guardó gran parte de sus papeles. Entró en la A∴A∴ en 1928 como Volo Intellegere.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Gerald Yorke",
+     "url": "https://en.wikipedia.org/wiki/Gerald_Yorke"
+    },
+    {
+     "titulo": "Aleister Crowley Timeline — Gerald Yorke",
+     "url": "https://aleistercrowleytimeline.com/People/Yorke-Gerald.html"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/gerald-joseph-yorke.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/gallery/gerald-yorke/",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "samuel-herbert-perry",
+   "nome": "Samuel Herbert Perry",
+   "mottos": [
+    "Petrae Prominentis Umbra",
+    "Justus Moriar"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Petrae Prominentis Umbra",
+    "1°=10□ A∴A∴: Justus Moriar",
+    "2°=9□ A∴A∴",
+    "3°=8□ A∴A∴",
+    "4°=7□ A∴A∴",
+    "D.L. A∴A∴",
+    "5°=6□ A∴A∴"
+   ],
+   "pos": [
+    1875,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Hizo el juramento de Probacionista bajo Crowley el 1 de enero de 1910 y llegó a Adeptus Minor (5°=6□).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/samuel-herbert-perry.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "victor-b-neuburg",
+   "nome": "Victor Neuburg",
+   "mottos": [
+    "Omnia Vincam",
+    "Lampada Tradam"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Omnia Vincam",
+    "1°=10□ A∴A∴: Lampada Tradam",
+    "2°=9□ A∴A∴"
+   ],
+   "pos": [
+    2371,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Victor Benjamin Neuburg",
+   "anos": "1883–1940",
+   "resumo": "Poeta inglés. Probacionista bajo Crowley en 1909, lo acompañó en las visiones de Argelia que se convirtieron en The Vision and the Voice.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Victor Neuburg",
+     "url": "https://en.wikipedia.org/wiki/Victor_Neuburg_(poet)"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/victor-b-neuburg.jpg",
+   "foto_origem": "https://aleistercrowleytimeline.com/People/Neuburg-Victor.html",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "louis-charles-le-monnier",
+   "nome": "Louis Charles Le Monnier",
+   "mottos": [
+    "Servabo Fidem",
+    "Semper Paratus"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Servabo Fidem",
+    "1°=10□ A∴A∴: Semper Paratus"
+   ],
+   "pos": [
+    2819,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Hizo el juramento de Probacionista bajo Crowley en 1913 (Servabo Fidem) y pasó a Neófito en 1914 (Semper Paratus).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/louis-charles-le-monnier.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "leila-waddell",
+   "nome": "Leila Waddell",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    3471,
+    784
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Leila Ida Nerissa Bathurst Waddell",
+   "anos": "1880–1932",
+   "resumo": "Violinista australiana y compañera mágica de Crowley, que la llamaba Laylah. Fue Probacionista bajo él en 1910.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Leila Waddell",
+     "url": "https://en.wikipedia.org/wiki/Leila_Waddell"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/leila-waddell.jpg",
+   "foto_origem": "https://en.wikipedia.org/wiki/File:Leila_Waddell.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "austin-osman-spare",
+   "nome": "Austin Osman Spare",
+   "mottos": [
+    "YIHOVAEUM"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: YIHOVAEUM."
+   ],
+   "pos": [
+    3943,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1886–1956",
+   "resumo": "Artista inglés. Hizo el juramento de Probacionista bajo Crowley en 1909, pero no siguió en la orden.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Austin Osman Spare",
+     "url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/austin-osman-spare.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Austin_Osman_Spare.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "karl-germer",
+   "nome": "Karl Germer",
+   "mottos": [
+    "Saturnus"
+   ],
+   "graus": [
+    "5°=6□ A∴A∴: Saturnus",
+    "8°=3□ A∴A∴"
+   ],
+   "pos": [
+    4307,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1885–1962",
+   "resumo": "Alemán, representante de Crowley y jefe de la O.T.O. después de 1947. Crowley lo nombró Adeptus Minor y Magister Templi de la A∴A∴.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Karl Germer",
+     "url": "https://en.wikipedia.org/wiki/Karl_Germer"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/karl-germer.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/gallery/karl-germer/",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "jane-wolfe",
+   "nome": "Jane Wolfe",
+   "mottos": [
+    "Estai"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Estai."
+   ],
+   "pos": [
+    4631,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1875–1958",
+   "resumo": "Actriz estadounidense del cine mudo. Entró en la A∴A∴ bajo Crowley en 1921, en la Abadía de Thelema, en Cefalù.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Jane Wolfe",
+     "url": "https://en.wikipedia.org/wiki/Jane_Wolfe"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/jane-wolfe.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Jane_Wolfe,_stage_actress_(SAYRE_11489).jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "frank-bennett",
+   "nome": "Frank Bennett",
+   "mottos": [
+    "Sapientia Amor Potentia",
+    "Progradior",
+    "176",
+    "AHH (in Hebrew)"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Sapientia Amor Potentia",
+    "1°=10□ A∴A∴: Progradior",
+    "2°=9□ A∴A∴",
+    "3°=8□ A∴A∴: 176",
+    "4°=7□ A∴A∴",
+    "D.L. A∴A∴",
+    "5°=6□ A∴A∴: AHH (in Hebrew)",
+    "6°=5□ A∴A∴"
+   ],
+   "pos": [
+    5043,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1868–1930",
+   "resumo": "Inglés que emigró a Australia. Probacionista bajo Crowley en 1910, subió de grado en la Abadía de Cefalù en 1921.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Frank Bennett",
+     "url": "https://en.wikipedia.org/wiki/Frank_Bennett_(occultist)"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/frank-bennett.jpg",
+   "foto_origem": "https://aleistercrowleytimeline.com/People/Bennett-Frank.html",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "israel-regardie",
+   "nome": "Israel Regardie",
+   "mottos": [
+    "AMAG"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: AMAG"
+   ],
+   "pos": [
+    5455,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1907–1985",
+   "resumo": "Secretario de Crowley en París. Hizo el juramento de Probacionista en 1930 y después se hizo conocido por sus libros sobre la Golden Dawn.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Israel Regardie",
+     "url": "https://en.wikipedia.org/wiki/Israel_Regardie"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Alan Willms — Israel Regardie and the A∴A∴ (2021)",
+     "url": "https://blog.thelema.dev/israel-regardie-and-the-aa/"
+    }
+   ],
+   "foto": "img/linhagens/israel-regardie.jpg",
+   "foto_origem": "https://en.wikipedia.org/wiki/File:Israel_Regardie.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "martha-kuntzel",
+   "nome": "Martha Küntzel",
+   "mottos": [
+    "Ich Will Es"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Ich Will Es",
+    "8°=3□ A∴A∴"
+   ],
+   "pos": [
+    5782,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1857–1942",
+   "resumo": "Escritora y traductora alemana de obras de Crowley. Conoció a Crowley en 1925 y entró en la A∴A∴ con el lema Ich Will Es.",
+   "fontes": [
+    {
+     "titulo": "Aleister Crowley Timeline — Martha Küntzel",
+     "url": "https://aleistercrowleytimeline.com/People/Kuntzel-Martha.html"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/martha-kuntzel.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/?p=5398",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frieda-harris",
+   "nome": "Frieda Harris",
+   "mottos": [
+    "TzBA"
+   ],
+   "graus": [],
+   "pos": [
+    6098,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Marguerite Frieda Harris",
+   "anos": "1877–1962",
+   "resumo": "Artista inglesa que pintó con Crowley las cartas del Tarot de Thoth. Crowley la llevó a la A∴A∴, con el lema Tzaba.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Frieda Harris",
+     "url": "https://en.wikipedia.org/wiki/Lady_Frieda_Harris"
+    }
+   ],
+   "foto": "img/linhagens/frieda-harris.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Lady_Frieda_Harris.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "leah-hirsig",
+   "nome": "Leah Hirsig",
+   "mottos": [
+    "Alostrael"
+   ],
+   "graus": [
+    "8°=3□ A∴A∴"
+   ],
+   "pos": [
+    6398,
+    784
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1883–1975",
+   "resumo": "Profesora estadounidense, compañera de Crowley en la Abadía de Thelema como Alostrael. Crowley la hizo Magister Templi.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Leah Hirsig",
+     "url": "https://en.wikipedia.org/wiki/Leah_Hirsig"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/leah-hirsig.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Leah_Hirsig.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "xul-solar",
+   "nome": "Xul Solar",
+   "mottos": [],
+   "graus": [
+    "0°=0□ A∴A∴"
+   ],
+   "pos": [
+    6850,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Oscar Agustín Alejandro Schulz Solari",
+   "anos": "1887–1963",
+   "resumo": "Pintor argentino. Conoció a Crowley en 1924 y al día siguiente firmó el juramento de Probacionista.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Xul Solar",
+     "url": "https://en.wikipedia.org/wiki/Xul_Solar"
+    },
+    {
+     "titulo": "Astrum Argenteum — Xul Solar",
+     "url": "https://www.astrumargenteum.org/?p=4896"
+    }
+   ],
+   "foto": "img/linhagens/xul-solar.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:XulSolar.JPG",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "alion",
+   "nome": "Frater Alion",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    7222,
+    788
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Instructor de la A∴A∴. Según el registro de Alan Willms, hizo sus juramentos de 1994 a 1998 bajo Gerald Suster y después recibió a Dušan Trajković.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Wikipedia (portugués) — Astrum Argentum",
+     "url": "https://pt.wikipedia.org/wiki/Astrum_Argentum"
+    }
+   ],
+   "foto": "img/linhagens/alion.jpg",
+   "foto_origem": "enviada ao site",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "charles-stansfeld-jones",
+   "nome": "Charles Stansfeld Jones (Frater Achad)",
+   "mottos": [
+    "Unus in Omnibus Omnia in Uno",
+    "Achad",
+    "V.I.O."
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Unus in Omnibus Omnia in Uno",
+    "1°=10□ A∴A∴: Achad",
+    "2°=9□ A∴A∴: V.I.O.",
+    "8°=3□ A∴A∴."
+   ],
+   "pos": [
+    944,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1886–1950",
+   "resumo": "Contador inglés que se fue a Canadá. Crowley lo vio como su hijo mágico; hizo el juramento de Probacionista en 1909, con Fuller como superior.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Charles Stansfeld Jones",
+     "url": "https://en.wikipedia.org/wiki/Charles_Stansfeld_Jones"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/charles-stansfeld-jones.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Charles_Stansfeld_Jones.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "marcelo-ramos-motta",
+   "nome": "Marcelo Ramos Motta",
+   "mottos": [
+    "Adjuvio",
+    "EVER"
+   ],
+   "graus": [
+    "2°=9□ A∴A∴:Adjuvio.",
+    "8°=3□ A∴A∴: EVER."
+   ],
+   "pos": [
+    3007,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1931–1987",
+   "resumo": "Brasileño aceptado en la A∴A∴ por Karl Germer en 1953. Después de la muerte de Germer, formó su propia línea e instruyó a mucha gente.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (portugués) — Marcelo Ramos Motta",
+     "url": "https://pt.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — Marcelo Ramos Motta",
+     "url": "https://en.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/marcelo-ramos-motta.jpg",
+   "foto_origem": "https://www.parareligion.ch/sunrise/brazil.htm",
+   "foto_tipo": "",
+   "brasil": true
+  },
+  {
+   "id": "phyllis-seckler",
+   "nome": "Phyllis Seckler (Soror Meral)",
+   "mottos": [
+    "Tena x Propositi"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Tena x Propositi",
+    "5°=6□ A∴A∴"
+   ],
+   "pos": [
+    4563,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Phyllis Evelina Pratt",
+   "anos": "1917–2004",
+   "resumo": "Estadounidense admitida en la A∴A∴ por Jane Wolfe en 1940. Fundó el College of Thelema en 1973.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Phyllis Seckler",
+     "url": "https://en.wikipedia.org/wiki/Phyllis_Seckler"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "College of Thelema — A∴A∴",
+     "url": "https://thelema.org/aa"
+    }
+   ],
+   "foto": "img/linhagens/phyllis-seckler.jpg",
+   "foto_origem": "https://en.wikipedia.org/wiki/File:Phyllis_Seckler.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "ray-burlingame",
+   "nome": "Ray Burlingame (Frater Aquarius)",
+   "mottos": [
+    "Aquarius"
+   ],
+   "graus": [],
+   "pos": [
+    4927,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1893–1965",
+   "resumo": "Miembro de la Logia Agape de la O.T.O., en California. En 1962 inició a Georgina Brayton en la O.T.O.",
+   "fontes": [
+    {
+     "titulo": "Aleister Crowley Timeline — Ray Burlingame",
+     "url": "https://aleistercrowleytimeline.com/People/Burlingame-Ray.html"
+    },
+    {
+     "titulo": "P.-R. Koenig — Solar Lodge y Frater Shiva (parareligion.ch)",
+     "url": "https://parareligion.ch/sunrise/manson.htm"
+    }
+   ],
+   "foto": "img/linhagens/ray-burlingame.jpg",
+   "foto_origem": "https://aleistercrowleytimeline.com/People/Burlingame-Ray.html",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "frater-azla",
+   "nome": "Frater Azla",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5191,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Frank Bennett. No se encontró ninguna fuente pública sobre él.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-azla.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-m-e-l",
+   "nome": "Frater M.E.L.",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5455,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Israel Regardie. No se encontró ninguna fuente pública sobre él.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-m-e-l.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "gerald-suster",
+   "nome": "Gerald Suster",
+   "mottos": [
+    "Venio Ad Lucem"
+   ],
+   "graus": [
+    "1°=10□ A∴A∴: Venio Ad Lucem."
+   ],
+   "pos": [
+    5806,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1951–2001",
+   "resumo": "Escritor inglés, instruido por Israel Regardie. Entró en la A∴A∴ en 1974 como Venio Ad Lucem y fue el instructor de Frater Alion.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Gerald Suster",
+     "url": "https://en.wikipedia.org/wiki/Gerald_Suster"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Astrum Argenteum — galería: Israel Regardie",
+     "url": "http://www.astrumargenteum.org/en/gallery/israel-regardie/"
+    },
+    {
+     "titulo": "Alan Willms — Israel Regardie and the A∴A∴ (2021)",
+     "url": "https://blog.thelema.dev/israel-regardie-and-the-aa/"
+    }
+   ],
+   "foto": "img/linhagens/gerald-suster.jpg",
+   "foto_origem": "https://www.ocultura.org.br/index.php/Gerald_Suster",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "frater-aleisterion-777",
+   "nome": "Frater Aleisterion 777",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    6398,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Según la imagen, fundó la \"Fraternitatis A∴A∴\" en 2007, en una línea que dice venir de Leah Hirsig. No se encontró ninguna otra fuente.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-aleisterion-777.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "dusan-trajkovic",
+   "nome": "Dušan Trajković (Frater Aureus)",
+   "mottos": [
+    "Aureus 273"
+   ],
+   "graus": [
+    "Frater Aureus 273, 7°=4□ A∴A∴"
+   ],
+   "pos": [
+    7222,
+    1212
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "en la A∴A∴ desde 2001",
+   "resumo": "Escritor serbio. Hizo el juramento de Probacionista bajo Frater Alion en 2001 y llegó a 7°=4□ en 2019. Fue el segundo instructor de Frater B.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Hadnu — página del autor: Dušan Trajković",
+     "url": "https://www.hadnu.org/autores/dusan-trajkovic/"
+    }
+   ],
+   "foto": "img/linhagens/dusan-trajkovic.jpg",
+   "foto_origem": "",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "cecil-frederick-russell",
+   "nome": "C. F. Russell (Frater Genesthai)",
+   "mottos": [
+    "Genesthai"
+   ],
+   "graus": [
+    "Frater Genesthai, Magister Templi 8°=3□."
+   ],
+   "pos": [
+    260,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Cecil Frederick Russell",
+   "anos": "1897–1987",
+   "resumo": "Ocultista estadounidense, miembro de la A∴A∴ y de la O.T.O. Después fundó el Choronzon Club, que más tarde pasó a llamarse G.B.G.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — C. F. Russell",
+     "url": "https://en.wikipedia.org/wiki/C._F._Russell"
+    }
+   ],
+   "foto": "img/linhagens/cecil-frederick-russell.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:CFRussell.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "wilfred-talbot-smith",
+   "nome": "Wilfred Talbot Smith",
+   "mottos": [
+    "Nubem Eripiam",
+    "Voluntas Perfecta Omnia Vincam",
+    "Velle Omnia Velle Nihil"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Nubem Eripiam",
+    "1°=10□ A∴A∴: Voluntas Perfecta Omnia Vincam",
+    "8°=3□ A∴A∴: Velle Omnia Velle Nihil."
+   ],
+   "pos": [
+    856,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1885–1957",
+   "resumo": "Inglés que vivió en Canadá y en EE. UU. Entró en la A∴A∴ bajo C. S. Jones en 1916 y dirigió la Logia Agape en California.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Wilfred Talbot Smith",
+     "url": "https://en.wikipedia.org/wiki/Wilfred_Talbot_Smith"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/wilfred-talbot-smith.jpg",
+   "foto_origem": "https://en.wikipedia.org/wiki/File:W.T._Smith.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "david-bersson",
+   "nome": "David Bersson",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    1444,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Seguidor de Motta. Firmó su primer juramento en la A∴A∴ de Motta en 1974 y recibió su primera carta patente de la S.O.T.O. en 1977.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Motta y Brasil (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    }
+   ],
+   "foto": "img/linhagens/david-bersson.jpg",
+   "foto_origem": "https://www.parareligion.ch/sunrise/brazil.htm",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "ray-eales",
+   "nome": "Ray Eales (Frater 939)",
+   "mottos": [
+    "939∴"
+   ],
+   "graus": [],
+   "pos": [
+    1796,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Estadounidense instruido por Motta. En 1991 dirigió la creación de la Holy Order of RaHoorKhuit (H.O.O.R.).",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Motta y Brasil (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "A∴A∴ — aa-thelema.org (sitio de la rama)",
+     "url": "https://www.aa-thelema.org/"
+    }
+   ],
+   "foto": "img/linhagens/ray-eales.jpg",
+   "foto_origem": "",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "euclydes-lacerda-de-almeida",
+   "nome": "Euclydes Lacerda de Almeida (Frater Thor)",
+   "mottos": [
+    "Thor"
+   ],
+   "graus": [
+    "1°=10□ A∴A∴: Thor."
+   ],
+   "pos": [
+    2299,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1936–2010",
+   "resumo": "Brasileño reconocido como Neófito por Motta en 1973. Creó la Sociedade Novo Aeon (Sociedad Nuevo Eón) e instruyó al escritor brasileño Paulo Coelho y a otros.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "P.-R. Koenig — Marcelo Motta (parareligion.ch, en portugués)",
+     "url": "https://www.parareligion.ch/sunrise/motta.htm"
+    }
+   ],
+   "foto": "img/linhagens/euclydes-lacerda-de-almeida.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/gallery/euclydes-lacerda-de-almeida/",
+   "foto_tipo": "",
+   "brasil": true
+  },
+  {
+   "id": "claudia-canuto-de-menezes",
+   "nome": "Claudia Canuto de Menezes",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    2787,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Brasileña, estudiante de Motta y después Probacionista con Euclydes. Fue una de las herederas en el testamento de Motta.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Marcelo Motta (parareligion.ch, en portugués)",
+     "url": "https://www.parareligion.ch/sunrise/motta.htm"
+    }
+   ],
+   "foto": "img/linhagens/claudia-canuto-de-menezes.jpg",
+   "foto_origem": "https://www.parareligion.ch/",
+   "foto_tipo": "simbolo",
+   "brasil": true
+  },
+  {
+   "id": "william-robert-barden",
+   "nome": "William Robert Barden",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    3223,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Uno de los herederos en el testamento de Motta [1]. Dirige los Caretakers of Thelema, en Australia, que publican la línea Motta → Barden [2]. El grupo lo presenta como Frater Gilgamesh III° O.T.O., Supervisor General de la Society O.T.O. y “único director sobreviviente” de la sociedad cuando Motta murió [3]. En una carta del 30 de marzo de 1986, Motta lo eligió como uno de tres sucesores: Barden se quedaría con los países de lengua inglesa fuera de EE. UU. [4]. De 1992 a 1996, en Canberra, publicó el Journal of Thelemic Scholarship [5]. El 20 de agosto de 2018 dejó la función de instructor y pasó la admisión de Probacionistas en la A∴A∴ a Frater Π, 2°=9□, el “Chief Caretaker of Thelema”, cuyo nombre no se publica [2].",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Motta y Brasil (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Caretakers of Thelema — página de inicio (copia en los Espejos)",
+     "url": "espelhos/crowleycare.online/index.html"
+    },
+    {
+     "titulo": "Caretakers of Thelema — “The Equinox, Volume Five” (copia en los Espejos)",
+     "url": "espelhos/crowleycare.online/the-equinox-volume-five/index.html"
+    },
+    {
+     "titulo": "Carta de Motta a Barden, 30 de marzo de 1986, página 1 (copia en el espejo de Caretakers of Thelema)",
+     "url": "espelhos/crowleycare.online/wp-content/uploads/2018/11/MRM2WRB_86ev0330-p1.jpg"
+    },
+    {
+     "titulo": "Journal of Thelemic Scholarship, vol. 1, n.º 1, Canberra, 1992 (copia en el espejo de Caretakers of Thelema)",
+     "url": "espelhos/crowleycare.online/jots-i-1/index.html"
+    },
+    {
+     "titulo": "Caretakers of Thelema (crowleycare.online), sitio original",
+     "url": "https://crowleycare.online/"
+    }
+   ],
+   "foto": "img/linhagens/william-robert-barden.jpg",
+   "foto_origem": "https://crowleycare.online/wp-content/uploads/2018/08/CoT-Logo-transp-back.png",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "daniel-ben-stone",
+   "nome": "Daniel Ben Stone",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    3587,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Uno de los herederos en el testamento de Motta. Difundió la Society O.T.O.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Motta y Brasil (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — Marcelo Ramos Motta",
+     "url": "https://en.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    }
+   ],
+   "foto": "img/linhagens/daniel-ben-stone.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "jed-gunther",
+   "nome": "J. Daniel Gunther",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    3947,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Estadounidense, instruido por Motta y después expulsado por él. En 1992, con otros antiguos instruidos de Motta, retomó la A∴A∴ ligada a la O.T.O.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — William Breeze",
+     "url": "https://en.wikipedia.org/wiki/William_Breeze"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — A∴A∴",
+     "url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4"
+    }
+   ],
+   "foto": "img/linhagens/jed-gunther.jpg",
+   "foto_origem": "enviada ao site",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "grady-mcmurtry",
+   "nome": "Grady McMurtry (Hymenaeus Alpha)",
+   "mottos": [
+    "Hymenaeus Alpha 777"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Hymenaeus Alpha 777",
+    "8°=3□ A∴A∴ a month after..",
+    "Later on, 9°=2□ A∴A∴"
+   ],
+   "pos": [
+    4395,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1918–1985",
+   "resumo": "Estadounidense que conoció a Crowley en los años 1940 y refundó la O.T.O. en 1969. Hizo el juramento de Probacionista bajo Phyllis Seckler en 1970.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Grady McMurtry",
+     "url": "https://en.wikipedia.org/wiki/Grady_Louis_McMurtry"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/grady-mcmurtry.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Grady_Louis_McMurtry_1941.JPG",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "james-eschelman",
+   "nome": "James A. Eshelman",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    4823,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Estadounidense admitido en la A∴A∴ por Phyllis Seckler. Dirige el College of Thelema y el Temple of Thelema.",
+   "fontes": [
+    {
+     "titulo": "College of Thelema — A∴A∴",
+     "url": "https://thelema.org/aa"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — A∴A∴",
+     "url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4"
+    }
+   ],
+   "foto": "img/linhagens/james-eschelman.jpg",
+   "foto_origem": "",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "david-shoemaker",
+   "nome": "David Shoemaker",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5187,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Estadounidense autorizado por Phyllis Seckler en 2000 a admitir e instruir en la A∴A∴. Fundó el Temple of the Silver Star.",
+   "fontes": [
+    {
+     "titulo": "Temple of the Silver Star — warrant de Phyllis Seckler (2000)",
+     "url": "https://totss.org/warrant/"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — A∴A∴",
+     "url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4"
+    }
+   ],
+   "foto": "img/linhagens/david-shoemaker.jpg",
+   "foto_origem": "https://www.llewellyn.com/author.php?author_id=6336",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "georgina-brayton",
+   "nome": "Georgina \"Jean\" Brayton (Soror Capricornus)",
+   "mottos": [
+    "Capricornus"
+   ],
+   "graus": [],
+   "pos": [
+    5571,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Ray Burlingame la inició en 1962. Después ella continuó la Solar Lodge, en California, que usaba el currículo de la A∴A∴.",
+   "fontes": [
+    {
+     "titulo": "Aleister Crowley Timeline — Ray Burlingame",
+     "url": "https://aleistercrowleytimeline.com/People/Burlingame-Ray.html"
+    },
+    {
+     "titulo": "P.-R. Koenig — Solar Lodge y Frater Shiva (parareligion.ch)",
+     "url": "https://parareligion.ch/sunrise/manson.htm"
+    }
+   ],
+   "foto": "img/linhagens/georgina-brayton.jpg",
+   "foto_origem": "https://openlibrary.org/works/OL9648993W",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-inb",
+   "nome": "Frater INB∴",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5858,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Un directorio de grupos pone a Frater INB justo debajo de Regardie, en la línea \"A∴A∴ in Albion\".",
+   "fontes": [
+    {
+     "titulo": "Thelemagick — directorio de grupos de la A∴A∴ (tarrdaniel.com)",
+     "url": "https://www.tarrdaniel.com/documents/Thelemagick/aa/english/aa_contact.html"
+    }
+   ],
+   "foto": "img/linhagens/frater-inb.jpg",
+   "foto_origem": "https://ordoaa.wixsite.com/ordoastronargon",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-aba-121",
+   "nome": "Frater Aba 121",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    6398,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen ligado a Frater Aleisterion 777. No se encontró ninguna fuente pública sobre él.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-aba-121.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-b",
+   "nome": "Frater B. (Alexandre Nascimento)",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    7222,
+    1540
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Alexandre Nascimento",
+   "anos": "1973–",
+   "resumo": "Recibido en la A∴A∴ en 1994 por Frater Q.V.I.F. A partir de 2006 siguió con Frater Aureus (Dušan Trajković) y llegó a 4°=7□ en 2009.",
+   "fontes": [
+    {
+     "titulo": "Projeto Mayhem — perfil de Alexandre Nascimento",
+     "url": "https://projetomayhemcursos.com.br/alexandrenascimento/"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/frater-b.jpg",
+   "foto_origem": "https://projetomayhemcursos.com.br/alexandrenascimento/",
+   "foto_tipo": "",
+   "brasil": true
+  },
+  {
+   "id": "d-r-jones",
+   "nome": "D. R. Jones",
+   "mottos": [],
+   "graus": [
+    "Magister Templi, 8°=3□ A∴A∴."
+   ],
+   "pos": [
+    256,
+    1924
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Según la imagen, Magister Templi conocido por el trabajo enoquiano. En un debate de 2002 sobre el libro de Satyr, un mensaje publicado por David R. Jones trae una entrevista en la que se dice que el autor del libro dependía mucho de David Jones en el trabajo enoquiano.",
+   "fontes": [
+    {
+     "titulo": "Arcane Archive — The Black Lodge of Santa Cruz",
+     "url": "https://arcane-archive.org/societies/thelemic/black-lodge-of-santa-cruz-1.php"
+    }
+   ],
+   "foto": "img/linhagens/d-r-jones.jpg",
+   "foto_origem": "https://www.biroco.com/kaos/lodge.pdf",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "jack-whiteside-parsons",
+   "nome": "Jack Parsons",
+   "mottos": [
+    "Thelema Obtentum Procedero Amoris Nuptiae"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Thelema Obtentum Procedero Amoris Nuptiae"
+   ],
+   "pos": [
+    856,
+    1932
+   ],
+   "no_diagrama": true,
+   "nome_civil": "John Whiteside Parsons",
+   "anos": "1914–1952",
+   "resumo": "Ingeniero de cohetes estadounidense y jefe de la Logia Agape. Hizo el juramento de Probacionista en 1941 bajo Wilfred Talbot Smith.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Jack Parsons",
+     "url": "https://en.wikipedia.org/wiki/Jack_Parsons"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "foto": "img/linhagens/jack-whiteside-parsons.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Jack_Parsons_2.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "gabriel-lopez-de-rojas",
+   "nome": "Gabriel López de Rojas",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    1444,
+    1932
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de David Bersson. No se encontró ninguna fuente pública confiable sobre él.",
+   "fontes": [],
+   "foto": "img/linhagens/gabriel-lopez-de-rojas.jpg",
+   "foto_origem": "https://gabriellopezderojas66.blogspot.com/",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "a-d-doyle-eales",
+   "nome": "A. D. Doyle",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    1764,
+    1932
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Ray Eales. No se encontró ninguna fuente pública sobre él.",
+   "fontes": [],
+   "foto": "img/linhagens/a-d-doyle-eales.jpg",
+   "foto_origem": "https://www.hoor.org/",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "paul-joseph-rovelli",
+   "nome": "Paul Joseph Rovelli (Apollonius)",
+   "mottos": [
+    "Apollonius"
+   ],
+   "graus": [],
+   "pos": [
+    2079,
+    1924
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Estadounidense que dice haber retomado el contacto con la A∴A∴ a través de Ray Eales. Después rompió con Eales y formó su propia línea.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — texto de Paul Joseph Rovelli (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/rovelli/rovelli.htm"
+    }
+   ],
+   "foto": "img/linhagens/paul-joseph-rovelli.jpg",
+   "foto_origem": "enviada ao site",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "frater-kalimann",
+   "nome": "Frater Kalimann (Frater Keron-ε)",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    2539,
+    1924
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "También conocido como Frater Keron-ε. Según la imagen de referencia, sigue el legado de Euclydes (Frater Thor) y publica el Equinox en portugués.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-kalimann.jpg",
+   "foto_origem": "enviada ao site",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "paulo-coelho",
+   "nome": "Paulo Coelho",
+   "mottos": [
+    "Luz Eterna"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Luz Eterna"
+   ],
+   "pos": [
+    2979,
+    1932
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1947–",
+   "resumo": "Escritor brasileño. Hizo el juramento de Probacionista en 1974 con Euclydes como instructor, con el lema Luz Eterna.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (portugués) — Paulo Coelho",
+     "url": "https://pt.wikipedia.org/wiki/Paulo_Coelho"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    }
+   ],
+   "foto": "img/linhagens/paulo-coelho.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Paulo_Coelho,_June_2024.jpg",
+   "foto_tipo": "",
+   "brasil": true
+  },
+  {
+   "id": "william-breeze",
+   "nome": "William Breeze (Hymenaeus Beta)",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    3475,
+    1924
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1955–",
+   "resumo": "Estadounidense, elegido jefe de la O.T.O. en 1985. En 1992, con J. Daniel Gunther y otros instruidos de Motta, retomó la A∴A∴.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — William Breeze",
+     "url": "https://en.wikipedia.org/wiki/William_Breeze"
+    }
+   ],
+   "foto": "img/linhagens/william-breeze.jpg",
+   "foto_origem": "https://fulgur.co.uk/artists-and-writers/william-breeze/",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "james-wasserman",
+   "nome": "James Wasserman",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    3951,
+    1924
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "1948–2020",
+   "resumo": "Editor y escritor estadounidense, miembro antiguo de la O.T.O. Fue instruido por Motta y escribió el prefacio del Equinox V:1 (1975).",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — James Wasserman",
+     "url": "https://en.wikipedia.org/wiki/James_Wasserman"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — William Breeze",
+     "url": "https://en.wikipedia.org/wiki/William_Breeze"
+    }
+   ],
+   "foto": "img/linhagens/james-wasserman.jpg",
+   "foto_origem": "https://commons.wikimedia.org/wiki/File:Jim-Wasserman-SMW.jpg",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "gerald-edward-cornelius",
+   "nome": "J. Edward Cornelius (Hymenaeus Gamma)",
+   "mottos": [],
+   "graus": [
+    "9°=2□ A∴A∴"
+   ],
+   "pos": [
+    4403,
+    1924
+   ],
+   "no_diagrama": true,
+   "nome_civil": "Gerald Edward Cornelius",
+   "anos": "1951–2023",
+   "resumo": "Estadounidense que entró en la A∴A∴ en 1979 bajo Grady McMurtry, según su propio grupo. Publicó los escritos de McMurtry.",
+   "fontes": [
+    {
+     "titulo": "Cornelius Publications — la línea de Grady McMurtry en la A∴A∴ (copia en el Internet Archive)",
+     "url": "https://web.archive.org/web/2024/https://www.corneliuspublications.com/the-bloodline-of-grady-louis-mcmurtrys-branch-of-a-a/"
+    }
+   ],
+   "foto": "img/linhagens/gerald-edward-cornelius.jpg",
+   "foto_origem": "https://web.archive.org/web/2024/https://www.corneliuspublications.com/the-bloodline-of-grady-louis-mcmurtrys-branch-of-a-a/",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "s",
+   "nome": "S∴",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5630,
+    1932
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Georgina Brayton. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/s.jpg",
+   "foto_origem": "https://openlibrary.org/works/OL9648993W",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "z",
+   "nome": "Z∴",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5822,
+    2096
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Frater INB. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/z.jpg",
+   "foto_origem": "https://ordoaa.wixsite.com/ordoastronargon",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "satyr",
+   "nome": "Satyr",
+   "mottos": [],
+   "graus": [
+    "Magister Templi, 8°=3□ A∴A∴."
+   ],
+   "pos": [
+    256,
+    2260
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Autor del libro de memorias The Black Lodge of Santa Cruz, sobre el trabajo mágico enoquiano hecho con David Jones.",
+   "fontes": [
+    {
+     "titulo": "Arcane Archive — The Black Lodge of Santa Cruz",
+     "url": "https://arcane-archive.org/societies/thelemic/black-lodge-of-santa-cruz-1.php"
+    }
+   ],
+   "foto": "img/linhagens/satyr.jpg",
+   "foto_origem": "https://www.biroco.com/kaos/lodge.pdf",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "brandon-lashbrook",
+   "nome": "Brandon Lashbrook (Fr. AzazlOelSet)",
+   "mottos": [
+    "AzazlOelSet"
+   ],
+   "graus": [],
+   "pos": [
+    1444,
+    2260
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Gabriel López de Rojas. No se encontró ninguna fuente pública independiente.",
+   "fontes": [],
+   "foto": "img/linhagens/brandon-lashbrook.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-abraxas",
+   "nome": "Frater Abraxas",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    1887,
+    2264
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Paul Joseph Rovelli. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-abraxas.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "soror-kaio",
+   "nome": "Soror Kaio",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    2151,
+    2264
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Paul Joseph Rovelli. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/soror-kaio.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "erica-m-cornelius",
+   "nome": "Erica M. Cornelius",
+   "mottos": [],
+   "graus": [
+    "5°=6□ A∴A∴"
+   ],
+   "pos": [
+    3987,
+    2264
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de J. Edward Cornelius, como 5°=6□. Ninguna fuente pública confirma el nombre.",
+   "fontes": [],
+   "foto": "img/linhagens/erica-m-cornelius.jpg",
+   "foto_origem": "enviada ao site",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "ricardo-flores",
+   "nome": "Ricardo Flores (Koyote the Blind)",
+   "mottos": [
+    "Koyote the Blind"
+   ],
+   "graus": [],
+   "pos": [
+    4311,
+    2264
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de J. Edward Cornelius. Ninguna fuente pública confirma el vínculo.",
+   "fontes": [],
+   "foto": "img/linhagens/ricardo-flores.jpg",
+   "foto_origem": "https://www.facebook.com/koyotetheblind",
+   "foto_tipo": "",
+   "brasil": false
+  },
+  {
+   "id": "robert-flores",
+   "nome": "Robert Flores (Frater Orpheus)",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    4603,
+    2264
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Un directorio de grupos lo llama Frater Orpheus y lo pone en la línea de Grady McMurtry.",
+   "fontes": [
+    {
+     "titulo": "Thelemagick — directorio de grupos de la A∴A∴ (tarrdaniel.com)",
+     "url": "https://www.tarrdaniel.com/documents/Thelemagick/aa/english/aa_contact.html"
+    }
+   ],
+   "foto": "img/linhagens/robert-flores.jpg",
+   "foto_origem": "https://thelemanow.org/thelema-now-guest-frater-orpheus",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "luis-alvarado",
+   "nome": "Luis Alvarado",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    4879,
+    2264
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de J. Edward Cornelius. Ninguna fuente pública confirma el vínculo.",
+   "fontes": [],
+   "foto": "img/linhagens/luis-alvarado.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "k",
+   "nome": "K∴",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5670,
+    2264
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen entre S∴ y M∴. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/k.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "m",
+   "nome": "M∴",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5746,
+    2632
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de K∴ y Z∴. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/m.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "n",
+   "nome": "N∴",
+   "mottos": [
+    "Surgo",
+    "Ζηλωτής",
+    "Surgo Ad Nubti",
+    "N∴"
+   ],
+   "graus": [
+    "0°=0□ A∴A∴: Surgo",
+    "1°=10□ A∴A∴: Ζηλωτής",
+    "2°=9□ A∴A∴ Surgo Ad Nubti",
+    "8°=3□ A∴A∴: N∴"
+   ],
+   "pos": [
+    1887,
+    2628
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Según la imagen, Rovelli lo expulsó siendo 1°=10□ y después llegó a 8°=3□. No se encontró ninguna otra fuente.",
+   "fontes": [],
+   "foto": "img/linhagens/n.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-parusha",
+   "nome": "Frater Parusha",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    4235,
+    2628
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Robert Flores. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-parusha.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-c",
+   "nome": "Frater C.",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    4599,
+    2628
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Según la imagen, mantiene una clerk-house en Italia. No se encontró ninguna otra fuente.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-c.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-v",
+   "nome": "Frater V.",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    4907,
+    2632
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de Robert Flores. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/frater-v.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-lht",
+   "nome": "Frater LHT",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    4959,
+    2888
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Un directorio de grupos indica la \"A∴A∴ The House of Thēvdos\" como su rama.",
+   "fontes": [
+    {
+     "titulo": "Thelemagick — directorio de grupos de la A∴A∴ (tarrdaniel.com)",
+     "url": "https://www.tarrdaniel.com/documents/Thelemagick/aa/english/aa_contact.html"
+    }
+   ],
+   "foto": "img/linhagens/frater-lht.jpg",
+   "foto_origem": "https://web.archive.org/web/20241015005332/https://www.thevdos.org/",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "a78",
+   "nome": "A78∴",
+   "mottos": [],
+   "graus": [],
+   "pos": [
+    5746,
+    2888
+   ],
+   "no_diagrama": true,
+   "nome_civil": "",
+   "anos": "",
+   "resumo": "Aparece en la imagen debajo de M∴. No se encontró ninguna fuente pública.",
+   "fontes": [],
+   "foto": "img/linhagens/a78.jpg",
+   "foto_origem": "https://www.astrumargenteum.org/wp-content/uploads/2016/02/red-aa-seal.jpg",
+   "foto_tipo": "simbolo",
+   "brasil": false
+  },
+  {
+   "id": "frater-qvif",
+   "nome": "Frater Q.V.I.F.",
+   "mottos": [
+    "Q.V.I.F."
+   ],
+   "graus": [
+    {
+     "grau": "1°=10□",
+     "data": "1990",
+     "texto_original": ""
+    }
+   ],
+   "pos": null,
+   "no_diagrama": false,
+   "nome_civil": "",
+   "anos": "activo desde los años 1990",
+   "resumo": "Thelemita brasileño. Pasó a Neófito en 1990 bajo Euclydes (Thor) y en 1994 recibió a Alexandre Nascimento (Frater B.) en la A∴A∴.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Projeto Mayhem — perfil de Alexandre Nascimento",
+     "url": "https://projetomayhemcursos.com.br/alexandrenascimento/"
+    },
+    {
+     "titulo": "Abadia de Thelema Het Heru — Linhagem (Linaje)",
+     "url": "http://abadiadethelema.com/linhagem.html"
+    }
+   ],
+   "foto": "img/linhagens/frater-qvif.jpg",
+   "foto_origem": "https://www.youtube.com/watch?v=6qp4X3QaNMI",
+   "foto_tipo": "",
+   "brasil": true
+  }
+ ],
+ "ligacoes": [
+  {
+   "de": "aleister-crowley",
+   "para": "j-f-c-fuller",
+   "status": "confirmada",
+   "nota": "Fuller fue el Probacionista n.º 2, con Crowley (Perdurabo) como superior.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "charles-stansfeld-jones",
+   "status": "confirmada",
+   "nota": "Crowley tenía a Jones como su instruido e hijo mágico. El juramento de Probacionista de 1909, sin embargo, se firmó con Fuller como superior.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Charles Stansfeld Jones",
+     "url": "https://en.wikipedia.org/wiki/Charles_Stansfeld_Jones"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "gerald-joseph-yorke",
+   "status": "confirmada",
+   "nota": "Yorke firmó el juramento de Probacionista en 1928, como Volo Intellegere.",
+   "fontes": [
+    {
+     "titulo": "Aleister Crowley Timeline — Gerald Yorke",
+     "url": "https://aleistercrowleytimeline.com/People/Yorke-Gerald.html"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "samuel-herbert-perry",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 1 de enero de 1910, bajo Perdurabo (Crowley).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "victor-b-neuburg",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 5 de abril de 1909, bajo Perdurabo (Crowley).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — Victor Neuburg",
+     "url": "https://en.wikipedia.org/wiki/Victor_Neuburg_(poet)"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "louis-charles-le-monnier",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista en 1913, bajo Perdurabo (Crowley).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "leila-waddell",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 4 de abril de 1910, bajo Perdurabo (Crowley).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "austin-osman-spare",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 10 de julio de 1909, bajo Perdurabo (Crowley).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "karl-germer",
+   "status": "confirmada",
+   "nota": "Los grados de Germer en la A∴A∴ (5°=6□ y 8°=3□) se dieron por nombramiento de Crowley.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "jane-wolfe",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 11 de junio de 1921, en Cefalù, bajo To Mega Therion (Crowley).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "frank-bennett",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 12 de marzo de 1910, bajo Perdurabo (Crowley). Los grados de 1921 también fueron bajo Crowley.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "israel-regardie",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 28 de octubre de 1930, bajo Perdurabo (Crowley).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "martha-kuntzel",
+   "status": "confirmada",
+   "nota": "Entró en la A∴A∴ en 1925 como Ich Will Es; el registro cita la nota de apertura de The Book of Thoth, de Crowley.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Aleister Crowley Timeline — Martha Küntzel",
+     "url": "https://aleistercrowleytimeline.com/People/Kuntzel-Martha.html"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "frieda-harris",
+   "status": "confirmada",
+   "nota": "Según la biografía citada en Wikipedia, Crowley la llevó a la A∴A∴, con el lema Tzaba.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — Frieda Harris",
+     "url": "https://en.wikipedia.org/wiki/Lady_Frieda_Harris"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "leah-hirsig",
+   "status": "confirmada",
+   "nota": "Crowley la hizo Magister Templi (8°=3□) en la constitución de la Orden de los Thelemitas.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "xul-solar",
+   "status": "confirmada",
+   "nota": "Conoció a Crowley el 14 de mayo de 1924 y firmó el juramento de Probacionista al día siguiente, según el diario de Crowley.",
+   "fontes": [
+    {
+     "titulo": "Astrum Argenteum — Xul Solar",
+     "url": "https://www.astrumargenteum.org/?p=4896"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "aleister-crowley",
+   "para": "george-cecil-jones",
+   "status": "confirmada",
+   "nota": "No es instructor e instruido: los dos crearon juntos la A∴A∴, en 1906–1907. En la imagen la línea no tiene flecha.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — George Cecil Jones",
+     "url": "https://en.wikipedia.org/wiki/George_Cecil_Jones"
+    }
+   ],
+   "rotulo": "Fundó la A∴A∴ con Crowley, según el diagrama.",
+   "tipo": "colaborou",
+   "periodo": "",
+   "encerrada": false,
+   "sem_seta": true
+  },
+  {
+   "de": "j-f-c-fuller",
+   "para": "charles-stansfeld-jones",
+   "status": "confirmada",
+   "nota": "El juramento de Probacionista de Jones (24 de diciembre de 1909) se firmó bajo Per Ardua, el lema de Fuller.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "En el diagrama, la línea dice que firmó el juramento de 0°=0□.",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false,
+   "sem_seta": true
+  },
+  {
+   "de": "charles-stansfeld-jones",
+   "para": "cecil-frederick-russell",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "charles-stansfeld-jones",
+   "para": "wilfred-talbot-smith",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 13 de marzo de 1916, bajo Unus in Omnibus, el lema de Jones.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "cecil-frederick-russell",
+   "para": "d-r-jones",
+   "status": "da_imagem",
+   "nota": "La propia imagen dice que no se sabe si hubo alguien entre Russell y D. R. Jones. No se encontró ninguna fuente.",
+   "fontes": [],
+   "rotulo": "El diagrama advierte: todavía no se sabe si hubo alguien entre Russell y D. R. Jones.",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "d-r-jones",
+   "para": "satyr",
+   "status": "da_imagem",
+   "nota": "Un texto sobre la Black Lodge of Santa Cruz dice que Satyr dependía mucho de David Jones en el trabajo enoquiano, pero no habla de un grado de la A∴A∴.",
+   "fontes": [
+    {
+     "titulo": "Arcane Archive — The Black Lodge of Santa Cruz",
+     "url": "https://arcane-archive.org/societies/thelemic/black-lodge-of-santa-cruz-1.php"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "wilfred-talbot-smith",
+   "para": "jack-whiteside-parsons",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 22 de marzo de 1941, bajo V.P.O.V., el lema de Smith.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "karl-germer",
+   "para": "marcelo-ramos-motta",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista en 1953, bajo Saturnus, el lema de Germer.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Wikipedia (portugués) — Marcelo Ramos Motta",
+     "url": "https://pt.wikipedia.org/wiki/Marcelo_Ramos_Motta"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "marcelo-ramos-motta",
+   "para": "david-bersson",
+   "status": "confirmada",
+   "nota": "Según P.-R. Koenig, Bersson firmó su primer juramento en la A∴A∴ de Motta el 14 de enero de 1974.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Motta y Brasil (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "marcelo-ramos-motta",
+   "para": "ray-eales",
+   "status": "confirmada",
+   "nota": "P.-R. Koenig describe a Eales como instruido estadounidense de Motta.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Motta y Brasil (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "marcelo-ramos-motta",
+   "para": "euclydes-lacerda-de-almeida",
+   "status": "confirmada",
+   "nota": "Motta reconoció a Euclydes como Neófito (1°=10□) el 18 de diciembre de 1973, en una cinta de casete.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "marcelo-ramos-motta",
+   "para": "claudia-canuto-de-menezes",
+   "status": "confirmada",
+   "nota": "P.-R. Koenig dice que Claudia fue \"Estudiante\" de Motta; después fue Probacionista con Euclydes.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Marcelo Motta (parareligion.ch, en portugués)",
+     "url": "https://www.parareligion.ch/sunrise/motta.htm"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "marcelo-ramos-motta",
+   "para": "william-robert-barden",
+   "status": "confirmada",
+   "nota": "El grupo Caretakers of Thelema publica la línea Motta → Barden. En una carta del 30 de marzo de 1986, Motta llama a Barden uno de sus “albaceas y sucesores”. Koenig lo cita entre los herederos de Motta.",
+   "fontes": [
+    {
+     "titulo": "Caretakers of Thelema (crowleycare.online)",
+     "url": "https://crowleycare.online/"
+    },
+    {
+     "titulo": "P.-R. Koenig — Motta y Brasil (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    },
+    {
+     "titulo": "Carta de Motta a Barden, 30 de marzo de 1986, página 1 (copia en el espejo de Caretakers of Thelema)",
+     "url": "espelhos/crowleycare.online/wp-content/uploads/2018/11/MRM2WRB_86ev0330-p1.jpg"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "marcelo-ramos-motta",
+   "para": "daniel-ben-stone",
+   "status": "da_imagem",
+   "nota": "Koenig y Wikipedia lo citan como heredero en el testamento de Motta, pero ninguna fuente dice que fue instruido por él en la A∴A∴.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Motta y Brasil (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/brazil.htm"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "marcelo-ramos-motta",
+   "para": "jed-gunther",
+   "status": "confirmada",
+   "nota": "Wikipedia cita a J. Daniel Gunther entre los instruidos de Motta.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — William Breeze",
+     "url": "https://en.wikipedia.org/wiki/William_Breeze"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — A∴A∴",
+     "url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "david-bersson",
+   "para": "gabriel-lopez-de-rojas",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "gabriel-lopez-de-rojas",
+   "para": "brandon-lashbrook",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "ray-eales",
+   "para": "a-d-doyle-eales",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "ray-eales",
+   "para": "paul-joseph-rovelli",
+   "status": "confirmada",
+   "nota": "Rovelli escribe que retomó el contacto con la A∴A∴ a través de Ray Eales y que después rompió con él.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — texto de Paul Joseph Rovelli (parareligion.ch)",
+     "url": "https://www.parareligion.ch/sunrise/rovelli/rovelli.htm"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "paul-joseph-rovelli",
+   "para": "frater-abraxas",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "paul-joseph-rovelli",
+   "para": "soror-kaio",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "euclydes-lacerda-de-almeida",
+   "para": "frater-kalimann",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "euclydes-lacerda-de-almeida",
+   "para": "paulo-coelho",
+   "status": "confirmada",
+   "nota": "Paulo Coelho hizo el juramento de Probacionista en 1974 con Euclydes como instructor.",
+   "fontes": [
+    {
+     "titulo": "Astrum Argenteum — Euclydes Lacerda de Almeida",
+     "url": "https://www.astrumargenteum.org/?p=4516"
+    },
+    {
+     "titulo": "Wikipedia (portugués) — Paulo Coelho",
+     "url": "https://pt.wikipedia.org/wiki/Paulo_Coelho"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "jed-gunther",
+   "para": "william-breeze",
+   "status": "da_imagem",
+   "nota": "Wikipedia dice que en 1992 Breeze retomó la A∴A∴ junto con Gunther y otros instruidos de Motta, pero no dice que Gunther fuera su instructor.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — William Breeze",
+     "url": "https://en.wikipedia.org/wiki/William_Breeze"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "jed-gunther",
+   "para": "james-wasserman",
+   "status": "divergente",
+   "nota": "Las fuentes dicen que Wasserman fue instruido por el propio Motta, no por Gunther. Escribió el prefacio del Equinox V:1 de Motta, en 1975.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia (inglés) — William Breeze",
+     "url": "https://en.wikipedia.org/wiki/William_Breeze"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — James Wasserman",
+     "url": "https://en.wikipedia.org/wiki/James_Wasserman"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "jane-wolfe",
+   "para": "phyllis-seckler",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 3 de junio de 1940, bajo Estai, el lema de Jane Wolfe.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "College of Thelema — A∴A∴",
+     "url": "https://thelema.org/aa"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "jane-wolfe",
+   "para": "ray-burlingame",
+   "status": "da_imagem",
+   "nota": "Burlingame aparece en las fuentes como miembro de la O.T.O. en la Logia Agape; nada muestra a Jane Wolfe como su instructora en la A∴A∴.",
+   "fontes": [
+    {
+     "titulo": "Aleister Crowley Timeline — Ray Burlingame",
+     "url": "https://aleistercrowleytimeline.com/People/Burlingame-Ray.html"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "phyllis-seckler",
+   "para": "grady-mcmurtry",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista el 22 de marzo de 1970, bajo Meral, el lema de Seckler.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "phyllis-seckler",
+   "para": "james-eschelman",
+   "status": "confirmada",
+   "nota": "Eshelman dice que Seckler lo admitió en la A∴A∴; Wikipedia lo llama su sucesor.",
+   "fontes": [
+    {
+     "titulo": "College of Thelema — A∴A∴",
+     "url": "https://thelema.org/aa"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — A∴A∴",
+     "url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "phyllis-seckler",
+   "para": "david-shoemaker",
+   "status": "confirmada",
+   "nota": "El 13 de octubre de 2000, Seckler firmó un warrant que autoriza a Shoemaker a admitir e instruir en la A∴A∴.",
+   "fontes": [
+    {
+     "titulo": "Temple of the Silver Star — warrant de Phyllis Seckler (2000)",
+     "url": "https://totss.org/warrant/"
+    },
+    {
+     "titulo": "Wikipedia (inglés) — A∴A∴",
+     "url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "ray-burlingame",
+   "para": "georgina-brayton",
+   "status": "da_imagem",
+   "nota": "Burlingame inició a Brayton en 1962, punto de partida de la Solar Lodge, que usaba el currículo de la A∴A∴. Ninguna fuente habla de un juramento de ella en la A∴A∴ bajo él.",
+   "fontes": [
+    {
+     "titulo": "Aleister Crowley Timeline — Ray Burlingame",
+     "url": "https://aleistercrowleytimeline.com/People/Burlingame-Ray.html"
+    },
+    {
+     "titulo": "P.-R. Koenig — Solar Lodge y Frater Shiva (parareligion.ch)",
+     "url": "https://parareligion.ch/sunrise/manson.htm"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "grady-mcmurtry",
+   "para": "gerald-edward-cornelius",
+   "status": "confirmada",
+   "nota": "Según su propio grupo, Cornelius entró en la A∴A∴ el 25 de julio de 1979, bajo McMurtry.",
+   "fontes": [
+    {
+     "titulo": "Cornelius Publications — la línea de Grady McMurtry en la A∴A∴ (copia en el Internet Archive)",
+     "url": "https://web.archive.org/web/2024/https://www.corneliuspublications.com/the-bloodline-of-grady-louis-mcmurtrys-branch-of-a-a/"
+    },
+    {
+     "titulo": "Thelemagick — directorio de grupos de la A∴A∴ (tarrdaniel.com)",
+     "url": "https://www.tarrdaniel.com/documents/Thelemagick/aa/english/aa_contact.html"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "gerald-edward-cornelius",
+   "para": "erica-m-cornelius",
+   "status": "da_imagem",
+   "nota": "El sitio del grupo cita a Erica Johnson como instruida cercana de Cornelius durante muchos años, pero no fue posible confirmar que sea la misma Erica M. Cornelius de la imagen.",
+   "fontes": [
+    {
+     "titulo": "Cornelius Publications — la línea de Grady McMurtry en la A∴A∴ (copia en el Internet Archive)",
+     "url": "https://web.archive.org/web/2024/https://www.corneliuspublications.com/the-bloodline-of-grady-louis-mcmurtrys-branch-of-a-a/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "gerald-edward-cornelius",
+   "para": "ricardo-flores",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "gerald-edward-cornelius",
+   "para": "robert-flores",
+   "status": "divergente",
+   "nota": "Un directorio de grupos pone a Robert Flores (Frater Orpheus) justo debajo de McMurtry, sin Cornelius en medio.",
+   "fontes": [
+    {
+     "titulo": "Thelemagick — directorio de grupos de la A∴A∴ (tarrdaniel.com)",
+     "url": "https://www.tarrdaniel.com/documents/Thelemagick/aa/english/aa_contact.html"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "gerald-edward-cornelius",
+   "para": "luis-alvarado",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "robert-flores",
+   "para": "frater-parusha",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "robert-flores",
+   "para": "frater-c",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "robert-flores",
+   "para": "frater-v",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "frater-v",
+   "para": "frater-lht",
+   "status": "da_imagem",
+   "nota": "Un directorio indica la A∴A∴ The House of Thēvdos \"via Frater LHT\", sin decir quién fue su instructor.",
+   "fontes": [
+    {
+     "titulo": "Thelemagick — directorio de grupos de la A∴A∴ (tarrdaniel.com)",
+     "url": "https://www.tarrdaniel.com/documents/Thelemagick/aa/english/aa_contact.html"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "frank-bennett",
+   "para": "frater-azla",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "israel-regardie",
+   "para": "frater-m-e-l",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "israel-regardie",
+   "para": "gerald-suster",
+   "status": "confirmada",
+   "nota": "El portal Astrum Argenteum y Alan Willms describen a Suster como instruido por Regardie. Alan Willms recuerda que Regardie, oficialmente solo Probacionista, no podía recibir instruidos \"según el libro\".",
+   "fontes": [
+    {
+     "titulo": "Astrum Argenteum — galería: Israel Regardie",
+     "url": "http://www.astrumargenteum.org/en/gallery/israel-regardie/"
+    },
+    {
+     "titulo": "Alan Willms — Israel Regardie and the A∴A∴ (2021)",
+     "url": "https://blog.thelema.dev/israel-regardie-and-the-aa/"
+    },
+    {
+     "titulo": "Wikipedia (portugués) — Astrum Argentum",
+     "url": "https://pt.wikipedia.org/wiki/Astrum_Argentum"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "frater-m-e-l",
+   "para": "frater-inb",
+   "status": "da_imagem",
+   "nota": "Un directorio de grupos pone a Frater INB directamente debajo de Regardie, sin citar a M.E.L.",
+   "fontes": [
+    {
+     "titulo": "Thelemagick — directorio de grupos de la A∴A∴ (tarrdaniel.com)",
+     "url": "https://www.tarrdaniel.com/documents/Thelemagick/aa/english/aa_contact.html"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "georgina-brayton",
+   "para": "s",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "s",
+   "para": "k",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "k",
+   "para": "m",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "frater-inb",
+   "para": "z",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "z",
+   "para": "m",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "m",
+   "para": "a78",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "leah-hirsig",
+   "para": "frater-aleisterion-777",
+   "status": "da_imagem",
+   "nota": "La propia imagen dice que el vínculo es incierto. No se encontró ninguna fuente.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "alion",
+   "para": "dusan-trajkovic",
+   "status": "confirmada",
+   "nota": "Juramento de Probacionista de Trajković el 13 de noviembre de 2001, bajo Alion.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "dusan-trajkovic",
+   "para": "frater-b",
+   "status": "confirmada",
+   "nota": "Segunda fase de Frater B. Después de quedarse sin instructor en 2005, conoció a un nuevo instructor en 2006. Tras pruebas y revisiones de grado, fue reconocido como 4°=7□ en 2009 bajo Frater Aureus (Dušan Trajković), a quien llama Frater Yoakim. El registro de Alan Willms muestra también Dominus Liminis en 2018 bajo Aureus.",
+   "fontes": [
+    {
+     "titulo": "Projeto Mayhem — perfil de Alexandre Nascimento",
+     "url": "https://projetomayhemcursos.com.br/alexandrenascimento/"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "desde 2006",
+   "encerrada": false
+  },
+  {
+   "de": "karl-germer",
+   "para": "phyllis-seckler",
+   "status": "confirmada",
+   "nota": "El grado 5°=6□ de Seckler, en 1952, lo reconoció Germer (Saturnus).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "College of Thelema — A∴A∴",
+     "url": "https://thelema.org/aa"
+    }
+   ],
+   "rotulo": "En el diagrama, la línea dice que ella firmó el grado de 5°=6□.",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false,
+   "sem_seta": true
+  },
+  {
+   "de": "frater-abraxas",
+   "para": "n",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "El diagrama dice que Rovelli expulsó a N∴ cuando este era 1°=10□ en la A∴A∴.",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false,
+   "sem_seta": true
+  },
+  {
+   "de": "frater-aleisterion-777",
+   "para": "frater-aba-121",
+   "status": "da_imagem",
+   "nota": "No se encontró ninguna fuente pública sobre este vínculo; queda como está en la imagen.",
+   "fontes": [],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false,
+   "sem_seta": true
+  },
+  {
+   "de": "euclydes-lacerda-de-almeida",
+   "para": "claudia-canuto-de-menezes",
+   "status": "nova_confirmada",
+   "nota": "Vínculo nuevo entre dos personas que ya están en la imagen. Según P.-R. Koenig, Claudia, antes \"Estudiante\" de Motta, pasó a ser Probacionista bajo la tutela de Euclydes, por decisión del propio Motta.",
+   "fontes": [
+    {
+     "titulo": "P.-R. Koenig — Marcelo Motta (parareligion.ch, en portugués)",
+     "url": "https://www.parareligion.ch/sunrise/motta.htm"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "gerald-suster",
+   "para": "alion",
+   "status": "nova_confirmada",
+   "nota": "Vínculo nuevo. El registro de Alan Willms trae las copias de los juramentos de Alion (1994–1998), con Gerald Suster (Venio Ad Lucem) como superior. La Wikipedia en portugués también cita Suster → Alion.",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Wikipedia (portugués) — Astrum Argentum",
+     "url": "https://pt.wikipedia.org/wiki/Astrum_Argentum"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "1994–1998 (juramentos de Alion bajo Suster)",
+   "encerrada": false
+  },
+  {
+   "de": "euclydes-lacerda-de-almeida",
+   "para": "frater-qvif",
+   "status": "nova_confirmada",
+   "nota": "Añadido por el sitio. Frater Q.V.I.F. pasó a Neófito (1°=10□) en 1990 bajo Thor (Euclydes).",
+   "fontes": [
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    },
+    {
+     "titulo": "Abadia de Thelema Het Heru — Linhagem (Linaje)",
+     "url": "http://abadiadethelema.com/linhagem.html"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "",
+   "encerrada": false
+  },
+  {
+   "de": "frater-qvif",
+   "para": "frater-b",
+   "status": "nova_confirmada",
+   "nota": "Añadido por el sitio. Primera fase de Frater B.: en 1994 Frater Q.V.I.F., de la línea de Euclydes, lo recibió en la A∴A∴ como Probacionista. En 2005 ese instructor avisó que dejaba la A∴A∴, y Frater B. se quedó sin instructor (\"huérfano\", en sus palabras).",
+   "fontes": [
+    {
+     "titulo": "Projeto Mayhem — perfil de Alexandre Nascimento",
+     "url": "https://projetomayhemcursos.com.br/alexandrenascimento/"
+    },
+    {
+     "titulo": "Alan Willms — The A∴A∴ Register (registro de juramentos)",
+     "url": "https://blog.thelema.dev/the-aa-register/"
+    }
+   ],
+   "rotulo": "",
+   "tipo": "instrucao",
+   "periodo": "1994–2005, terminada cuando el instructor dejó la A∴A∴",
+   "encerrada": true
+  }
+ ]
+}

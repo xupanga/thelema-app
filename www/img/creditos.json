@@ -997,6 +997,18 @@
         "altura": 192
     },
     {
+        "arquivo": "book-of-thoth-capa.jpg",
+        "assunto": "The Book of Thoth",
+        "descricao": "Capa do The Book of Thoth, de Aleister Crowley (edição Weiser)",
+        "autor": "Aleister Crowley (capa da edição Weiser)",
+        "licenca": "Reprodução",
+        "licencaUrl": "",
+        "fonteUrl": "https://en.wikipedia.org/wiki/File:The_Book_of_Thoth.jpg",
+        "ano": "",
+        "largura": 257,
+        "altura": 386
+    },
+    {
         "arquivo": "frieda-harris.jpg",
         "assunto": "Frieda Harris",
         "descricao": "Retrato de Frieda Harris",
@@ -2166,17 +2178,6 @@
         "largura": 700,
         "altura": 668,
         "autor": "quetzalcoatl-oto.org",
-        "licenca": "Uso autorizado (imagem da internet)"
-    },
-    {
-        "arquivo": "web/mapa-acampamento-estai-700.jpg",
-        "assunto": "Acampamento Estai",
-        "descricao": "Logotipo de Acampamento Estai (site do próprio corpo)",
-        "fonteUrl": "https://img1.wsimg.com/isteam/ip/e7e691f4-143a-46bb-89eb-c145414f4bed/WhatsApp%20Image%202026-05-21%20at%2023.56.52%20(1).jpeg/:/rs=w:72,h:72,m",
-        "paginaUrl": "https://estaioto.org/",
-        "largura": 72,
-        "altura": 108,
-        "autor": "img1.wsimg.com",
         "licenca": "Uso autorizado (imagem da internet)"
     },
     {

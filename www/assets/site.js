@@ -12,12 +12,23 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var raf = window.requestAnimationFrame.bind(window);
+  var EN = !/^pt/i.test(doc.lang);
+  // as línguas do site (ver lingua() mais abaixo): ficam aqui em cima porque lingua() roda antes de o arquivo terminar
+  var LINGUAS = ['en', 'es', 'fr', 'de', 'it'];
+  var OFERTA = {
+    en: ['This page is also available in English.', 'Read in English', 'Close'],
+    es: ['Esta página también está en español.', 'Leer en español', 'Cerrar'],
+    fr: ['Cette page existe aussi en français.', 'Lire en français', 'Fermer'],
+    de: ['Diese Seite gibt es auch auf Deutsch.', 'Auf Deutsch lesen', 'Schließen'],
+    it: ['Questa pagina è disponibile anche in italiano.', 'Leggi in italiano', 'Chiudi']
+  };
 
   function pronto(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
 
   pronto(function () {
     topo();
     tema();
+    lingua();
     menuCelular();
     linhaDoTempo();
     nivelLeitura();
@@ -72,17 +83,112 @@
     });
   }
 
-  /* ---------- tema claro / escuro (fica guardado no aparelho) ---------- */
+  /* ---------- tema: claro (Hadit), crepúsculo (Hadit e Nuit juntos) e escuro (Nuit); fica guardado no aparelho ---------- */
   function tema() {
     var b = $('.tema-botao'); if (!b) return;
-    function rotulo() { b.setAttribute('aria-label', doc.getAttribute('data-tema') === 'claro' ? 'Mudar para o tema escuro' : 'Mudar para o tema claro'); }
+    var ORDEM = ['claro', 'medio', 'escuro'], NOME = EN ? { claro: 'light', medio: 'twilight', escuro: 'dark' } : { claro: 'claro', medio: 'crepúsculo', escuro: 'escuro' };
+    var ida = 1;   // a chave vai e volta: escuro → crepúsculo → claro → crepúsculo → escuro
+    function atual() { var t = doc.getAttribute('data-tema'); return t === 'claro' || t === 'medio' ? t : 'escuro'; }
+    function proximo() {
+      var i = ORDEM.indexOf(atual());
+      if (i === 0) ida = 1; else if (i === 2) ida = -1;
+      return ORDEM[i + ida];
+    }
+    function rotulo() {
+      b.setAttribute('aria-label', EN ? NOME[atual()] + ' theme. Switch to the ' + NOME[proximo()] + ' theme'
+        : 'Tema ' + NOME[atual()] + '. Mudar para o tema ' + NOME[proximo()]);
+    }
+    if (atual() === 'escuro') ida = -1;
     rotulo();
     b.addEventListener('click', function () {
-      var claro = doc.getAttribute('data-tema') !== 'claro';
-      if (claro) doc.setAttribute('data-tema', 'claro'); else doc.removeAttribute('data-tema');
-      try { localStorage.setItem('thelema.tema', claro ? 'claro' : 'escuro'); } catch (e) {}
+      var t = proximo();
+      // a página inteira troca de cor devagar, no mesmo ritmo da chave
+      doc.classList.add('tema-mudando'); clearTimeout(doc._tm);
+      doc._tm = setTimeout(function () { doc.classList.remove('tema-mudando'); }, 1100);
+      if (t === 'escuro') doc.removeAttribute('data-tema'); else doc.setAttribute('data-tema', t);
+      try { localStorage.setItem('thelema.tema', t); } catch (e) {}
+      b.classList.remove('desliza'); void b.offsetWidth; b.classList.add('desliza');
+      clearTimeout(b._t); b._t = setTimeout(function () { b.classList.remove('desliza'); }, 900);
       rotulo();
-      document.dispatchEvent(new CustomEvent('tema', { detail: claro ? 'claro' : 'escuro' }));
+      document.dispatchEvent(new CustomEvent('tema', { detail: t }));
+    });
+  }
+
+  /* ---------- línguas: a mesma página em português e nas outras línguas (en/, es/, fr/, de/, it/), ver ferramentas/idiomas.py ----------
+     - o menu de línguas do topo guarda a escolha no aparelho;
+     - quem escolheu outra língua e abre uma página em português que tem versão nela vai direto para ela;
+     - quem nunca escolheu e tem o navegador em outra língua vê uma faixa oferecendo a versão na língua dele
+       (ou em inglês, se não houver); nada muda sozinho;
+     - no app, sem escolha feita, vale a língua do celular. */
+  function lingua() {
+    var CH = 'thelema.lingua', esc;
+    try { esc = localStorage.getItem(CH); } catch (e) {}
+    function guarda(l) { try { localStorage.setItem(CH, l); } catch (e) {} }
+    function fechaMenus(fora) { $$('.lingua-menu[open]').forEach(function (d) { if (!fora || !d.contains(fora)) d.open = false; }); }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-lingua]');
+      if (a) guarda(a.getAttribute('data-lingua'));
+      // o menu de línguas fecha ao clicar fora dele
+      fechaMenus(e.target);
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fechaMenus(null); });
+    var aqui = (doc.lang || '').slice(0, 2).toLowerCase();
+    if (LINGUAS.indexOf(aqui) >= 0) { paraLingua(aqui); return; }
+    if (aqui !== 'pt') return;
+    var caminho = location.pathname.replace(/^\/+/, '') || 'index.html';
+    function destino(l) { return '/' + l + '/' + caminho + location.search + location.hash; }
+    function existe(l) { return !!document.querySelector('link[rel="alternate"][hreflang="' + l + '"]'); }
+    // só vai para a outra versão se ela existir mesmo (no app, ela pode ainda não ter sido baixada)
+    function vai(l) {
+      window.__trocaLingua = true;   // o app espera a troca para mostrar a abertura (assets/app.js)
+      var d = destino(l);
+      fetch(d.split('#')[0], { cache: 'no-store' }).then(function (r) { if (r.ok) location.replace(d); else window.__trocaLingua = false; })
+        .catch(function () { window.__trocaLingua = false; });
+    }
+    if (esc && esc !== 'pt') { if (existe(esc)) vai(esc); return; }
+    if (esc) return;
+    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    var p0 = (prefs[0] || '').slice(0, 2).toLowerCase();
+    if (p0 === 'pt') return;
+    var l = LINGUAS.indexOf(p0) >= 0 && existe(p0) ? p0 : (existe('en') ? 'en' : null);
+    if (!l) return;
+    if (window.Capacitor) { guarda(l); vai(l); return; }
+    var f = document.createElement('div'), o = OFERTA[l];
+    f.className = 'lingua-faixa'; f.setAttribute('role', 'region'); f.setAttribute('aria-label', 'Language'); f.lang = l;
+    f.innerHTML = '<p></p><a class="botao peq"></a><button type="button">×</button>';
+    f.querySelector('p').textContent = o[0];
+    var a = f.querySelector('a'); a.href = destino(l); a.textContent = o[1]; a.setAttribute('data-lingua', l);
+    var x = f.querySelector('button'); x.setAttribute('aria-label', o[2]);
+    x.addEventListener('click', function () { guarda('pt'); f.parentNode.removeChild(f); });
+    document.body.appendChild(f);
+  }
+
+  /* Nas páginas de outra língua, um link para uma página em português (montado por script ou de página que ainda não
+     tinha tradução quando o site foi montado) abre a versão nesta língua se ela existir; senão, a em português.
+     Nas línguas que ainda usam os textos em inglês dos scripts, um link para en/ também vem para esta língua. */
+  function paraLingua(lingua) {
+    var visto = {};
+    // páginas antigas que só mandam para outra (arvore_vida.html etc.): vai direto para a nova
+    var APELIDO = { 'arvore_vida.html': '777.html', 'ferramenta_777.html': '777.html', 'tarot.html': 'oraculo.html', 'leitor_tarot.html': 'oraculo.html',
+      'tiragem.html': 'oraculo.html', 'calendario_thelemico.html': 'feriados.html', 'ferramenta_livros.html': 'biblioteca.html', 'inicio.html': 'index.html',
+      'linhagens.html': 'aa.html', 'organizacoes.html': 'mapa-ordens.html', 'personagens.html': 'thelemitas.html', 'toolbox.html': 'ferramentas.html' };
+    var RE = lingua === 'en' ? /^\/([\w-]+(?:\.[\w-]+)*?)?(\.html)?$/ : /^\/(?:en\/)?([\w-]+(?:\.[\w-]+)*?)?(\.html)?$/;
+    // na janela (window), não no document: os scripts das páginas tratam os cliques deles primeiro
+    window.addEventListener('click', function (e) {
+      if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a || a.hasAttribute('data-lingua') || a.hasAttribute('download') || (a.target && a.target !== '_self')) return;
+      var u; try { u = new URL(a.href, location.href); } catch (er) { return; }
+      if (u.origin !== location.origin) return;
+      // no domínio os links vêm sem o .html (cloudflare/functions/_middleware.js)
+      var m = RE.exec(u.pathname);
+      if (!m || (m[1] && !m[2] && /\./.test(m[1]))) return;
+      var nome = m[1] ? m[1] + '.html' : '';
+      var pag = APELIDO[nome] || nome || 'index.html', destino = '/' + lingua + '/' + pag + u.search + u.hash;
+      e.preventDefault();
+      function vai(sim) { visto[pag] = sim; location.href = sim ? destino : '/' + pag + u.search + u.hash; }
+      if (pag in visto) { vai(visto[pag]); return; }
+      fetch('/' + lingua + '/' + pag, { cache: 'no-store' }).then(function (r) { vai(r.ok); }).catch(function () { vai(false); });
     });
   }
 
@@ -188,8 +294,8 @@
   /* ---------- ampliar foto com crédito ---------- */
   function caixaDeLuz() {
     var fotos = $$('[data-luz]'); if (!fotos.length) return;
-    var cx = document.createElement('div'); cx.className = 'caixa-luz'; cx.setAttribute('role', 'dialog'); cx.setAttribute('aria-modal', 'true'); cx.setAttribute('aria-label', 'Foto ampliada');
-    cx.innerHTML = '<button class="redondo" type="button" aria-label="Fechar">✕</button><figure style="margin:0"><img alt=""><p></p></figure>';
+    var cx = document.createElement('div'); cx.className = 'caixa-luz'; cx.setAttribute('role', 'dialog'); cx.setAttribute('aria-modal', 'true'); cx.setAttribute('aria-label', EN ? 'Enlarged photo' : 'Foto ampliada');
+    cx.innerHTML = '<button class="redondo" type="button" aria-label="' + (EN ? 'Close' : 'Fechar') + '">✕</button><figure style="margin:0"><img alt=""><p></p></figure>';
     document.body.appendChild(cx);
     var img = $('img', cx), leg = $('p', cx), fecha = $('button', cx), volta = null;
     function abre(el) {

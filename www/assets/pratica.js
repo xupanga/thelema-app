@@ -4,10 +4,21 @@
   'use strict';
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var CHAVE = 'thelema.pratica';
+  var EN = !/^pt/i.test(document.documentElement.lang);
+  // a voz fala na língua da página (en-US no inglês; es-ES, fr-FR, de-DE, it-IT nas outras: window.LOC_SITE vem de assets/i18n.js)
+  var VOZ_LINGUA = window.LOC_SITE || 'en-US';
+  var PRE = EN ? 'en/' : '';
   var calmo = false;
   try { calmo = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { /* sem matchMedia */ }
 
-  var PRATICAS = [
+  var PRATICAS = EN ? [
+    { id: 'asana', nome: 'Asana', min: 15, quebra: false, dica: 'Asana is keeping still in a posture. Choose a posture (the God, the Dragon, the Ibis, the Thunderbolt) and stay motionless. Liber E starts here: the body still, without pain and without hurry.' },
+    { id: 'pranayama', nome: 'Pranayama', min: 10, quebra: false, ritmo: true, dica: 'Pranayama is control of the breath. Breathe in time with the circle: the numbers below are the seconds of each part (Empty is holding with no air, after breathing out). Start with short times and lengthen them little by little, over weeks.' },
+    { id: 'dharana', nome: 'Dharana', min: 10, quebra: true, dica: 'Dharana is control of thought. Fix the mind on a simple object, such as a triangle or a dot. The Break button counts each time your attention wanders.' },
+    { id: 'resh', nome: 'Liber Resh', min: 5, quebra: false, dica: 'The four adorations of the Sun: sunrise, noon, sunset and midnight. <a href="' + PRE + 'agora.html">Today’s times</a>.' },
+    { id: 'ritual', nome: 'Ritual (LBRP)', min: 10, quebra: false, dica: 'LBRP is the Lesser Banishing Ritual of the Pentagram; the Star Ruby works too. <a href="' + PRE + 'ritual.html">Guided ritual, step by step</a>.' },
+    { id: 'meditacao', nome: 'Free meditation', min: 20, quebra: true, dica: 'Sit, watch and let it pass. If you like, count the breaks too.' }
+  ] : [
     { id: 'asana', nome: 'Ásana', min: 15, quebra: false, dica: 'Ásana é ficar parado numa postura. Escolha uma postura (o Deus, o Dragão, o Íbis, o Trovão) e fique imóvel. O Liber E começa por aqui: o corpo parado, sem dor e sem pressa.' },
     { id: 'pranayama', nome: 'Pranayama', min: 10, quebra: false, ritmo: true, dica: 'Pranayama é o controle da respiração. Respire no compasso do círculo: os números abaixo são os segundos de cada parte (Vazio é segurar sem ar, depois de expirar). Comece com tempos curtos e alongue aos poucos, ao longo de semanas.' },
     { id: 'dharana', nome: 'Dharana', min: 10, quebra: true, dica: 'Dharana é o controle do pensamento. Fixe a mente num objeto simples, como um triângulo ou um ponto. O botão Quebra conta cada vez que a atenção foge.' },
@@ -17,14 +28,25 @@
   ];
   var DURACOES = [5, 10, 15, 20, 30, 45, 60];
   var RITMOS = [
-    { nome: '4-4-4-4', r: [4, 4, 4, 4], rot: 'Quadrado: 4-4-4-4' },
+    { nome: '4-4-4-4', r: [4, 4, 4, 4], rot: EN ? 'Square: 4-4-4-4' : 'Quadrado: 4-4-4-4' },
     { nome: '4-7-8', r: [4, 7, 8, 0], rot: '4-7-8' },
-    { nome: '10-20-30', r: [10, 20, 30, 0], rot: 'Inspire 10, segure 20, expire 30' },
-    { nome: '10-30-20', r: [10, 30, 20, 0], rot: 'Inspire 10, segure 30, expire 20' },
-    { nome: '5-0-10', r: [5, 0, 10, 0], rot: 'Inspire 5, expire 10' }
+    { nome: '10-20-30', r: [10, 20, 30, 0], rot: EN ? 'Breathe in 10, hold 20, breathe out 30' : 'Inspire 10, segure 20, expire 30' },
+    { nome: '10-30-20', r: [10, 30, 20, 0], rot: EN ? 'Breathe in 10, hold 30, breathe out 20' : 'Inspire 10, segure 30, expire 20' },
+    { nome: '5-0-10', r: [5, 0, 10, 0], rot: EN ? 'Breathe in 5, breathe out 10' : 'Inspire 5, expire 10' }
   ];
-  var NOMES_FASE = ['Inspire', 'Segure', 'Expire', 'Segure vazio'];
-  var VOZ_FASE = ['Inspire', 'Segure', 'Expire', 'Segure'];
+  var NOMES_FASE = EN ? ['Breathe in', 'Hold', 'Breathe out', 'Hold empty'] : ['Inspire', 'Segure', 'Expire', 'Segure vazio'];
+  var LINHA_PRATICA = EN
+    ? { asana: 'keep still in a posture', pranayama: 'control the breath', dharana: 'fix the thought', resh: 'greet the Sun', ritual: 'pentagram or Star Ruby', meditacao: 'sit and watch' }
+    : { asana: 'ficar parado numa postura', pranayama: 'controlar a respiração', dharana: 'fixar o pensamento', resh: 'saudar o Sol', ritual: 'pentagrama ou Estrela Rubi', meditacao: 'sentar e observar' };
+  // desenho do ritmo: sobe ao inspirar, fica reto ao segurar, desce ao expirar (largura = segundos)
+  function desenhoRitmo(f) {
+    var tot = f.reduce(function (a, b) { return a + b; }, 0) || 1, s = 60 / tot, x = 2, alto = 5, baixo = 25, p = [[x, baixo]];
+    x += f[0] * s; p.push([x, alto]); x += f[1] * s; p.push([x, alto]); x += f[2] * s; p.push([x, baixo]); x += f[3] * s; p.push([x, baixo]);
+    return '<svg viewBox="0 0 64 30" width="64" height="30" aria-hidden="true"><path d="M2 25.5H62" stroke="currentColor" stroke-opacity=".25" stroke-width="1"/>' +
+      '<path d="M' + p.map(function (q) { return q[0].toFixed(1) + ' ' + q[1]; }).join('L') + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+  }
+
+  var VOZ_FASE = EN ? ['Breathe in', 'Hold', 'Breathe out', 'Hold'] : ['Inspire', 'Segure', 'Expire', 'Segure'];
 
   /* ---------- armazenamento (sempre com try/catch) ---------- */
   function carrega() {
@@ -44,7 +66,7 @@
     try { localStorage.setItem(CHAVE, JSON.stringify(dados)); armazenaOk = true; }
     catch (e) { armazenaOk = false; }
     var av = $('#aviso-armazena');
-    if (av && !armazenaOk) av.textContent = 'Este navegador não deixou salvar (modo privado?). Sem exportar, o histórico some ao fechar a página.';
+    if (av && !armazenaOk) av.textContent = EN ? 'This browser did not allow saving (private mode?). Unless you export it, the history is lost when you close the page.' : 'Este navegador não deixou salvar (modo privado?). Sem exportar, o histórico some ao fechar a página.';
     return armazenaOk;
   }
 
@@ -115,7 +137,9 @@
   function achaVoz() {
     try {
       var vs = speechSynthesis.getVoices();
-      vozPt = vs.filter(function (v) { return /^pt[-_]BR/i.test(v.lang); })[0] || vs.filter(function (v) { return /^pt/i.test(v.lang); })[0] || null;
+      vozPt = EN
+        ? (vs.filter(function (v) { return v.lang.replace('_', '-').toLowerCase() === VOZ_LINGUA.toLowerCase(); })[0] || vs.filter(function (v) { return v.lang.slice(0, 2).toLowerCase() === VOZ_LINGUA.slice(0, 2).toLowerCase(); })[0] || vs.filter(function (v) { return !/^pt/i.test(v.lang); })[0] || null)
+        : (vs.filter(function (v) { return /^pt[-_]BR/i.test(v.lang); })[0] || vs.filter(function (v) { return /^pt/i.test(v.lang); })[0] || null);
     } catch (e) { vozPt = null; }
   }
   if ('speechSynthesis' in window) { achaVoz(); try { speechSynthesis.addEventListener('voiceschanged', achaVoz); } catch (e) { /* antigo */ } }
@@ -124,7 +148,7 @@
     try {
       speechSynthesis.cancel();
       var u = new SpeechSynthesisUtterance(txt);
-      u.lang = 'pt-BR'; if (vozPt) u.voice = vozPt; u.rate = 0.9; u.volume = 0.9;
+      u.lang = EN ? VOZ_LINGUA : 'pt-BR'; if (vozPt) u.voice = vozPt; u.rate = 0.9; u.volume = 0.9;
       speechSynthesis.speak(u);
     } catch (e) { /* sem voz */ }
   }
@@ -180,11 +204,11 @@
       var resta = alvoMs() - e;
       seg = estado === 'fim' ? 0 : Math.ceil(resta / 1000);
       el.prog.style.strokeDashoffset = (CIRC * (1 - Math.min(1, e / alvoMs()))).toFixed(2);
-      el.modoRot.textContent = estado === 'fim' ? 'concluído' : 'restante';
+      el.modoRot.textContent = estado === 'fim' ? (EN ? 'done' : 'concluído') : (EN ? 'left' : 'restante');
     } else {
       seg = Math.floor(e / 1000);
       el.prog.style.strokeDashoffset = (CIRC * (1 - (e % 60000) / 60000)).toFixed(2);
-      el.modoRot.textContent = 'decorrido';
+      el.modoRot.textContent = EN ? 'elapsed' : 'decorrido';
     }
     var txt = relogio(seg);
     if (el.mostrador.textContent !== txt) el.mostrador.textContent = txt;
@@ -195,19 +219,19 @@
     el.fase.hidden = !praticaAtual().ritmo;
     if (praticaAtual().ritmo) {
       if (!comFolego) {
-        el.faseNome.textContent = 'Ritmo vazio'; el.faseInfo.textContent = 'Todos os tempos estão em zero.';
+        el.faseNome.textContent = EN ? 'Empty rhythm' : 'Ritmo vazio'; el.faseInfo.textContent = EN ? 'All the times are at zero.' : 'Todos os tempos estão em zero.';
         el.faseBarra.style.setProperty('--p', 0);
       } else if (estado === 'rodando' || estado === 'pausado') {
         var f = fase(e);
-        el.faseNome.textContent = NOMES_FASE[f.i] + (estado === 'pausado' ? ' (pausa)' : '');
-        el.faseInfo.textContent = f.resta + ' s · ciclo ' + f.ciclo;
+        el.faseNome.textContent = NOMES_FASE[f.i] + (estado === 'pausado' ? (EN ? ' (paused)' : ' (pausa)') : '');
+        el.faseInfo.textContent = f.resta + (EN ? ' s · cycle ' : ' s · ciclo ') + f.ciclo;
         el.faseBarra.style.setProperty('--p', f.p.toFixed(3));
         var s = f.i === 0 ? 0.55 + 0.45 * suave(f.p) : f.i === 1 ? 1 : f.i === 2 ? 1 - 0.45 * suave(f.p) : 0.55;
         el.folego.style.setProperty('--s', s.toFixed(3));
         if (estado === 'rodando' && f.i !== ultFase) { ultFase = f.i; fala(VOZ_FASE[f.i]); }
       } else {
-        el.faseNome.textContent = estado === 'fim' ? 'Fim' : 'Pronto';
-        el.faseInfo.textContent = 'Ritmo ' + cfg.ritmo.join(' · ') + ' s';
+        el.faseNome.textContent = estado === 'fim' ? (EN ? 'End' : 'Fim') : (EN ? 'Ready' : 'Pronto');
+        el.faseInfo.textContent = (EN ? 'Rhythm ' : 'Ritmo ') + cfg.ritmo.join(' · ') + ' s';
         el.faseBarra.style.setProperty('--p', 0);
         el.folego.style.setProperty('--s', 0.55);
       }
@@ -237,7 +261,7 @@
     preparaAudio();
     if (estado === 'rodando') { pausa(); return; }
     if (estado === 'parado' || estado === 'fim') {
-      if (cfg.modo === 'regressivo' && !(cfg.minutos > 0)) { el.estado.textContent = 'Falta a duração.'; return; }
+      if (cfg.modo === 'regressivo' && !(cfg.minutos > 0)) { el.estado.textContent = EN ? 'The duration is missing.' : 'Falta a duração.'; return; }
       acumulado = 0; quebras = 0; ultSino = 0; ultFase = -1; inicio = new Date();
       el.nQuebras.textContent = '0';
       escondeForm();
@@ -267,12 +291,16 @@
     atualizaBotoes(); desenha();
     if (dur >= 5000) abreForm(dur);
     else { acumulado = 0; estado = 'parado'; desenha(); }
-    mostraEstado(completou ? 'Fim da prática.' : (dur >= 5000 ? 'Prática interrompida.' : ''));
+    mostraEstado(completou ? (EN ? 'End of practice.' : 'Fim da prática.') : (dur >= 5000 ? (EN ? 'Practice stopped.' : 'Prática interrompida.') : ''));
   }
   function atualizaBotoes() {
     var rodando = estado === 'rodando';
-    el.inicia.textContent = rodando ? 'Pausar' : estado === 'pausado' ? 'Continuar' : 'Iniciar';
-    el.inicia.setAttribute('aria-label', rodando ? 'Pausar a prática' : estado === 'pausado' ? 'Continuar a prática' : 'Iniciar a prática');
+    el.inicia.textContent = EN
+      ? (rodando ? 'Pause' : estado === 'pausado' ? 'Resume' : 'Start')
+      : (rodando ? 'Pausar' : estado === 'pausado' ? 'Continuar' : 'Iniciar');
+    el.inicia.setAttribute('aria-label', EN
+      ? (rodando ? 'Pause the practice' : estado === 'pausado' ? 'Resume the practice' : 'Start the practice')
+      : (rodando ? 'Pausar a prática' : estado === 'pausado' ? 'Continuar a prática' : 'Iniciar a prática'));
     el.para.disabled = !(rodando || estado === 'pausado');
     var travar = rodando || estado === 'pausado';
     document.querySelectorAll('#praticas button, #modos button, #duracoes button, #minutos-outro, #ritmos button, .ritmo-campos input').forEach(function (b) { b.disabled = travar; });
@@ -280,18 +308,20 @@
   function mostraEstado(msg) {
     var t = msg;
     if (t == null) {
-      if (estado === 'rodando') t = trava ? 'Em prática. A tela fica acesa.' : ('wakeLock' in navigator ? 'Em prática.' : 'Em prática. Este navegador não mantém a tela acesa: ajuste o bloqueio de tela.');
-      else if (estado === 'pausado') t = 'Pausado.';
+      if (estado === 'rodando') t = EN
+        ? (trava ? 'Practicing. The screen stays on.' : ('wakeLock' in navigator ? 'Practicing.' : 'Practicing. This browser does not keep the screen on: adjust your screen lock.'))
+        : (trava ? 'Em prática. A tela fica acesa.' : ('wakeLock' in navigator ? 'Em prática.' : 'Em prática. Este navegador não mantém a tela acesa: ajuste o bloqueio de tela.'));
+      else if (estado === 'pausado') t = EN ? 'Paused.' : 'Pausado.';
       else t = '';
     }
     el.estado.textContent = t;
   }
 
   function contaQuebra(delta) {
-    if (estado !== 'rodando' && estado !== 'pausado') { el.estado.textContent = 'As quebras só contam com a prática em andamento.'; return; }
+    if (estado !== 'rodando' && estado !== 'pausado') { el.estado.textContent = EN ? 'Breaks only count while the practice is running.' : 'As quebras só contam com a prática em andamento.'; return; }
     quebras = Math.max(0, quebras + delta);
     el.nQuebras.textContent = quebras;
-    el.quebra.setAttribute('aria-label', 'Quebra. Total: ' + quebras);
+    el.quebra.setAttribute('aria-label', (EN ? 'Break. Total: ' : 'Quebra. Total: ') + quebras);
     if (delta > 0) {
       vibra(30);
       el.quebra.classList.remove('pulsa'); void el.quebra.offsetWidth; el.quebra.classList.add('pulsa');
@@ -307,10 +337,15 @@
   function marca(grupo, sel) { grupo.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === sel)); }); }
 
   var gPraticas = $('#praticas'), gDur = $('#duracoes'), gRitmos = $('#ritmos'), gModos = $('#modos');
-  PRATICAS.forEach(function (pr) { gPraticas.appendChild(pilula(esc(pr.nome), { 'data-id': pr.id, 'aria-pressed': 'false' })); });
-  DURACOES.forEach(function (m) { gDur.appendChild(pilula(String(m), { 'data-min': m, 'aria-pressed': 'false', 'aria-label': m + ' minutos' })); });
-  gDur.appendChild(pilula('Outro', { 'data-min': 'outro', 'aria-pressed': 'false', 'aria-label': 'Outra duração', 'aria-controls': 'campo-outro' }));
-  RITMOS.forEach(function (r, i) { gRitmos.appendChild(pilula(r.nome, { 'data-i': i, 'aria-pressed': 'false', 'aria-label': r.rot })); });
+  PRATICAS.forEach(function (pr) { gPraticas.appendChild(pilula('<b>' + esc(pr.nome) + '</b>' + (LINHA_PRATICA[pr.id] ? '<small>' + LINHA_PRATICA[pr.id] + '</small>' : ''), { 'data-id': pr.id, 'aria-pressed': 'false' })); });
+  DURACOES.forEach(function (m) { gDur.appendChild(pilula(String(m), { 'data-min': m, 'aria-pressed': 'false', 'aria-label': m + (EN ? ' minutes' : ' minutos') })); });
+  gDur.appendChild(pilula(EN ? 'Other' : 'Outro', { 'data-min': 'outro', 'aria-pressed': 'false', 'aria-label': EN ? 'Other duration' : 'Outra duração', 'aria-controls': 'campo-outro' }));
+  RITMOS.forEach(function (r, i) { gRitmos.appendChild(pilula('<span class="op-ico">' + desenhoRitmo(r.r) + '</span><b>' + r.r.join(' · ') + '</b><small>' + esc(r.rot) + '</small>', { 'data-i': i, 'aria-pressed': 'false', 'aria-label': r.rot })); });
+  // o menu "Salvar meu diário" fecha depois de escolher o formato
+  Array.prototype.forEach.call(document.querySelectorAll('.menu-salvar .menu-lista button'), function (b) {
+    b.addEventListener('click', function () { var d = b.closest('details'); if (d) d.open = false; });
+  });
+
 
   function aplicaPratica() {
     var pr = praticaAtual();
@@ -380,11 +415,11 @@
     c.addEventListener('change', function () {
       cfg[par[1]] = c.checked; guardaPrefs();
       if (par[1] === 'som' && c.checked) sino(1);
-      if (par[1] === 'voz' && c.checked) fala('Inspire');
+      if (par[1] === 'voz' && c.checked) fala(VOZ_FASE[0]);
     });
   });
-  if (!('vibrate' in navigator)) $('#sem-vibra').textContent = '(este aparelho não vibra pelo navegador)';
-  if (!('speechSynthesis' in window)) { var cv = $('#op-voz'); cv.disabled = true; cv.parentNode.appendChild(document.createTextNode(' (indisponível aqui)')); }
+  if (!('vibrate' in navigator)) $('#sem-vibra').textContent = EN ? '(this device does not vibrate from the browser)' : '(este aparelho não vibra pelo navegador)';
+  if (!('speechSynthesis' in window)) { var cv = $('#op-voz'); cv.disabled = true; cv.parentNode.appendChild(document.createTextNode(EN ? ' (not available here)' : ' (indisponível aqui)')); }
 
   el.inicia.addEventListener('click', inicia);
   el.para.addEventListener('click', function () { termina(false); });
@@ -410,7 +445,7 @@
   var form = $('#registro-novo'), fNota = $('#f-nota'), notaSel = 0, inicioForm = null;
   var fPratica = $('#f-pratica');
   PRATICAS.forEach(function (pr) { var o = document.createElement('option'); o.value = pr.id; o.textContent = pr.nome; fPratica.appendChild(o); });
-  for (var n = 1; n <= 5; n++) fNota.appendChild(pilula(String(n), { 'data-n': n, 'aria-pressed': 'false', 'aria-label': 'Nota ' + n + ' de 5' }));
+  for (var n = 1; n <= 5; n++) fNota.appendChild(pilula(String(n), { 'data-n': n, 'aria-pressed': 'false', 'aria-label': (EN ? 'Rating ' : 'Nota ') + n + (EN ? ' of 5' : ' de 5') }));
   fNota.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b) return;
     var v = +b.getAttribute('data-n'); notaSel = notaSel === v ? 0 : v;
@@ -454,10 +489,12 @@
     dados.registros.sort(function (a, b) { return a.inicio < b.inicio ? -1 : a.inicio > b.inicio ? 1 : 0; });
     var ok = salva();
     escondeForm(); zera(); historico();
-    el.estado.textContent = ok ? 'Registro salvo.' : 'Não deu para salvar neste navegador. Sem exportar, o histórico se perde.';
+    el.estado.textContent = EN
+      ? (ok ? 'Entry saved.' : 'Could not save in this browser. Unless you export it, the history is lost.')
+      : (ok ? 'Registro salvo.' : 'Não deu para salvar neste navegador. Sem exportar, o histórico se perde.');
     try { $('#historico').scrollIntoView({ behavior: calmo ? 'auto' : 'smooth', block: 'start' }); } catch (e) { /* antigo */ }
   });
-  $('#bt-descarta').addEventListener('click', function () { escondeForm(); zera(); el.estado.textContent = 'Registro descartado.'; el.inicia.focus(); });
+  $('#bt-descarta').addEventListener('click', function () { escondeForm(); zera(); el.estado.textContent = EN ? 'Entry discarded.' : 'Registro descartado.'; el.inicia.focus(); });
 
   /* ---------- histórico ---------- */
   function sequencia() {
@@ -469,11 +506,11 @@
     while (dias[diaLocal(d)]) { n++; d.setDate(d.getDate() - 1); }
     return { n: n, hoje: !!dias[diaLocal(new Date())] };
   }
-  function estrelas(n) { return n ? '<span class="estrelas" aria-label="Nota ' + n + ' de 5">' + '★'.repeat(n) + '☆'.repeat(5 - n) + '</span>' : ''; }
+  function estrelas(n) { return n ? '<span class="estrelas" aria-label="' + (EN ? 'Rating ' : 'Nota ') + n + (EN ? ' of 5' : ' de 5') + '">' + '★'.repeat(n) + '☆'.repeat(5 - n) + '</span>' : ''; }
   function dataBonita(iso) {
     var d = new Date(iso);
     if (isNaN(d)) return '';
-    try { return d.toLocaleDateString('pt-BR', { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' }) + ' · ' + dois(d.getHours()) + ':' + dois(d.getMinutes()); }
+    try { return d.toLocaleDateString(EN ? (window.LOC_SITE || 'en-US') : 'pt-BR', { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' }) + ' · ' + dois(d.getHours()) + ':' + dois(d.getMinutes()); }
     catch (e) { return diaLocal(d) + ' ' + dois(d.getHours()) + ':' + dois(d.getMinutes()); }
   }
 
@@ -486,30 +523,35 @@
     });
     var sq = sequencia();
     var h = '';
+    if (EN) {
+      h += '<li><b>' + sq.n + '</b><span>' + (sq.n === 1 ? 'day' : 'days') + ' of practice in a row' + (sq.n && !sq.hoje ? ' (practice today to keep it going)' : '') + '</span></li>';
+      h += '<li><b>' + regs.length + '</b><span>' + (regs.length === 1 ? 'session logged, ' : 'sessions logged, ') + minutosTexto(segTotal) + ' in total</span></li>';
+    } else {
     h += '<li><b>' + sq.n + '</b><span>' + (sq.n === 1 ? 'dia seguido' : 'dias seguidos') + ' de prática' + (sq.n && !sq.hoje ? ' (pratique hoje para não quebrar)' : '') + '</span></li>';
     h += '<li><b>' + regs.length + '</b><span>' + (regs.length === 1 ? 'sessão registrada, ' : 'sessões registradas, ') + minutosTexto(segTotal) + ' no total</span></li>';
+    }
     PRATICAS.forEach(function (pr) {
       var k = porP[pr.id]; if (!k) return;
-      h += '<li><b>' + esc(minutosTexto(k.seg)) + '</b><span>' + esc(pr.nome) + ' · ' + k.n + (k.n === 1 ? ' sessão' : ' sessões') + '</span></li>';
+      h += '<li><b>' + esc(minutosTexto(k.seg)) + '</b><span>' + esc(pr.nome) + ' · ' + k.n + (EN ? (k.n === 1 ? ' session' : ' sessions') : (k.n === 1 ? ' sessão' : ' sessões')) + '</span></li>';
     });
     tot.innerHTML = h;
 
     if (!regs.length) {
       lista.innerHTML = '';
-      if (!$('#sem-registros')) lista.insertAdjacentHTML('afterend', '<p class="vazio-reg" id="sem-registros">Nenhuma prática anotada ainda. A primeira fica aqui.</p>');
+      if (!$('#sem-registros')) lista.insertAdjacentHTML('afterend', '<p class="vazio-reg" id="sem-registros">' + (EN ? 'No practice logged yet. The first one goes here.' : 'Nenhuma prática anotada ainda. A primeira fica aqui.') + '</p>');
     } else {
       var semR = $('#sem-registros'); if (semR) semR.remove();
       lista.innerHTML = regs.slice().reverse().map(function (r) {
         var pr = praticaPor(r.pratica);
         var meta = [minutosTexto(r.seg)];
-        if (r.ritmo) meta.push('ritmo ' + r.ritmo);
-        if (r.quebras || pr.quebra) meta.push(r.quebras + (r.quebras === 1 ? ' quebra' : ' quebras'));
+        if (r.ritmo) meta.push((EN ? 'rhythm ' : 'ritmo ') + r.ritmo);
+        if (r.quebras || pr.quebra) meta.push(r.quebras + (EN ? (r.quebras === 1 ? ' break' : ' breaks') : (r.quebras === 1 ? ' quebra' : ' quebras')));
         if (r.postura) meta.push(r.postura);
         return '<li><div><div class="r-titulo">' + esc(pr.nome) + ' ' + estrelas(r.nota) + '</div>' +
           '<div class="r-meta">' + esc(dataBonita(r.inicio)) + '</div>' +
           '<p>' + esc(meta.join(' · ')) + '</p>' +
           (r.obs ? '<p>' + esc(r.obs).replace(/\n/g, '<br>') + '</p>' : '') + '</div>' +
-          '<button class="bt-apaga" type="button" data-id="' + esc(r.id) + '" aria-label="Apagar o registro de ' + esc(pr.nome) + ' de ' + esc(dataBonita(r.inicio)) + '">✕</button></li>';
+          '<button class="bt-apaga" type="button" data-id="' + esc(r.id) + '" aria-label="' + (EN ? 'Delete the ' + esc(pr.nome) + ' entry from ' : 'Apagar o registro de ' + esc(pr.nome) + ' de ') + esc(dataBonita(r.inicio)) + '">✕</button></li>';
       }).join('');
     }
     $('#bt-json').disabled = !regs.length;
@@ -517,11 +559,11 @@
   }
   $('#registros').addEventListener('click', function (ev) {
     var b = ev.target.closest('.bt-apaga'); if (!b) return;
-    if (!confirm('Apagar este registro? Não dá para desfazer.')) return;
+    if (!confirm(EN ? 'Delete this entry? This cannot be undone.' : 'Apagar este registro? Não dá para desfazer.')) return;
     var id = b.getAttribute('data-id');
     dados.registros = dados.registros.filter(function (r) { return r.id !== id; });
     salva(); historico();
-    el.estado.textContent = 'Registro apagado.';
+    el.estado.textContent = EN ? 'Entry deleted.' : 'Registro apagado.';
     var prox = $('#registros .bt-apaga'); (prox || $('#bt-inicia')).focus();
   });
 
@@ -531,24 +573,27 @@
       var a = document.createElement('a'); a.href = url; a.download = nome;
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
-    } catch (e) { alert('Não foi possível gerar o arquivo neste navegador.'); }
+    } catch (e) { alert(EN ? 'Could not create the file in this browser.' : 'Não foi possível gerar o arquivo neste navegador.'); }
   }
   $('#bt-json').addEventListener('click', function () {
-    baixa('registro-pratica-' + diaLocal(new Date()) + '.json', 'application/json', JSON.stringify({ fonte: 'thelema.wiki · pratica.html', exportado: new Date().toISOString(), registros: dados.registros }, null, 2));
+    baixa((EN ? 'practice-log-' : 'registro-pratica-') + diaLocal(new Date()) + '.json', 'application/json', JSON.stringify({ fonte: 'thelema.wiki · pratica.html', exportado: new Date().toISOString(), registros: dados.registros }, null, 2));
   });
   $('#bt-txt').addEventListener('click', function () {
-    var linhas = ['REGISTRO DE PRÁTICA', 'Exportado em ' + dataBonita(new Date().toISOString()), ''];
+    var R = EN
+      ? { tit: 'PRACTICE LOG', exp: 'Exported on ', rit: '  Rhythm: ', pos: '  Posture: ', que: '  Breaks: ', nota: '  Rating: ', obs: '  Notes: ' }
+      : { tit: 'REGISTRO DE PRÁTICA', exp: 'Exportado em ', rit: '  Ritmo: ', pos: '  Postura: ', que: '  Quebras: ', nota: '  Nota: ', obs: '  Observações: ' };
+    var linhas = [R.tit, R.exp + dataBonita(new Date().toISOString()), ''];
     dados.registros.forEach(function (r) {
       var pr = praticaPor(r.pratica);
       linhas.push(dataBonita(r.inicio) + ' · ' + pr.nome + ' · ' + minutosTexto(r.seg));
-      if (r.ritmo) linhas.push('  Ritmo: ' + r.ritmo + ' s');
-      if (r.postura) linhas.push('  Postura: ' + r.postura);
-      if (r.quebras || pr.quebra) linhas.push('  Quebras: ' + r.quebras);
-      if (r.nota) linhas.push('  Nota: ' + r.nota + '/5');
-      if (r.obs) linhas.push('  Observações: ' + r.obs.replace(/\r?\n/g, '\r\n    '));
+      if (r.ritmo) linhas.push(R.rit + r.ritmo + ' s');
+      if (r.postura) linhas.push(R.pos + r.postura);
+      if (r.quebras || pr.quebra) linhas.push(R.que + r.quebras);
+      if (r.nota) linhas.push(R.nota + r.nota + '/5');
+      if (r.obs) linhas.push(R.obs + r.obs.replace(/\r?\n/g, '\r\n    '));
       linhas.push('');
     });
-    baixa('registro-pratica-' + diaLocal(new Date()) + '.txt', 'text/plain;charset=utf-8', '﻿' + linhas.join('\r\n'));
+    baixa((EN ? 'practice-log-' : 'registro-pratica-') + diaLocal(new Date()) + '.txt', 'text/plain;charset=utf-8', '﻿' + linhas.join('\r\n'));
   });
 
   /* ---------- começo ---------- */

@@ -1,0 +1,42 @@
+/* Janela "Compartilhar" (assets/redes.js), usada pelo Mapa astral e pela Gematria */
+.m-janela { border: 1px solid var(--linha-forte); border-radius: var(--raio); background: var(--bg-2); color: var(--tinta); padding: 24px; box-sizing: border-box;
+  width: min(420px, calc(100vw - 24px)); max-width: none;
+  /* nunca maior que a tela (nem com a barra do navegador ou o teclado aberto): rola por dentro */
+  max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); overflow: auto; overscroll-behavior: contain; }
+.m-janela .linha-botoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.m-janela::backdrop { background: rgba(0, 0, 0, .6); backdrop-filter: blur(3px); }
+.m-janela-t { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; margin: 0 0 6px; }
+/* janela de compartilhar */
+.m-share { width: min(560px, calc(100vw - 24px)); max-width: none; padding: 20px; }
+.m-share-topo { display: flex; justify-content: space-between; align-items: center; position: sticky; top: -20px; z-index: 2; margin: -20px -20px 0; padding: 14px 20px 6px; background: var(--bg-2); }
+.m-share-x { all: unset; cursor: pointer; font-size: 1.8rem; line-height: 1; padding: 4px 10px; color: var(--apagado); border-radius: 10px; }
+.m-share-x:hover { color: var(--tinta); background: rgba(var(--claro-rgb), .06); }
+.m-share-tipo { margin: 10px 0 14px; }
+.m-share-previas { display: flex; gap: 12px; justify-content: center; align-items: flex-end; margin-bottom: 14px; }
+.m-share-previas figure { margin: 0; text-align: center; }
+.m-share-previas img { display: block; height: 170px; width: auto; border-radius: 8px; box-shadow: 0 0 0 1px var(--linha-forte); background: #0b0a0e; }
+.m-share-previas img:not([src]) { width: 96px; }
+.m-share-previas figcaption { font: 500 .68rem var(--mono); letter-spacing: .12em; color: var(--apagado); margin-top: 4px; }
+.m-share-previas.video figcaption::after { content: " · vídeo"; }
+.m-redes { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.m-rede { all: unset; box-sizing: border-box; min-width: 0; overflow-wrap: anywhere; cursor: pointer; display: grid; align-content: start; gap: 2px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--linha-forte); border-left: 4px solid var(--rede); background: rgba(var(--claro-rgb), .02);
+  transition: background .2s, transform .2s var(--ease-mola), border-color .2s; }
+.m-rede:hover, .m-rede:focus-visible { background: rgba(var(--claro-rgb), .06); border-color: var(--rede); transform: translateY(-2px); }
+.m-rede:disabled { opacity: .45; cursor: progress; transform: none; }
+.m-rede b { font-weight: 650; }
+.m-rede small { color: var(--apagado); font-size: .78rem; }
+.m-share-estado { min-height: 1.3em; margin: 12px 0 0; }
+/* o aviso (fazendo os vídeos, legenda copiada) fica preso embaixo da janela, à vista mesmo com a lista rolada */
+.m-share-estado:not(:empty) { position: sticky; bottom: -20px; z-index: 2; margin: 12px -20px -20px; padding: 10px 20px 14px; background: var(--bg-2); border-top: 1px solid var(--linha); }
+.m-share-fraco { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-size: .9rem; color: var(--tinta-2); cursor: pointer; }
+.m-share-fraco input { width: 18px; height: 18px; accent-color: var(--ouro); }
+.m-share-fraco[hidden] { display: none; }
+/* celular: redes em duas colunas e prévias menores, para caber mais na tela */
+@media (max-width: 480px) {
+  .m-share { padding: 16px; }
+  .m-share-topo { top: -16px; margin: -16px -16px 0; padding: 10px 16px 4px; }
+  .m-share-estado:not(:empty) { bottom: -16px; margin: 12px -16px -16px; padding: 10px 16px 12px; }
+  .m-share-previas img { height: 132px; }
+  .m-redes { grid-template-columns: 1fr 1fr; }
+  .m-rede { padding: 10px 12px; border-radius: 12px; }
+}

@@ -3,6 +3,8 @@
   'use strict';
   function guarda(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function le(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  // no site em inglês (/en/): começa no inglês, a escolha fica guardada à parte e o <html> continua lang="en"
+  var EN = !/^pt/i.test(document.documentElement.lang), CHAVE = EN ? 'thelema.lingua.en' : 'thelema.lingua';
   function inicia() {
     var langs = (document.body.dataset.langs || '').split(' ').filter(Boolean);
     if (!langs.length) return;
@@ -11,11 +13,11 @@
     function usa(l) {
       if (l !== 'lado' && langs.indexOf(l) < 0) l = langs[0];
       document.body.dataset.lingua = l;
-      document.documentElement.lang = l === 'en' ? 'en' : l === 'es' ? 'es' : 'pt-BR';
+      if (!EN) document.documentElement.lang = l === 'en' ? 'en' : l === 'es' ? 'es' : 'pt-BR';
       botoes.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lingua === l)); });
     }
-    usa(pedida || le('thelema.lingua') || 'pt');
-    botoes.forEach(function (b) { b.addEventListener('click', function () { usa(b.dataset.lingua); guarda('thelema.lingua', b.dataset.lingua); }); });
+    usa(pedida || le(CHAVE) || (EN ? 'en' : 'pt'));
+    botoes.forEach(function (b) { b.addEventListener('click', function () { usa(b.dataset.lingua); guarda(CHAVE, b.dataset.lingua); }); });
     var leitor = document.getElementById('leitor'), tam = parseFloat(le('thelema.letra')) || 1.18;
     function aplica() { leitor.style.setProperty('--tam', tam + 'rem'); guarda('thelema.letra', String(tam)); }
     aplica();
@@ -29,6 +31,7 @@
    Com uma língua escolhida, o título de cada livro já abre o texto nela. */
 (function () {
   'use strict';
+  var EN = !/^pt/i.test(document.documentElement.lang);
   function inicia() {
     var barra = document.getElementById('filtros-livros'), grade = document.getElementById('estante-livros');
     if (!barra || !grade) return;
@@ -88,7 +91,7 @@
         var oa = +a.dataset.ordem - +b.dataset.ordem;
         if (est.ordem === 'num') return (+a.dataset.num || 1e9) - (+b.dataset.num || 1e9) || oa;
         if (est.ordem === 'ano') return (+a.dataset.ano || 1e9) - (+b.dataset.ano || 1e9) || oa;
-        if (est.ordem === 'nome') return a._nome.localeCompare(b._nome, 'pt-BR') || oa;
+        if (est.ordem === 'nome') return a._nome.localeCompare(b._nome, EN ? 'en' : 'pt-BR') || oa;
         return oa;
       });
       cartoes.forEach(function (c) {
@@ -98,7 +101,7 @@
       });
       var vistos = 0;
       lista.forEach(function (c) { var ok = bate(c); c.hidden = !ok; if (ok) vistos++; grade.appendChild(c); });
-      conta.textContent = vistos + ' de ' + cartoes.length + ' livros';
+      conta.textContent = vistos + (EN ? ' of ' + cartoes.length + ' books' : ' de ' + cartoes.length + ' livros');
       vazio.hidden = vistos > 0;
     }
     busca.addEventListener('input', function () { est.q = busca.value; desenha(); grava(false); });

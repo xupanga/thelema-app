@@ -31,7 +31,7 @@
         ['toolbox.html', 'Caixa de ferramentas'],
         ['ferramenta_livros.html', 'Busca nos manuais'],
         ['ferramenta_777.html', 'Busca no Liber 777'],
-        ['ferramenta_gematria.html', 'Gematria (777)'],
+        ['gematria.html', 'Gematria (777)'],
         ['leitor_tarot.html', 'Leitor de arcanos'],
         ['tiragem.html', 'Tiragem de 3 arcanos'],
         ['tarot.html', 'Tarô: correspondências'],

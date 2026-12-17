@@ -832,7 +832,7 @@
   {
    "id": "diary-drug-fiend",
    "titulo": "The Diary of a Drug Fiend",
-   "titulo_pt": "O Diário de um Viciado",
+   "titulo_pt": "Diário de um Viciado em Drogas",
    "autor": "Aleister Crowley",
    "ano_edicao": 1922,
    "idioma": "en",
@@ -2877,7 +2877,7 @@
      "livros": [
       "diary-drug-fiend"
      ],
-     "por_que": "Diário de um Drogado: o romance que melhor mostra a ideia de Vontade Verdadeira na prática."
+     "por_que": "Diário de um Viciado em Drogas: o romance que melhor mostra a ideia de Vontade Verdadeira na prática."
     },
     {
      "livros": [
@@ -3080,7 +3080,7 @@
      ]
     },
     {
-     "pagina": "ferramenta_gematria.html",
+     "pagina": "gematria.html",
      "titulo": "Gematria do site",
      "por_que": "Para somar o valor das palavras em hebraico e grego enquanto estuda."
     },
