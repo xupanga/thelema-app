@@ -1,0 +1,71 @@
+# Manda para a revisão da App Store a última compilação de uma versão já enviada ao TestFlight
+# (cria a versão na App Store se ainda não existir, com o "O que há de novo" nas sete línguas da ficha).
+# Rodar: aba Actions > "iOS Loja" > Run workflow, com o número da versão (ex.: 1.0.3).
+# Usa a mesma chave da API do TestFlight (segredo APP_STORE_CONNECT_PRIVATE_KEY); não precisa de Mac.
+name: iOS Loja
+on:
+  workflow_dispatch:
+    inputs:
+      versao:
+        description: "Versão (ex.: 1.0.3)"
+        required: true
+      novidades_pt:
+        description: "O que há de novo (português)"
+        required: true
+      novidades_en:
+        description: "What's new (English)"
+        required: true
+      novidades_es:
+        description: "Novedades (español)"
+        required: true
+      novidades_fr:
+        description: "Nouveautés (français)"
+        required: true
+      novidades_de:
+        description: "Neuigkeiten (Deutsch)"
+        required: true
+      novidades_it:
+        description: "Novità (italiano)"
+        required: true
+concurrency:
+  group: ios-loja
+  cancel-in-progress: false
+jobs:
+  loja:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      APP_STORE_CONNECT_KEY_IDENTIFIER: BPS8433S42
+      APP_STORE_CONNECT_ISSUER_ID: 5c17422b-d1a5-4e1f-849a-6fe9d53af714
+      APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.APP_STORE_CONNECT_PRIVATE_KEY }}
+      APP_STORE_APPLE_ID: "6845907540"
+      VERSAO: ${{ inputs.versao }}
+      N_PT: ${{ inputs.novidades_pt }}
+      N_EN: ${{ inputs.novidades_en }}
+      N_ES: ${{ inputs.novidades_es }}
+      N_FR: ${{ inputs.novidades_fr }}
+      N_DE: ${{ inputs.novidades_de }}
+      N_IT: ${{ inputs.novidades_it }}
+    steps:
+      - name: Ferramentas
+        run: pip3 install codemagic-cli-tools
+      - name: Esperar a Apple processar a compilação
+        run: |
+          for i in $(seq 1 40); do
+            ID=$(app-store-connect builds list --app-id "$APP_STORE_APPLE_ID" --pre-release-version "$VERSAO" --processing-state VALID --json 2>/dev/null \
+              | python3 -c "import json,sys; b=json.load(sys.stdin); b.sort(key=lambda x: int(x['attributes']['version'])); print(b[-1]['id'] if b else '')")
+            if [ -n "$ID" ]; then echo "compilação $ID"; echo "BUILD_ID=$ID" >> "$GITHUB_ENV"; exit 0; fi
+            echo "ainda processando ($i)"; sleep 60
+          done
+          echo "a Apple não terminou de processar"; exit 1
+      - name: Enviar para a revisão
+        run: |
+          python3 - <<'PY'
+          import json, os
+          n = {'pt-BR': os.environ['N_PT'], 'en-US': os.environ['N_EN'], 'es-ES': os.environ['N_ES'], 'es-MX': os.environ['N_ES'],
+               'fr-FR': os.environ['N_FR'], 'de-DE': os.environ['N_DE'], 'it': os.environ['N_IT']}
+          open('/tmp/loc.json', 'w').write(json.dumps([{'locale': k, 'whats_new': v} for k, v in n.items()], ensure_ascii=False))
+          PY
+          app-store-connect builds submit-to-app-store "$BUILD_ID" \
+            --version-string "$VERSAO" --release-type AFTER_APPROVAL --cancel-previous-submissions \
+            --app-store-version-localizations @file:/tmp/loc.json
