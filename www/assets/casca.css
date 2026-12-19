@@ -340,3 +340,57 @@ html .nav .ml-mega-baixar a.baixar small { grid-column: 2; margin: 0; }
 .ml-pontos b.v { background: transparent; box-shadow: inset 0 0 0 1px currentColor; opacity: .45; }
 .ml-mega-chips { display: flex; flex-wrap: wrap; gap: 4px; padding: 0 8px 4px !important; }
 html .nav .ml-mega-chips a { min-height: 32px; padding: 5px 10px; border-radius: 99px; border: 1px solid var(--linha); font-size: .8rem; }
+
+/* ========== celular: jeito de app ==========
+   1) a barra de baixo encosta na barra do celular (como no MeuRetro: o maior entre 8px e a área do sistema, não os dois somados);
+   2) a página já abre no conteúdo: somem as aberturas grandes (foto, texto de apresentação, botões e números);
+   3) o menu (☰ e "Mais") abre um painel pela direita, com uma lista curta de linhas, e fecha no X, fora dele ou no voltar. */
+@media (max-width: 920px) {
+  .barra-cel { bottom: max(8px, env(safe-area-inset-bottom)); }
+  body:has(.barra-cel) { padding-bottom: calc(80px + max(8px, env(safe-area-inset-bottom))); }
+
+  .abertura .caixa > p.lead, .abertura .art-autor, .abertura .ferr-atalhos, .abertura h1.titulo,
+  .capa .capa-foto, .capa .lead, .capa .botoes, .capa .credito, .capa .meta,
+  .gt-topo, .lin-cabeca .lead, .lin-numeros, .fe-sobre { display: none !important; }
+  .abertura .caixa > :last-child:not(.sr) { margin-bottom: 10px; }
+  .capa { min-height: 0 !important; height: auto !important; padding: calc(92px + max(12px, env(safe-area-inset-top))) 0 0 !important; background: none !important; }
+  .capa .caixa { padding-top: 0 !important; padding-bottom: 0 !important; min-height: 0 !important; }
+  .capa h1:not(.sr) { font-size: clamp(1.6rem, 7vw, 2.1rem) !important; margin: 4px 0 6px !important; }
+  .lin-cabeca .titulo { font-size: clamp(1.6rem, 7vw, 2.1rem); margin-bottom: 8px; }
+
+  /* menu: painel pela direita */
+  .gaveta {
+    inset: max(10px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) calc(84px + max(8px, env(safe-area-inset-bottom))) auto;
+    width: min(84vw, 320px); height: auto; z-index: 205; display: block;
+    padding: 0 12px 14px; border: 1px solid var(--linha-forte); border-radius: 18px;
+    background: rgba(var(--fundo-rgb), .97); box-shadow: 0 24px 64px rgba(0, 0, 0, .45), 0 0 0 100vmax rgba(0, 0, 0, .34);
+    clip-path: none; transform: translateX(calc(100% + 24px)); visibility: hidden; overflow-y: auto; overscroll-behavior: contain;
+    transition: transform .3s cubic-bezier(.2, .8, .2, 1), visibility 0s .3s;
+  }
+  .menu-aberto .gaveta { clip-path: none; transform: none; visibility: visible; transition: transform .3s cubic-bezier(.2, .8, .2, 1), visibility 0s; }
+  .gaveta-topo { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; margin: 0 -12px 10px; padding: 10px 8px 8px 16px;
+    background: rgba(var(--fundo-rgb), .97); border-bottom: 1px solid var(--linha); font: 600 .8rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ouro); }
+  .gaveta-fechar { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid var(--linha-forte); border-radius: 10px; background: none; color: var(--tinta); cursor: pointer; }
+  .gaveta-fechar svg { width: 18px; height: 18px; }
+  .gaveta-destaques { display: grid; grid-template-columns: 1fr; gap: 6px; margin: 0 0 16px; }
+  .gaveta-grupos { gap: 14px; grid-template-columns: 1fr !important; }
+  .gaveta-grupos h2 { margin: 0 0 6px; font-size: .64rem; }
+  .gaveta-grupos ul { display: grid; gap: 6px; }
+  .gaveta-grupos li { border: 0; }
+  .gaveta-grupos .sub-titulo { padding: 6px 2px 0; font-size: .6rem; }
+  .gaveta .gaveta-destaques a, .gaveta .gaveta-grupos a, .gaveta .ml-gaveta a {
+    display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 8px 12px; border: 1px solid var(--linha); border-radius: 9px;
+    background: rgba(var(--claro-rgb), .03); color: var(--tinta-2); font: 600 .86rem/1.25 var(--sans); letter-spacing: 0;
+    transform: none !important; opacity: 1 !important; text-decoration: none; transition: background .16s, color .16s, border-color .16s;
+  }
+  .gaveta .gaveta-destaques a:hover, .gaveta .gaveta-grupos a:hover { border-color: rgba(217, 179, 108, .45); color: var(--tinta); }
+  .gaveta .gaveta-destaques a[aria-current], .gaveta .gaveta-grupos a[aria-current] {
+    border-color: rgba(217, 179, 108, .7); background: rgba(217, 179, 108, .14); color: var(--tinta); box-shadow: inset 0 0 0 1px rgba(217, 179, 108, .2);
+  }
+  .gaveta .gaveta-grupos a[aria-current]::after, html[lang] .gaveta .gaveta-grupos a[aria-current]::after { content: none !important; }
+  .gaveta .gaveta-grupos a.baixar { font-size: .82rem; }
+  .gaveta .gaveta-grupos a.baixar small { margin-left: auto; }
+  .gaveta > p { margin: 16px 2px 0; font-size: .75rem; }
+  html.menu-aberto .barra-cel { z-index: 210; }
+}
+@media (max-width: 920px) and (prefers-reduced-motion: reduce) { .gaveta, .menu-aberto .gaveta { transition: none; } }

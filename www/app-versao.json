@@ -1,0 +1,25 @@
+{
+  "_leia": "Versão do app que já está na loja. Quando a loja aprovar uma versão nova, troque aqui e publique: o app avisa quem estiver com uma versão mais velha. 'minima' (opcional): abaixo dela o aviso não deixa adiar. No iPhone a App Store também é consultada direto.",
+  "android": {
+    "versao": "1.0.2",
+    "novidades": {
+      "pt": "Abertura animada do começo ao fim, bússola dos rituais consertada e a chave de tema igual em todas as páginas.",
+      "en": "Fully animated opening, a fixed compass in the rituals and the same theme switch on every page.",
+      "es": "Apertura animada de principio a fin, brújula de los rituales arreglada y el mismo interruptor de tema en todas las páginas.",
+      "fr": "Ouverture animée du début à la fin, boussole des rituels corrigée et le même sélecteur de thème sur toutes les pages.",
+      "de": "Durchgehend animierter Start, reparierter Kompass in den Ritualen und derselbe Design-Schalter auf allen Seiten.",
+      "it": "Apertura animata dall’inizio alla fine, bussola dei rituali sistemata e lo stesso interruttore del tema in tutte le pagine."
+    }
+  },
+  "ios": {
+    "versao": "1.0.2",
+    "novidades": {
+      "pt": "Abertura animada, o app em seis línguas e a chave de tema igual em todas as páginas.",
+      "en": "Animated opening, the app in six languages and the same theme switch on every page.",
+      "es": "Apertura animada, la app en seis idiomas y el mismo interruptor de tema en todas las páginas.",
+      "fr": "Ouverture animée, l’app en six langues et le même sélecteur de thème sur toutes les pages.",
+      "de": "Animierter Start, die App in sechs Sprachen und derselbe Design-Schalter auf allen Seiten.",
+      "it": "Apertura animata, l’app in sei lingue e lo stesso interruttore del tema in tutte le pagine."
+    }
+  }
+}

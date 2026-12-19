@@ -97,7 +97,7 @@ html[data-tema="claro"] .palco, html[data-tema="claro"] .rt-doc { --contorno: #2
 .rt-barra button[aria-current] i { outline: 1px solid var(--ouro); outline-offset: 2px; }
 .bussola { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--linha); }
 .bussola svg { width: 120px; height: auto; }
-#rosa-ventos { transition: transform .25s linear; transform-origin: 0 0; }
+#rosa-ventos { transition: transform .12s linear; transform-origin: 0 0; }
 .alvo-ok { color: #a9e3b6; } .alvo-nao { color: var(--brasa); }
 #rt-titulo { font-family: var(--serif); font-size: clamp(1.9rem, 1.4rem + 2vw, 2.8rem); margin: 4px 0 0; line-height: 1.05; }
 .indice-passos { display: flex; gap: 5px; flex-wrap: wrap; justify-content: center; margin: 0; }

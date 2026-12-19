@@ -92,8 +92,10 @@ async function foto(c, lingua, tela, P) {
 
 /* ---------- a arte: legenda em cima, a tela num aparelho ---------- */
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-async function arte(png, titulo, sub) {
-  const LW = 1080, LH = 1920, TW = 700, TH = Math.round(TW * H / W), X = (LW - TW) / 2, Y = 345, R = 46;
+// LH: altura da arte com 1080 de largura (1920 na Play; nos iPhones é mais alta e a tela do celular cresce junto)
+async function arte(png, titulo, sub, LH = 1920) {
+  const LW = 1080, Y = 345, R = 46;
+  const TW = LH === 1920 ? 700 : Math.min(Math.round((LH - Y - 90) * W / H), 960), TH = Math.round(TW * H / W), X = Math.round((LW - TW) / 2);
   const linhas = titulo.split('\n');
   const fundo = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${LW}" height="${LH}">
     <defs><radialGradient id="g" cx="50%" cy="0%" r="95%"><stop offset="0" stop-color="#2a2238"/><stop offset=".55" stop-color="#141019"/><stop offset="1" stop-color="#0b0910"/></radialGradient>
@@ -144,6 +146,12 @@ try {
       cruas.push(png);
       const [titulo, sub] = L.legendas[i];
       await grava(join(pasta, String(i + 1).padStart(2, '0') + '.png'), await arte(png, titulo, sub));
+      // iPhone 6,9" (1320 x 2868) e 6,5" (1284 x 2778) para a App Store
+      for (const [nome, w, h] of [['iphone-6.9', 1320, 2868], ['iphone-6.5', 1284, 2778]]) {
+        const d = join(LOJA, lingua, nome); mkdirSync(d, { recursive: true });
+        const alta = await arte(png, titulo, sub, Math.round(1080 * h / w));
+        await grava(join(d, String(i + 1).padStart(2, '0') + '.png'), await sharp(alta).resize(w, h).png({ compressionLevel: 9 }).toBuffer());
+      }
       console.log(lingua, i + 1, TELAS[i].pag);
     }
     // a arte de destaque cobre o resto da tela: pega o meio (Árvore) e o começo da leitura (Oráculo)

@@ -666,9 +666,7 @@ html[data-tema="claro"] {
 /* troca de tema: tudo muda de cor devagar (a chave segue com a animação dela) */
 html.tema-mudando, html.tema-mudando body,
 html.tema-mudando *:not(.tema-botao), html.tema-mudando *:not(.tema-botao)::before, html.tema-mudando *:not(.tema-botao)::after {
-  transition: background-color .9s cubic-bezier(.45, 0, .2, 1), color .9s cubic-bezier(.45, 0, .2, 1), border-color .9s cubic-bezier(.45, 0, .2, 1),
-    fill .9s cubic-bezier(.45, 0, .2, 1), stroke .9s cubic-bezier(.45, 0, .2, 1), box-shadow .9s cubic-bezier(.45, 0, .2, 1),
-    filter .9s cubic-bezier(.45, 0, .2, 1), opacity .9s cubic-bezier(.45, 0, .2, 1) !important;
+  transition: background-color .5s ease, color .5s ease, border-color .5s ease, fill .5s ease, stroke .5s ease !important;
 }
 @media (prefers-reduced-motion: reduce) { html.tema-mudando * { transition: none !important; } }
 /* crepúsculo: Hadit e Nuit juntos (o céu roxo do fim de tarde, o ouro mais quente) */
@@ -686,19 +684,45 @@ body { background: var(--bg); color: var(--tinta); transition: background-color 
 html[data-tema="claro"] .botao.cheio:hover, html[data-tema="claro"] .botao.cheio:focus-visible { background: #6f4c10; }
 html[data-tema="claro"] img { filter: none; }
 html[data-tema="claro"] .moldura img, html[data-tema="claro"] .pessoa .retrato img { filter: grayscale(.15); }
-/* botão de tema */
-.tema-botao { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--linha-forte); background: transparent; color: var(--tinta); display: inline-grid; place-items: center; cursor: pointer; transition: border-color .2s, background-color .2s, transform .3s; flex: none; }
-.tema-botao:hover, .tema-botao:focus-visible { border-color: var(--ouro); background: rgba(var(--claro-rgb), .06); }
-.tema-botao:active { transform: scale(.95); }
-.tema-botao .meio { display: none; }
-html[data-tema="medio"] .tema-botao .meio { display: block; }
-html[data-tema="medio"] .tema-botao .lua { display: none; }
-.tema-botao.desliza svg { animation: tema-gira .7s cubic-bezier(.45, 0, .2, 1); }
-@keyframes tema-gira { from { transform: rotate(-90deg) scale(.6); opacity: 0; } to { transform: none; opacity: 1; } }
-.tema-botao svg { width: 18px; height: 18px; }
-.tema-botao .sol { display: none; }
-html[data-tema="claro"] .tema-botao .sol { display: block; }
-html[data-tema="claro"] .tema-botao .lua { display: none; }
+/* ========== botão de tema: chave com três paradas ==========
+   sol à esquerda (claro, Hadit) · eclipse no meio (crepúsculo, Hadit e Nuit) · lua à direita (escuro, Nuit).
+   O fundo é um só degradê largo (dia → crepúsculo → noite) que corre por baixo; a bolinha desliza e estica um pouco no caminho. */
+.tema-botao { --pos: 2; --passo: 17px; position: relative; width: 68px; height: 34px; border-radius: 999px; padding: 0; overflow: hidden; border: 1px solid rgba(217, 179, 108, .45);
+  background: linear-gradient(90deg, #ffe7a8 0%, #f3b54a 22%, #c7643f 40%, #5b2f6b 55%, #2a1d4d 70%, #1d1a3a 85%, #0d0b1a 100%);
+  background-size: 300% 100%; background-repeat: no-repeat; background-origin: border-box; background-position: calc(var(--pos) * 50%) 0;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, .55);
+  transition: background-position .6s cubic-bezier(.65, 0, .35, 1), border-color .6s, box-shadow .6s; }
+html[data-tema="medio"] .tema-botao { --pos: 1; border-color: rgba(232, 182, 107, .55); box-shadow: inset 0 2px 6px rgba(20, 5, 30, .55); }
+html[data-tema="claro"] .tema-botao { --pos: 0; border-color: rgba(138, 95, 23, .5); box-shadow: inset 0 2px 6px rgba(120, 70, 0, .3); }
+.tema-botao svg { display: none !important; }
+.tema-botao:hover { border-color: var(--ouro); }
+/* estrelas: cheias de noite, metade no crepúsculo, somem de dia */
+.tema-botao::after { content: ""; position: absolute; left: 12px; top: 9px; width: 2px; height: 2px; border-radius: 50%; background: #fff;
+  box-shadow: 9px 7px 0 0 rgba(255, 255, 255, .8), 4px 14px 0 -.3px rgba(255, 255, 255, .6), 16px 2px 0 -.4px rgba(255, 255, 255, .7), 20px 12px 0 0 rgba(255, 255, 255, .5);
+  transition: opacity .8s cubic-bezier(.65, 0, .35, 1), transform .6s cubic-bezier(.65, 0, .35, 1); }
+html[data-tema="medio"] .tema-botao::after { opacity: .45; transform: translateY(-3px); }
+html[data-tema="claro"] .tema-botao::after { opacity: 0; transform: translateY(-10px); }
+/* a bolinha: lua, eclipse ou sol; só a cor, a sombra e o lugar mudam, tudo com transição */
+.tema-botao::before { content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 999px;
+  background-color: #ddd5bf; background-image: radial-gradient(circle at 34% 32%, rgba(255, 255, 255, .85), rgba(255, 255, 255, 0) 55%);
+  box-shadow: inset -5px -3px 0 0 rgba(140, 128, 102, .55), 0 0 12px 0 rgba(246, 226, 174, .45);
+  transform: translateX(calc(var(--pos) * var(--passo)));
+  transition: transform .6s cubic-bezier(.65, 0, .35, 1), width .6s cubic-bezier(.65, 0, .35, 1), background-color .8s ease, box-shadow .8s ease; }
+html[data-tema="medio"] .tema-botao::before { background-color: #f2b866; box-shadow: inset -9px 0 0 0 rgba(58, 30, 78, .72), 0 0 14px 1px rgba(240, 150, 90, .6); }
+html[data-tema="claro"] .tema-botao::before { background-color: #ffc93c; box-shadow: inset 0 0 0 0 rgba(58, 30, 78, 0), 0 0 0 4px rgba(255, 220, 120, .45), 0 0 16px 2px rgba(255, 190, 60, .9); }
+/* no caminho a bolinha estica e volta a ser redonda quando chega */
+.tema-botao.desliza::before { animation: tema-estica .6s cubic-bezier(.65, 0, .35, 1); }
+@keyframes tema-estica { 0%, 100% { width: 26px; } 45% { width: 34px; } }
+@media (prefers-reduced-motion: reduce) { .tema-botao, .tema-botao::before, .tema-botao::after { transition: none; animation: none; } }
+.parado .tema-botao, .parado .tema-botao::before, .parado .tema-botao::after { transition: none !important; animation: none !important; }
+
+.topo .tema-botao { --passo: 15px; height: 34px; min-height: 34px; width: 64px; min-width: 64px; align-self: center; cursor: pointer; flex: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.tema-botao:focus-visible { outline: 2px solid var(--ouro); outline-offset: 2px; }
+.tema-botao { view-transition-name: tema-chave; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .5s; animation-timing-function: cubic-bezier(.45, 0, .2, 1); }
+::view-transition-old(tema-chave) { display: none; }
+::view-transition-new(tema-chave) { animation: none; }
+::view-transition-group(tema-chave) { animation: none; }
 .tema-botao { margin-left: 10px; }
 @media (max-width: 1060px) { .tema-botao { margin-left: auto; } .menu-botao { margin-left: 10px !important; } }
 

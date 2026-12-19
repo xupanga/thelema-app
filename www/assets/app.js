@@ -43,8 +43,31 @@
     '.app-aviso button{font:inherit;margin:10px 8px 0 0;padding:9px 14px;border-radius:9px;border:1px solid #b8913a;background:#b8913a;color:#14110a;font-weight:600}' +
     '.app-aviso button.sec{background:transparent;color:#f3e6c4}' +
     '.app-aviso p{margin:0}' +
-    '.e-app [data-doar]{display:none!important}';
+    '.e-app [data-doar]{display:none!important}' +
+    '.app-prog{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9998;background:#14110a;color:#f3e6c4;border:1px solid #b8913a66;border-radius:12px;padding:10px 14px;font:14px/1.35 system-ui,sans-serif;box-shadow:0 6px 24px #000a}' +
+    '.app-prog i{display:block;height:4px;margin-top:8px;border-radius:4px;background:#b8913a33;overflow:hidden}' +
+    '.app-prog i b{display:block;height:100%;width:0;background:#e9c46a;transition:width .3s}' +
+    '.app-loja{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:24px;background:#000b}' +
+    '.app-loja>div{max-width:380px;width:100%;background:#14110a;color:#f3e6c4;border:1px solid #b8913a;border-radius:16px;padding:22px 20px 18px;font:15px/1.45 system-ui,sans-serif;box-shadow:0 20px 60px #000c;text-align:center}' +
+    '.app-loja h2{margin:6px 0 8px;font:600 1.25rem/1.25 Georgia,serif;color:#e9c46a}' +
+    '.app-loja p{margin:0 0 6px}' +
+    '.app-loja .nov{margin:10px 0 4px;padding:10px 12px;border-radius:10px;background:#b8913a1a;text-align:left;font-size:14px}' +
+    '.app-loja button{display:block;width:100%;font:inherit;font-weight:600;margin-top:12px;padding:12px;border-radius:11px;border:1px solid #b8913a;background:#e9c46a;color:#14110a}' +
+    '.app-loja button.sec{background:transparent;color:#f3e6c4;font-weight:400;margin-top:8px}';
   (document.head || document.documentElement).appendChild(estilo);
+  var LG = (document.documentElement.lang || 'pt').slice(0, 2).toLowerCase();
+  function t6(o) { return o[LG] || o.en; }
+  var TX = {
+    baixando: { pt: 'Atualizando o app… ', en: 'Updating the app… ', es: 'Actualizando la app… ', fr: 'Mise à jour de l’app… ', de: 'App wird aktualisiert… ', it: 'Aggiornamento dell’app… ' },
+    pronto: { pt: 'Pronto: o app foi atualizado.', en: 'Done: the app was updated.', es: 'Listo: la app se actualizó.', fr: 'C’est fait : l’app est à jour.', de: 'Fertig: Die App wurde aktualisiert.', it: 'Fatto: l’app è stata aggiornata.' },
+    ver: { pt: 'Ver agora', en: 'See it now', es: 'Ver ahora', fr: 'Voir maintenant', de: 'Jetzt ansehen', it: 'Vedi ora' },
+    depois: { pt: 'Depois', en: 'Later', es: 'Después', fr: 'Plus tard', de: 'Später', it: 'Dopo' },
+    lojaTit: { pt: 'Versão nova do app', en: 'New version of the app', es: 'Nueva versión de la app', fr: 'Nouvelle version de l’app', de: 'Neue Version der App', it: 'Nuova versione dell’app' },
+    lojaTxt: { pt: 'A versão {v} já está na loja. Você está com a {a}. Atualize para ter tudo funcionando.', en: 'Version {v} is in the store. You have {a}. Update to keep everything working.', es: 'La versión {v} ya está en la tienda. Tienes la {a}. Actualiza para que todo funcione.', fr: 'La version {v} est sur le store. Vous avez la {a}. Mettez à jour pour que tout fonctionne.', de: 'Version {v} ist im Store. Du hast {a}. Aktualisiere, damit alles funktioniert.', it: 'La versione {v} è nello store. Hai la {a}. Aggiorna perché tutto funzioni.' },
+    lojaObrig: { pt: 'Esta versão do app não funciona mais direito. Atualize para continuar.', en: 'This version of the app no longer works properly. Update to continue.', es: 'Esta versión de la app ya no funciona bien. Actualiza para continuar.', fr: 'Cette version de l’app ne fonctionne plus correctement. Mettez à jour pour continuer.', de: 'Diese App-Version funktioniert nicht mehr richtig. Aktualisiere, um weiterzumachen.', it: 'Questa versione dell’app non funziona più bene. Aggiorna per continuare.' },
+    atualizar: { pt: 'Atualizar agora', en: 'Update now', es: 'Actualizar ahora', fr: 'Mettre à jour', de: 'Jetzt aktualisieren', it: 'Aggiorna ora' },
+    agoraNao: { pt: 'Agora não', en: 'Not now', es: 'Ahora no', fr: 'Pas maintenant', de: 'Nicht jetzt', it: 'Non ora' }
+  };
   var avisoEl = null;
   function aviso(html, botoes, fica) {
     fechaAviso();
@@ -96,13 +119,31 @@
     });
   }
   var CONFERE = /\.(html|js|css|json|txt|xml|svg)$/i;
+  // a página que o app já mostra, sem os números de versão (?v=...), tem o mesmo conteúdo da nova?
+  function mesmoSemVersao(k, h2) {
+    if (!(window.crypto && crypto.subtle && window.TextEncoder)) return Promise.resolve(false);
+    return fetch('/' + encodeURI(k), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (t) {
+        if (t == null) return false;
+        return crypto.subtle.digest('SHA-256', new TextEncoder().encode(t.replace(/\?v=[0-9a-z]+/g, ''))).then(function (h) {
+          return Array.prototype.map.call(new Uint8Array(h), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('').slice(0, 32) === h2;
+        });
+      })
+      .catch(function () { return false; });
+  }
 
+  var atualizando = false;
   function atualiza(forcar) {
     var agora = Date.now(), trava = ler('thelema.app.trava');
-    if (trava && agora - trava < 120000) return Promise.resolve('ocupado');   // outra página já está atualizando
+    // no app só existe uma página viva por vez: se há trava quando esta página abre, a atualização
+    // anterior foi interrompida (troca de tela, app fechado, ou o código antigo, mais lento). Continua já, daqui.
+    if (atualizando) return Promise.resolve('ocupado');
+    if (trava) forcar = true;
     var ultima = ler('thelema.app.verificado') || 0;
     if (!forcar && agora - ultima < 30 * 60000) return Promise.resolve('cedo');
     grava('thelema.app.trava', agora);
+    atualizando = true;
     var base, estado, remoto, mudou = 0, falhas = 0;
     return fetch('app-manifesto.json', { cache: 'no-store' }).then(function (r) { return r.json(); })
       .then(function (b) { base = b; return lerData(ESTADO); })
@@ -126,52 +167,153 @@
           fila.push(k);
         });
         Object.keys(estado.arquivos).forEach(function (k) { if (!remoto.arquivos[k]) fila.push(k); });
-        var i = 0;
-        function proximo() {
-          if (i >= fila.length) return Promise.resolve();
-          var k = fila[i++], novo = remoto.arquivos[k], dest = PASTA + '/' + k;
-          grava('thelema.app.trava', Date.now());
-          var passo;
+        // primeiro o que faz o app funcionar (scripts e estilos), depois o resto
+        function peso(k) { return /^assets\/[^/]+\.(js|css)$/.test(k) ? 0 : 1; }
+        fila.sort(function (x, y) { return peso(x) - peso(y); });
+        var total = fila.length, feitos = 0, salva = Promise.resolve();
+        function salvaEstado() { salva = salva.then(function () { return gravaData(ESTADO, estado); }).catch(function () {}); return salva; }
+        if (total) progresso(0, total);
+        function umArquivo(k) {
+          var novo = remoto.arquivos[k], dest = PASTA + '/' + k;
           if (!novo || (base.arquivos[k] && base.arquivos[k][0] === novo[0])) {
             // saiu do site, ou voltou a ser igual ao que veio no app: apaga a cópia baixada
-            passo = apaga(dest).then(function () { if (novo) estado.arquivos[k] = novo; else delete estado.arquivos[k]; });
-          } else {
+            return apaga(dest).then(function () { if (novo) estado.arquivos[k] = novo; else delete estado.arquivos[k]; });
+          }
+          // página em que só mudou o número de versão dos scripts (?v=...): a cópia do aparelho já serve
+          var igual = novo[2] ? mesmoSemVersao(k, novo[2]) : Promise.resolve(false);
+          return igual.then(function (ok) {
+            if (ok) { estado.arquivos[k] = novo; return; }
             var tmp = dest + '.baixando';
-            passo = FS.getUri({ path: tmp, directory: DATA })
+            return FS.getUri({ path: tmp, directory: DATA })
               .then(function (u) { return FS.mkdir({ path: dest.replace(/\/[^/]+$/, ''), directory: DATA, recursive: true }).catch(function () {}).then(function () { return u; }); })
               .then(function (u) { return FT.downloadFile({ url: siteBom + '/' + encodeURI(k), path: u.uri }); })
               .then(function () { return FS.stat({ path: tmp, directory: DATA }); })
-              .then(function (s) {
-                if (+s.size !== novo[1]) throw new Error('tamanho errado: ' + k);
+              .then(function (st) {
+                if (+st.size !== novo[1]) throw new Error('tamanho errado: ' + k);
                 return CONFERE.test(k) ? hashTexto(tmp).then(function (h) { if (h !== novo[0]) throw new Error('conteúdo errado: ' + k); }) : null;
               })
               .then(function () { return apaga(dest); })
               .then(function () { return FS.rename({ from: tmp, to: dest, directory: DATA }); })
-              .then(function () { estado.arquivos[k] = novo; mudou++; })
+              .then(function () { estado.arquivos[k] = novo; mudou++; if (k === 'assets/app.js') trocaCodigo = true; })
               .catch(function (e) { apaga(tmp); throw e; });
-          }
-          // um arquivo que falhar não segura os outros: fica para a próxima vez
-          return passo.catch(function () { falhas++; })
-            .then(function () { return i % 15 ? null : gravaData(ESTADO, estado); }).then(proximo);
+          });
         }
-        return proximo().then(function () {
+        // seis de cada vez; um arquivo que falhar não segura os outros: fica para a próxima vez
+        var resta = fila.slice(), trocaCodigo = false, recarregou = false;
+        function trabalha() {
+          if (trocaCodigo) {
+            // chegou o código novo de atualização: recarrega a tela e ele continua daqui (a trava fica, e ele retoma)
+            if (!recarregou) { recarregou = true; salvaEstado().then(function () { location.reload(); }); }
+            return new Promise(function () {});
+          }
+          var k = resta.shift();
+          if (k == null) return Promise.resolve();
+          grava('thelema.app.trava', Date.now());
+          return umArquivo(k).catch(function () { falhas++; }).then(function () {
+            feitos++;
+            if (feitos % 5 === 0 || feitos === total) progresso(feitos, total);
+            return feitos % 40 ? null : salvaEstado();
+          }).then(trabalha);
+        }
+        var turmas = [];
+        for (var t = 0; t < 6; t++) turmas.push(trabalha());
+        return Promise.all(turmas).then(function () {
           if (!falhas) estado.versao = remoto.versao;
-          return gravaData(ESTADO, estado);
+          return salvaEstado();
         });
       })
       .then(function () {
-        localStorage.removeItem('thelema.app.trava');
-        if (mudou) aviso(tx('O conteúdo foi atualizado (', 'The content was updated (') + mudou + (mudou > 1 ? tx(' arquivos', ' files') : tx(' arquivo', ' file')) + ').', [[tx('Ver agora', 'See it now'), function () { location.reload(); }], [tx('Depois', 'Later'), null, 1]]);
+        localStorage.removeItem('thelema.app.trava'); atualizando = false;
+        progresso(null);
+        if (mudou) {
+          // recarrega sozinho para mostrar o conteúdo novo, a não ser que a pessoa esteja no meio de algo
+          // (escrevendo, num ritual, no silêncio ou no cronômetro): aí fica o aviso com o botão
+          var ativo = document.activeElement, ocupada = (ativo && /^(INPUT|TEXTAREA|SELECT)$/.test(ativo.tagName)) ||
+            /(ritual|silencio|pratica)/.test(location.pathname);
+          if (ocupada) aviso(t6(TX.pronto), [[t6(TX.ver), function () { location.reload(); }], [t6(TX.depois), null, 1]], true);
+          else { aviso('✓ ' + t6(TX.pronto), null, true); setTimeout(function () { location.reload(); }, 1400); }
+        }
         return mudou;
       })
       .catch(function (e) {
         // sem internet ou falha no meio: o que já baixou fica, o resto tenta na próxima vez
         if (estado) gravaData(ESTADO, estado);
-        localStorage.removeItem('thelema.app.trava');
+        localStorage.removeItem('thelema.app.trava'); atualizando = false;
+        progresso(null);
         return 'erro: ' + (e && e.message || e);
       });
   }
-  window.ThelemaApp = { atualiza: atualiza };
+  var progEl = null;
+  function progresso(feito, total) {
+    if (feito == null) { if (progEl) { progEl.remove(); progEl = null; } return; }
+    if (!progEl) {
+      progEl = document.createElement('div'); progEl.className = 'app-prog'; progEl.setAttribute('role', 'status');
+      progEl.innerHTML = '<span></span><i><b></b></i>';
+      document.body.appendChild(progEl);
+    }
+    var pc = Math.round(100 * feito / Math.max(1, total));
+    progEl.firstChild.textContent = t6(TX.baixando) + pc + '%';
+    progEl.querySelector('b').style.width = pc + '%';
+  }
+
+  /* ---------- versão nova na loja: avisa ao abrir o app ----------
+     app-versao.json (na raiz do site) diz a versão que está na loja de cada sistema;
+     no iPhone a App Store também é consultada direto. "minima": abaixo dela o aviso não tem "Agora não". */
+  var LOJA = { android: 'https://play.google.com/store/apps/details?id=wiki.thelema.app', ios: 'itms-apps://apps.apple.com/app/id6845907540' };
+  function cmpVer(a, b) {
+    a = String(a).split('.').map(Number); b = String(b).split('.').map(Number);
+    for (var i = 0; i < Math.max(a.length, b.length); i++) { var d = (a[i] || 0) - (b[i] || 0); if (d) return d > 0 ? 1 : -1; }
+    return 0;
+  }
+  function janelaLoja(nova, atual, cfg, obrig, chave) {
+    if (document.querySelector('.app-loja')) return;
+    var j = document.createElement('div'); j.className = 'app-loja'; j.setAttribute('role', 'dialog'); j.setAttribute('aria-modal', 'true');
+    var nov = cfg.novidades && (cfg.novidades[LG] || cfg.novidades.en);
+    j.innerHTML = '<div><svg width="54" height="54" viewBox="-30 -30 60 60" aria-hidden="true"><circle r="27" fill="none" stroke="#b8913a" stroke-width="1.2"/>' +
+      '<path d="M0,-17 L14.7,8.5 L-14.7,-8.5 L0,17 L14.7,-8.5 L-14.7,8.5 Z" fill="none" stroke="#e9c46a" stroke-width="2.4" stroke-linejoin="round"/></svg>' +
+      '<h2>' + esc(t6(TX.lojaTit)) + '</h2><p>' + esc(obrig ? t6(TX.lojaObrig) : t6(TX.lojaTxt).replace('{v}', nova).replace('{a}', atual)) + '</p>' +
+      (nov ? '<p class="nov">' + esc(nov) + '</p>' : '') + '</div>';
+    var caixa = j.firstChild, b1 = document.createElement('button');
+    b1.type = 'button'; b1.textContent = t6(TX.atualizar);
+    b1.addEventListener('click', function () {
+      var plat = C.getPlatform();
+      // a loja abre no app da loja; no Android vai pelo market:// (o endereço https às vezes abre no navegador)
+      if (plat === 'android') {
+        location.href = 'market://details?id=wiki.thelema.app';
+        setTimeout(function () { if (document.visibilityState === 'visible') location.href = LOJA.android; }, 1500);
+      } else location.href = LOJA[plat];
+      if (!obrig) j.remove();
+    });
+    caixa.appendChild(b1);
+    if (!obrig) {
+      var b2 = document.createElement('button'); b2.type = 'button'; b2.className = 'sec'; b2.textContent = t6(TX.agoraNao);
+      b2.addEventListener('click', function () { grava('thelema.app.lojaAdiada', chave); j.remove(); });
+      caixa.appendChild(b2);
+    }
+    document.body.appendChild(j);
+  }
+  function versaoLoja() {
+    var plat = C.getPlatform();
+    if (!LOJA[plat]) return Promise.resolve();
+    return Promise.all([App.getInfo(), pedeJson('app-versao.json').catch(function () { return null; })]).then(function (r) {
+      var info = r[0] || {}, cfg = (r[1] || {})[plat] || {};
+      if (!info.version) return;
+      var daApple = plat !== 'ios' ? Promise.resolve(null) :
+        fetch('https://itunes.apple.com/lookup?id=6845907540&country=br&t=' + Date.now(), { cache: 'no-store' })
+          .then(function (x) { return x.json(); }).then(function (j) { return j.results && j.results[0] && j.results[0].version; }).catch(function () { return null; });
+      return daApple.then(function (va) {
+        var nova = cfg.versao;
+        if (va && (!nova || cmpVer(va, nova) > 0)) nova = va;
+        if (!nova || cmpVer(nova, info.version) <= 0) return;
+        var obrig = !!(cfg.minima && cmpVer(cfg.minima, info.version) > 0);
+        // "Agora não" vale até o dia seguinte (e volta se sair outra versão)
+        var chave = new Date().toISOString().slice(0, 10) + ' ' + nova;
+        if (!obrig && ler('thelema.app.lojaAdiada') === chave) return;
+        janelaLoja(nova, info.version, cfg, obrig, chave);
+      });
+    }).catch(function () {});
+  }
+  window.ThelemaApp = { atualiza: atualiza, versaoLoja: versaoLoja };
 
   /* ---------- livros em PDF e links que só existem no site ---------- */
   // livros, espelhos e doações ficam no site; o app abre no navegador
@@ -243,6 +385,9 @@
     if (pag && location.pathname.indexOf(pag) < 0) location.href = '/' + pag;
   });
   App.addListener('backButton', function (ev) {
+    if (window.ThelemaMenu && window.ThelemaMenu.aberto()) { window.ThelemaMenu.fecha(); return; }
+    var lj = document.querySelector('.app-loja');
+    if (lj) { if (lj.querySelector('button.sec')) lj.remove(); return; }
     if (avisoEl) { fechaAviso(); return; }
     if (ev.canGoBack) history.back(); else App.exitApp();
   });
@@ -260,7 +405,15 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', formSoNoSite); else formSoNoSite();
 
-  function aoAbrir() { reagendaResh(); setTimeout(function () { atualiza(); }, 2500); }
-  App.addListener('resume', function () { sessionStorage.removeItem('thelema.resh.feito'); aoAbrir(); });
+  function aoAbrir(voltou) {
+    reagendaResh();
+    // cada vez que o app abre (ou volta depois de um tempo) confere o conteúdo e a loja; nas outras páginas, no máximo a cada 30 min
+    var primeira = voltou || !sessionStorage.getItem('thelema.app.aberto');
+    sessionStorage.setItem('thelema.app.aberto', '1');
+    setTimeout(function () { atualiza(primeira); if (primeira) versaoLoja(); }, 2500);
+  }
+  var saiu = 0;
+  App.addListener('pause', function () { saiu = Date.now(); });
+  App.addListener('resume', function () { sessionStorage.removeItem('thelema.resh.feito'); aoAbrir(saiu && Date.now() - saiu > 10 * 60000); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', aoAbrir); else aoAbrir();
 })();

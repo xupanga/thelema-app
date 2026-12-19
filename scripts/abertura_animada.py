@@ -1,6 +1,8 @@
 # Gera a abertura animada do Android 12+ (app/android/app/src/main/res/drawable/abertura_animada.xml):
 # o aro se fecha, o hexagrama unicursal se desenha num traço só, os 24 riscos acendem,
 # a rosa de cinco pétalas abre no meio e o brilho dourado pulsa por trás.
+# Depois disso não para: a coroa de riscos gira devagar, o brilho respira e uma luz corre pelo hexagrama,
+# até o app tirar a tela (a abertura do app, assets/abertura-app.js, entra no lugar).
 # Rodar: python app/scripts/abertura_animada.py
 import math, os
 
@@ -79,6 +81,11 @@ xml = '''<?xml version="1.0" encoding="utf-8"?>
                         android:strokeWidth="3" android:strokeLineJoin="round" android:strokeLineCap="round"
                         android:trimPathEnd="0"/>
                 </group>
+                <group android:scaleX="1.12" android:scaleY="1.12">
+                    <path android:name="luz" android:pathData="{hexa}" android:strokeColor="{claro}"
+                        android:strokeAlpha="0" android:strokeWidth="3.6" android:strokeLineJoin="round" android:strokeLineCap="round"
+                        android:trimPathStart="0" android:trimPathEnd="0.14" android:trimPathOffset="0"/>
+                </group>
                 <group android:name="rosa" android:scaleX="0" android:scaleY="0" android:rotation="-72">
                     <path android:name="petalas" android:pathData="{petalas}" android:fillColor="{claro}"
                         android:fillAlpha="0" android:strokeColor="{ouro}" android:strokeWidth="0.5"/>
@@ -95,12 +102,16 @@ xml = '''<?xml version="1.0" encoding="utf-8"?>
                alvo("aro2", anim("", "trimPathEnd", 0, 1, 650, 120)),
                alvo("hexagrama", anim("", "trimPathEnd", 0, 1, 750, 180)),
                alvo("riscos", anim("", "strokeAlpha", 0, 0.7, 350, 500, "linear")),
-               alvo("coroa", anim("", "rotation", -30, 0, 900, 300)),
+               alvo("coroa", anim("", "rotation", -30, 0, 900, 300),
+                    anim("", "rotation", 0, 360, 24000, 1200, "linear", ' android:repeatCount="infinite"')),
                alvo("rosa", anim("", "scaleX", 0, 1, 380, 800, "overshoot"),
                     anim("", "scaleY", 0, 1, 380, 800, "overshoot"),
                     anim("", "rotation", -72, 0, 450, 800)),
                alvo("petalas", anim("", "fillAlpha", 0, 0.9, 300, 800, "linear")),
-               alvo("brilho", anim("", "fillAlpha", 0, 1, 500, 700, "linear")),
+               alvo("brilho", anim("", "fillAlpha", 0, 1, 500, 700, "linear"),
+                    anim("", "fillAlpha", 1, 0.45, 1100, 1250, "accelerate_decelerate", ' android:repeatCount="infinite" android:repeatMode="reverse"')),
+               alvo("luz", anim("", "strokeAlpha", 0, 0.95, 400, 1150, "linear"),
+                    anim("", "trimPathOffset", 0, 1, 2200, 1150, "linear", ' android:repeatCount="infinite"')),
                alvo("tudo", anim("", "scaleX", 0.94, 1, 1150, 0), anim("", "scaleY", 0.94, 1, 1150, 0)),
            ]))
 

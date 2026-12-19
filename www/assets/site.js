@@ -102,15 +102,23 @@
     rotulo();
     b.addEventListener('click', function () {
       var t = proximo();
-      // a página inteira troca de cor devagar, no mesmo ritmo da chave
-      doc.classList.add('tema-mudando'); clearTimeout(doc._tm);
-      doc._tm = setTimeout(function () { doc.classList.remove('tema-mudando'); }, 1100);
-      if (t === 'escuro') doc.removeAttribute('data-tema'); else doc.setAttribute('data-tema', t);
-      try { localStorage.setItem('thelema.tema', t); } catch (e) {}
+      function aplica() {
+        if (t === 'escuro') doc.removeAttribute('data-tema'); else doc.setAttribute('data-tema', t);
+        try { localStorage.setItem('thelema.tema', t); } catch (e) {}
+        rotulo();
+        document.dispatchEvent(new CustomEvent('tema', { detail: t }));
+      }
+      // a chave desliza na hora; a página troca de cor junto
       b.classList.remove('desliza'); void b.offsetWidth; b.classList.add('desliza');
-      clearTimeout(b._t); b._t = setTimeout(function () { b.classList.remove('desliza'); }, 900);
-      rotulo();
-      document.dispatchEvent(new CustomEvent('tema', { detail: t }));
+      clearTimeout(b._t); b._t = setTimeout(function () { b.classList.remove('desliza'); }, 650);
+      var calmo = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (document.startViewTransition && !calmo) {
+        // a página antiga se desfaz por cima da nova numa imagem só (leve no celular); a chave fica de fora e anima sozinha
+        try { document.startViewTransition(aplica); return; } catch (e) {}
+      }
+      doc.classList.add('tema-mudando'); clearTimeout(doc._tm);
+      doc._tm = setTimeout(function () { doc.classList.remove('tema-mudando'); }, 700);
+      aplica();
     });
   }
 
@@ -205,6 +213,25 @@
     b.addEventListener('click', function () { abre(!doc.classList.contains('menu-aberto')); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && doc.classList.contains('menu-aberto')) { abre(false); b.focus(); } });
     $$('a', g).forEach(function (a) { a.addEventListener('click', function () { abre(false); }); });
+    // no celular o menu é um painel: título com X em cima; tocar fora fecha
+    if (!$('.gaveta-topo', g)) {
+      var NOMES = { pt: ['Menu', 'Fechar o menu'], en: ['Menu', 'Close the menu'], es: ['Menú', 'Cerrar el menú'], fr: ['Menu', 'Fermer le menu'], de: ['Menü', 'Menü schließen'], it: ['Menu', 'Chiudi il menu'] };
+      var nm = NOMES[(doc.lang || 'pt').slice(0, 2).toLowerCase()] || NOMES.en;
+      var cab = document.createElement('div'); cab.className = 'gaveta-topo';
+      cab.innerHTML = '<span>' + nm[0] + '</span><button type="button" class="gaveta-fechar" aria-label="' + nm[1] + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
+      g.insertBefore(cab, g.firstChild);
+      $('.gaveta-fechar', cab).addEventListener('click', function () { abre(false); });
+    }
+    // o toque fora só fecha o menu: não clica no que está por baixo
+    var engole = false;
+    document.addEventListener('pointerdown', function (e) {
+      if (!doc.classList.contains('menu-aberto')) return;
+      if (g.contains(e.target) || b.contains(e.target) || (e.target.closest && e.target.closest('.barra-cel'))) return;
+      engole = true; abre(false);
+      setTimeout(function () { engole = false; }, 600);
+    }, true);
+    document.addEventListener('click', function (e) { if (engole) { engole = false; e.preventDefault(); e.stopPropagation(); } }, true);
+    window.ThelemaMenu = { aberto: function () { return doc.classList.contains('menu-aberto'); }, fecha: function () { abre(false); } };
   }
 
   /* ---------- linha do tempo: arrastar, botões e barra ---------- */
@@ -508,6 +535,11 @@
     monta(); raf(quadro);
   }
 })();
+
+// Ferramentas com passos guiados (1, 2, 3 e o próximo passo aceso): assets/passos.js
+if (/(^|\/)(mapa|gematria|mote|oraculo)(\.html)?$/.test(location.pathname)) {
+  (function () { var s = document.createElement('script'); s.src = 'assets/passos.js?v=20261219a'; s.defer = true; document.head.appendChild(s); })();
+}
 
 // No app (Android e iPhone): livros para ler sem internet, alarme do Resh e atualização do conteúdo. No navegador, nada.
 if (window.Capacitor && !window.__thelemaApp) {

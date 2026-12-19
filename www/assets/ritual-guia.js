@@ -452,12 +452,12 @@
     if (mq) { var muda = function (e) { reduz = e.matches; comeca(k); }; if (mq.addEventListener) mq.addEventListener('change', muda); else if (mq.addListener) mq.addListener(muda); }
 
     /* ---------- bússola do celular ---------- */
-    var rumo = null;
+    var rumo = null, giro = null;   // rumo: 0..360 (norte = 0); giro: o mesmo ângulo sem pular de 359 para 0, para a rosa não dar a volta ao contrário
     function bussola() {
       var alvo = norm(P[k].dir), st = $('status-bussola');
       $('seta-alvo').setAttribute('transform', 'rotate(' + alvo + ')');
       if (rumo == null) return;
-      $('rosa-ventos').style.transform = 'rotate(' + (-rumo) + 'deg)';
+      $('rosa-ventos').style.transform = 'rotate(' + (-giro) + 'deg)';
       var dif = Math.abs(((alvo - rumo) % 360 + 540) % 360 - 180);
       st.innerHTML = dif < 20 ? '<b class="alvo-ok">' + T.ok + NOMEDIR[alvo] + '</b>' : '<b class="alvo-nao">' + T.nao1 + NOMEDIR[alvo] + T.nao2 + '</b>';
     }
@@ -468,9 +468,30 @@
     function liga() {
       function ouvir() {
         var tipo = 'ondeviceorientationabsolute' in window ? 'deviceorientationabsolute' : 'deviceorientation';
+        // para onde a pessoa está virada: com o celular deitado vale o topo do aparelho; em pé, a parte de trás.
+        // Soma os dois eixos e fica só com a parte horizontal, assim funciona deitado, inclinado ou em pé.
+        function rumoDe(a, b, g) {
+          var r = Math.PI / 180, cA = Math.cos(a * r), sA = Math.sin(a * r), cB = Math.cos(b * r), sB = Math.sin(b * r), cG = Math.cos(g * r), sG = Math.sin(g * r);
+          var leste = -cB * sA - (cG * sA * sB + cA * sG), norte = cA * cB - (sA * sG - cA * cG * sB);
+          if (Math.abs(leste) + Math.abs(norte) < 1e-3) return null;
+          var h = Math.atan2(leste, norte) / r;
+          var tela = (screen.orientation && screen.orientation.angle) || window.orientation || 0;
+          return ((h + tela) % 360 + 360) % 360;
+        }
+        var quadro = 0;
         window.addEventListener(tipo, function (e) {
-          var h = e.webkitCompassHeading != null ? e.webkitCompassHeading : (e.absolute || tipo === 'deviceorientationabsolute') && e.alpha != null ? 360 - e.alpha : null;
-          if (h == null) return; rumo = h; bussola();
+          var h = null;
+          if (e.webkitCompassHeading != null) h = e.webkitCompassHeading;
+          else if ((e.absolute || tipo === 'deviceorientationabsolute') && e.alpha != null) h = rumoDe(e.alpha, e.beta || 0, e.gamma || 0);
+          if (h == null) return;
+          if (giro == null) giro = h;
+          else {
+            // o menor caminho até o novo rumo, amaciado para não tremer
+            var d = ((h - giro) % 360 + 540) % 360 - 180;
+            giro += d * (Math.abs(d) > 45 ? 0.6 : 0.25);
+          }
+          rumo = (giro % 360 + 360) % 360;
+          if (!quadro) quadro = requestAnimationFrame(function () { quadro = 0; bussola(); });
         });
         $('status-bussola').textContent = T.ligada;
         // aparelho sem sensor: nenhum rumo chega
